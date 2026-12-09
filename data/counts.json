@@ -1,0 +1,1050 @@
+[
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "",
+    "kind": "act",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "",
+    "kind": "preamble",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "I",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "I",
+    "kind": "section",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "I",
+    "kind": "section",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "II",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "II",
+    "kind": "section",
+    "status": "inForce",
+    "count": 6
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "III",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "III",
+    "kind": "section",
+    "status": "inForce",
+    "count": 8
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "IV",
+    "kind": "paragraph",
+    "status": "inForce",
+    "count": 17
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "IV",
+    "kind": "paragraph",
+    "status": "spent",
+    "count": 4
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "IV",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "IV",
+    "kind": "rule",
+    "status": "inForce",
+    "count": 6
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "IV",
+    "kind": "section",
+    "status": "inForce",
+    "count": 35
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "IV",
+    "kind": "section",
+    "status": "repealed",
+    "count": 4
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "IV",
+    "kind": "section",
+    "status": "spent",
+    "count": 3
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "IV",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 5
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "IX",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "IX",
+    "kind": "section",
+    "status": "inForce",
+    "count": 14
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "IX",
+    "kind": "section",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "IX",
+    "kind": "section",
+    "status": "spent",
+    "count": 4
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 1",
+    "kind": "heading",
+    "status": "spent",
+    "count": 5
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 1",
+    "kind": "item",
+    "status": "spent",
+    "count": 82
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 1",
+    "kind": "schedule",
+    "status": "spent",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 1",
+    "kind": "unnumbered",
+    "status": "spent",
+    "count": 14
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 2",
+    "kind": "heading",
+    "status": "spent",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 2",
+    "kind": "schedule",
+    "status": "spent",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 2",
+    "kind": "unnumbered",
+    "status": "spent",
+    "count": 12
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 3",
+    "kind": "item",
+    "status": "inForce",
+    "count": 10
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 3",
+    "kind": "schedule",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 4",
+    "kind": "schedule",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 4",
+    "kind": "unnumbered",
+    "status": "inForce",
+    "count": 19
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 5",
+    "kind": "heading",
+    "status": "inForce",
+    "count": 2
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 5",
+    "kind": "schedule",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 5",
+    "kind": "unnumbered",
+    "status": "inForce",
+    "count": 3
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 6",
+    "kind": "item",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 6",
+    "kind": "paragraph",
+    "status": "inForce",
+    "count": 4
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "Schedule 6",
+    "kind": "schedule",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "V",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "V",
+    "kind": "section",
+    "status": "inForce",
+    "count": 25
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "V",
+    "kind": "section",
+    "status": "repealed",
+    "count": 2
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "V",
+    "kind": "section",
+    "status": "spent",
+    "count": 9
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "V",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 3
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "VI",
+    "kind": "class",
+    "status": "inForce",
+    "count": 45
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "VI",
+    "kind": "class",
+    "status": "repealed",
+    "count": 2
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "VI",
+    "kind": "paragraph",
+    "status": "inForce",
+    "count": 12
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "VI",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "VI",
+    "kind": "section",
+    "status": "inForce",
+    "count": 8
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "VI",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 6
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "VII",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "VII",
+    "kind": "section",
+    "status": "inForce",
+    "count": 6
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "VII",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 2
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "VIII",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "VIII",
+    "kind": "section",
+    "status": "inForce",
+    "count": 21
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "VIII",
+    "kind": "section",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "VIII",
+    "kind": "section",
+    "status": "spent",
+    "count": 3
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "X",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "X",
+    "kind": "section",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "XI",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "XI",
+    "kind": "section",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1867",
+    "language": "en",
+    "part": "XI",
+    "kind": "section",
+    "status": "spent",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "",
+    "kind": "act",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "I",
+    "kind": "paragraph",
+    "status": "inForce",
+    "count": 30
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "I",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "I",
+    "kind": "preamble",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "I",
+    "kind": "section",
+    "status": "inForce",
+    "count": 35
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "I",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 33
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "II",
+    "kind": "paragraph",
+    "status": "inForce",
+    "count": 2
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "II",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "II",
+    "kind": "section",
+    "status": "inForce",
+    "count": 2
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "II",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 4
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "III",
+    "kind": "paragraph",
+    "status": "inForce",
+    "count": 3
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "III",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "III",
+    "kind": "section",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "III",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 2
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "IV",
+    "kind": "part",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "IV",
+    "kind": "section",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "IV.1",
+    "kind": "part",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "IV.1",
+    "kind": "section",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "Schedule modernization",
+    "kind": "item",
+    "status": "inForce",
+    "count": 30
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "Schedule modernization",
+    "kind": "schedule",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "Schedule modernization",
+    "kind": "subitem",
+    "status": "inForce",
+    "count": 6
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "V",
+    "kind": "paragraph",
+    "status": "inForce",
+    "count": 15
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "V",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "V",
+    "kind": "section",
+    "status": "inForce",
+    "count": 12
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "V",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 12
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "VI",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "VI",
+    "kind": "section",
+    "status": "inForce",
+    "count": 2
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "VII",
+    "kind": "paragraph",
+    "status": "inForce",
+    "count": 3
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "VII",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "VII",
+    "kind": "section",
+    "status": "inForce",
+    "count": 10
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "VII",
+    "kind": "section",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "en",
+    "part": "VII",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 8
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "",
+    "kind": "act",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "I",
+    "kind": "paragraph",
+    "status": "inForce",
+    "count": 30
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "I",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "I",
+    "kind": "preamble",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "I",
+    "kind": "section",
+    "status": "inForce",
+    "count": 35
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "I",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 33
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "II",
+    "kind": "paragraph",
+    "status": "inForce",
+    "count": 2
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "II",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "II",
+    "kind": "section",
+    "status": "inForce",
+    "count": 2
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "II",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 4
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "III",
+    "kind": "paragraph",
+    "status": "inForce",
+    "count": 3
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "III",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "III",
+    "kind": "section",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "III",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 2
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "IV",
+    "kind": "part",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "IV",
+    "kind": "section",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "IV.1",
+    "kind": "part",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "IV.1",
+    "kind": "section",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "Schedule modernization",
+    "kind": "item",
+    "status": "inForce",
+    "count": 30
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "Schedule modernization",
+    "kind": "schedule",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "Schedule modernization",
+    "kind": "subitem",
+    "status": "inForce",
+    "count": 6
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "V",
+    "kind": "paragraph",
+    "status": "inForce",
+    "count": 15
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "V",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "V",
+    "kind": "section",
+    "status": "inForce",
+    "count": 12
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "V",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 12
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "VI",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "VI",
+    "kind": "section",
+    "status": "inForce",
+    "count": 2
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "VII",
+    "kind": "paragraph",
+    "status": "inForce",
+    "count": 3
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "VII",
+    "kind": "part",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "VII",
+    "kind": "section",
+    "status": "inForce",
+    "count": 10
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "VII",
+    "kind": "section",
+    "status": "repealed",
+    "count": 1
+  },
+  {
+    "act": "CA1982",
+    "language": "fr",
+    "part": "VII",
+    "kind": "subsection",
+    "status": "inForce",
+    "count": 8
+  },
+  {
+    "act": "CanadaAct1982",
+    "language": "en",
+    "part": "",
+    "kind": "act",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CanadaAct1982",
+    "language": "en",
+    "part": "",
+    "kind": "preamble",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CanadaAct1982",
+    "language": "en",
+    "part": "",
+    "kind": "section",
+    "status": "inForce",
+    "count": 4
+  },
+  {
+    "act": "CanadaAct1982",
+    "language": "fr",
+    "part": "",
+    "kind": "act",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CanadaAct1982",
+    "language": "fr",
+    "part": "",
+    "kind": "preamble",
+    "status": "inForce",
+    "count": 1
+  },
+  {
+    "act": "CanadaAct1982",
+    "language": "fr",
+    "part": "",
+    "kind": "section",
+    "status": "inForce",
+    "count": 4
+  }
+]

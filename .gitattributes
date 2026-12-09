@@ -1,0 +1,2 @@
+# Preserve downloaded evidence byte-for-byte, including CRLF and original spaces.
+sources/** -text -whitespace

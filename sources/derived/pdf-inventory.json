@@ -1,0 +1,2797 @@
+{
+  "source": "sources/semantics/ba647721.pdf",
+  "source_sha256": "9a1589a94f14b74e3d5708f84fec3c89bdb23778f609b23d58a34fcc905657ba",
+  "pdf_current_to": "2024-01-01",
+  "page_numbers": "physical, one-based",
+  "scope": "section labels; six 1867 schedule headings; 1982 schedule item labels",
+  "method": "independent PDF text layer, separately cropped English/French columns",
+  "extractions": [
+    {
+      "file": "sources/derived/constitution-pdf-layout.txt",
+      "sha256": "2fcd69c0739ca4b673337896897d12a08d92acb30aa740a29dda790e952d96da",
+      "command": [
+        "pdftotext",
+        "-layout",
+        "sources/semantics/ba647721.pdf",
+        "sources/derived/constitution-pdf-layout.txt"
+      ],
+      "warning_count": 98,
+      "distinct_warnings": [
+        "Syntax Warning: Invalid Font Weight"
+      ]
+    },
+    {
+      "file": "sources/derived/constitution-pdf-en.txt",
+      "sha256": "3879e0f8fa89efbd6ddca349ea34249244c6c710d4be912024fc5d277a43163f",
+      "command": [
+        "pdftotext",
+        "-f",
+        "16",
+        "-l",
+        "79",
+        "-x",
+        "0",
+        "-y",
+        "0",
+        "-W",
+        "306",
+        "-H",
+        "792",
+        "-layout",
+        "sources/semantics/ba647721.pdf",
+        "sources/derived/constitution-pdf-en.txt"
+      ],
+      "warning_count": 61,
+      "distinct_warnings": [
+        "Syntax Warning: Invalid Font Weight"
+      ]
+    },
+    {
+      "file": "sources/derived/constitution-pdf-fr-1982.txt",
+      "sha256": "1272ad2c553c70a5a87d036317202c7f6561bd720c2fb6304ca625cafc71c3b2",
+      "command": [
+        "pdftotext",
+        "-f",
+        "62",
+        "-l",
+        "79",
+        "-x",
+        "306",
+        "-y",
+        "0",
+        "-W",
+        "306",
+        "-H",
+        "792",
+        "-layout",
+        "sources/semantics/ba647721.pdf",
+        "sources/derived/constitution-pdf-fr-1982.txt"
+      ],
+      "warning_count": 18,
+      "distinct_warnings": [
+        "Syntax Warning: Invalid Font Weight"
+      ]
+    }
+  ],
+  "sections": {
+    "CA1867/en": {
+      "count": 155,
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "51A",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "90",
+        "90Q.1",
+        "90Q.2",
+        "90S.1",
+        "91",
+        "92",
+        "92A",
+        "93",
+        "93A",
+        "94",
+        "94A",
+        "95",
+        "96",
+        "97",
+        "98",
+        "99",
+        "100",
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112",
+        "113",
+        "114",
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "128Q.1",
+        "129",
+        "130",
+        "131",
+        "132",
+        "133",
+        "134",
+        "135",
+        "136",
+        "137",
+        "138",
+        "139",
+        "140",
+        "141",
+        "142",
+        "143",
+        "144",
+        "145",
+        "146",
+        "147"
+      ],
+      "entries": [
+        {
+          "label": "1",
+          "pdf_page": 16,
+          "extracted_line": 41,
+          "source_line": "1 This Act may be cited as the Constitution Act, 1867.(2)"
+        },
+        {
+          "label": "2",
+          "pdf_page": 16,
+          "extracted_line": 43,
+          "source_line": "2 Repealed.(3)"
+        },
+        {
+          "label": "3",
+          "pdf_page": 16,
+          "extracted_line": 48,
+          "source_line": "3 It shall be lawful for the Queen, by and with the Advice"
+        },
+        {
+          "label": "4",
+          "pdf_page": 17,
+          "extracted_line": 9,
+          "source_line": "4 Unless it is otherwise expressed or implied, the Name"
+        },
+        {
+          "label": "5",
+          "pdf_page": 17,
+          "extracted_line": 14,
+          "source_line": "5 Canada shall be divided into Four Provinces, named"
+        },
+        {
+          "label": "6",
+          "pdf_page": 17,
+          "extracted_line": 19,
+          "source_line": "6 The Parts of the Province of Canada (as it exists at the"
+        },
+        {
+          "label": "7",
+          "pdf_page": 17,
+          "extracted_line": 31,
+          "source_line": "7 The Provinces of Nova Scotia and New Brunswick shall"
+        },
+        {
+          "label": "8",
+          "pdf_page": 17,
+          "extracted_line": 37,
+          "source_line": "8 In the general Census of the Population of Canada"
+        },
+        {
+          "label": "9",
+          "pdf_page": 17,
+          "extracted_line": 45,
+          "source_line": "9 The Executive Government and Authority of and over"
+        },
+        {
+          "label": "10",
+          "pdf_page": 17,
+          "extracted_line": 51,
+          "source_line": "10 The Provisions of this Act referring to the Governor"
+        },
+        {
+          "label": "11",
+          "pdf_page": 18,
+          "extracted_line": 9,
+          "source_line": "11 There shall be a Council to aid and advise in the Gov-"
+        },
+        {
+          "label": "12",
+          "pdf_page": 18,
+          "extracted_line": 20,
+          "source_line": "12 All Powers, Authorities, and Functions which under"
+        },
+        {
+          "label": "13",
+          "pdf_page": 18,
+          "extracted_line": 47,
+          "source_line": "13 The Provisions of this Act referring to the Governor"
+        },
+        {
+          "label": "14",
+          "pdf_page": 18,
+          "extracted_line": 54,
+          "source_line": "14 It shall be lawful for the Queen, if Her Majesty thinks"
+        },
+        {
+          "label": "15",
+          "pdf_page": 19,
+          "extracted_line": 15,
+          "source_line": "15 The Command-in-Chief of the Land and Naval Mili-"
+        },
+        {
+          "label": "16",
+          "pdf_page": 19,
+          "extracted_line": 21,
+          "source_line": "16 Until the Queen otherwise directs, the Seat of Gov-"
+        },
+        {
+          "label": "17",
+          "pdf_page": 19,
+          "extracted_line": 26,
+          "source_line": "17 There shall be One Parliament for Canada, consisting"
+        },
+        {
+          "label": "18",
+          "pdf_page": 19,
+          "extracted_line": 31,
+          "source_line": "18 The privileges, immunities, and powers to be held,"
+        },
+        {
+          "label": "19",
+          "pdf_page": 19,
+          "extracted_line": 44,
+          "source_line": "19 The Parliament of Canada shall be called together not"
+        },
+        {
+          "label": "20",
+          "pdf_page": 19,
+          "extracted_line": 47,
+          "source_line": "20 Repealed.(10)"
+        },
+        {
+          "label": "21",
+          "pdf_page": 19,
+          "extracted_line": 52,
+          "source_line": "21 The Senate shall, subject to the Provisions of this Act,"
+        },
+        {
+          "label": "22",
+          "pdf_page": 20,
+          "extracted_line": 10,
+          "source_line": "22 In relation to the Constitution of the Senate Canada"
+        },
+        {
+          "label": "23",
+          "pdf_page": 20,
+          "extracted_line": 41,
+          "source_line": "23 The Qualifications of a Senator shall be as follows:"
+        },
+        {
+          "label": "24",
+          "pdf_page": 21,
+          "extracted_line": 24,
+          "source_line": "24 The Governor General shall from Time to Time, in"
+        },
+        {
+          "label": "25",
+          "pdf_page": 21,
+          "extracted_line": 31,
+          "source_line": "25 Repealed.(14)"
+        },
+        {
+          "label": "26",
+          "pdf_page": 21,
+          "extracted_line": 34,
+          "source_line": "26 If at any Time on the Recommendation of the Gover-"
+        },
+        {
+          "label": "27",
+          "pdf_page": 21,
+          "extracted_line": 43,
+          "source_line": "27 In case of such Addition being at any Time made, the"
+        },
+        {
+          "label": "28",
+          "pdf_page": 21,
+          "extracted_line": 52,
+          "source_line": "28 The Number of Senators shall not at any Time exceed"
+        },
+        {
+          "label": "29",
+          "pdf_page": 21,
+          "extracted_line": 56,
+          "source_line": "29 (1) Subject to subsection (2), a Senator shall, subject"
+        },
+        {
+          "label": "30",
+          "pdf_page": 22,
+          "extracted_line": 16,
+          "source_line": "30 A Senator may by Writing under his Hand addressed"
+        },
+        {
+          "label": "31",
+          "pdf_page": 22,
+          "extracted_line": 22,
+          "source_line": "31 The Place of a Senator shall become vacant in any of"
+        },
+        {
+          "label": "32",
+          "pdf_page": 22,
+          "extracted_line": 47,
+          "source_line": "32 When a Vacancy happens in the Senate by Resigna-"
+        },
+        {
+          "label": "33",
+          "pdf_page": 22,
+          "extracted_line": 55,
+          "source_line": "33 If any Question arises respecting the Qualification of"
+        },
+        {
+          "label": "34",
+          "pdf_page": 23,
+          "extracted_line": 10,
+          "source_line": "34 The Governor General may from Time to Time, by"
+        },
+        {
+          "label": "35",
+          "pdf_page": 23,
+          "extracted_line": 16,
+          "source_line": "35 Until the Parliament of Canada otherwise provides,"
+        },
+        {
+          "label": "36",
+          "pdf_page": 23,
+          "extracted_line": 22,
+          "source_line": "36 Questions arising in the Senate shall be decided by a"
+        },
+        {
+          "label": "37",
+          "pdf_page": 23,
+          "extracted_line": 31,
+          "source_line": "37 The House of Commons shall, subject to the Provi-"
+        },
+        {
+          "label": "38",
+          "pdf_page": 23,
+          "extracted_line": 43,
+          "source_line": "38 The Governor General shall from Time to Time, in"
+        },
+        {
+          "label": "39",
+          "pdf_page": 23,
+          "extracted_line": 50,
+          "source_line": "39 A Senator shall not be capable of being elected or of"
+        },
+        {
+          "label": "40",
+          "pdf_page": 23,
+          "extracted_line": 54,
+          "source_line": "40 Until the Parliament of Canada otherwise provides,"
+        },
+        {
+          "label": "41",
+          "pdf_page": 24,
+          "extracted_line": 43,
+          "source_line": "41 Until the Parliament of Canada otherwise provides,"
+        },
+        {
+          "label": "42",
+          "pdf_page": 25,
+          "extracted_line": 16,
+          "source_line": "42 Repealed.(23)"
+        },
+        {
+          "label": "43",
+          "pdf_page": 25,
+          "extracted_line": 18,
+          "source_line": "43 Repealed.(24)"
+        },
+        {
+          "label": "44",
+          "pdf_page": 25,
+          "extracted_line": 21,
+          "source_line": "44 The House of Commons on its first assembling after a"
+        },
+        {
+          "label": "45",
+          "pdf_page": 25,
+          "extracted_line": 27,
+          "source_line": "45 In case of a Vacancy happening in the Office of"
+        },
+        {
+          "label": "46",
+          "pdf_page": 25,
+          "extracted_line": 33,
+          "source_line": "46 The Speaker shall preside at all Meetings of the"
+        },
+        {
+          "label": "47",
+          "pdf_page": 25,
+          "extracted_line": 37,
+          "source_line": "47 Until the Parliament of Canada otherwise provides,"
+        },
+        {
+          "label": "48",
+          "pdf_page": 25,
+          "extracted_line": 47,
+          "source_line": "48 The Presence of at least Twenty Members of the"
+        },
+        {
+          "label": "49",
+          "pdf_page": 25,
+          "extracted_line": 54,
+          "source_line": "49 Questions arising in the House of Commons shall be"
+        },
+        {
+          "label": "50",
+          "pdf_page": 26,
+          "extracted_line": 10,
+          "source_line": "50 Every House of Commons shall continue for Five"
+        },
+        {
+          "label": "51",
+          "pdf_page": 26,
+          "extracted_line": 16,
+          "source_line": "51 (1) The number of members of the House of Com-"
+        },
+        {
+          "label": "51A",
+          "pdf_page": 27,
+          "extracted_line": 58,
+          "source_line": "51A Notwithstanding anything in this Act a province"
+        },
+        {
+          "label": "52",
+          "pdf_page": 28,
+          "extracted_line": 11,
+          "source_line": "52 The Number of Members of the House of Commons"
+        },
+        {
+          "label": "53",
+          "pdf_page": 28,
+          "extracted_line": 19,
+          "source_line": "53 Bills for appropriating any Part of the Public Rev-"
+        },
+        {
+          "label": "54",
+          "pdf_page": 28,
+          "extracted_line": 25,
+          "source_line": "54 It shall not be lawful for the House of Commons to"
+        },
+        {
+          "label": "55",
+          "pdf_page": 28,
+          "extracted_line": 34,
+          "source_line": "55 Where a Bill passed by the Houses of the Parliament"
+        },
+        {
+          "label": "56",
+          "pdf_page": 28,
+          "extracted_line": 45,
+          "source_line": "56 Where the Governor General assents to a Bill in the"
+        },
+        {
+          "label": "57",
+          "pdf_page": 29,
+          "extracted_line": 11,
+          "source_line": "57 A Bill reserved for the Signification of the Queen’s"
+        },
+        {
+          "label": "58",
+          "pdf_page": 29,
+          "extracted_line": 28,
+          "source_line": "58 For each Province there shall be an Officer, styled the"
+        },
+        {
+          "label": "59",
+          "pdf_page": 29,
+          "extracted_line": 34,
+          "source_line": "59 A Lieutenant Governor shall hold Office during the"
+        },
+        {
+          "label": "60",
+          "pdf_page": 29,
+          "extracted_line": 49,
+          "source_line": "60 The Salaries of the Lieutenant Governors shall be"
+        },
+        {
+          "label": "61",
+          "pdf_page": 29,
+          "extracted_line": 53,
+          "source_line": "61 Every Lieutenant Governor shall, before assuming"
+        },
+        {
+          "label": "62",
+          "pdf_page": 30,
+          "extracted_line": 11,
+          "source_line": "62 The Provisions of this Act referring to the Lieutenant"
+        },
+        {
+          "label": "63",
+          "pdf_page": 30,
+          "extracted_line": 20,
+          "source_line": "63 The Executive Council of Ontario and of Quebec shall"
+        },
+        {
+          "label": "64",
+          "pdf_page": 30,
+          "extracted_line": 32,
+          "source_line": "64 The Constitution of the Executive Authority in each"
+        },
+        {
+          "label": "65",
+          "pdf_page": 30,
+          "extracted_line": 42,
+          "source_line": "65 All Powers, Authorities, and Functions which under"
+        },
+        {
+          "label": "66",
+          "pdf_page": 31,
+          "extracted_line": 11,
+          "source_line": "66 The Provisions of this Act referring to the Lieutenant"
+        },
+        {
+          "label": "67",
+          "pdf_page": 31,
+          "extracted_line": 18,
+          "source_line": "67 The Governor General in Council may from Time to"
+        },
+        {
+          "label": "68",
+          "pdf_page": 31,
+          "extracted_line": 24,
+          "source_line": "68 Unless and until the Executive Government of any"
+        },
+        {
+          "label": "69",
+          "pdf_page": 31,
+          "extracted_line": 36,
+          "source_line": "69 There shall be a Legislature for Ontario consisting of"
+        },
+        {
+          "label": "70",
+          "pdf_page": 31,
+          "extracted_line": 41,
+          "source_line": "70 The Legislative Assembly of Ontario shall be com-"
+        },
+        {
+          "label": "71",
+          "pdf_page": 31,
+          "extracted_line": 48,
+          "source_line": "71 There shall be a Legislature for Quebec consisting of"
+        },
+        {
+          "label": "72",
+          "pdf_page": 31,
+          "extracted_line": 54,
+          "source_line": "72 The Legislative Council of Quebec shall be composed"
+        },
+        {
+          "label": "73",
+          "pdf_page": 32,
+          "extracted_line": 15,
+          "source_line": "73 The Qualifications of the Legislative Councillors of"
+        },
+        {
+          "label": "74",
+          "pdf_page": 32,
+          "extracted_line": 21,
+          "source_line": "74 The Place of a Legislative Councillor of Quebec shall"
+        },
+        {
+          "label": "75",
+          "pdf_page": 32,
+          "extracted_line": 26,
+          "source_line": "75 When a Vacancy happens in the Legislative Council"
+        },
+        {
+          "label": "76",
+          "pdf_page": 32,
+          "extracted_line": 33,
+          "source_line": "76 If any Question arises respecting the Qualification of"
+        },
+        {
+          "label": "77",
+          "pdf_page": 32,
+          "extracted_line": 39,
+          "source_line": "77 The Lieutenant Governor may from Time to Time, by"
+        },
+        {
+          "label": "78",
+          "pdf_page": 32,
+          "extracted_line": 46,
+          "source_line": "78 Until the Legislature of Quebec otherwise provides,"
+        },
+        {
+          "label": "79",
+          "pdf_page": 32,
+          "extracted_line": 53,
+          "source_line": "79 Questions arising in the Legislative Council of Que-"
+        },
+        {
+          "label": "80",
+          "pdf_page": 32,
+          "extracted_line": 60,
+          "source_line": "80 The Legislative Assembly of Quebec shall be com-"
+        },
+        {
+          "label": "81",
+          "pdf_page": 33,
+          "extracted_line": 26,
+          "source_line": "81 Repealed.(37)"
+        },
+        {
+          "label": "82",
+          "pdf_page": 33,
+          "extracted_line": 29,
+          "source_line": "82 The Lieutenant Governor of Ontario and of Quebec"
+        },
+        {
+          "label": "83",
+          "pdf_page": 33,
+          "extracted_line": 36,
+          "source_line": "83 Until the Legislature of Ontario or of Quebec other-"
+        },
+        {
+          "label": "84",
+          "pdf_page": 33,
+          "extracted_line": 59,
+          "source_line": "84 Until the legislatures of Ontario and Quebec respec-"
+        },
+        {
+          "label": "85",
+          "pdf_page": 34,
+          "extracted_line": 31,
+          "source_line": "85 Every Legislative Assembly of Ontario and every Leg-"
+        },
+        {
+          "label": "86",
+          "pdf_page": 34,
+          "extracted_line": 40,
+          "source_line": "86 There shall be a Session of the Legislature of Ontario"
+        },
+        {
+          "label": "87",
+          "pdf_page": 34,
+          "extracted_line": 48,
+          "source_line": "87 The following Provisions of this Act respecting the"
+        },
+        {
+          "label": "88",
+          "pdf_page": 35,
+          "extracted_line": 15,
+          "source_line": "88 The Constitution of the Legislature of each of the"
+        },
+        {
+          "label": "89",
+          "pdf_page": 35,
+          "extracted_line": 23,
+          "source_line": "89 Repealed.(43)"
+        },
+        {
+          "label": "90",
+          "pdf_page": 35,
+          "extracted_line": 28,
+          "source_line": "90 The following Provisions of this Act respecting the"
+        },
+        {
+          "label": "90Q.1",
+          "pdf_page": 35,
+          "extracted_line": 46,
+          "source_line": "90Q.1 Quebecers form a nation."
+        },
+        {
+          "label": "90Q.2",
+          "pdf_page": 35,
+          "extracted_line": 50,
+          "source_line": "90Q.2 French shall be the only official language of Que-"
+        },
+        {
+          "label": "90S.1",
+          "pdf_page": 35,
+          "extracted_line": 57,
+          "source_line": "90S.1 (1) Saskatchewan has autonomy with respect to"
+        },
+        {
+          "label": "91",
+          "pdf_page": 36,
+          "extracted_line": 27,
+          "source_line": "91 It shall be lawful for the Queen, by and with the Ad-"
+        },
+        {
+          "label": "92",
+          "pdf_page": 38,
+          "extracted_line": 13,
+          "source_line": "92 In each Province the Legislature may exclusively"
+        },
+        {
+          "label": "92A",
+          "pdf_page": 39,
+          "extracted_line": 32,
+          "source_line": "92A (1) In each province, the legislature may exclusive-"
+        },
+        {
+          "label": "93",
+          "pdf_page": 40,
+          "extracted_line": 48,
+          "source_line": "93 In and for each Province the Legislature may exclu-"
+        },
+        {
+          "label": "93A",
+          "pdf_page": 41,
+          "extracted_line": 39,
+          "source_line": "93A Paragraphs (1) to (4) of section 93 do not apply to"
+        },
+        {
+          "label": "94",
+          "pdf_page": 41,
+          "extracted_line": 46,
+          "source_line": "94 Notwithstanding anything in this Act, the Parliament"
+        },
+        {
+          "label": "94A",
+          "pdf_page": 42,
+          "extracted_line": 15,
+          "source_line": "94A The Parliament of Canada may make laws in rela-"
+        },
+        {
+          "label": "95",
+          "pdf_page": 42,
+          "extracted_line": 25,
+          "source_line": "95 In each Province the Legislature may make Laws in"
+        },
+        {
+          "label": "96",
+          "pdf_page": 42,
+          "extracted_line": 38,
+          "source_line": "96 The Governor General shall appoint the Judges of the"
+        },
+        {
+          "label": "97",
+          "pdf_page": 42,
+          "extracted_line": 44,
+          "source_line": "97 Until the Laws relative to Property and Civil Rights in"
+        },
+        {
+          "label": "98",
+          "pdf_page": 42,
+          "extracted_line": 53,
+          "source_line": "98 The Judges of the Courts of Quebec shall be selected"
+        },
+        {
+          "label": "99",
+          "pdf_page": 43,
+          "extracted_line": 9,
+          "source_line": "99 (1) Subject to subsection (2) of this section, the"
+        },
+        {
+          "label": "100",
+          "pdf_page": 43,
+          "extracted_line": 23,
+          "source_line": "100 The Salaries, Allowances, and Pensions of the"
+        },
+        {
+          "label": "101",
+          "pdf_page": 43,
+          "extracted_line": 34,
+          "source_line": "101 The Parliament of Canada may, notwithstanding"
+        },
+        {
+          "label": "102",
+          "pdf_page": 43,
+          "extracted_line": 46,
+          "source_line": "102 All Duties and Revenues over which the respective"
+        },
+        {
+          "label": "103",
+          "pdf_page": 43,
+          "extracted_line": 58,
+          "source_line": "103 The Consolidated Revenue Fund of Canada shall be"
+        },
+        {
+          "label": "104",
+          "pdf_page": 44,
+          "extracted_line": 12,
+          "source_line": "104 The annual Interest of the Public Debts of the sever-"
+        },
+        {
+          "label": "105",
+          "pdf_page": 44,
+          "extracted_line": 18,
+          "source_line": "105 Unless altered by the Parliament of Canada, the"
+        },
+        {
+          "label": "106",
+          "pdf_page": 44,
+          "extracted_line": 26,
+          "source_line": "106 Subject to the several Payments by this Act charged"
+        },
+        {
+          "label": "107",
+          "pdf_page": 44,
+          "extracted_line": 32,
+          "source_line": "107 All Stocks, Cash, Banker’s Balances, and Securities"
+        },
+        {
+          "label": "108",
+          "pdf_page": 44,
+          "extracted_line": 40,
+          "source_line": "108 The Public Works and Property of each Province,"
+        },
+        {
+          "label": "109",
+          "pdf_page": 44,
+          "extracted_line": 45,
+          "source_line": "109 All Lands, Mines, Minerals, and Royalties belonging"
+        },
+        {
+          "label": "110",
+          "pdf_page": 45,
+          "extracted_line": 9,
+          "source_line": "110 All Assets connected with such Portions of the Pub-"
+        },
+        {
+          "label": "111",
+          "pdf_page": 45,
+          "extracted_line": 14,
+          "source_line": "111 Canada shall be liable for the Debts and Liabilities"
+        },
+        {
+          "label": "112",
+          "pdf_page": 45,
+          "extracted_line": 18,
+          "source_line": "112 Ontario and Quebec conjointly shall be liable to"
+        },
+        {
+          "label": "113",
+          "pdf_page": 45,
+          "extracted_line": 26,
+          "source_line": "113 The Assets enumerated in the Fourth Schedule to"
+        },
+        {
+          "label": "114",
+          "pdf_page": 45,
+          "extracted_line": 32,
+          "source_line": "114 Nova Scotia shall be liable to Canada for the"
+        },
+        {
+          "label": "115",
+          "pdf_page": 45,
+          "extracted_line": 39,
+          "source_line": "115 New Brunswick shall be liable to Canada for the"
+        },
+        {
+          "label": "116",
+          "pdf_page": 45,
+          "extracted_line": 47,
+          "source_line": "116 In case the Public Debts of Nova Scotia and New"
+        },
+        {
+          "label": "117",
+          "pdf_page": 45,
+          "extracted_line": 58,
+          "source_line": "117 The several Provinces shall retain all their respec-"
+        },
+        {
+          "label": "118",
+          "pdf_page": 46,
+          "extracted_line": 11,
+          "source_line": "118 Repealed.(59)"
+        },
+        {
+          "label": "119",
+          "pdf_page": 46,
+          "extracted_line": 14,
+          "source_line": "119 New Brunswick shall receive by half-yearly Pay-"
+        },
+        {
+          "label": "120",
+          "pdf_page": 46,
+          "extracted_line": 25,
+          "source_line": "120 All Payments to be made under this Act, or in dis-"
+        },
+        {
+          "label": "121",
+          "pdf_page": 46,
+          "extracted_line": 35,
+          "source_line": "121 All Articles of the Growth, Produce, or Manufacture"
+        },
+        {
+          "label": "122",
+          "pdf_page": 46,
+          "extracted_line": 40,
+          "source_line": "122 The Customs and Excise Laws of each Province"
+        },
+        {
+          "label": "123",
+          "pdf_page": 46,
+          "extracted_line": 47,
+          "source_line": "123 Where Customs Duties are, at the Union, leviable"
+        },
+        {
+          "label": "124",
+          "pdf_page": 46,
+          "extracted_line": 59,
+          "source_line": "124 Nothing in this Act shall affect the Right of New"
+        },
+        {
+          "label": "125",
+          "pdf_page": 47,
+          "extracted_line": 15,
+          "source_line": "125 No Lands or Property belonging to Canada or any"
+        },
+        {
+          "label": "126",
+          "pdf_page": 47,
+          "extracted_line": 20,
+          "source_line": "126 Such Portions of the Duties and Revenues over"
+        },
+        {
+          "label": "127",
+          "pdf_page": 47,
+          "extracted_line": 34,
+          "source_line": "127 Repealed.(64)"
+        },
+        {
+          "label": "128",
+          "pdf_page": 47,
+          "extracted_line": 37,
+          "source_line": "128 Every Member of the Senate or House of Commons"
+        },
+        {
+          "label": "128Q.1",
+          "pdf_page": 47,
+          "extracted_line": 55,
+          "source_line": "128Q.1 Section 128 does not apply to Quebec.(115)"
+        },
+        {
+          "label": "129",
+          "pdf_page": 48,
+          "extracted_line": 11,
+          "source_line": "129 Except as otherwise provided by this Act, all Laws"
+        },
+        {
+          "label": "130",
+          "pdf_page": 48,
+          "extracted_line": 31,
+          "source_line": "130 Until the Parliament of Canada otherwise provides,"
+        },
+        {
+          "label": "131",
+          "pdf_page": 48,
+          "extracted_line": 42,
+          "source_line": "131 Until the Parliament of Canada otherwise provides,"
+        },
+        {
+          "label": "132",
+          "pdf_page": 48,
+          "extracted_line": 49,
+          "source_line": "132 The Parliament and Government of Canada shall"
+        },
+        {
+          "label": "133",
+          "pdf_page": 48,
+          "extracted_line": 58,
+          "source_line": "133 Either the English or the French Language may be"
+        },
+        {
+          "label": "134",
+          "pdf_page": 49,
+          "extracted_line": 22,
+          "source_line": "134 Until the Legislature of Ontario or of Quebec other-"
+        },
+        {
+          "label": "135",
+          "pdf_page": 49,
+          "extracted_line": 43,
+          "source_line": "135 Until the Legislature of Ontario or Quebec other-"
+        },
+        {
+          "label": "136",
+          "pdf_page": 50,
+          "extracted_line": 10,
+          "source_line": "136 Until altered by the Lieutenant Governor in Coun-"
+        },
+        {
+          "label": "137",
+          "pdf_page": 50,
+          "extracted_line": 18,
+          "source_line": "137 The words and from thence to the End of the"
+        },
+        {
+          "label": "138",
+          "pdf_page": 50,
+          "extracted_line": 31,
+          "source_line": "138 From and after the Union the Use of the Words Up-"
+        },
+        {
+          "label": "139",
+          "pdf_page": 50,
+          "extracted_line": 39,
+          "source_line": "139 Any Proclamation under the Great Seal of the"
+        },
+        {
+          "label": "140",
+          "pdf_page": 50,
+          "extracted_line": 48,
+          "source_line": "140 Any Proclamation which is authorized by any Act of"
+        },
+        {
+          "label": "141",
+          "pdf_page": 51,
+          "extracted_line": 10,
+          "source_line": "141 The Penitentiary of the Province of Canada shall,"
+        },
+        {
+          "label": "142",
+          "pdf_page": 51,
+          "extracted_line": 18,
+          "source_line": "142 The Division and Adjustment of the Debts, Credits,"
+        },
+        {
+          "label": "143",
+          "pdf_page": 51,
+          "extracted_line": 30,
+          "source_line": "143 The Governor General in Council may from Time to"
+        },
+        {
+          "label": "144",
+          "pdf_page": 51,
+          "extracted_line": 40,
+          "source_line": "144 The Lieutenant Governor of Quebec may from Time"
+        },
+        {
+          "label": "145",
+          "pdf_page": 51,
+          "extracted_line": 48,
+          "source_line": "145 Repealed.(75)"
+        },
+        {
+          "label": "146",
+          "pdf_page": 51,
+          "extracted_line": 54,
+          "source_line": "146 It shall be lawful for the Queen, by and with the Ad-"
+        },
+        {
+          "label": "147",
+          "pdf_page": 52,
+          "extracted_line": 19,
+          "source_line": "147 In case of the Admission of Newfoundland and"
+        }
+      ]
+    },
+    "CanadaAct1982/en": {
+      "count": 4,
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "entries": [
+        {
+          "label": "1",
+          "pdf_page": 62,
+          "extracted_line": 25,
+          "source_line": "1 The Constitution Act, 1982 set out in Schedule B to this"
+        },
+        {
+          "label": "2",
+          "pdf_page": 62,
+          "extracted_line": 30,
+          "source_line": "2 No Act of the Parliament of the United Kingdom"
+        },
+        {
+          "label": "3",
+          "pdf_page": 62,
+          "extracted_line": 34,
+          "source_line": "3 So far as it is not contained in Schedule B, the French"
+        },
+        {
+          "label": "4",
+          "pdf_page": 62,
+          "extracted_line": 39,
+          "source_line": "4 This Act may be cited as the Canada Act 1982."
+        }
+      ]
+    },
+    "CA1982/en": {
+      "count": 65,
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "16.1",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "35.1",
+        "36",
+        "37",
+        "37.1",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "54.1",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61"
+      ],
+      "entries": [
+        {
+          "label": "1",
+          "pdf_page": 63,
+          "extracted_line": 22,
+          "source_line": "1 The Canadian Charter of Rights and Freedoms guar-"
+        },
+        {
+          "label": "2",
+          "pdf_page": 63,
+          "extracted_line": 32,
+          "source_line": "2 Everyone has the following fundamental freedoms:"
+        },
+        {
+          "label": "3",
+          "pdf_page": 63,
+          "extracted_line": 47,
+          "source_line": "3 Every citizen of Canada has the right to vote in an elec-"
+        },
+        {
+          "label": "4",
+          "pdf_page": 63,
+          "extracted_line": 53,
+          "source_line": "4 (1) No House of Commons and no legislative assembly"
+        },
+        {
+          "label": "5",
+          "pdf_page": 64,
+          "extracted_line": 20,
+          "source_line": "5 There shall be a sitting of Parliament and of each legis-"
+        },
+        {
+          "label": "6",
+          "pdf_page": 64,
+          "extracted_line": 26,
+          "source_line": "6 (1) Every citizen of Canada has the right to enter, re-"
+        },
+        {
+          "label": "7",
+          "pdf_page": 65,
+          "extracted_line": 11,
+          "source_line": "7 Everyone has the right to life, liberty and security of"
+        },
+        {
+          "label": "8",
+          "pdf_page": 65,
+          "extracted_line": 17,
+          "source_line": "8 Everyone has the right to be secure against unreason-"
+        },
+        {
+          "label": "9",
+          "pdf_page": 65,
+          "extracted_line": 21,
+          "source_line": "9 Everyone has the right not to be arbitrarily detained or"
+        },
+        {
+          "label": "10",
+          "pdf_page": 65,
+          "extracted_line": 25,
+          "source_line": "10 Everyone has the right on arrest or detention"
+        },
+        {
+          "label": "11",
+          "pdf_page": 65,
+          "extracted_line": 38,
+          "source_line": "11 Any person charged with an offence has the right"
+        },
+        {
+          "label": "12",
+          "pdf_page": 66,
+          "extracted_line": 26,
+          "source_line": "12 Everyone has the right not to be subjected to any cru-"
+        },
+        {
+          "label": "13",
+          "pdf_page": 66,
+          "extracted_line": 30,
+          "source_line": "13 A witness who testifies in any proceedings has the"
+        },
+        {
+          "label": "14",
+          "pdf_page": 66,
+          "extracted_line": 37,
+          "source_line": "14 A party or witness in any proceedings who does not"
+        },
+        {
+          "label": "15",
+          "pdf_page": 66,
+          "extracted_line": 45,
+          "source_line": "15 (1) Every individual is equal before and under the"
+        },
+        {
+          "label": "16",
+          "pdf_page": 67,
+          "extracted_line": 13,
+          "source_line": "16 (1) English and French are the official languages of"
+        },
+        {
+          "label": "16.1",
+          "pdf_page": 67,
+          "extracted_line": 32,
+          "source_line": "16.1 (1) The English linguistic community and the"
+        },
+        {
+          "label": "17",
+          "pdf_page": 67,
+          "extracted_line": 47,
+          "source_line": "17 (1) Everyone has the right to use English or French"
+        },
+        {
+          "label": "18",
+          "pdf_page": 67,
+          "extracted_line": 56,
+          "source_line": "18 (1) The statutes, records and journals of Parliament"
+        },
+        {
+          "label": "19",
+          "pdf_page": 68,
+          "extracted_line": 18,
+          "source_line": "19 (1) Either English or French may be used by any per-"
+        },
+        {
+          "label": "20",
+          "pdf_page": 68,
+          "extracted_line": 32,
+          "source_line": "20 (1) Any member of the public in Canada has the"
+        },
+        {
+          "label": "21",
+          "pdf_page": 68,
+          "extracted_line": 54,
+          "source_line": "21 Nothing in sections 16 to 20 abrogates or derogates"
+        },
+        {
+          "label": "22",
+          "pdf_page": 69,
+          "extracted_line": 10,
+          "source_line": "22 Nothing in sections 16 to 20 abrogates or derogates"
+        },
+        {
+          "label": "23",
+          "pdf_page": 69,
+          "extracted_line": 19,
+          "source_line": "23 (1) Citizens of Canada"
+        },
+        {
+          "label": "24",
+          "pdf_page": 70,
+          "extracted_line": 11,
+          "source_line": "24 (1) Anyone whose rights or freedoms, as guaranteed"
+        },
+        {
+          "label": "25",
+          "pdf_page": 70,
+          "extracted_line": 30,
+          "source_line": "25 The guarantee in this Charter of certain rights and"
+        },
+        {
+          "label": "26",
+          "pdf_page": 70,
+          "extracted_line": 43,
+          "source_line": "26 The guarantee in this Charter of certain rights and"
+        },
+        {
+          "label": "27",
+          "pdf_page": 70,
+          "extracted_line": 48,
+          "source_line": "27 This Charter shall be interpreted in a manner consis-"
+        },
+        {
+          "label": "28",
+          "pdf_page": 70,
+          "extracted_line": 53,
+          "source_line": "28 Notwithstanding anything in this Charter, the rights"
+        },
+        {
+          "label": "29",
+          "pdf_page": 70,
+          "extracted_line": 58,
+          "source_line": "29 Nothing in this Charter abrogates or derogates from"
+        },
+        {
+          "label": "30",
+          "pdf_page": 71,
+          "extracted_line": 12,
+          "source_line": "30 A reference in this Charter to a province or to the leg-"
+        },
+        {
+          "label": "31",
+          "pdf_page": 71,
+          "extracted_line": 19,
+          "source_line": "31 Nothing in this Charter extends the legislative pow-"
+        },
+        {
+          "label": "32",
+          "pdf_page": 71,
+          "extracted_line": 24,
+          "source_line": "32 (1) This Charter applies"
+        },
+        {
+          "label": "33",
+          "pdf_page": 71,
+          "extracted_line": 41,
+          "source_line": "33 (1) Parliament or the legislature of a province may"
+        },
+        {
+          "label": "34",
+          "pdf_page": 72,
+          "extracted_line": 19,
+          "source_line": "34 This Part may be cited as the Canadian Charter of"
+        },
+        {
+          "label": "35",
+          "pdf_page": 72,
+          "extracted_line": 29,
+          "source_line": "35 (1) The existing aboriginal and treaty rights of the"
+        },
+        {
+          "label": "35.1",
+          "pdf_page": 72,
+          "extracted_line": 53,
+          "source_line": "35.1 The government of Canada and the provincial gov-"
+        },
+        {
+          "label": "36",
+          "pdf_page": 73,
+          "extracted_line": 23,
+          "source_line": "36 (1) Without altering the legislative authority of Par-"
+        },
+        {
+          "label": "37",
+          "pdf_page": 73,
+          "extracted_line": 51,
+          "source_line": "37 Repealed.(100)"
+        },
+        {
+          "label": "37.1",
+          "pdf_page": 73,
+          "extracted_line": 57,
+          "source_line": "37.1 Repealed.(101)"
+        },
+        {
+          "label": "38",
+          "pdf_page": 74,
+          "extracted_line": 17,
+          "source_line": "38 (1) An amendment to the Constitution of Canada"
+        },
+        {
+          "label": "39",
+          "pdf_page": 74,
+          "extracted_line": 55,
+          "source_line": "39 (1) A proclamation shall not be issued under subsec-"
+        },
+        {
+          "label": "40",
+          "pdf_page": 75,
+          "extracted_line": 15,
+          "source_line": "40 Where an amendment is made under subsection"
+        },
+        {
+          "label": "41",
+          "pdf_page": 75,
+          "extracted_line": 23,
+          "source_line": "41 An amendment to the Constitution of Canada in rela-"
+        },
+        {
+          "label": "42",
+          "pdf_page": 75,
+          "extracted_line": 47,
+          "source_line": "42 (1) An amendment to the Constitution of Canada in"
+        },
+        {
+          "label": "43",
+          "pdf_page": 76,
+          "extracted_line": 23,
+          "source_line": "43 An amendment to the Constitution of Canada in rela-"
+        },
+        {
+          "label": "44",
+          "pdf_page": 76,
+          "extracted_line": 40,
+          "source_line": "44 Subject to sections 41 and 42, Parliament may exclu-"
+        },
+        {
+          "label": "45",
+          "pdf_page": 76,
+          "extracted_line": 46,
+          "source_line": "45 Subject to section 41, the legislature of each province"
+        },
+        {
+          "label": "46",
+          "pdf_page": 76,
+          "extracted_line": 51,
+          "source_line": "46 (1) The procedures for amendment under sections"
+        },
+        {
+          "label": "47",
+          "pdf_page": 77,
+          "extracted_line": 9,
+          "source_line": "47 (1) An amendment to the Constitution of Canada"
+        },
+        {
+          "label": "48",
+          "pdf_page": 77,
+          "extracted_line": 25,
+          "source_line": "48 The Queen’s Privy Council for Canada shall advise"
+        },
+        {
+          "label": "49",
+          "pdf_page": 77,
+          "extracted_line": 32,
+          "source_line": "49 A constitutional conference composed of the Prime"
+        },
+        {
+          "label": "50",
+          "pdf_page": 77,
+          "extracted_line": 43,
+          "source_line": "50 (104)"
+        },
+        {
+          "label": "51",
+          "pdf_page": 77,
+          "extracted_line": 45,
+          "source_line": "51 (105)"
+        },
+        {
+          "label": "52",
+          "pdf_page": 77,
+          "extracted_line": 52,
+          "source_line": "52 (1) The Constitution of Canada is the supreme law of"
+        },
+        {
+          "label": "53",
+          "pdf_page": 78,
+          "extracted_line": 22,
+          "source_line": "53 (1) The enactments referred to in Column I of the"
+        },
+        {
+          "label": "54",
+          "pdf_page": 78,
+          "extracted_line": 40,
+          "source_line": "54 Part IV is repealed on the day that is one year after"
+        },
+        {
+          "label": "54.1",
+          "pdf_page": 78,
+          "extracted_line": 47,
+          "source_line": "54.1 Repealed.(107)"
+        },
+        {
+          "label": "55",
+          "pdf_page": 78,
+          "extracted_line": 50,
+          "source_line": "55 A French version of the portions of the Constitution"
+        },
+        {
+          "label": "56",
+          "pdf_page": 79,
+          "extracted_line": 10,
+          "source_line": "56 Where any portion of the Constitution of Canada has"
+        },
+        {
+          "label": "57",
+          "pdf_page": 79,
+          "extracted_line": 18,
+          "source_line": "57 The English and French versions of this Act are"
+        },
+        {
+          "label": "58",
+          "pdf_page": 79,
+          "extracted_line": 22,
+          "source_line": "58 Subject to section 59, this Act shall come into force"
+        },
+        {
+          "label": "59",
+          "pdf_page": 79,
+          "extracted_line": 31,
+          "source_line": "59 (1) Paragraph 23(1)(a) shall come into force in re-"
+        },
+        {
+          "label": "60",
+          "pdf_page": 79,
+          "extracted_line": 50,
+          "source_line": "60 This Act may be cited as the Constitution Act, 1982,"
+        },
+        {
+          "label": "61",
+          "pdf_page": 79,
+          "extracted_line": 56,
+          "source_line": "61 A reference to the Constitution Acts, 1867 to 1982"
+        }
+      ]
+    },
+    "CanadaAct1982/fr": {
+      "count": 4,
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "entries": [
+        {
+          "label": "1",
+          "pdf_page": 62,
+          "extracted_line": 25,
+          "source_line": "1 La Loi constitutionnelle de 1982, énoncée à l’annexe B,"
+        },
+        {
+          "label": "2",
+          "pdf_page": 62,
+          "extracted_line": 30,
+          "source_line": "2 Les lois adoptées par le Parlement du Royaume-Uni"
+        },
+        {
+          "label": "3",
+          "pdf_page": 62,
+          "extracted_line": 34,
+          "source_line": "3 La partie de la version française de la présente loi qui"
+        },
+        {
+          "label": "4",
+          "pdf_page": 62,
+          "extracted_line": 39,
+          "source_line": "4 Titre abrégé de la présente loi : Loi de 1982 sur le"
+        }
+      ]
+    },
+    "CA1982/fr": {
+      "count": 65,
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "16.1",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "35.1",
+        "36",
+        "37",
+        "37.1",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "54.1",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61"
+      ],
+      "entries": [
+        {
+          "label": "1",
+          "pdf_page": 63,
+          "extracted_line": 21,
+          "source_line": "1 La Charte canadienne des droits et libertés garantit"
+        },
+        {
+          "label": "2",
+          "pdf_page": 63,
+          "extracted_line": 30,
+          "source_line": "2 Chacun a les libertés fondamentales suivantes :"
+        },
+        {
+          "label": "3",
+          "pdf_page": 63,
+          "extracted_line": 45,
+          "source_line": "3 Tout citoyen canadien a le droit de vote et est éligible"
+        },
+        {
+          "label": "4",
+          "pdf_page": 63,
+          "extracted_line": 51,
+          "source_line": "4 (1) Le mandat maximal de la Chambre des communes"
+        },
+        {
+          "label": "5",
+          "pdf_page": 64,
+          "extracted_line": 20,
+          "source_line": "5 Le Parlement et les législatures tiennent une séance au"
+        },
+        {
+          "label": "6",
+          "pdf_page": 64,
+          "extracted_line": 26,
+          "source_line": "6 (1) Tout citoyen canadien a le droit de demeurer au"
+        },
+        {
+          "label": "7",
+          "pdf_page": 65,
+          "extracted_line": 11,
+          "source_line": "7 Chacun a droit à la vie, à la liberté et à la sécurité de sa"
+        },
+        {
+          "label": "8",
+          "pdf_page": 65,
+          "extracted_line": 17,
+          "source_line": "8 Chacun a droit à la protection contre les fouilles, les"
+        },
+        {
+          "label": "9",
+          "pdf_page": 65,
+          "extracted_line": 21,
+          "source_line": "9 Chacun a droit à la protection contre la détention ou"
+        },
+        {
+          "label": "10",
+          "pdf_page": 65,
+          "extracted_line": 25,
+          "source_line": "10 Chacun a le droit, en cas d’arrestation ou de déten-"
+        },
+        {
+          "label": "11",
+          "pdf_page": 65,
+          "extracted_line": 38,
+          "source_line": "11 Tout inculpé a le droit :"
+        },
+        {
+          "label": "12",
+          "pdf_page": 66,
+          "extracted_line": 28,
+          "source_line": "12 Chacun a droit à la protection contre tous traite-"
+        },
+        {
+          "label": "13",
+          "pdf_page": 66,
+          "extracted_line": 32,
+          "source_line": "13 Chacun a droit à ce qu’aucun témoignage incriminant"
+        },
+        {
+          "label": "14",
+          "pdf_page": 66,
+          "extracted_line": 39,
+          "source_line": "14 La partie ou le témoin qui ne peuvent suivre les pro-"
+        },
+        {
+          "label": "15",
+          "pdf_page": 66,
+          "extracted_line": 47,
+          "source_line": "15 (1) La loi ne fait acception de personne et s’applique"
+        },
+        {
+          "label": "16",
+          "pdf_page": 67,
+          "extracted_line": 13,
+          "source_line": "16 (1) Le français et l’anglais sont les langues officielles"
+        },
+        {
+          "label": "16.1",
+          "pdf_page": 67,
+          "extracted_line": 32,
+          "source_line": "16.1 (1) La communauté linguistique française et la"
+        },
+        {
+          "label": "17",
+          "pdf_page": 67,
+          "extracted_line": 47,
+          "source_line": "17 (1) Chacun a le droit d’employer le français ou l’an-"
+        },
+        {
+          "label": "18",
+          "pdf_page": 67,
+          "extracted_line": 56,
+          "source_line": "18 (1) Les lois, les archives, les comptes rendus et les"
+        },
+        {
+          "label": "19",
+          "pdf_page": 68,
+          "extracted_line": 20,
+          "source_line": "19 (1) Chacun a le droit d’employer le français ou l’an-"
+        },
+        {
+          "label": "20",
+          "pdf_page": 68,
+          "extracted_line": 34,
+          "source_line": "20 (1) Le public a, au Canada, droit à l’emploi du fran-"
+        },
+        {
+          "label": "21",
+          "pdf_page": 68,
+          "extracted_line": 56,
+          "source_line": "21 Les articles 16 à 20 n’ont pas pour effet, en ce qui a"
+        },
+        {
+          "label": "22",
+          "pdf_page": 69,
+          "extracted_line": 10,
+          "source_line": "22 Les articles 16 à 20 n’ont pas pour effet de porter at-"
+        },
+        {
+          "label": "23",
+          "pdf_page": 69,
+          "extracted_line": 19,
+          "source_line": "23 (1) Les citoyens canadiens :"
+        },
+        {
+          "label": "24",
+          "pdf_page": 70,
+          "extracted_line": 11,
+          "source_line": "24 (1) Toute personne, victime de violation ou de néga-"
+        },
+        {
+          "label": "25",
+          "pdf_page": 70,
+          "extracted_line": 30,
+          "source_line": "25 Le fait que la présente charte garantit certains droits"
+        },
+        {
+          "label": "26",
+          "pdf_page": 70,
+          "extracted_line": 43,
+          "source_line": "26 Le fait que la présente charte garantit certains droits"
+        },
+        {
+          "label": "27",
+          "pdf_page": 70,
+          "extracted_line": 48,
+          "source_line": "27 Toute interprétation de la présente charte doit"
+        },
+        {
+          "label": "28",
+          "pdf_page": 70,
+          "extracted_line": 53,
+          "source_line": "28 Indépendamment des autres dispositions de la pré-"
+        },
+        {
+          "label": "29",
+          "pdf_page": 70,
+          "extracted_line": 58,
+          "source_line": "29 Les dispositions de la présente charte ne portent pas"
+        },
+        {
+          "label": "30",
+          "pdf_page": 71,
+          "extracted_line": 12,
+          "source_line": "30 Dans la présente charte, les dispositions qui visent"
+        },
+        {
+          "label": "31",
+          "pdf_page": 71,
+          "extracted_line": 19,
+          "source_line": "31 La présente charte n’élargit pas les compétences lé-"
+        },
+        {
+          "label": "32",
+          "pdf_page": 71,
+          "extracted_line": 24,
+          "source_line": "32 (1) La présente charte s’applique :"
+        },
+        {
+          "label": "33",
+          "pdf_page": 71,
+          "extracted_line": 41,
+          "source_line": "33 (1) Le Parlement ou la législature d’une province"
+        },
+        {
+          "label": "34",
+          "pdf_page": 72,
+          "extracted_line": 19,
+          "source_line": "34 Titre de la présente partie : Charte canadienne des"
+        },
+        {
+          "label": "35",
+          "pdf_page": 72,
+          "extracted_line": 29,
+          "source_line": "35 (1) Les droits existants — ancestraux ou issus de"
+        },
+        {
+          "label": "35.1",
+          "pdf_page": 72,
+          "extracted_line": 53,
+          "source_line": "35.1 Les gouvernements fédéral et provinciaux sont liés"
+        },
+        {
+          "label": "36",
+          "pdf_page": 73,
+          "extracted_line": 23,
+          "source_line": "36 (1) Sous réserve des compétences législatives du Par-"
+        },
+        {
+          "label": "37",
+          "pdf_page": 73,
+          "extracted_line": 51,
+          "source_line": "37 Abrogé.(100)"
+        },
+        {
+          "label": "37.1",
+          "pdf_page": 73,
+          "extracted_line": 57,
+          "source_line": "37.1 Abrogé.(101)"
+        },
+        {
+          "label": "38",
+          "pdf_page": 74,
+          "extracted_line": 17,
+          "source_line": "38 (1) La Constitution du Canada peut être modifiée par"
+        },
+        {
+          "label": "39",
+          "pdf_page": 74,
+          "extracted_line": 55,
+          "source_line": "39 (1) La proclamation visée au paragraphe 38(1) ne"
+        },
+        {
+          "label": "40",
+          "pdf_page": 75,
+          "extracted_line": 15,
+          "source_line": "40 Le Canada fournit une juste compensation aux pro-"
+        },
+        {
+          "label": "41",
+          "pdf_page": 75,
+          "extracted_line": 23,
+          "source_line": "41 Toute modification de la Constitution du Canada por-"
+        },
+        {
+          "label": "42",
+          "pdf_page": 75,
+          "extracted_line": 47,
+          "source_line": "42 (1) Toute modification de la Constitution du Canada"
+        },
+        {
+          "label": "43",
+          "pdf_page": 76,
+          "extracted_line": 23,
+          "source_line": "43 Les dispositions de la Constitution du Canada appli-"
+        },
+        {
+          "label": "44",
+          "pdf_page": 76,
+          "extracted_line": 41,
+          "source_line": "44 Sous réserve des articles 41 et 42, le Parlement a"
+        },
+        {
+          "label": "45",
+          "pdf_page": 76,
+          "extracted_line": 47,
+          "source_line": "45 Sous réserve de l’article 41, une législature a compé-"
+        },
+        {
+          "label": "46",
+          "pdf_page": 76,
+          "extracted_line": 52,
+          "source_line": "46 (1) L’initiative des procédures de modification visées"
+        },
+        {
+          "label": "47",
+          "pdf_page": 77,
+          "extracted_line": 9,
+          "source_line": "47 (1) Dans les cas visés à l’article 38, 41, 42 ou 43, il"
+        },
+        {
+          "label": "48",
+          "pdf_page": 77,
+          "extracted_line": 25,
+          "source_line": "48 Le Conseil privé de la Reine pour le Canada demande"
+        },
+        {
+          "label": "49",
+          "pdf_page": 77,
+          "extracted_line": 32,
+          "source_line": "49 Dans les quinze ans suivant l’entrée en vigueur de la"
+        },
+        {
+          "label": "50",
+          "pdf_page": 77,
+          "extracted_line": 43,
+          "source_line": "50 (104)"
+        },
+        {
+          "label": "51",
+          "pdf_page": 77,
+          "extracted_line": 45,
+          "source_line": "51 (105)"
+        },
+        {
+          "label": "52",
+          "pdf_page": 77,
+          "extracted_line": 52,
+          "source_line": "52 (1) La Constitution du Canada est la loi suprême du"
+        },
+        {
+          "label": "53",
+          "pdf_page": 78,
+          "extracted_line": 22,
+          "source_line": "53 (1) Les textes législatifs et les décrets énumérés à la"
+        },
+        {
+          "label": "54",
+          "pdf_page": 78,
+          "extracted_line": 40,
+          "source_line": "54 La partie IV est abrogée un an après l’entrée en vi-"
+        },
+        {
+          "label": "54.1",
+          "pdf_page": 78,
+          "extracted_line": 47,
+          "source_line": "54.1 Abrogé.(107)"
+        },
+        {
+          "label": "55",
+          "pdf_page": 78,
+          "extracted_line": 50,
+          "source_line": "55 Le ministre de la Justice du Canada est chargé de ré-"
+        },
+        {
+          "label": "56",
+          "pdf_page": 79,
+          "extracted_line": 10,
+          "source_line": "56 Les versions française et anglaise des parties de la"
+        },
+        {
+          "label": "57",
+          "pdf_page": 79,
+          "extracted_line": 18,
+          "source_line": "57 Les versions française et anglaise de la présente loi"
+        },
+        {
+          "label": "58",
+          "pdf_page": 79,
+          "extracted_line": 22,
+          "source_line": "58 Sous réserve de l’article 59, la présente loi entre en vi-"
+        },
+        {
+          "label": "59",
+          "pdf_page": 79,
+          "extracted_line": 29,
+          "source_line": "59 (1) L’alinéa 23(1)a) entre en vigueur pour le Québec"
+        },
+        {
+          "label": "60",
+          "pdf_page": 79,
+          "extracted_line": 48,
+          "source_line": "60 Titre abrégé de la présente loi : Loi constitutionnelle"
+        },
+        {
+          "label": "61",
+          "pdf_page": 79,
+          "extracted_line": 54,
+          "source_line": "61 Toute mention des Lois constitutionnelles de 1867"
+        }
+      ]
+    }
+  },
+  "excluded_numeric_candidates": [
+    {
+      "act": "CA1867",
+      "language": "en",
+      "label": "30",
+      "pdf_page": 16,
+      "extracted_line": 13,
+      "source_line": "30 & 31 Victoria, c. 3 (U.K.)",
+      "reason": "Regnal-year citation, not a section"
+    },
+    {
+      "act": "CA1867",
+      "language": "en",
+      "label": "1",
+      "pdf_page": 27,
+      "extracted_line": 38,
+      "source_line": "1 of that year — by such authority, in such manner, and",
+      "reason": "Continuation of July 1 population-date text in section 51"
+    },
+    {
+      "act": "CanadaAct1982",
+      "language": "fr",
+      "label": "1982",
+      "pdf_page": 62,
+      "extracted_line": 32,
+      "source_line": "1982 ne font pas partie du droit du Canada.",
+      "reason": "Continuation of the title Loi de 1982 sur le Canada"
+    },
+    {
+      "act": "CanadaAct1982",
+      "language": "fr",
+      "label": "47",
+      "pdf_page": 62,
+      "extracted_line": 45,
+      "source_line": "47                                              À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "48",
+      "pdf_page": 63,
+      "extracted_line": 57,
+      "source_line": "48                                                       À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "49",
+      "pdf_page": 64,
+      "extracted_line": 65,
+      "source_line": "49                                                       À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "50",
+      "pdf_page": 65,
+      "extracted_line": 65,
+      "source_line": "50                                                       À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "51",
+      "pdf_page": 66,
+      "extracted_line": 63,
+      "source_line": "51                                                       À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "52",
+      "pdf_page": 67,
+      "extracted_line": 62,
+      "source_line": "52                                                       À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "53",
+      "pdf_page": 68,
+      "extracted_line": 65,
+      "source_line": "53                                                       À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "54",
+      "pdf_page": 69,
+      "extracted_line": 60,
+      "source_line": "54                                                       À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "55",
+      "pdf_page": 70,
+      "extracted_line": 62,
+      "source_line": "55                                                       À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "56",
+      "pdf_page": 71,
+      "extracted_line": 61,
+      "source_line": "56                                                       À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "57",
+      "pdf_page": 72,
+      "extracted_line": 62,
+      "source_line": "57                                                       À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "58",
+      "pdf_page": 73,
+      "extracted_line": 62,
+      "source_line": "58                                                        À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "9",
+      "pdf_page": 74,
+      "extracted_line": 64,
+      "source_line": "9                                                                À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "0",
+      "pdf_page": 75,
+      "extracted_line": 65,
+      "source_line": "0                                                                À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "1",
+      "pdf_page": 76,
+      "extracted_line": 65,
+      "source_line": "1                                                                À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "2",
+      "pdf_page": 77,
+      "extracted_line": 62,
+      "source_line": "2                                                                À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "1982",
+      "pdf_page": 78,
+      "extracted_line": 30,
+      "source_line": "1982 sur le Canada, qui fait mention d’un texte législatif",
+      "reason": "Continuation of the title Loi de 1982 sur le Canada"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "63",
+      "pdf_page": 78,
+      "extracted_line": 63,
+      "source_line": "63                                              À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    },
+    {
+      "act": "CA1982",
+      "language": "fr",
+      "label": "64",
+      "pdf_page": 79,
+      "extracted_line": 61,
+      "source_line": "64                                              À jour au 1er janvier 2024",
+      "reason": "French-column page footer"
+    }
+  ],
+  "CA1867_schedules": [
+    {
+      "ordinal": "FIRST",
+      "pdf_page": 53
+    },
+    {
+      "ordinal": "SECOND",
+      "pdf_page": 57
+    },
+    {
+      "ordinal": "THIRD",
+      "pdf_page": 58
+    },
+    {
+      "ordinal": "FOURTH",
+      "pdf_page": 59
+    },
+    {
+      "ordinal": "FIFTH",
+      "pdf_page": 60
+    },
+    {
+      "ordinal": "SIXTH",
+      "pdf_page": 61
+    }
+  ],
+  "CA1982_schedule_items": {
+    "en": [
+      {
+        "label": "1",
+        "pdf_page": 80,
+        "extracted_line": 15,
+        "source_line": "1.                    British North America Act, 1867, 30-31         (1) Section 1 is repealed and the       Constitution Act, 1867"
+      },
+      {
+        "label": "2",
+        "pdf_page": 80,
+        "extracted_line": 22,
+        "source_line": "2.                    An Act to amend and continue the Act       (1) The long title is repealed and the Manitoba Act, 1870"
+      },
+      {
+        "label": "3",
+        "pdf_page": 80,
+        "extracted_line": 28,
+        "source_line": "3.                    Order of Her Majesty in Council                                                   Rupert’s Land and"
+      },
+      {
+        "label": "4",
+        "pdf_page": 80,
+        "extracted_line": 32,
+        "source_line": "4.                    Order of Her Majesty in Council                                                   British Columbia Terms"
+      },
+      {
+        "label": "5",
+        "pdf_page": 80,
+        "extracted_line": 36,
+        "source_line": "5.                    British North America Act, 1871, 34-35     Section 1 is repealed and the          Constitution Act, 1871"
+      },
+      {
+        "label": "6",
+        "pdf_page": 80,
+        "extracted_line": 40,
+        "source_line": "6.                    Order of Her Majesty in Council                                                        Prince Edward Island"
+      },
+      {
+        "label": "7",
+        "pdf_page": 80,
+        "extracted_line": 44,
+        "source_line": "7.                    Parliament of Canada Act, 1875, 38-39                                                  Parliament of Canada"
+      },
+      {
+        "label": "8",
+        "pdf_page": 80,
+        "extracted_line": 46,
+        "source_line": "8.                    Order of Her Majesty in Council                                                        Adjacent Territories"
+      },
+      {
+        "label": "9",
+        "pdf_page": 80,
+        "extracted_line": 51,
+        "source_line": "9.                    British North America Act, 1886, 49-50      Section 3 is repealed and the              Constitution Act, 1886"
+      },
+      {
+        "label": "10",
+        "pdf_page": 80,
+        "extracted_line": 55,
+        "source_line": "10.                   Canada (Ontario Boundary) Act, 1889,                                                   Canada (Ontario"
+      },
+      {
+        "label": "11",
+        "pdf_page": 80,
+        "extracted_line": 57,
+        "source_line": "11.                   Canadian Speaker (Appointment of              The Act is repealed."
+      },
+      {
+        "label": "12",
+        "pdf_page": 80,
+        "extracted_line": 60,
+        "source_line": "12.                   The Alberta Act, 1905, 4-5 Edw. VII, c. 3                                              Alberta Act"
+      },
+      {
+        "label": "13",
+        "pdf_page": 80,
+        "extracted_line": 62,
+        "source_line": "13.                   The Saskatchewan Act, 1905, 4-5 Edw.                                                   Saskatchewan Act"
+      },
+      {
+        "label": "14",
+        "pdf_page": 81,
+        "extracted_line": 9,
+        "source_line": "14.                   British North America Act, 1907, 7 Edw.    Section 2 is repealed and the          Constitution Act, 1907"
+      },
+      {
+        "label": "15",
+        "pdf_page": 81,
+        "extracted_line": 13,
+        "source_line": "15.                   British North America Act, 1915, 5-6        Section 3 is repealed and the         Constitution Act, 1915"
+      },
+      {
+        "label": "16",
+        "pdf_page": 81,
+        "extracted_line": 17,
+        "source_line": "16.                   British North America Act, 1930, 20-21,    Section 3 is repealed and the          Constitution Act, 1930"
+      },
+      {
+        "label": "17",
+        "pdf_page": 81,
+        "extracted_line": 21,
+        "source_line": "17.                   Statute of Westminster, 1931, 22 Geo.      In so far as they apply to Canada,     Statute of Westminster,"
+      },
+      {
+        "label": "18",
+        "pdf_page": 81,
+        "extracted_line": 25,
+        "source_line": "18.                   British North America Act, 1940, 3-4        Section 2 is repealed and the         Constitution Act, 1940"
+      },
+      {
+        "label": "19",
+        "pdf_page": 81,
+        "extracted_line": 29,
+        "source_line": "19.                   British North America Act, 1943, 6-7       The Act is repealed."
+      },
+      {
+        "label": "20",
+        "pdf_page": 81,
+        "extracted_line": 31,
+        "source_line": "20.                   British North America Act, 1946, 9-10      The Act is repealed."
+      },
+      {
+        "label": "21",
+        "pdf_page": 81,
+        "extracted_line": 33,
+        "source_line": "21.                   British North America Act, 1949, 12-13      Section 3 is repealed and the         Newfoundland Act"
+      },
+      {
+        "label": "22",
+        "pdf_page": 81,
+        "extracted_line": 37,
+        "source_line": "22.                   British North America (No. 2) Act, 1949,   The Act is repealed."
+      },
+      {
+        "label": "23",
+        "pdf_page": 81,
+        "extracted_line": 39,
+        "source_line": "23.                   British North America Act, 1951, 14-15      The Act is repealed."
+      },
+      {
+        "label": "24",
+        "pdf_page": 81,
+        "extracted_line": 41,
+        "source_line": "24.                   British North America Act, 1952, 1 Eliz.    The Act is repealed."
+      },
+      {
+        "label": "25",
+        "pdf_page": 81,
+        "extracted_line": 43,
+        "source_line": "25.                   British North America Act, 1960, 9 Eliz.    Section 2 is repealed and the         Constitution Act, 1960"
+      },
+      {
+        "label": "26",
+        "pdf_page": 81,
+        "extracted_line": 47,
+        "source_line": "26.                   British North America Act, 1964, 12-13      Section 2 is repealed and the         Constitution Act, 1964"
+      },
+      {
+        "label": "27",
+        "pdf_page": 81,
+        "extracted_line": 51,
+        "source_line": "27.                   British North America Act, 1965, 14         Section 2 is repealed and the         Constitution Act, 1965"
+      },
+      {
+        "label": "28",
+        "pdf_page": 81,
+        "extracted_line": 55,
+        "source_line": "28.                   British North America Act, 1974, 23          Section 3, as amended by 25-26 Eliz. Constitution Act, 1974"
+      },
+      {
+        "label": "29",
+        "pdf_page": 82,
+        "extracted_line": 9,
+        "source_line": "29.                   British North America Act, 1975, 23-24       Section 3, as amended by 25-26 Eliz. Constitution Act (No. 1),"
+      },
+      {
+        "label": "30",
+        "pdf_page": 82,
+        "extracted_line": 14,
+        "source_line": "30.                   British North America Act (No. 2), 1975,    Section 3 is repealed and the       Constitution Act (No. 2),"
+      }
+    ],
+    "fr": [
+      {
+        "label": "1",
+        "pdf_page": 83,
+        "extracted_line": 15,
+        "source_line": "1.                Acte de l’Amérique du Nord                  (1) L’article 1 est abrogé et remplacé Loi constitutionnelle de"
+      },
+      {
+        "label": "2",
+        "pdf_page": 83,
+        "extracted_line": 25,
+        "source_line": "2.                Acte pour amender et continuer l’acte       (1) Le titre complet est abrogé et     Loi de 1870 sur le"
+      },
+      {
+        "label": "3",
+        "pdf_page": 83,
+        "extracted_line": 32,
+        "source_line": "3.                Arrêté en conseil de Sa Majesté                                                    Décret en conseil sur la"
+      },
+      {
+        "label": "4",
+        "pdf_page": 83,
+        "extracted_line": 36,
+        "source_line": "4.                Arrêté en conseil de Sa Majesté                                                    Conditions de l’adhésion"
+      },
+      {
+        "label": "5",
+        "pdf_page": 83,
+        "extracted_line": 39,
+        "source_line": "5.                Acte de l’Amérique du Nord                  L’article 1 est abrogé et remplacé par Loi constitutionnelle de"
+      },
+      {
+        "label": "6",
+        "pdf_page": 83,
+        "extracted_line": 44,
+        "source_line": "6.                Arrêté en conseil de Sa Majesté                                                    Conditions de l’adhésion"
+      },
+      {
+        "label": "7",
+        "pdf_page": 83,
+        "extracted_line": 47,
+        "source_line": "7.                Acte du Parlement du Canada, 1875,                                                 Loi de 1875 sur le"
+      },
+      {
+        "label": "8",
+        "pdf_page": 83,
+        "extracted_line": 49,
+        "source_line": "8.                Arrêté en conseil de Sa Majesté                                                    Décret en conseil sur les"
+      },
+      {
+        "label": "9",
+        "pdf_page": 83,
+        "extracted_line": 55,
+        "source_line": "9.                Acte de l’Amérique du Nord                  L’article 3 est abrogé et remplacé par Loi constitutionnelle de"
+      },
+      {
+        "label": "10",
+        "pdf_page": 83,
+        "extracted_line": 60,
+        "source_line": "10.               Acte du Canada (limites d’Ontario) 1889,                                           Loi de 1889 sur le"
+      },
+      {
+        "label": "11",
+        "pdf_page": 83,
+        "extracted_line": 63,
+        "source_line": "11.               Acte concernant l’Orateur canadien          La loi est abrogée."
+      },
+      {
+        "label": "12",
+        "pdf_page": 84,
+        "extracted_line": 9,
+        "source_line": "12.               Acte de l’Alberta, 1905, 4-5 Édouard VII,                                           Loi sur l’Alberta"
+      },
+      {
+        "label": "13",
+        "pdf_page": 84,
+        "extracted_line": 11,
+        "source_line": "13.               Acte de la Saskatchewan, 1905, 4-5                                                  Loi sur la Saskatchewan"
+      },
+      {
+        "label": "14",
+        "pdf_page": 84,
+        "extracted_line": 13,
+        "source_line": "14.               Acte de l’Amérique du Nord                   L’article 2 est abrogé et remplacé par Loi constitutionnelle de"
+      },
+      {
+        "label": "15",
+        "pdf_page": 84,
+        "extracted_line": 18,
+        "source_line": "15.               Acte de l’Amérique du Nord                   L’article 3 est abrogé et remplacé par Loi constitutionnelle de"
+      },
+      {
+        "label": "16",
+        "pdf_page": 84,
+        "extracted_line": 23,
+        "source_line": "16.               Acte de l’Amérique du Nord                   L’article 3 est abrogé et remplacé par Loi constitutionnelle de"
+      },
+      {
+        "label": "17",
+        "pdf_page": 84,
+        "extracted_line": 28,
+        "source_line": "17.               Statut de Westminster, 1931, 22 George       Dans la mesure où ils s’appliquent au Statut de Westminster de"
+      },
+      {
+        "label": "18",
+        "pdf_page": 84,
+        "extracted_line": 32,
+        "source_line": "18.               Acte de l’Amérique du Nord                    L’article 2 est abrogé et remplacé par Loi constitutionnelle de"
+      },
+      {
+        "label": "19",
+        "pdf_page": 84,
+        "extracted_line": 37,
+        "source_line": "19.               Acte de l’Amérique du Nord                    La loi est abrogée."
+      },
+      {
+        "label": "20",
+        "pdf_page": 84,
+        "extracted_line": 40,
+        "source_line": "20.               Acte de l’Amérique du Nord                      La loi est abrogée."
+      },
+      {
+        "label": "21",
+        "pdf_page": 84,
+        "extracted_line": 43,
+        "source_line": "21.               Acte de l’Amérique du Nord                      L’article 3 est abrogé et remplacé par Loi sur Terre-Neuve"
+      },
+      {
+        "label": "22",
+        "pdf_page": 84,
+        "extracted_line": 48,
+        "source_line": "22.               Acte de l’Amérique du Nord britannique          La loi est abrogée."
+      },
+      {
+        "label": "23",
+        "pdf_page": 84,
+        "extracted_line": 50,
+        "source_line": "23.               Acte de l’Amérique du Nord                      La loi est abrogée."
+      },
+      {
+        "label": "24",
+        "pdf_page": 84,
+        "extracted_line": 53,
+        "source_line": "24.               Acte de l’Amérique du Nord                      La loi est abrogée."
+      },
+      {
+        "label": "25",
+        "pdf_page": 84,
+        "extracted_line": 56,
+        "source_line": "25.               Acte de l’Amérique du Nord                      L’article 2 est abrogé et remplacé par Loi constitutionnelle de"
+      },
+      {
+        "label": "26",
+        "pdf_page": 84,
+        "extracted_line": 61,
+        "source_line": "26.               Acte de l’Amérique du Nord                      L’article 2 est abrogé et remplacé par Loi constitutionnelle de"
+      },
+      {
+        "label": "27",
+        "pdf_page": 85,
+        "extracted_line": 9,
+        "source_line": "27.               Acte de l’Amérique du Nord                      L’article 2 est abrogé et remplacé par Loi constitutionnelle de"
+      },
+      {
+        "label": "28",
+        "pdf_page": 85,
+        "extracted_line": 15,
+        "source_line": "28.               Acte de l’Amérique du Nord                      L’article 3, modifié par le paragraphe Loi constitutionnelle de"
+      },
+      {
+        "label": "29",
+        "pdf_page": 85,
+        "extracted_line": 22,
+        "source_line": "29.               Acte de l’Amérique du Nord                       L’article 3, modifié par l’article 31 de            Loi constitutionnelle n° 1"
+      },
+      {
+        "label": "30",
+        "pdf_page": 85,
+        "extracted_line": 28,
+        "source_line": "30.               Acte de l’Amérique du Nord britannique    L’article 3 est abrogé et remplacé par Loi constitutionnelle n° 2"
+      }
+    ]
+  },
+  "html_comparison": {
+    "source": "data/section-inventory.json",
+    "sha256": "ee0884f2b795ed5f6d3feb47fa6bee0ed0e26bac5aab968ef573fbe2ade557dd",
+    "groups": {
+      "CA1867/en": {
+        "pdf_count": 155,
+        "html_count": 155,
+        "pdf_only": [],
+        "html_only": [],
+        "same_order": true
+      },
+      "CanadaAct1982/en": {
+        "pdf_count": 4,
+        "html_count": 4,
+        "pdf_only": [],
+        "html_only": [],
+        "same_order": true
+      },
+      "CA1982/en": {
+        "pdf_count": 65,
+        "html_count": 65,
+        "pdf_only": [],
+        "html_only": [],
+        "same_order": true
+      },
+      "CanadaAct1982/fr": {
+        "pdf_count": 4,
+        "html_count": 4,
+        "pdf_only": [],
+        "html_only": [],
+        "same_order": true
+      },
+      "CA1982/fr": {
+        "pdf_count": 65,
+        "html_count": 65,
+        "pdf_only": [],
+        "html_only": [],
+        "same_order": true
+      }
+    }
+  }
+}
