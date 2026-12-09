@@ -4,12 +4,70 @@ namespace CanadianLaw
 
 inductive Act where
   | ca1867 | ca1982 | canadaAct1982
+  | manitobaAct1870
+  | rupertLandOrder1870
+  | britishColumbiaTerms1871
+  | ca1871
+  | princeEdwardIslandTerms1873
+  | parliamentCanadaAct1875
+  | adjacentTerritoriesOrder1880
+  | ca1886
+  | ontarioBoundaryAct1889
+  | canadianSpeakerAct1895
+  | albertaAct1905
+  | saskatchewanAct1905
+  | ca1907
+  | ca1915
+  | ca1930
+  | statuteWestminster1931
+  | ca1940
+  | bna1943
+  | bna1946
+  | newfoundlandAct1949
+  | bna1949No2
+  | bna1951
+  | bna1952
+  | ca1960
+  | ca1964
+  | ca1965
+  | ca1974
+  | ca1975No1
+  | ca1975No2
   deriving Repr, DecidableEq, BEq
 
 def Act.tag : Act → String
   | .ca1867 => "CA1867"
   | .ca1982 => "CA1982"
   | .canadaAct1982 => "CanadaAct1982"
+  | .manitobaAct1870 => "ManitobaAct1870"
+  | .rupertLandOrder1870 => "RupertLandOrder1870"
+  | .britishColumbiaTerms1871 => "BritishColumbiaTerms1871"
+  | .ca1871 => "CA1871"
+  | .princeEdwardIslandTerms1873 => "PrinceEdwardIslandTerms1873"
+  | .parliamentCanadaAct1875 => "ParliamentCanadaAct1875"
+  | .adjacentTerritoriesOrder1880 => "AdjacentTerritoriesOrder1880"
+  | .ca1886 => "CA1886"
+  | .ontarioBoundaryAct1889 => "OntarioBoundaryAct1889"
+  | .canadianSpeakerAct1895 => "CanadianSpeakerAct1895"
+  | .albertaAct1905 => "AlbertaAct1905"
+  | .saskatchewanAct1905 => "SaskatchewanAct1905"
+  | .ca1907 => "CA1907"
+  | .ca1915 => "CA1915"
+  | .ca1930 => "CA1930"
+  | .statuteWestminster1931 => "StatuteWestminster1931"
+  | .ca1940 => "CA1940"
+  | .bna1943 => "BNA1943"
+  | .bna1946 => "BNA1946"
+  | .newfoundlandAct1949 => "NewfoundlandAct1949"
+  | .bna1949No2 => "BNA1949No2"
+  | .bna1951 => "BNA1951"
+  | .bna1952 => "BNA1952"
+  | .ca1960 => "CA1960"
+  | .ca1964 => "CA1964"
+  | .ca1965 => "CA1965"
+  | .ca1974 => "CA1974"
+  | .ca1975No1 => "CA1975No1"
+  | .ca1975No2 => "CA1975No2"
 
 inductive Language where
   | en | fr

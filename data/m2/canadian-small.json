@@ -1,0 +1,1279 @@
+{
+  "documents": [
+    {
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/m2/schedule-en.html",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-c.html"
+      ],
+      "language_position": "English and French enacted Canadian legislation, preserved in the official bilingual RSC1985 Appendix II reprint; the committee proposed French redraft is not used.",
+      "source_method": "Visually reviewed transcription of official bilingual reprint. Superseded italic short-title versions retained as provenance only. Normalized whitespace, unwrapped line-end hyphenation, and verified OCR digit/letter corrections.",
+      "current_effect_qualification": "These are texts of the named amending instruments. Quoted host text and historically enacted representation totals are not silently promoted to current host rules; M1 supplies the current CA1867 text.",
+      "schedule_item": 27,
+      "act": "CA1965",
+      "closure_state": "closed",
+      "missing_links": [],
+      "source_pages": [
+        431,
+        432
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No.39, physical pp.431–432",
+          "effect": "Official bilingual base text with replaced short title shown separately from italic superseded version."
+        },
+        {
+          "source": "sources/m2/schedule-en.html",
+          "provision": "CA1982/53 and schedule item27",
+          "effect": "Replace short-title section 2 and rename scheduled instrument."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "provision": "CA1867 s29, endnote18",
+          "effect": "Check implemented amendment and distinguish current host text from the historical direction."
+        }
+      ],
+      "derived_provisions": [
+        {
+          "key": "CA1965/act",
+          "act": "CA1965",
+          "language": "en",
+          "path": [
+            "act"
+          ],
+          "kind": "act",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "CONSTITUTION ACT, 1965",
+          "sha256": "8643fb5f2cd07b8b62eeee5bb03aa9e5e9691a2175537a3b6bb0d0f1fb29825b",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": null,
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1965/preamble",
+          "act": "CA1965",
+          "language": "en",
+          "path": [
+            "preamble"
+          ],
+          "kind": "preamble",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "Her Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:",
+          "sha256": "2f426e64c8843241e6b3f6d6f8a194e32ea52f5f860c81005222f58b01513be7",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1965/part/I",
+          "act": "CA1965",
+          "language": "en",
+          "path": [
+            "part",
+            "I"
+          ],
+          "kind": "part",
+          "part": "I",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "PART I AMENDMENTS TO CONSTITUTION ACT, 1867",
+          "sha256": "b0c2e13eb2178b5fdba6e6cacde0b734990ee03e9f5f08d9dd323bf1d67eb171",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1965/1",
+          "act": "CA1965",
+          "language": "en",
+          "path": [
+            "1"
+          ],
+          "kind": "section",
+          "part": "I",
+          "marginal": "",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "Section 29 of the Constitution Act, 1867 is repealed and the following substituted therefor:",
+          "sha256": "9f93fa56dd79abe1533044c6b288c136e0f755733122d27a08475d2473cff11f",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/part/I",
+          "statusBasis": "One-time substitution implemented on 1965-06-02; current CA1867 s29 and official endnote18 preserve its effect. Spent denotes the amending direction, not repeal of the enacted host rule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": [],
+          "amends": "CA1867/29"
+        },
+        {
+          "key": "CA1965/1/quoted/29",
+          "act": "CA1965",
+          "language": "en",
+          "path": [
+            "1",
+            "quoted",
+            "29"
+          ],
+          "kind": "quotedSection",
+          "part": "I",
+          "marginal": "",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/1",
+          "statusBasis": "One-time substitution implemented on 1965-06-02; current CA1867 s29 and official endnote18 preserve its effect. Spent denotes the amending direction, not repeal of the enacted host rule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": [],
+          "quoted_act": "CA1867",
+          "quoted_path": [
+            "29"
+          ],
+          "reference_scope": "CA1867",
+          "reference_path": [
+            "29"
+          ]
+        },
+        {
+          "key": "CA1965/1/quoted/29/1",
+          "act": "CA1965",
+          "language": "en",
+          "path": [
+            "1",
+            "quoted",
+            "29",
+            "1"
+          ],
+          "kind": "quotedSubsection",
+          "part": "I",
+          "marginal": "Tenure of place in Senate",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "Subject to subsection (2), a Senator shall, subject to the provisions of this Act, hold his place in the Senate for life.",
+          "sha256": "1e87cc8b12d4b13ea75721002e90c783ec716b5ebf9d862d69c7a838e3333009",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/1/quoted/29",
+          "statusBasis": "One-time substitution implemented on 1965-06-02; current CA1867 s29 and official endnote18 preserve its effect. Spent denotes the amending direction, not repeal of the enacted host rule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": [],
+          "quoted_act": "CA1867",
+          "quoted_path": [
+            "29",
+            "1"
+          ],
+          "reference_scope": "CA1867",
+          "reference_path": [
+            "29",
+            "1"
+          ]
+        },
+        {
+          "key": "CA1965/1/quoted/29/2",
+          "act": "CA1965",
+          "language": "en",
+          "path": [
+            "1",
+            "quoted",
+            "29",
+            "2"
+          ],
+          "kind": "quotedSubsection",
+          "part": "I",
+          "marginal": "Retirement upon attaining age of seventy-five years",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "A Senator who is summoned to the Senate after the coming into force of this subsection shall, subject to this Act, hold his place in the Senate until he attains the age of seventy-five years.",
+          "sha256": "4f89845bc163381c13d4df0987882f3c53876a4b244f197ece462335128271cf",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/1/quoted/29",
+          "statusBasis": "One-time substitution implemented on 1965-06-02; current CA1867 s29 and official endnote18 preserve its effect. Spent denotes the amending direction, not repeal of the enacted host rule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": [],
+          "quoted_act": "CA1867",
+          "quoted_path": [
+            "29",
+            "2"
+          ],
+          "reference_scope": "CA1867",
+          "reference_path": [
+            "29",
+            "2"
+          ]
+        },
+        {
+          "key": "CA1965/2",
+          "act": "CA1965",
+          "language": "en",
+          "path": [
+            "2"
+          ],
+          "kind": "section",
+          "part": "I",
+          "marginal": "Short title",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "This Part may be cited as the Constitution Act, 1965.",
+          "sha256": "b8c7a559c557985d557536bf95d0cd35149922f324d3e05689a15a4454b77e28",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/part/I",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            432
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1965/act",
+          "act": "CA1965",
+          "language": "fr",
+          "path": [
+            "act"
+          ],
+          "kind": "act",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "LOI CONSTITUTIONNELLE DE 1965",
+          "sha256": "2625b422a7db87cc4194d47d731aaaebb5847428e28a2997d349d510711f82f8",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": null,
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1965/preamble",
+          "act": "CA1965",
+          "language": "fr",
+          "path": [
+            "preamble"
+          ],
+          "kind": "preamble",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "Sa Majesté, sur l’avis et du consentement du Sénat et de la Chambre des communes du Canada, décrète:",
+          "sha256": "32600566e772b66621942829ee29dd35787df3093f1da98f01baf9c39f24bfba",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1965/part/I",
+          "act": "CA1965",
+          "language": "fr",
+          "path": [
+            "part",
+            "I"
+          ],
+          "kind": "part",
+          "part": "I",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "PARTIE I MODIFICATIONS À LA LOI CONSTITUTIONNELLE DE 1867",
+          "sha256": "114d46564b33e1c0fe60e1c26e19e8ad72ca31729210cb90a77309be58371d2c",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1965/1",
+          "act": "CA1965",
+          "language": "fr",
+          "path": [
+            "1"
+          ],
+          "kind": "section",
+          "part": "I",
+          "marginal": "",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "L’article 29 de la Loi constitutionnelle de 1867 est abrogé et remplacé par ce qui suit:",
+          "sha256": "6cd1e56bcd91a53f4cbf118e7931c85fe32751496006a5f72171f19b3b91de15",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/part/I",
+          "statusBasis": "One-time substitution implemented on 1965-06-02; current CA1867 s29 and official endnote18 preserve its effect. Spent denotes the amending direction, not repeal of the enacted host rule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": [],
+          "amends": "CA1867/29"
+        },
+        {
+          "key": "CA1965/1/quoted/29",
+          "act": "CA1965",
+          "language": "fr",
+          "path": [
+            "1",
+            "quoted",
+            "29"
+          ],
+          "kind": "quotedSection",
+          "part": "I",
+          "marginal": "",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/1",
+          "statusBasis": "One-time substitution implemented on 1965-06-02; current CA1867 s29 and official endnote18 preserve its effect. Spent denotes the amending direction, not repeal of the enacted host rule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": [],
+          "quoted_act": "CA1867",
+          "quoted_path": [
+            "29"
+          ],
+          "reference_scope": "CA1867",
+          "reference_path": [
+            "29"
+          ]
+        },
+        {
+          "key": "CA1965/1/quoted/29/1",
+          "act": "CA1965",
+          "language": "fr",
+          "path": [
+            "1",
+            "quoted",
+            "29",
+            "1"
+          ],
+          "kind": "quotedSubsection",
+          "part": "I",
+          "marginal": "Sénateurs nommés à vie",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "Sous réserve du paragraphe (2), un sénateur occupe sa place au Sénat sa vie durant, sauf les dispositions de la présente loi.",
+          "sha256": "c6058afba9fb0994794c29de99ecef0dec783446e6e696ee03bd38762b8779aa",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/1/quoted/29",
+          "statusBasis": "One-time substitution implemented on 1965-06-02; current CA1867 s29 and official endnote18 preserve its effect. Spent denotes the amending direction, not repeal of the enacted host rule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": [],
+          "quoted_act": "CA1867",
+          "quoted_path": [
+            "29",
+            "1"
+          ],
+          "reference_scope": "CA1867",
+          "reference_path": [
+            "29",
+            "1"
+          ]
+        },
+        {
+          "key": "CA1965/1/quoted/29/2",
+          "act": "CA1965",
+          "language": "fr",
+          "path": [
+            "1",
+            "quoted",
+            "29",
+            "2"
+          ],
+          "kind": "quotedSubsection",
+          "part": "I",
+          "marginal": "Retraite à l’âge de soixante-quinze ans",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "Un sénateur qui est nommé au Sénat après l’entrée en vigueur du présent paragraphe occupe sa place au Sénat, sous réserve de la présente loi, jusqu’à ce qu’il atteigne l’âge de soixante-quinze ans.",
+          "sha256": "eb0319692ce5619ec7051ba2f1a4ee40f45d72fab8f5b733009fd8d411e8bb17",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/1/quoted/29",
+          "statusBasis": "One-time substitution implemented on 1965-06-02; current CA1867 s29 and official endnote18 preserve its effect. Spent denotes the amending direction, not repeal of the enacted host rule.",
+          "source_pages": [
+            431
+          ],
+          "citations": [],
+          "endnotes": [],
+          "quoted_act": "CA1867",
+          "quoted_path": [
+            "29",
+            "2"
+          ],
+          "reference_scope": "CA1867",
+          "reference_path": [
+            "29",
+            "2"
+          ]
+        },
+        {
+          "key": "CA1965/2",
+          "act": "CA1965",
+          "language": "fr",
+          "path": [
+            "2"
+          ],
+          "kind": "section",
+          "part": "I",
+          "marginal": "Titre abrégé",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "Titre abrégé de la présente partie : Loi constitutionnelle de 1965.",
+          "sha256": "421a745713f4d1903ab0d6be69eb6f97c40b466e5abc78a74556a51d4a9067d5",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1965/part/I",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            432
+          ],
+          "citations": [],
+          "endnotes": []
+        }
+      ],
+      "closure_basis": "Official bilingual RSC1985 instrument text with all named later short-title replacements applied; current Justice schedule and host consolidation confirm the source chain. Later host amendments do not rewrite the wording of the earlier amending directions.",
+      "authenticity_basis": "Canadian parliamentary enactment; bilingual official reprint. No committee French redraft used.",
+      "superseded_versions_policy": "Italic obsolete short-title provisions excluded from current provision count; their source pages and amendment chain remain recorded."
+    },
+    {
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/m2/schedule-en.html",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-c.html"
+      ],
+      "language_position": "English and French enacted Canadian legislation, preserved in the official bilingual RSC1985 Appendix II reprint; the committee proposed French redraft is not used.",
+      "source_method": "Visually reviewed transcription of official bilingual reprint. Superseded italic short-title versions retained as provenance only. Normalized whitespace, unwrapped line-end hyphenation, and verified OCR digit/letter corrections.",
+      "current_effect_qualification": "These are texts of the named amending instruments. Quoted host text and historically enacted representation totals are not silently promoted to current host rules; M1 supplies the current CA1867 text.",
+      "schedule_item": 29,
+      "act": "CA1975No1",
+      "closure_state": "closed",
+      "missing_links": [],
+      "source_pages": [
+        439,
+        440
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No.41, physical pp.439–440",
+          "effect": "Official bilingual base text with replaced short title shown separately from italic superseded version."
+        },
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No.43 s31, physical p443",
+          "effect": "1977 replacement of s3 before its 1982 replacement; retained as provenance."
+        },
+        {
+          "source": "sources/m2/schedule-en.html",
+          "provision": "CA1982/53 and schedule item29",
+          "effect": "Replace short-title section 3 and rename scheduled instrument."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "provision": "CA1867 s51(2), endnote28",
+          "effect": "Check implemented amendment and distinguish current host text from the historical direction."
+        }
+      ],
+      "derived_provisions": [
+        {
+          "key": "CA1975No1/act",
+          "act": "CA1975No1",
+          "language": "en",
+          "path": [
+            "act"
+          ],
+          "kind": "act",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "CONSTITUTION ACT (No. 1), 1975",
+          "sha256": "3101ceda9e194e49e0cd4545d9602ac75b55822930d658112fe68f05dd0e2fdf",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": null,
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            439
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No1/preamble",
+          "act": "CA1975No1",
+          "language": "en",
+          "path": [
+            "preamble"
+          ],
+          "kind": "preamble",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "Her Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:",
+          "sha256": "2f426e64c8843241e6b3f6d6f8a194e32ea52f5f860c81005222f58b01513be7",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No1/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            439
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No1/part/I",
+          "act": "CA1975No1",
+          "language": "en",
+          "path": [
+            "part",
+            "I"
+          ],
+          "kind": "part",
+          "part": "I",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "PART I CONSTITUTION ACT, 1867",
+          "sha256": "8bedc0d3b2d22f101ba3435e3bec3df9603e6b7a1aa9874fdfaafc9f01f75454",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No1/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            439
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No1/2",
+          "act": "CA1975No1",
+          "language": "en",
+          "path": [
+            "2"
+          ],
+          "kind": "section",
+          "part": "I",
+          "marginal": "",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "Subsection 51(2) of the Constitution Act, 1867, as enacted by the British North America Act, 1952, is repealed and the following substituted therefor:",
+          "sha256": "1f0a0558748cef16b0a8735bcc05e02ebc6da6bf85cb9eb53a89d0e29f9ee715",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No1/part/I",
+          "statusBasis": "One-time 1975 substitution implemented; its quoted CA1867 s51(2) text was replaced by Constitution Act1999 (Nunavut), s46, as recorded in the current official endnote28. Historical amending direction, not present territorial representation.",
+          "source_pages": [
+            439
+          ],
+          "citations": [],
+          "endnotes": [],
+          "amends": "CA1867/51/2"
+        },
+        {
+          "key": "CA1975No1/2/quoted/51/2",
+          "act": "CA1975No1",
+          "language": "en",
+          "path": [
+            "2",
+            "quoted",
+            "51",
+            "2"
+          ],
+          "kind": "quotedSubsection",
+          "part": "I",
+          "marginal": "Yukon Territory and Northwest Territories",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "The Yukon Territory as bounded and described in the schedule to chapter Y-2 of the Revised Statutes of Canada, 1970, shall be entitled to one member, and the Northwest Territories as bounded and described in section 2 of chapter N-22 of the Revised Statutes of Canada, 1970, shall be entitled to two members.",
+          "sha256": "88ebcbbe8c31c4bf4773862abc7ab09ee734e01b4923d9be7f5df7de8df48457",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No1/2",
+          "statusBasis": "One-time 1975 substitution implemented; its quoted CA1867 s51(2) text was replaced by Constitution Act1999 (Nunavut), s46, as recorded in the current official endnote28. Historical amending direction, not present territorial representation.",
+          "source_pages": [
+            439
+          ],
+          "citations": [],
+          "endnotes": [],
+          "quoted_act": "CA1867",
+          "quoted_path": [
+            "51",
+            "2"
+          ],
+          "reference_scope": "CA1867",
+          "reference_path": [
+            "51",
+            "2"
+          ]
+        },
+        {
+          "key": "CA1975No1/3",
+          "act": "CA1975No1",
+          "language": "en",
+          "path": [
+            "3"
+          ],
+          "kind": "section",
+          "part": "I",
+          "marginal": "Short title",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "This Part may be cited as the Constitution Act (No. 1), 1975.",
+          "sha256": "93cd026af5a4921e6a30c4eef68a7e46003c1244315e7cfc0e9d425cb872e517",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No1/part/I",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            440
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No1/act",
+          "act": "CA1975No1",
+          "language": "fr",
+          "path": [
+            "act"
+          ],
+          "kind": "act",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "LOI CONSTITUTIONNELLE N° 1 DE 1975",
+          "sha256": "d7e2e7ac51e87bba7eee916ad28cb82acdd93e0e375fd4a19be9d6b96df57a2a",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": null,
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            439
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No1/preamble",
+          "act": "CA1975No1",
+          "language": "fr",
+          "path": [
+            "preamble"
+          ],
+          "kind": "preamble",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "Sa Majesté, sur l’avis et du consentement du Sénat et de la Chambre des communes du Canada, décrète:",
+          "sha256": "32600566e772b66621942829ee29dd35787df3093f1da98f01baf9c39f24bfba",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No1/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            439
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No1/part/I",
+          "act": "CA1975No1",
+          "language": "fr",
+          "path": [
+            "part",
+            "I"
+          ],
+          "kind": "part",
+          "part": "I",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "PARTIE I LOI CONSTITUTIONNELLE DE 1867",
+          "sha256": "36ac6cfad963e382ca85cc12f8b75498d472cd2523bd2e7686c18af8b1620946",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No1/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            439
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No1/2",
+          "act": "CA1975No1",
+          "language": "fr",
+          "path": [
+            "2"
+          ],
+          "kind": "section",
+          "part": "I",
+          "marginal": "",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "Le paragraphe 51(2) de la Loi constitutionnelle de 1867, dans la version qu’en donne l’Acte de l’Amérique du Nord britannique, 1952, est abrogé et remplacé par ce qui suit:",
+          "sha256": "7596632fdb4ebfe884c306decd36c67cd4576648aa913c668441b4d379339e5d",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No1/part/I",
+          "statusBasis": "One-time 1975 substitution implemented; its quoted CA1867 s51(2) text was replaced by Constitution Act1999 (Nunavut), s46, as recorded in the current official endnote28. Historical amending direction, not present territorial representation.",
+          "source_pages": [
+            439
+          ],
+          "citations": [],
+          "endnotes": [],
+          "amends": "CA1867/51/2"
+        },
+        {
+          "key": "CA1975No1/2/quoted/51/2",
+          "act": "CA1975No1",
+          "language": "fr",
+          "path": [
+            "2",
+            "quoted",
+            "51",
+            "2"
+          ],
+          "kind": "quotedSubsection",
+          "part": "I",
+          "marginal": "Territoire du Yukon et territoires du Nord-Ouest",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "Le territoire du Yukon et les territoires du Nord-Ouest, dans les limites et selon la description qu’en donnent l’annexe du chapitre Y-2 et l’article 2 du chapitre N-22 des Statuts revisés du Canada de 1970, ont droit respectivement à un et à deux députés.",
+          "sha256": "8a9d8ec4402226179c481a084c85270b491839431d7ac67e6521f79a5856d81e",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No1/2",
+          "statusBasis": "One-time 1975 substitution implemented; its quoted CA1867 s51(2) text was replaced by Constitution Act1999 (Nunavut), s46, as recorded in the current official endnote28. Historical amending direction, not present territorial representation.",
+          "source_pages": [
+            439
+          ],
+          "citations": [],
+          "endnotes": [],
+          "quoted_act": "CA1867",
+          "quoted_path": [
+            "51",
+            "2"
+          ],
+          "reference_scope": "CA1867",
+          "reference_path": [
+            "51",
+            "2"
+          ]
+        },
+        {
+          "key": "CA1975No1/3",
+          "act": "CA1975No1",
+          "language": "fr",
+          "path": [
+            "3"
+          ],
+          "kind": "section",
+          "part": "I",
+          "marginal": "Titre abrégé",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "Titre abrégé de la présente partie : Loi constitutionnelle n° 1 de 1975.",
+          "sha256": "9422ec77c972d4226ebcb251e75f86b690552fbd849569a9b371d9d5f0744c59",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No1/part/I",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            440
+          ],
+          "citations": [],
+          "endnotes": []
+        }
+      ],
+      "closure_basis": "Official bilingual RSC1985 instrument text with all named later short-title replacements applied; current Justice schedule and host consolidation confirm the source chain. Later host amendments do not rewrite the wording of the earlier amending directions.",
+      "authenticity_basis": "Canadian parliamentary enactment; bilingual official reprint. No committee French redraft used.",
+      "superseded_versions_policy": "Italic obsolete short-title provisions excluded from current provision count; their source pages and amendment chain remain recorded."
+    },
+    {
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/m2/schedule-en.html",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-c.html"
+      ],
+      "language_position": "English and French enacted Canadian legislation, preserved in the official bilingual RSC1985 Appendix II reprint; the committee proposed French redraft is not used.",
+      "source_method": "Visually reviewed transcription of official bilingual reprint. Superseded italic short-title versions retained as provenance only. Normalized whitespace, unwrapped line-end hyphenation, and verified OCR digit/letter corrections.",
+      "current_effect_qualification": "These are texts of the named amending instruments. Quoted host text and historically enacted representation totals are not silently promoted to current host rules; M1 supplies the current CA1867 text.",
+      "schedule_item": 30,
+      "act": "CA1975No2",
+      "closure_state": "closed",
+      "missing_links": [],
+      "source_pages": [
+        441,
+        442
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No.42, physical pp.441–442",
+          "effect": "Official bilingual base text with replaced short title shown separately from italic superseded version."
+        },
+        {
+          "source": "sources/m2/schedule-en.html",
+          "provision": "CA1982/53 and schedule item30",
+          "effect": "Replace short-title section 3 and rename scheduled instrument."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "provision": "CA1867 ss21–23,28; endnotes11–13,17",
+          "effect": "Check implemented amendment and distinguish current host text from the historical direction."
+        }
+      ],
+      "derived_provisions": [
+        {
+          "key": "CA1975No2/act",
+          "act": "CA1975No2",
+          "language": "en",
+          "path": [
+            "act"
+          ],
+          "kind": "act",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "CONSTITUTION ACT (No. 2), 1975",
+          "sha256": "3fc7d6ba07113489013e17346f2de1affa385562506ed2d0c1b6dbfa0fa8f0f5",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": null,
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No2/preamble",
+          "act": "CA1975No2",
+          "language": "en",
+          "path": [
+            "preamble"
+          ],
+          "kind": "preamble",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "Her Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:",
+          "sha256": "2f426e64c8843241e6b3f6d6f8a194e32ea52f5f860c81005222f58b01513be7",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No2/1",
+          "act": "CA1975No2",
+          "language": "en",
+          "path": [
+            "1"
+          ],
+          "kind": "section",
+          "part": "",
+          "marginal": "Constitution of Senate altered",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "Notwithstanding anything in the Constitution Act, 1867, or in any Act amending that Act, or in any Act of the Parliament of Canada, or in any order in council or terms or conditions of union made or approved under any such Act,",
+          "sha256": "0d8c23350cb66481fa6adcd8b53e18b52e9a641f3f3bb1446bb19d1f90829979",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No2/1/a",
+          "act": "CA1975No2",
+          "language": "en",
+          "path": [
+            "1",
+            "a"
+          ],
+          "kind": "paragraph",
+          "part": "",
+          "marginal": "",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "the number of Senators provided for under section 21 of the Constitution Act, 1867, as amended, is increased from one hundred and two to one hundred and four;",
+          "sha256": "7a6e26460f97f2d52c487113d265d05635e62fd343f3fdd0f1cfea339dd12a9d",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/1",
+          "statusBasis": "Fixed 1975 increase implemented; CA1999 (Nunavut) later adds one Senator and adjusts the host maximum. Official CA1867 endnotes11 and17. The numbers104 and112 are historical, not current totals.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No2/1/b",
+          "act": "CA1975No2",
+          "language": "en",
+          "path": [
+            "1",
+            "b"
+          ],
+          "kind": "paragraph",
+          "part": "",
+          "marginal": "",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "the maximum number of Senators is increased from one hundred and ten to one hundred and twelve; and",
+          "sha256": "2e3153a40fa2f02ebedf74034118f2f449d746f44fdcb5c352dc04b7d3d20c85",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/1",
+          "statusBasis": "Fixed 1975 increase implemented; CA1999 (Nunavut) later adds one Senator and adjusts the host maximum. Official CA1867 endnotes11 and17. The numbers104 and112 are historical, not current totals.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No2/1/c",
+          "act": "CA1975No2",
+          "language": "en",
+          "path": [
+            "1",
+            "c"
+          ],
+          "kind": "paragraph",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "the Yukon Territory and the Northwest Territories shall be entitled to be represented in the Senate by one member each.",
+          "sha256": "04d540558d377806092a8d2b0a4fc1bc26887169d552860e5dc421299d8c2be7",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/1",
+          "statusBasis": "Continuing territorial entitlement; additional Nunavut representation is separately enacted and reflected in current CA1867 s22.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No2/2",
+          "act": "CA1975No2",
+          "language": "en",
+          "path": [
+            "2"
+          ],
+          "kind": "section",
+          "part": "",
+          "marginal": "“Province”",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "For the purposes of this Act, the term “Province” in section 23 of the Constitution Act, 1867 has the same meaning as is assigned to the term “province” by section 28 of the Interpretation Act.",
+          "sha256": "741bf2d5df94157a82f8a6b086115200029eb232ffaf2dd67f5ca5df4f6259ea",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": [],
+          "interpretation_context": "Original cross-reference is Interpretation Act RSC1970 cI-23 s28; current Act definition and Nunavut expansion are distinct references; see CA1867 endnote13."
+        },
+        {
+          "key": "CA1975No2/3",
+          "act": "CA1975No2",
+          "language": "en",
+          "path": [
+            "3"
+          ],
+          "kind": "section",
+          "part": "",
+          "marginal": "Short title",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "This Act may be cited as the Constitution Act (No. 2), 1975.",
+          "sha256": "05d244e65e65c850e17063749189f1ca77bf0ac0a506da8615b94e9fa585e0f8",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            442
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No2/act",
+          "act": "CA1975No2",
+          "language": "fr",
+          "path": [
+            "act"
+          ],
+          "kind": "act",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "LOI CONSTITUTIONNELLE N° 2 DE 1975",
+          "sha256": "ce0d15621f7e69b21e2836af5863722350ca0164972393d58f42170292903adc",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": null,
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No2/preamble",
+          "act": "CA1975No2",
+          "language": "fr",
+          "path": [
+            "preamble"
+          ],
+          "kind": "preamble",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "Sa Majesté, sur l’avis et du consentement du Sénat et de la Chambre des communes du Canada, décrète:",
+          "sha256": "32600566e772b66621942829ee29dd35787df3093f1da98f01baf9c39f24bfba",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No2/1",
+          "act": "CA1975No2",
+          "language": "fr",
+          "path": [
+            "1"
+          ],
+          "kind": "section",
+          "part": "",
+          "marginal": "Modification de la composition du Sénat",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "Par dérogation à la Loi constitutionnelle de 1867, aux lois modifiant cette loi, aux lois du Parlement du Canada, aux arrêtés en conseil ou aux termes et conditions d’union pris ou approuvés en vertu de ces lois,",
+          "sha256": "fb20e52bf142026ab0996a2e84772937ad66a7bbe88ac21384fef5049c5e74c9",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No2/1/a",
+          "act": "CA1975No2",
+          "language": "fr",
+          "path": [
+            "1",
+            "a"
+          ],
+          "kind": "paragraph",
+          "part": "",
+          "marginal": "",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "le nombre de sénateurs prévu à l’article 21 de la Loi constitutionnelle de 1867, dans sa forme modifiée, est porté de cent deux à cent quatre;",
+          "sha256": "70c9bf795ed4c5d64acace72862119d88cbdbd7bffa46f67f3924fe1ee45266b",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/1",
+          "statusBasis": "Fixed 1975 increase implemented; CA1999 (Nunavut) later adds one Senator and adjusts the host maximum. Official CA1867 endnotes11 and17. The numbers104 and112 are historical, not current totals.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No2/1/b",
+          "act": "CA1975No2",
+          "language": "fr",
+          "path": [
+            "1",
+            "b"
+          ],
+          "kind": "paragraph",
+          "part": "",
+          "marginal": "",
+          "status": "spent",
+          "territorialQualification": "",
+          "text": "le nombre maximal de sénateurs est porté de cent dix à cent douze; et",
+          "sha256": "4631f425946f0f510393cc62b5f9ae3bf15099973d9143cb7b44b90c5d134d61",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/1",
+          "statusBasis": "Fixed 1975 increase implemented; CA1999 (Nunavut) later adds one Senator and adjusts the host maximum. Official CA1867 endnotes11 and17. The numbers104 and112 are historical, not current totals.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No2/1/c",
+          "act": "CA1975No2",
+          "language": "fr",
+          "path": [
+            "1",
+            "c"
+          ],
+          "kind": "paragraph",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "le territoire du Yukon et les territoires du Nord-Ouest ont le droit d’être représentés au Sénat par un sénateur chacun.",
+          "sha256": "b6d8dac0b50879a4a13e7a1aca9666e223c013e5760e443ab62ec7fa1a8bd113",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/1",
+          "statusBasis": "Continuing territorial entitlement; additional Nunavut representation is separately enacted and reflected in current CA1867 s22.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": []
+        },
+        {
+          "key": "CA1975No2/2",
+          "act": "CA1975No2",
+          "language": "fr",
+          "path": [
+            "2"
+          ],
+          "kind": "section",
+          "part": "",
+          "marginal": "«Province»",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "Pour l’application de la présente loi, le terme «province» a, à l’article 23 de la Loi constitutionnelle de 1867, le même sens que dans l’article 28 de la Loi d’interprétation.",
+          "sha256": "e2d0483b864cfccc9d75d893d7baf495950d5f4ae57073940e1b255b517a6902",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            441
+          ],
+          "citations": [],
+          "endnotes": [],
+          "interpretation_context": "Original cross-reference is Interpretation Act RSC1970 cI-23 s28; current Act definition and Nunavut expansion are distinct references; see CA1867 endnote13."
+        },
+        {
+          "key": "CA1975No2/3",
+          "act": "CA1975No2",
+          "language": "fr",
+          "path": [
+            "3"
+          ],
+          "kind": "section",
+          "part": "",
+          "marginal": "Titre abrégé",
+          "status": "inForce",
+          "territorialQualification": "",
+          "text": "Titre abrégé : Loi constitutionnelle n° 2 de 1975.",
+          "sha256": "2cff8a2db584a0714e86e8e628f0116e3d969a9242237573a080ff2e8d1c8306",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "CA1975No2/act",
+          "statusBasis": "Unmarked provision in the official bilingual RSC1985 Appendix II reprint; current short title applied under CA1982 s53 and schedule.",
+          "source_pages": [
+            442
+          ],
+          "citations": [],
+          "endnotes": []
+        }
+      ],
+      "closure_basis": "Official bilingual RSC1985 instrument text with all named later short-title replacements applied; current Justice schedule and host consolidation confirm the source chain. Later host amendments do not rewrite the wording of the earlier amending directions.",
+      "authenticity_basis": "Canadian parliamentary enactment; bilingual official reprint. No committee French redraft used.",
+      "superseded_versions_policy": "Italic obsolete short-title provisions excluded from current provision count; their source pages and amendment chain remain recorded."
+    }
+  ],
+  "reviewed_pdf_pages": [
+    431,
+    432,
+    439,
+    440,
+    441,
+    442,
+    443
+  ],
+  "extraction_method": "Manual bilingual transcription checked against rendered source pages; script regenerates normalized hashes and complete rows.",
+  "ocr_corrections": [
+    "Physical p440 French short title OCR n°I corrected to visually printed n°1.",
+    "Line-wrap hyphenation removed; OCR noise not used as source spelling."
+  ],
+  "official_reprint_excerpt_sha256": {
+    "431-432": "7be6385ff0be49b8c5a7fd548d176ff1284d6b16d0283385196c5718dd66e837",
+    "439-443": "bed6d473dbefa8c0b4fd67d8f20a59726d5046a32de05fec6043abdba05bf4d7"
+  }
+}

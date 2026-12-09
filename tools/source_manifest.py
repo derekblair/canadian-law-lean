@@ -46,12 +46,12 @@ def main() -> None:
             assert str(path.relative_to(ROOT)) in paths, f"Unrecorded source: {path}"
 
     (SOURCES / "MANIFEST.json").write_text(json.dumps({
-        "status": "M1 pinned source evidence; CanLII waived 2026-12-09; official PDF inventory cross-check completed",
+        "status": "M1 and M2 pinned source evidence; M2 derived consolidations authorized 2026-12-09",
         "sources": manifest,
     }, ensure_ascii=False, indent=2) + "\n")
     lines = [
         "# Source manifest", "",
-        "Pinned source-acquisition evidence for M1; see `../PIN-MANIFEST.md` for counts and scope.",
+        "Pinned source evidence for M1 and M2; see `../PIN-MANIFEST.md` and `../PIN-MANIFEST-M2.md` for counts and scope.",
         "CanLII was inaccessible; the owner waived that gate on 2026-12-09 (see `../BLOCKED.md`).",
         "The official PDF text-layer inventory cross-check is recorded in `../PDF-INVENTORY.md`.",
         "Justice files are office-consolidation materials. The French CA1867 translation",

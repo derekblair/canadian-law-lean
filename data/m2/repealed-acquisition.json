@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t111.html",
+    "retrieved_utc": "2026-12-09T22:55:18.161807+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t191.html",
+    "retrieved_utc": "2026-12-09T22:55:18.162352+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t201.html",
+    "retrieved_utc": "2026-12-09T22:55:18.162651+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t221.html",
+    "retrieved_utc": "2026-12-09T22:55:18.162915+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t231.html",
+    "retrieved_utc": "2026-12-09T22:55:18.363950+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t241.html",
+    "retrieved_utc": "2026-12-09T22:55:18.364320+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t111.html?wbdisable=true",
+    "retrieved_utc": "2026-12-09T22:55:29.085827+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t191.html?wbdisable=true",
+    "retrieved_utc": "2026-12-09T22:55:29.086342+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t201.html?wbdisable=true",
+    "retrieved_utc": "2026-12-09T22:55:29.086648+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t221.html?wbdisable=true",
+    "retrieved_utc": "2026-12-09T22:55:29.086968+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t231.html?wbdisable=true",
+    "retrieved_utc": "2026-12-09T22:55:29.282423+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t241.html?wbdisable=true",
+    "retrieved_utc": "2026-12-09T22:55:29.282770+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.legislation.gov.uk/ukpga/VictSess2/59/3/pdfs/ukpga_18950003_en.pdf",
+    "retrieved_utc": "2026-12-09T22:55:59.490633+00:00",
+    "status": 200,
+    "final_url": "https://www.legislation.gov.uk/ukpga/VictSess2/59/3/pdfs/ukpga_18950003_en.pdf",
+    "content_type": "application/pdf",
+    "file": "repealed-uk-1895.pdf",
+    "bytes": 77356,
+    "sha256": "f05ff62aa99c5d91342c27d850c5b74ef550c3b64a25861d5f32b75c4ec5adef"
+  },
+  {
+    "url": "https://www.legislation.gov.uk/ukpga/Geo6/6-7/30/pdfs/ukpga_19430030_en.pdf",
+    "retrieved_utc": "2026-12-09T22:55:59.491476+00:00",
+    "status": 200,
+    "final_url": "https://www.legislation.gov.uk/ukpga/Geo6/6-7/30/pdfs/ukpga_19430030_en.pdf",
+    "content_type": "application/pdf",
+    "file": "repealed-uk-1943.pdf",
+    "bytes": 91385,
+    "sha256": "8089e18bd0810d82e7e3736e1e16ced6615b4805c486cc7326c0a9b9964b52ee"
+  },
+  {
+    "url": "https://www.legislation.gov.uk/ukpga/Geo6/9-10/63/pdfs/ukpga_19460063_en.pdf",
+    "retrieved_utc": "2026-12-09T22:55:59.492186+00:00",
+    "status": 200,
+    "final_url": "https://www.legislation.gov.uk/ukpga/Geo6/9-10/63/pdfs/ukpga_19460063_en.pdf",
+    "content_type": "application/pdf",
+    "file": "repealed-uk-1946.pdf",
+    "bytes": 359004,
+    "sha256": "bf17938637a2360be4858b1add60972c6441e42952635c84813240181823373b"
+  },
+  {
+    "url": "https://www.legislation.gov.uk/ukpga/Geo6/13/81/pdfs/ukpga_19490081_en.pdf",
+    "retrieved_utc": "2026-12-09T22:56:07.762676+00:00",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.legislation.gov.uk/ukpga/Geo6/14-15/32/pdfs/ukpga_19510032_en.pdf",
+    "retrieved_utc": "2026-12-09T22:56:07.763242+00:00",
+    "status": 200,
+    "final_url": "https://www.legislation.gov.uk/ukpga/Geo6/14-15/32/pdfs/ukpga_19510032_en.pdf",
+    "content_type": "application/pdf",
+    "file": "repealed-uk-1951.pdf",
+    "bytes": 163843,
+    "sha256": "b0fbc8b206c3c418ba8a5263893d4d77100f213ea4cd065159f566d257ee4f17"
+  },
+  {
+    "url": "https://canada.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t221.html",
+    "retrieved_utc": "2026-12-09T22:56:07.763527+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/81/pdfs/ukpga_19490081_en.pdf",
+    "retrieved_utc": "2026-12-09T22:56:20.080982+00:00",
+    "status": 200,
+    "final_url": "https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/81/pdfs/ukpga_19490081_en.pdf",
+    "content_type": "application/pdf",
+    "file": "repealed-uk-1949-no2.pdf",
+    "bytes": 94745,
+    "sha256": "1140528aff0d1ee07562e6114597e712625715a05e86ede776a0fa3261956c11"
+  }
+]

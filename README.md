@@ -1,5 +1,27 @@
 # Canadian constitutional law in Lean 4
 
+The current corpus combines M1 with **20 audited additional scheduled documents**:
+**1,087 provision/version and structural nodes across 23 document identities**.
+All 30 rows of the Constitution Act, 1982 schedule are inventoried; **nine remain
+pending and are explicitly excluded from the completeness claim**. M2 texts are
+labelled **DERIVED consolidations**, backed by official historical bases and
+individually provenanced amendment/repeal chains. They are not represented as
+Justice Laws current consolidations.
+
+The joined reference layer contains **659 extracted occurrences and 813 checked
+target edges**, including 142 former M1 external mentions promoted through their
+schedule rows. It retains 166 typed external/pending mentions with reasons.
+The coverage theorem is
+`CanadianLaw.ScheduledCoverage.section52_ab_closed_subset_coverage`:
+M1 and closed-document roots are present, every joined node belongs to that scope,
+and pending documents contribute no nodes. Source completeness and interpretation
+remain external editorial judgments.
+
+See [PIN-MANIFEST-M2.md](PIN-MANIFEST-M2.md), [M2-SOURCE-REVIEW.md](M2-SOURCE-REVIEW.md),
+[M2-REFERENCE-REVIEW.md](M2-REFERENCE-REVIEW.md), and
+[M2-FAULT-DETAILS.md](M2-FAULT-DETAILS.md) for the full inventory and qualifications.
+The following M1 results remain preserved as an exact corpus prefix.
+
 M1 models the Justice Laws office consolidation of the Constitution Act, 1867
 (English), Constitution Act, 1982 (English/French, including the Charter), and
 Canada Act 1982 (English/French). Lean is pinned to **v4.35.0**, using its
@@ -25,7 +47,7 @@ states 308; a theorem verifies the discrepancy without changing the source.
 
 Read [CONTENTS.md](CONTENTS.md) for the module catalogue,
 [PIN-MANIFEST.md](PIN-MANIFEST.md) for exact scope and counts,
-[FAULTS.md](FAULTS.md) for 21 findings and qualifications, and the
+[FAULTS.md](FAULTS.md) for M1 and M2 findings and qualifications, and the
 [preprint](paper/preprint.pdf) for the methods and trust boundary.
 
 ## Build and reproduce

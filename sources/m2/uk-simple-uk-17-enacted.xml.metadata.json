@@ -1,0 +1,10 @@
+{
+  "url": "https://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted/data.xml",
+  "retrieved_utc": "2026-12-09T22:56:39.188833+00:00",
+  "status": 200,
+  "final_url": "https://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted/data.xml",
+  "content_type": "application/xml",
+  "file": "uk-simple-uk-17-enacted.xml",
+  "bytes": 20420,
+  "sha256": "5ef81b46c9ecfbd03691e9c7b0f3cb8fab14a1492ed60b9fb86906dbf22188d7"
+}

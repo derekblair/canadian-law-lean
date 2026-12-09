@@ -1,0 +1,461 @@
+{
+  "documents": [
+    {
+      "schedule_item": 8,
+      "act": "AdjacentTerritoriesOrder1880",
+      "closure_state": "closed",
+      "missing_links": [],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html"
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No14, physical PDF pages261–262",
+          "effect": "Official English historical Order, including the complete operative annexation paragraph"
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "provision": "CA1982 s53(1), schedule item8",
+          "effect": "Continue under new name Adjacent Territories Order; no textual amendment in column II"
+        }
+      ],
+      "language_position": "Original English Order. Conventional French translation in RSC is excluded; French schedule name is inventory metadata, not a translated Order.",
+      "closure_basis": "The full Order and its s53 name change are represented. No subsequent textual amendment to this Order was identified in the inspected official sources. Later admission of Newfoundland and later territorial organization are separate instruments, not silently inserted into this original annexation rule. Closure is the recorded editorial source audit, not a theorem that future or unknown amendments do not exist.",
+      "cross_check": "M1 Justice endnote6 independently describes the1880 Order and September1,1880 effective date; this is an event-level cross-check, not a second full-text comparison.",
+      "derived_provisions": [
+        {
+          "key": "AdjacentTerritoriesOrder1880/act",
+          "act": "AdjacentTerritoriesOrder1880",
+          "path": [
+            "act"
+          ],
+          "kind": "act",
+          "language": "en",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "text": "Adjacent Territories Order",
+          "sha256": "a4f738ac30a6df054fb70415de88341be5d3b8b8deb1897a660efe4635557003",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": null,
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+          "source_pages": [
+            261,
+            262
+          ]
+        },
+        {
+          "key": "AdjacentTerritoriesOrder1880/heading/date",
+          "act": "AdjacentTerritoriesOrder1880",
+          "path": [
+            "heading",
+            "date"
+          ],
+          "kind": "heading",
+          "language": "en",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "text": "At the Court at Osborne House, Isle of Wight, the 31st day of July, 1880",
+          "sha256": "c9a3f066d8a752bef7651a00a1a8f219fd469a3812ee0fcbc463d47b4104012e",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "AdjacentTerritoriesOrder1880/act",
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+          "source_pages": [
+            261,
+            262
+          ]
+        },
+        {
+          "key": "AdjacentTerritoriesOrder1880/heading/present",
+          "act": "AdjacentTerritoriesOrder1880",
+          "path": [
+            "heading",
+            "present"
+          ],
+          "kind": "heading",
+          "language": "en",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "text": "PRESENT The QUEEN'S Most Excellent Majesty Lord President Lord Steward Lord Chamberlain",
+          "sha256": "bed0059ad886eff1aa8dedff4349b99ed5b828d067cf81b54eb47e81e403b88e",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "AdjacentTerritoriesOrder1880/act",
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+          "source_pages": [
+            261,
+            262
+          ]
+        },
+        {
+          "key": "AdjacentTerritoriesOrder1880/preamble",
+          "act": "AdjacentTerritoriesOrder1880",
+          "path": [
+            "preamble"
+          ],
+          "kind": "preamble",
+          "language": "en",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "text": "",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "AdjacentTerritoriesOrder1880/act",
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+          "source_pages": [
+            261,
+            262
+          ]
+        },
+        {
+          "key": "AdjacentTerritoriesOrder1880/preamble/1",
+          "act": "AdjacentTerritoriesOrder1880",
+          "path": [
+            "preamble",
+            "1"
+          ],
+          "kind": "paragraph",
+          "language": "en",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "text": "Whereas it is expedient that all British Territories and Possessions in North America, and the Islands adjacent to such Territories and Possessions which are not already included in the Dominion of Canada, should (with the exception of the Colony of Newfoundland and its dependencies) be annexed to and form part of the said Dominion.",
+          "sha256": "7eb9ffdebf4ce00382b60396e772f8d5a09c599af2fe6ee1e92e6b6b5fba5909",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "AdjacentTerritoriesOrder1880/preamble",
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+          "source_pages": [
+            261,
+            262
+          ]
+        },
+        {
+          "key": "AdjacentTerritoriesOrder1880/preamble/2",
+          "act": "AdjacentTerritoriesOrder1880",
+          "path": [
+            "preamble",
+            "2"
+          ],
+          "kind": "paragraph",
+          "language": "en",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "text": "And whereas, the Senate and Commons of Canada in Parliament assembled, have, in and by an Address, dated the 3rd day of May, 1878, represented to Her Majesty \"That it is desirable that the Parliament of Canada, on the transfer of the before-mentioned Territories being completed, should have authority to legislate for their future welfare and good government, and the power to make all needful rules and regulations respecting them, the same as in the case of the other territories (of the Dominion); and that the Parliament of Canada expressed its willingness to assume the duties and obligations consequent thereon:\"",
+          "sha256": "3c41f1e8b500dfa97309c00bbc553ec519b2be1b04aa83405109eabb9f7e7f2d",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "AdjacentTerritoriesOrder1880/preamble",
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+          "source_pages": [
+            261,
+            262
+          ]
+        },
+        {
+          "key": "AdjacentTerritoriesOrder1880/preamble/3",
+          "act": "AdjacentTerritoriesOrder1880",
+          "path": [
+            "preamble",
+            "3"
+          ],
+          "kind": "paragraph",
+          "language": "en",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "text": "And whereas, Her Majesty is graciously pleased to accede to the desire expressed in and by the said Address:",
+          "sha256": "8d7eb7178b0122c3ef9bcd21d56125c17ba8de530d3740c65926839376294d23",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "AdjacentTerritoriesOrder1880/preamble",
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+          "source_pages": [
+            261,
+            262
+          ]
+        },
+        {
+          "key": "AdjacentTerritoriesOrder1880/order",
+          "act": "AdjacentTerritoriesOrder1880",
+          "path": [
+            "order"
+          ],
+          "kind": "unnumbered",
+          "language": "en",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "text": "Now, therefore, it is hereby ordered and declared by Her Majesty, by and with the advice of Her Most Honourable Privy Council, as follows:—",
+          "sha256": "6bcadf06dc172469ab8f06b71ef61449947696a1b403a007d60f7cf3eddbdfb7",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "AdjacentTerritoriesOrder1880/act",
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+          "source_pages": [
+            261,
+            262
+          ]
+        },
+        {
+          "key": "AdjacentTerritoriesOrder1880/operative",
+          "act": "AdjacentTerritoriesOrder1880",
+          "path": [
+            "operative"
+          ],
+          "kind": "unnumbered",
+          "language": "en",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "text": "From and after the first day of September, 1880, all British Territories and Possessions in North America, not already included within the Dominion of Canada, and all Islands adjacent to any of such Territories or Possessions, shall (with the exception of the Colony of Newfoundland and its dependencies) become and be annexed to and form part of the said Dominion of Canada; and become and be subject to the laws for the time being in force in the said Dominion, in so far as such laws may be applicable thereto.",
+          "sha256": "01277888ebec1a28ac9d8d2efc6c263d62f4af4b5c427ba7013fd783013c46ec",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "AdjacentTerritoriesOrder1880/act",
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+          "source_pages": [
+            261,
+            262
+          ]
+        },
+        {
+          "key": "AdjacentTerritoriesOrder1880/signature",
+          "act": "AdjacentTerritoriesOrder1880",
+          "path": [
+            "signature"
+          ],
+          "kind": "unnumbered",
+          "language": "en",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "text": "C.L. PEEL",
+          "sha256": "1a35bcad8a378ac6a4ac9a98034a02ce8ebb655f48a914670e0013d7dbed72dc",
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "parent": "AdjacentTerritoriesOrder1880/act",
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+          "source_pages": [
+            261,
+            262
+          ]
+        }
+      ]
+    },
+    {
+      "schedule_item": 28,
+      "act": "CA1974",
+      "closure_state": "closed",
+      "missing_links": [],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-r.html",
+        "sources/m2/representation1974-en.xml",
+        "sources/m2/representation1974-fr.xml"
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No40, physical PDF pages433–437, Part I only",
+          "effect": "Official historical bilingual reprint of Part I; parent s1 and Part II excluded"
+        },
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No43, physical PDF page443, s38(1)",
+          "effect": "1977 replacement of Part I s3 short title"
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "provision": "CA1982 s53; schedule item28",
+          "effect": "1982 replacement of Part I s3; s53(2) name-reference modernization"
+        },
+        {
+          "source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 annexe item28",
+          "effect": "Authentic French replacement short-title text"
+        },
+        {
+          "source": "sources/m2/representation1974-en.xml",
+          "provision": "Body, Part I ss2–3, official pinned Justice XML",
+          "effect": "Independent current-consolidation series comparison: executed-amendment marker and short title; metadata current-date2025-07-24, not a claim of2026 XML currency"
+        },
+        {
+          "source": "sources/m2/representation1974-fr.xml",
+          "provision": "Body, Partie I art2–3",
+          "effect": "Authentic parallel French text, not committee redraft"
+        },
+        {
+          "source": "sources/m2/public-statutes-r.html",
+          "provision": "Representation Act, 1974, entries for ss2–3",
+          "effect": "Current official amendment table lists s2 as consequential amendments and s3 amended by1976-77 c28 s38 and CA1982 schedule28; confirms the Part I chain against the later table"
+        }
+      ],
+      "language_position": "Authentic enacted English and French Canadian Part I, checked against official RSC1985 and Justice XML. The scheduled document is Part I only.",
+      "closure_basis": "The chain for the Part I instrument text is1974 enactment →1977 s38(1) →1982 schedule28, with the same final text in the Justice XML series. Subsequent replacement of the host CA1867 s51(1) is represented in M1; original1974 inserted rules are historical provenance, not current rules of this document. XML pin currency is explicitly2025-07-24; latest website/PDF comparison is separately recorded when retrieved.",
+      "derived_provisions": [
+        {
+          "key": "CA1974/act",
+          "act": "CA1974",
+          "path": [
+            "act"
+          ],
+          "kind": "act",
+          "language": "en",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "text": "Constitution Act, 1974",
+          "sha256": "1b322ab66657a7206d10d401a36b8e357522df988a2e5ba8129012bbaa7e36a0",
+          "source": "sources/m2/representation1974-en.xml",
+          "parent": null,
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text."
+        },
+        {
+          "key": "CA1974/part/I",
+          "act": "CA1974",
+          "path": [
+            "part",
+            "I"
+          ],
+          "kind": "part",
+          "language": "en",
+          "part": "I",
+          "marginal": "",
+          "status": "inForce",
+          "text": "PART IBritish North America Act",
+          "sha256": "f0a5e6400f3740cc2d66f0c2cbe3d7fb37dee9c6dcaee445d522a5941a5688fa",
+          "source": "sources/m2/representation1974-en.xml",
+          "parent": "CA1974/act",
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text."
+        },
+        {
+          "key": "CA1974/2",
+          "act": "CA1974",
+          "path": [
+            "2"
+          ],
+          "kind": "section",
+          "language": "en",
+          "part": "I",
+          "marginal": "",
+          "status": "inForce",
+          "text": "[Amendment]",
+          "sha256": "2228c0556633181e9d06b56a5f18f3dcb7659703c7488279757d393f91a41623",
+          "source": "sources/m2/representation1974-en.xml",
+          "parent": "CA1974/part/I",
+          "territorialQualification": "",
+          "statusBasis": "Official unmarked Part I text. [Amendment]/[Modification] is the publication marker for an executed amendment; it is not a current Commons allocation formula.",
+          "historical_note": ""
+        },
+        {
+          "key": "CA1974/3",
+          "act": "CA1974",
+          "path": [
+            "3"
+          ],
+          "kind": "section",
+          "language": "en",
+          "part": "I",
+          "marginal": "",
+          "status": "inForce",
+          "text": "This Part may be cited as the Constitution Act, 1974.",
+          "sha256": "ac38f5421fa63dd2b5ba86e403bea76f36ae32766f4aa0636bc0e7ee3237f894",
+          "source": "sources/m2/representation1974-en.xml",
+          "parent": "CA1974/part/I",
+          "territorialQualification": "",
+          "statusBasis": "Official unmarked Part I text. [Amendment]/[Modification] is the publication marker for an executed amendment; it is not a current Commons allocation formula.",
+          "historical_note": "1974-75-76, c. 13, s. 3; 1976-77, c. 28, s. 38; Constitution Act, 1982, Sch., item 28"
+        },
+        {
+          "key": "CA1974/act",
+          "act": "CA1974",
+          "path": [
+            "act"
+          ],
+          "kind": "act",
+          "language": "fr",
+          "part": "",
+          "marginal": "",
+          "status": "inForce",
+          "text": "Loi constitutionnelle de 1974",
+          "sha256": "af6079ff899e6d86ff3bfad48730c6386f73b1d179fbc3e7776a4d0802ef39a0",
+          "source": "sources/m2/representation1974-fr.xml",
+          "parent": null,
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text."
+        },
+        {
+          "key": "CA1974/part/I",
+          "act": "CA1974",
+          "path": [
+            "part",
+            "I"
+          ],
+          "kind": "part",
+          "language": "fr",
+          "part": "I",
+          "marginal": "",
+          "status": "inForce",
+          "text": "PARTIE IActe de l’Amérique du Nord britannique",
+          "sha256": "96c1ee232c4844ea584155bf27de57fde91d6dfd962433550e64a538a1ba992d",
+          "source": "sources/m2/representation1974-fr.xml",
+          "parent": "CA1974/act",
+          "territorialQualification": "",
+          "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text."
+        },
+        {
+          "key": "CA1974/2",
+          "act": "CA1974",
+          "path": [
+            "2"
+          ],
+          "kind": "section",
+          "language": "fr",
+          "part": "I",
+          "marginal": "",
+          "status": "inForce",
+          "text": "[Modification]",
+          "sha256": "2138d3d83aa0bd0ca6f1d71b5a3084c303c7aa4d32685b4764e41430a206b825",
+          "source": "sources/m2/representation1974-fr.xml",
+          "parent": "CA1974/part/I",
+          "territorialQualification": "",
+          "statusBasis": "Official unmarked Part I text. [Amendment]/[Modification] is the publication marker for an executed amendment; it is not a current Commons allocation formula.",
+          "historical_note": ""
+        },
+        {
+          "key": "CA1974/3",
+          "act": "CA1974",
+          "path": [
+            "3"
+          ],
+          "kind": "section",
+          "language": "fr",
+          "part": "I",
+          "marginal": "",
+          "status": "inForce",
+          "text": "Titre abrégé de la présente partie : Loi constitutionnelle de 1974.",
+          "sha256": "a7cae381da890be754dccb018af8aa508e2c0eff99ee32a5c2c411e622f06d81",
+          "source": "sources/m2/representation1974-fr.xml",
+          "parent": "CA1974/part/I",
+          "territorialQualification": "",
+          "statusBasis": "Official unmarked Part I text. [Amendment]/[Modification] is the publication marker for an executed amendment; it is not a current Commons allocation formula.",
+          "historical_note": "1974-75-76, ch. 13, art. 3; 1976-77, ch. 28, art. 38; Loi constitutionnelle de 1982, ann., art. 28"
+        }
+      ]
+    }
+  ]
+}

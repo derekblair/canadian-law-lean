@@ -1,0 +1,264 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4" NumberOfProvisions="12" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="1.0"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted</dc:identifier><dc:title>Statute of Westminster 1931</dc:title><dc:subject>Legislation</dc:subject><dc:contributor/><dc:creator/><dc:rights/><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2021-01-06</dc:modified>
+					
+					<atom:link rel="self" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/resources" title="More Resources"/>
+					
+					
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/introduction/enacted" title="introduction"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/body/enacted" title="body"/>
+					
+					
+										
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted/data.html" title="HTML5 snippet"/>
+
+					<atom:link rel="alternate" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/pdfs/ukpga_19310004_en.pdf" type="application/pdf" title="Original PDF"/>
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/contents/enacted" title="Table of Contents"/>
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/1991-02-01" title="1991-02-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/1996-01-01" title="1996-01-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4" title="current"/>
+					
+					
+					<ukm:PrimaryMetadata><ukm:DocumentClassification>
+<ukm:DocumentCategory Value="primary"/>
+<ukm:DocumentMainType Value="UnitedKingdomPublicGeneralAct"/>
+<ukm:DocumentStatus Value="final"/>
+</ukm:DocumentClassification><ukm:Year Value="1931"/><ukm:Number Value="4"/><ukm:EnactmentDate Date="1931-12-11"/><ukm:ISBN Value="9780105198840"/></ukm:PrimaryMetadata>
+					
+
+                    
+									 
+					<ukm:Alternatives><ukm:Alternative Date="2025-03-24" Size="509184" URI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/pdfs/ukpga_19310004_en.pdf" Print="true"/></ukm:Alternatives>
+					
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="12"/>
+									<ukm:BodyParagraphs Value="12"/>
+									<ukm:ScheduleParagraphs Value="0"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="0"/>
+								</ukm:Statistics>
+				</ukm:Metadata><Primary>
+<PrimaryPrelims DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/introduction/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/introduction">
+<Title>Statute of Westminster 1931</Title>
+<Number>1931 Chapter 4</Number>
+<LongTitle>An Act to give effect to certain resolutions passed by Imperial Conferences held in the years 1926 and 1930.</LongTitle>
+<DateOfEnactment>
+<DateText>[11th December 1931.]</DateText>
+</DateOfEnactment>
+<PrimaryPreamble>
+<IntroductoryText>
+<P>
+<Text>Whereas the delegates of His Majesty’s Governments in the United Kingdom, the Dominion of Canada, the Commonwealth of Australia, the Dominion of New Zealand, the Union of South Africa, the Irish Free State and Newfoundland, at Imperial Conferences holden at Westminster in the years of our Lord nineteen hundred and twenty-six and nineteen hundred and thirty did concur in making the declarations and resolutions set forth in the Reports of the said Conferences:</Text>
+</P>
+<P>
+<Text>And whereas it is meet and proper to set out by way of preamble to this Act that, inasmuch as the Crown is the symbol of the free association of the members of the British Commonwealth of Nations, and as they are united by a common allegiance to the Crown, it would be in accord with the established constitutional position of all the members of the Commonwealth in relation to one another that any alteration in the law touching the Succession to the Throne or the Royal Style and Titles shall hereafter require the assent as well of the Parliaments of all the Dominions as of the Parliament of the United Kingdom:</Text>
+</P>
+<P>
+<Text>And whereas it is in accord with the established constitutional position that no law hereafter made by the Parliament of the United Kingdom shall extend to any of the said Dominions as part of the law of that Dominion otherwise than at the request and with the consent of that Dominion:</Text>
+</P>
+<P>
+<Text>And whereas it is necessary for the ratifying, confirming and establishing of certain of the said declarations and resolutions of the said Conferences that a law be made and enacted in due form by authority of the Parliament of the United Kingdom:</Text>
+</P>
+<P>
+<Text>And whereas the Dominion of Canada, the Commonwealth of Australia, the Dominion of New Zealand, the Union of South Africa, the Irish Free State and Newfoundland have severally requested and consented to the submission of a measure to the Parliament of the United Kingdom for making such provision with regard to the matters aforesaid as is hereafter in this Act contained:</Text>
+</P>
+</IntroductoryText>
+<EnactingText>
+<Para>
+<Text>Now, therefore, be it enacted by the King's most Excellent Majesty by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows :— </Text>
+</Para>
+</EnactingText>
+</PrimaryPreamble>
+</PrimaryPrelims>
+<Body DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/body/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/body" NumberOfProvisions="12">
+<P1group>
+<Title>Meaning of "Dominion" in this Act</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/1" id="section-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<Text>In this Act the expression "Dominion'' means any of the following Dominions, that is to say, the Dominion of Canada, the Commonwealth of Australia, the Dominion of New Zealand, the Union of South Africa, the Irish Free State and Newfoundland.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Validity of laws made by Parliament of a Dominion</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/2" id="section-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/2/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/2/1" id="section-2-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>The <MarginNoteRef Ref="m00001"/>Colonial Laws Validity Act, 1865, shall not apply to any law made after the commencement of this Act by the Parliament of a Dominion.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/2/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/2/2" id="section-2-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>No law and no provision of any law made after the commencement of this Act by the Parliament of a Dominion shall be void or inoperative on the ground that it is repugnant to the law of England, or to the provisions of any existing or future Act of Parliament of the United Kingdom, or to any order, rule or regulation made under any such Act, and the powers of the Parliament of a Dominion shall include the power to repeal or amend any such Act, order, rule or regulation in so far as the same is part of the law of the Dominion.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Power of Parliament of Dominion to legislate extra-territorially</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/3" id="section-3">
+<Pnumber>3</Pnumber>
+<P1para>
+<Text>It is hereby declared and enacted that the Parliament of a Dominion has full power to make laws having extra-territorial operation.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Parliament of United Kingdom not to legislate for Dominion except by consent</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/4/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/4" id="section-4">
+<Pnumber>4</Pnumber>
+<P1para>
+<Text>No Act of Parliament of the United Kingdom passed after the commencement of this Act shall extend, or be deemed to extend, to a Dominion as part of the law of that Dominion, unless it is expressly declared in that Act that that Dominion has requested, and consented to, the enactment thereof.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Powers of Dominion Parliaments in relation to merchant shipping</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/5/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/5" id="section-5">
+<Pnumber>5</Pnumber>
+<P1para>
+<Text>Without prejudice to the generality of the foregoing provisions of this Act, sections seven hundred and thirty-five and seven hundred and thirty-six of the <MarginNoteRef Ref="m00002"/>Merchant Shipping Act, 1894, shall be construed as though reference therein to the Legislature of a British possession did not include reference to the Parliament of a Dominion.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Powers of Dominion Parliaments in relation to Courts of Admiralty</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/6/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/6" id="section-6">
+<Pnumber>6</Pnumber>
+<P1para>
+<Text>Without prejudice to the generality of the foregoing provisions of this Act, section four of the <MarginNoteRef Ref="m00003"/>Colonial Courts of Admiralty Act, 1890 (which requires certain laws to be reserved for the signification of His Majesty's pleasure or to contain a suspending clause), and so much of section seven of that Act as requires the approval of His Majesty in Council to any rules of Court for regulating the practice and procedure of a Colonial Court of Admiralty, shall cease to have effect in any Dominion as from the commencement of this Act.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Saving for British North America Acts and application of the Act to Canada</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/7/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/7" id="section-7">
+<Pnumber>7</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/7/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/7/1" id="section-7-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Nothing in this Act shall be deemed to apply to the repeal, amendment or alteration of the British North America Acts, 1867 to 1930, or any order, rule or regulation made thereunder.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/7/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/7/2" id="section-7-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The provisions of section two of this Act shall extend to laws made by any of the Provinces of Canada and to the powers of the legislatures of such Provinces.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/7/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/7/3" id="section-7-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>The powers conferred by this Act upon the Parliament of Canada or upon the legislatures of the Provinces shall be restricted to the enactment of laws in relation to matters within the competence of the Parliament of Canada or of any of the legislatures of the Provinces respectively.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Saving for Constitution Acts of Australia and New Zealand</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/8/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/8" id="section-8">
+<Pnumber>8</Pnumber>
+<P1para>
+<Text>Nothing in this Act shall be deemed to confer any power to repeal or alter the Constitution or the Constitution Act of the Commonwealth of Australia or the Constitution Act of the Dominion of New Zealand otherwise than in accordance with the law existing before the commencement of this Act.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Saving with respect to States of Australia</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/9/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/9" id="section-9">
+<Pnumber>9</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/9/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/9/1" id="section-9-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Nothing in this Act shall be deemed to authorise the Parliament of the Commonwealth of Australia to make laws on any matter within the authority of the States of Australia, not being a matter within the authority of the Parliament or Government of the Commonwealth of Australia.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/9/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/9/2" id="section-9-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Nothing in this Act shall be deemed to require the concurrence of the Parliament or Government of the Commonwealth of Australia in any law made by the Parliament of the United Kingdom with respect to any matter within the authority of the States of Australia, not being a matter within the authority of the Parliament or Government of the Commonwealth of Australia, in any case where it would have been in accordance with the constitutional practice existing before the commencement of this Act that the Parliament of the United Kingdom should make that law without such concurrence.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/9/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/9/3" id="section-9-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>In the application of this Act to the Commonwealth of Australia the request and consent referred to in section four shall mean the request and consent of the Parliament and Government of the Commonwealth.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Certain sections of Act not to apply to Australia, New Zealand or Newfoundland unless adopted</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/10/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/10" id="section-10">
+<Pnumber>10</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/10/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/10/1" id="section-10-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>None of the following sections of this Act, that is to say, sections two, three, four, five and six, shall extend to a Dominion to which this section applies as part of the law of that Dominion unless that section is adopted by the Parliament of the Dominion, and any Act of that Parliament adopting any section of this Act may provide that the adoption shall have effect either from the commencement of this Act or from such later date as is specified in the adopting Act.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/10/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/10/2" id="section-10-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>The Parliament of any such Dominion as aforesaid may at any time revoke the adoption of any section referred to in subsection (1) of this section.</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/10/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/10/3" id="section-10-3">
+<Pnumber>3</Pnumber>
+<P2para>
+<Text>The Dominions to which this section applies are the Commonwealth of Australia, the Dominion of New Zealand and Newfoundland.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Meaning of " Colony " in future Acts</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/11/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/11" id="section-11">
+<Pnumber>11</Pnumber>
+<P1para>
+<Text>Notwithstanding anything in the <MarginNoteRef Ref="m00004"/>Interpretation Act, 1889, the expression " Colony" shall not, in any Act of the Parliament of the United Kingdom passed after the commencement of this Act, include a Dominion or any Province or State forming part of a Dominion.</Text>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Short title</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/22-23/4/section/12/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/22-23/4/section/12" id="section-12">
+<Pnumber>12</Pnumber>
+<P1para>
+<Text>This Act may be cited as the Statute of Westminster, 1931.</Text>
+</P1para>
+</P1>
+</P1group>
+</Body>
+</Primary><MarginNotes><MarginNote id="m00001">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1865/63" id="c00001" Class="UnitedKingdomPublicGeneralAct" Year="1865" Number="0063">28 &amp; 29 Vict. c. 63</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00002">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1894/60" id="c00002" Class="UnitedKingdomPublicGeneralAct" Year="1894" Number="0060">57 &amp; 58 Vict. c. 60</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00003">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1890/27" id="c00003" Class="UnitedKingdomPublicGeneralAct" Year="1890" Number="0027">53 &amp; 54 Vict. c. 27</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00004">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1889/63" id="c00004" Class="UnitedKingdomPublicGeneralAct" Year="1889" Number="0063">52 &amp; 53 Vict. c. 63</Citation>.</Text>
+</Para>
+</MarginNote></MarginNotes></Legislation>

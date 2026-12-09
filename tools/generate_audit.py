@@ -7,10 +7,10 @@ import re
 ROOT=Path(__file__).resolve().parents[1]
 theorems=[]
 modules=[]
-for path in sorted((ROOT/'CanadianLaw').glob('*.lean')):
+for path in sorted((ROOT/'CanadianLaw').rglob('*.lean')):
     if path.name=='Audit.lean':continue
     namespace=[]
-    module='CanadianLaw.'+path.stem
+    module='.'.join(path.relative_to(ROOT).with_suffix('').parts)
     modules.append(module)
     for number,line in enumerate(path.read_text().splitlines(),1):
         m=re.match(r'namespace\s+(\S+)',line)
@@ -20,7 +20,7 @@ for path in sorted((ROOT/'CanadianLaw').glob('*.lean')):
             name='.'.join(namespace+[m.group(1)])
             theorems.append(dict(name=name,module=module,line=number))
         if re.match(r'end(?:\s|$)',line) and namespace:namespace.pop()
-lines=['-- Generated: every public named theorem in the M1 library is audited.']
+lines=['-- Generated: every public named theorem in the M1 and M2 library is audited.']
 lines += ['import '+module for module in modules]
 lines+=['']+['#print axioms '+t['name'] for t in theorems]+['']
 (ROOT/'CanadianLaw/Audit.lean').write_text('\n'.join(lines))

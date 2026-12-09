@@ -1,0 +1,10 @@
+{
+  "url": "https://www.legislation.gov.uk/ukpga/Geo5/5-6/45/data.xml",
+  "retrieved_utc": "2026-12-09T22:56:03.381614+00:00",
+  "status": 200,
+  "final_url": "https://www.legislation.gov.uk/ukpga/Geo5/5-6/45/data.xml",
+  "content_type": "application/xml",
+  "file": "uk-simple-uk-15.xml",
+  "bytes": 12994,
+  "sha256": "8e15a61c5eb0c53a5e873fa3cd80668607b68cb21651194b6d6af7003986f677"
+}

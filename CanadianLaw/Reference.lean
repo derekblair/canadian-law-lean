@@ -13,6 +13,7 @@ structure ResolvedReference (catalogue : Array Provision) where
   targetKey : String
   targetLanguage : Language
   targetStatus : Status
+  targetTerritorialQualification : String
   quote : String
   startOffset : Nat
   endOffset : Nat
@@ -22,6 +23,7 @@ structure ResolvedReference (catalogue : Array Provision) where
   target_key_checked : (catalogue[target]).key = targetKey
   target_language_checked : (catalogue[target]).language = targetLanguage
   target_status_checked : (catalogue[target]).status = targetStatus
+  target_qualification_checked : (catalogue[target]).territorialQualification = targetTerritorialQualification
 
 /-- No existence assumption is required: each resolved edge supplies its witness. -/
 theorem ResolvedReference.resolves {catalogue : Array Provision}
@@ -30,9 +32,21 @@ theorem ResolvedReference.resolves {catalogue : Array Provision}
       (catalogue[i]).language = r.targetLanguage ∧ (catalogue[i]).status = r.targetStatus :=
   ⟨r.target, r.target_key_checked, r.target_language_checked, r.target_status_checked⟩
 
+/-- A status label is linked to the target's actual recorded territorial qualification. -/
+theorem ResolvedReference.resolvesQualified {catalogue : Array Provision}
+    (r : ResolvedReference catalogue) :
+    ∃ i : Fin catalogue.size, (catalogue[i]).key = r.targetKey ∧
+      (catalogue[i]).language = r.targetLanguage ∧ (catalogue[i]).status = r.targetStatus ∧
+      (catalogue[i]).territorialQualification = r.targetTerritorialQualification :=
+  ⟨r.target, r.target_key_checked, r.target_language_checked, r.target_status_checked,
+    r.target_qualification_checked⟩
+
 inductive ExternalKind where
   | statute | proclamation | scheduledDocument | scheduledProvision
   | namedEnactment | constitutionalCollection | genericLegislation
+  | outOfScopeStatute | outOfScopeProvision | historicalOutOfScopeProvision
+  | historicalOutOfScopeProvisions | pendingScheduledDocument | pendingScheduledDocuments
+  | foreignConstitutionalDocuments
   deriving Repr, DecidableEq, BEq
 
 /-- An external mention is intentionally not given a fabricated corpus witness. -/

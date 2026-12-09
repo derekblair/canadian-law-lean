@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://laws.justice.gc.ca/eng/TablePublicStatutes/N.html?wbdisable=true",
+    "retrieved_utc": "2026-12-09T22:59:55.535852+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://laws.justice.gc.ca/eng/TablePublicStatutes/M.html?wbdisable=true",
+    "retrieved_utc": "2026-12-09T22:59:55.536005+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://laws.justice.gc.ca/fra/TableauLoisPublic/R.html?wbdisable=true",
+    "retrieved_utc": "2026-12-09T22:59:55.536834+00:00",
+    "error": "ConnectionResetError: [Errno 104] Connection reset by peer"
+  }
+]

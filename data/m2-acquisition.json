@@ -1,0 +1,164 @@
+[
+  {
+    "url": "https://laws-lois.justice.gc.ca/eng/Const/page-14.html",
+    "retrieved_utc": "2026-12-09T22:35:58.410344+00:00",
+    "status": 200,
+    "final_url": "https://laws-lois.justice.gc.ca/eng/Const/page-14.html",
+    "file": "schedule-en.html",
+    "bytes": 42130,
+    "sha256": "3b027d8f88303e1ee3362a03556227bd3ce06a11feeea9057cc7cfd5570a6f68"
+  },
+  {
+    "url": "https://laws-lois.justice.gc.ca/fra/Const/page-14.html",
+    "retrieved_utc": "2026-12-09T22:35:58.410831+00:00",
+    "error": "ConnectionResetError: [Errno 104] Connection reset by peer"
+  },
+  {
+    "url": "https://laws-lois.justice.gc.ca/eng/Const/Const_index.html",
+    "retrieved_utc": "2026-12-09T22:35:58.411202+00:00",
+    "status": 200,
+    "final_url": "https://laws-lois.justice.gc.ca/eng/Const/Const_index.html",
+    "file": "constitutional-index.html",
+    "bytes": 25078,
+    "sha256": "15740dcc3045b10858c3db9c0adf808949e239f5d256c22208c16f138bd02bde"
+  },
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/index.html",
+    "retrieved_utc": "2026-12-09T22:35:58.411306+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/M.html",
+    "retrieved_utc": "2026-12-09T22:35:58.601544+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/A.html",
+    "retrieved_utc": "2026-12-09T22:35:58.791313+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/S.html",
+    "retrieved_utc": "2026-12-09T22:35:58.983602+00:00",
+    "error": "ConnectionResetError: [Errno 104] Connection reset by peer"
+  },
+  {
+    "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/N.html",
+    "retrieved_utc": "2026-12-09T22:36:01.439777+00:00",
+    "error": "ConnectionResetError: [Errno 104] Connection reset by peer"
+  },
+  {
+    "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+    "retrieved_utc": "2026-12-09T22:36:03.248692+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/index.html",
+    "retrieved_utc": "2026-12-09T22:36:20.717043+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/intro.html",
+    "retrieved_utc": "2026-12-09T22:36:20.717575+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t21.html",
+    "retrieved_utc": "2026-12-09T22:36:20.717998+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t131.html",
+    "retrieved_utc": "2026-12-09T22:36:20.718278+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://laws-lois.justice.gc.ca/eng/regulations/SI-2022-25/FullText.html",
+    "retrieved_utc": "2026-12-09T22:36:20.901996+00:00",
+    "status": 200,
+    "final_url": "https://laws-lois.justice.gc.ca/eng/regulations/SI-2022-25/FullText.html",
+    "file": "saskatchewan-2022.html",
+    "bytes": 18664,
+    "sha256": "c27e89f6c75a265216d1c76e6a61ab62b167bbf8387143ae83a300c133a39cad"
+  },
+  {
+    "url": "https://publications.gc.ca/site/eng/477137/publication.html",
+    "retrieved_utc": "2026-12-09T22:36:20.910894+00:00",
+    "status": 200,
+    "final_url": "https://publications.gc.ca/site/eng/477137/publication.html",
+    "file": "rsc-appendices-catalogue.html",
+    "bytes": 88580,
+    "sha256": "a30512b9e8f1d3078cce9f595da9aa921a813704b180912dc0a9f2caad95bb32"
+  },
+  {
+    "url": "https://publications.gc.ca/collections/collection_2014/lois-statutes/YX44-1985-9-1.pdf",
+    "retrieved_utc": "2026-12-09T22:36:20.911224+00:00",
+    "status": 200,
+    "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2Fcollections%2Fcollection_2014%2Flois-statutes%2FYX44-1985-9-1.pdf",
+    "file": "rsc-appendices-1985.pdf",
+    "bytes": 18545,
+    "sha256": "953a578e57b8cf32173a69884753323ae14816d5ac4cfa640ae8ac2f6dba005e"
+  },
+  {
+    "url": "https://laws.justice.gc.ca/fra/Const/page-14.html",
+    "retrieved_utc": "2026-12-09T22:36:48.811243+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/index.html",
+    "retrieved_utc": "2026-12-09T22:36:48.811857+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/intro.html",
+    "retrieved_utc": "2026-12-09T22:36:48.812189+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t21.html",
+    "retrieved_utc": "2026-12-09T22:36:48.812446+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t131.html",
+    "retrieved_utc": "2026-12-09T22:36:49.003546+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://laws.justice.gc.ca/eng/TablePublicStatutes/M.html",
+    "retrieved_utc": "2026-12-09T22:36:49.038811+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://laws.justice.gc.ca/eng/TablePublicStatutes/A.html",
+    "retrieved_utc": "2026-12-09T22:36:49.039117+00:00",
+    "status": 200,
+    "final_url": "https://laws.justice.gc.ca/eng/TablePublicStatutes/A.html",
+    "file": "public-statutes-a.html",
+    "bytes": 254520,
+    "sha256": "86a442088824d87b62a1467d81dddb55157dc987ded8bc31c11b60e5dcf4d940"
+  },
+  {
+    "url": "https://laws.justice.gc.ca/eng/TablePublicStatutes/S.html",
+    "retrieved_utc": "2026-12-09T22:36:49.050051+00:00",
+    "status": 200,
+    "final_url": "https://laws.justice.gc.ca/eng/TablePublicStatutes/S.html",
+    "file": "public-statutes-s.html",
+    "bytes": 223462,
+    "sha256": "a743ab857ac54902a6c140c11d808a38c8657cb330f05f893715d61019a64d26"
+  },
+  {
+    "url": "https://laws.justice.gc.ca/eng/TablePublicStatutes/N.html",
+    "retrieved_utc": "2026-12-09T22:36:49.194237+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://laws.justice.gc.ca/eng/TablePublicStatutes/C.html",
+    "retrieved_utc": "2026-12-09T22:36:49.239279+00:00",
+    "status": 200,
+    "final_url": "https://laws.justice.gc.ca/eng/TablePublicStatutes/C.html",
+    "file": "public-statutes-c.html",
+    "bytes": 1607097,
+    "sha256": "3334c4a58c1ede58896d03b04c797a147aa197e6d8e8ef4c3964935d8282447d"
+  }
+]

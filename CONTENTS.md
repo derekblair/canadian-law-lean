@@ -1,4 +1,4 @@
-# M1 catalogue
+# M1 and M2 catalogue
 
 | Module | Contents |
 |---|---|
@@ -26,11 +26,28 @@
 | [data/corpus.json](data/corpus.json) | Reproducible normalized provision data and status provenance. |
 | [data/references.json](data/references.json) | Exact occurrence spans, resolved target metadata, typed external mentions and per-node review register. |
 | [REFERENCE-REVIEW.md](REFERENCE-REVIEW.md) | Extraction grammar, manual classifications, completeness boundary and bilingual exceptions. |
-| [FAULTS.md](FAULTS.md) | 21 numbered findings with provision and amendment/endnote provenance. |
+| [FAULTS.md](FAULTS.md) | M1 and M2 findings with source and amendment provenance. |
 | [SEMANTIC-NOTES.md](SEMANTIC-NOTES.md) | Explicit modeling assumptions and source qualifications. |
 | [paper/preprint.tex](paper/preprint.tex) | Editable preprint source. |
 | [paper/preprint.pdf](paper/preprint.pdf) | Compiled preprint. |
 | [verification/result.json](verification/result.json) | Final clean-build, axiom, count, reproducibility and PDF evidence. |
 
 Generators live under [tools/](tools/). All extraction uses the pinned local
-sources. No external scheduled enactment is expanded into the formal corpus.
+sources. M2 adds only source-closed scheduled enactments; pending identities remain inventory records.
+
+## M2 modules and evidence
+
+| Module or file | Contents |
+|---|---|
+| [ScheduledData](CanadianLaw/ScheduledData.lean) | 198 derived provision nodes for 20 closed additions. |
+| [JoinedCorpus](CanadianLaw/JoinedCorpus.lean) | 1,087 nodes, M1 prefix preservation, qualified keys and recorded source hashes. |
+| [ScheduleInventory](CanadianLaw/ScheduleInventory.lean) |All 30 frozen rows,20 closed additions,9 pending, finite closed-subset coverage and pending exclusion. |
+| [ScheduledParents](CanadianLaw/ScheduledParents.lean) |Proof-carrying parent identities, languages and Acts. |
+| [JoinedUniqueness](CanadianLaw/JoinedUniqueness.lean) |Distinct language/key coordinates over the joined corpus. |
+| [JoinedReferences](CanadianLaw/JoinedReferences.lean) | 813 checked edges and 166 typed external/pending mentions; M1 references preserved separately. |
+| [ScheduledSemantics](CanadianLaw/ScheduledSemantics.lean) |Source-linked retirement boundary and historical 1975 Senate arithmetic. |
+| [PIN-MANIFEST-M2.md](PIN-MANIFEST-M2.md) |Full schedule inventory, per-document language/status counts, amendment chains and pending links. |
+| [M2-SOURCE-REVIEW.md](M2-SOURCE-REVIEW.md) |Independent source/subset review and explicit legal trust boundary. |
+| [data/m2-corpus.json](data/m2-corpus.json) |Derived nodes and additional source/quotation-scope metadata. |
+| [data/m2-references.json](data/m2-references.json) |Joined occurrence spans, source contexts, target statuses and retained external reasons. |
+| [M2-FAULT-DETAILS.md](M2-FAULT-DETAILS.md) |All marked-target reference observations and finite numbering/hierarchy checks. |
