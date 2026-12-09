@@ -1,0 +1,1127 @@
+[
+  {
+    "name": "CanadianLaw.Generated.canadaAct1982EN_size",
+    "module": "CanadianLaw.CanadaAct1982",
+    "line": 217
+  },
+  {
+    "name": "CanadianLaw.Generated.canadaAct1982FR_size",
+    "module": "CanadianLaw.CanadaAct1982",
+    "line": 223
+  },
+  {
+    "name": "CanadianLaw.charter_has_35_sections",
+    "module": "CanadianLaw.Charter",
+    "line": 15
+  },
+  {
+    "name": "CanadianLaw.quebec_commencement_is_qualified",
+    "module": "CanadianLaw.Charter",
+    "line": 19
+  },
+  {
+    "name": "CanadianLaw.Generated.ca1867EN_size",
+    "module": "CanadianLaw.Constitution1867",
+    "line": 7306
+  },
+  {
+    "name": "CanadianLaw.Generated.ca1982EN_size",
+    "module": "CanadianLaw.Constitution1982",
+    "line": 7629
+  },
+  {
+    "name": "CanadianLaw.Generated.ca1982FR_size",
+    "module": "CanadianLaw.Constitution1982",
+    "line": 7635
+  },
+  {
+    "name": "CanadianLaw.corpus_size",
+    "module": "CanadianLaw.Corpus",
+    "line": 13
+  },
+  {
+    "name": "CanadianLaw.all_keys_qualified",
+    "module": "CanadianLaw.Corpus",
+    "line": 14
+  },
+  {
+    "name": "CanadianLaw.coordinate_count",
+    "module": "CanadianLaw.Corpus",
+    "line": 18
+  },
+  {
+    "name": "CanadianLaw.bilingual_sizes",
+    "module": "CanadianLaw.Correspondence",
+    "line": 15
+  },
+  {
+    "name": "CanadianLaw.bilingual_bijection",
+    "module": "CanadianLaw.Correspondence",
+    "line": 29
+  },
+  {
+    "name": "CanadianLaw.bilingual_numbering_parts_status",
+    "module": "CanadianLaw.Correspondence",
+    "line": 48
+  },
+  {
+    "name": "CanadianLaw.bilingual_reference_comparison",
+    "module": "CanadianLaw.Correspondence",
+    "line": 68
+  },
+  {
+    "name": "CanadianLaw.literal_graphs_are_not_identical",
+    "module": "CanadianLaw.Correspondence",
+    "line": 73
+  },
+  {
+    "name": "CanadianLaw.ResolvedReference.resolves",
+    "module": "CanadianLaw.Reference",
+    "line": 27
+  },
+  {
+    "name": "CanadianLaw.resolved_edge_count",
+    "module": "CanadianLaw.References",
+    "line": 19
+  },
+  {
+    "name": "CanadianLaw.every_internal_reference_resolves",
+    "module": "CanadianLaw.References",
+    "line": 20
+  },
+  {
+    "name": "CanadianLaw.external_reference_count",
+    "module": "CanadianLaw.References",
+    "line": 304
+  },
+  {
+    "name": "CanadianLaw.SemanticBridge.s91_source_classes_match",
+    "module": "CanadianLaw.SemanticBridge",
+    "line": 30
+  },
+  {
+    "name": "CanadianLaw.SemanticBridge.s92_source_classes_match",
+    "module": "CanadianLaw.SemanticBridge",
+    "line": 34
+  },
+  {
+    "name": "CanadianLaw.SemanticBridge.s92A_source_enumerations_match",
+    "module": "CanadianLaw.SemanticBridge",
+    "line": 39
+  },
+  {
+    "name": "CanadianLaw.SemanticBridge.charter_source_partition_matches",
+    "module": "CanadianLaw.SemanticBridge",
+    "line": 50
+  },
+  {
+    "name": "CanadianLaw.SemanticBridge.s41_source_subjects_match",
+    "module": "CanadianLaw.SemanticBridge",
+    "line": 56
+  },
+  {
+    "name": "CanadianLaw.SemanticBridge.s42_source_subjects_match",
+    "module": "CanadianLaw.SemanticBridge",
+    "line": 61
+  },
+  {
+    "name": "CanadianLaw.SemanticBridge.semantic_rules_have_live_sources",
+    "module": "CanadianLaw.SemanticBridge",
+    "line": 79
+  },
+  {
+    "name": "CanadianLaw.Semantics.s91_classes_complete",
+    "module": "CanadianLaw.Semantics",
+    "line": 75
+  },
+  {
+    "name": "CanadianLaw.Semantics.s91_class_counts",
+    "module": "CanadianLaw.Semantics",
+    "line": 78
+  },
+  {
+    "name": "CanadianLaw.Semantics.s91_classes_distinct",
+    "module": "CanadianLaw.Semantics",
+    "line": 82
+  },
+  {
+    "name": "CanadianLaw.Semantics.s91_heads_complete",
+    "module": "CanadianLaw.Semantics",
+    "line": 100
+  },
+  {
+    "name": "CanadianLaw.Semantics.s91_residual_included",
+    "module": "CanadianLaw.Semantics",
+    "line": 107
+  },
+  {
+    "name": "CanadianLaw.Semantics.s91_live_heads_include_residual",
+    "module": "CanadianLaw.Semantics",
+    "line": 111
+  },
+  {
+    "name": "CanadianLaw.Semantics.s92_classes_complete",
+    "module": "CanadianLaw.Semantics",
+    "line": 152
+  },
+  {
+    "name": "CanadianLaw.Semantics.s92_class_counts",
+    "module": "CanadianLaw.Semantics",
+    "line": 155
+  },
+  {
+    "name": "CanadianLaw.Semantics.s92_classes_distinct",
+    "module": "CanadianLaw.Semantics",
+    "line": 159
+  },
+  {
+    "name": "CanadianLaw.Semantics.s92A_subjects_complete",
+    "module": "CanadianLaw.Semantics",
+    "line": 181
+  },
+  {
+    "name": "CanadianLaw.Semantics.s92A_export_nondiscrimination",
+    "module": "CanadianLaw.Semantics",
+    "line": 193
+  },
+  {
+    "name": "CanadianLaw.Semantics.s92A_tax_nondiscrimination",
+    "module": "CanadianLaw.Semantics",
+    "line": 200
+  },
+  {
+    "name": "CanadianLaw.Semantics.s92A_federal_priority",
+    "module": "CanadianLaw.Semantics",
+    "line": 211
+  },
+  {
+    "name": "CanadianLaw.Semantics.charter_heading_enumeration",
+    "module": "CanadianLaw.Semantics",
+    "line": 243
+  },
+  {
+    "name": "CanadianLaw.Semantics.charter_section_enumeration",
+    "module": "CanadianLaw.Semantics",
+    "line": 246
+  },
+  {
+    "name": "CanadianLaw.Semantics.charter_section_partition",
+    "module": "CanadianLaw.Semantics",
+    "line": 251
+  },
+  {
+    "name": "CanadianLaw.Semantics.s41_subjects_complete",
+    "module": "CanadianLaw.Semantics",
+    "line": 269
+  },
+  {
+    "name": "CanadianLaw.Semantics.s42_subjects_complete",
+    "module": "CanadianLaw.Semantics",
+    "line": 273
+  },
+  {
+    "name": "CanadianLaw.Semantics.provinces_complete",
+    "module": "CanadianLaw.Semantics",
+    "line": 287
+  },
+  {
+    "name": "CanadianLaw.Semantics.provinces_ten_distinct",
+    "module": "CanadianLaw.Semantics",
+    "line": 289
+  },
+  {
+    "name": "CanadianLaw.Semantics.s38_seven_province_threshold",
+    "module": "CanadianLaw.Semantics",
+    "line": 308
+  },
+  {
+    "name": "CanadianLaw.Semantics.s38_assent_count_bounded",
+    "module": "CanadianLaw.Semantics",
+    "line": 317
+  },
+  {
+    "name": "CanadianLaw.Semantics.s38_resolution_requirements",
+    "module": "CanadianLaw.Semantics",
+    "line": 328
+  },
+  {
+    "name": "CanadianLaw.Semantics.s38_unrevoked_dissent",
+    "module": "CanadianLaw.Semantics",
+    "line": 340
+  },
+  {
+    "name": "CanadianLaw.Semantics.five_year_anniversary_is_later",
+    "module": "CanadianLaw.Semantics",
+    "line": 354
+  },
+  {
+    "name": "CanadianLaw.Semantics.s33_expiry_at_most_five_years",
+    "module": "CanadianLaw.Semantics",
+    "line": 387
+  },
+  {
+    "name": "CanadianLaw.Semantics.s33_expired_at_fifth_anniversary",
+    "module": "CanadianLaw.Semantics",
+    "line": 395
+  },
+  {
+    "name": "CanadianLaw.Semantics.s33_express_declaration_required",
+    "module": "CanadianLaw.Semantics",
+    "line": 403
+  },
+  {
+    "name": "CanadianLaw.Semantics.s33_target_restriction",
+    "module": "CanadianLaw.Semantics",
+    "line": 406
+  },
+  {
+    "name": "CanadianLaw.Semantics.s33_reenactment_same_limit",
+    "module": "CanadianLaw.Semantics",
+    "line": 417
+  },
+  {
+    "name": "CanadianLaw.Semantics.s33_reenactment_must_be_express",
+    "module": "CanadianLaw.Semantics",
+    "line": 422
+  },
+  {
+    "name": "CanadianLaw.Semantics.s33_earlier_expiry_honoured",
+    "module": "CanadianLaw.Semantics",
+    "line": 429
+  },
+  {
+    "name": "CanadianLaw.Semantics.s4_ordinary_five_year_maximum",
+    "module": "CanadianLaw.Semantics",
+    "line": 453
+  },
+  {
+    "name": "CanadianLaw.Semantics.s4_more_than_one_third_blocks_extension",
+    "module": "CanadianLaw.Semantics",
+    "line": 460
+  },
+  {
+    "name": "CanadianLaw.Semantics.s4_exception_retained",
+    "module": "CanadianLaw.Semantics",
+    "line": 466
+  },
+  {
+    "name": "CanadianLaw.Semantics.s22_senate_distribution_total",
+    "module": "CanadianLaw.Semantics",
+    "line": 484
+  },
+  {
+    "name": "CanadianLaw.Semantics.s22_divisions_equal",
+    "module": "CanadianLaw.Semantics",
+    "line": 487
+  },
+  {
+    "name": "CanadianLaw.Semantics.s37_consolidation_arithmetic_discrepancy",
+    "module": "CanadianLaw.Semantics",
+    "line": 497
+  },
+  {
+    "name": "CanadianLaw.Semantics.s51A_floor_satisfied",
+    "module": "CanadianLaw.Semantics",
+    "line": 509
+  },
+  {
+    "name": "CanadianLaw.Semantics.s51A_floor_minimal",
+    "module": "CanadianLaw.Semantics",
+    "line": 512
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree000",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 18
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm000",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 20
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree001",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 24
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm001",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 26
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree002",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 30
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm002",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 32
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree003",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 36
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm003",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 38
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree004",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 42
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm004",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 44
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree005",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 48
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm005",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 50
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree006",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 54
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm006",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 56
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree007",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 60
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm007",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 62
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree008",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 66
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm008",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 68
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree009",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 72
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm009",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 74
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree010",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 78
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm010",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 80
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree011",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 84
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm011",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 86
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree012",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 90
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm012",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 92
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree013",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 96
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm013",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 98
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree014",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 102
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm014",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 104
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree015",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 108
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm015",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 110
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree016",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 114
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm016",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 116
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree017",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 120
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm017",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 122
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree018",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 126
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm018",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 128
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree019",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 132
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm019",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 134
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree020",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 138
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm020",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 140
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree021",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 144
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm021",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 146
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree022",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 150
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm022",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 152
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree023",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 156
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm023",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 158
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree024",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 162
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm024",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 164
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree025",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 168
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm025",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 170
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree026",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 174
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm026",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 176
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree027",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 180
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm027",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 182
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree028",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 186
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm028",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 188
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree029",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 192
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm029",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 194
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree030",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 198
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm030",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 200
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree031",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 204
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm031",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 206
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree032",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 210
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm032",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 212
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree033",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 216
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm033",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 218
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree034",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 222
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm034",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 224
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree035",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 228
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm035",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 230
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree036",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 234
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm036",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 236
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.agree037",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 240
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.perm037",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 242
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree000",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 245
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm000",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 246
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree001",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 251
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm001",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 252
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree002",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 257
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm002",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 258
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree003",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 263
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm003",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 264
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree004",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 269
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm004",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 270
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree005",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 275
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm005",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 276
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree006",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 281
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm006",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 282
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree007",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 287
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm007",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 288
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree008",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 293
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm008",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 294
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree009",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 299
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm009",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 300
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree010",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 305
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm010",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 306
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree011",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 311
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm011",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 312
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree012",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 317
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm012",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 318
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree013",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 323
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm013",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 324
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree014",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 329
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm014",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 330
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree015",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 335
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm015",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 336
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree016",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 341
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm016",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 342
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree017",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 347
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm017",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 348
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree018",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 353
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm018",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 354
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree019",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 359
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm019",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 360
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree020",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 365
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm020",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 366
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree021",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 371
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm021",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 372
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree022",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 377
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm022",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 378
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree023",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 383
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm023",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 384
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree024",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 389
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm024",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 390
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree025",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 395
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm025",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 396
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree026",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 401
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm026",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 402
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree027",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 407
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm027",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 408
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree028",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 413
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm028",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 414
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree029",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 419
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm029",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 420
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree030",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 425
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm030",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 426
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree031",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 431
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm031",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 432
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree032",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 437
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm032",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 438
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree033",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 443
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm033",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 444
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree034",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 449
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm034",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 450
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree035",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 455
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm035",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 456
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_agree036",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 461
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.merge_perm036",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 462
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.codes_agree",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 469
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.sorted_increasing",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 472
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.codes_nodup",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 473
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.compact_nodup",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 477
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.coordinates_agree",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 484
+  },
+  {
+    "name": "CanadianLaw.no_coordinate_collisions",
+    "module": "CanadianLaw.Uniqueness",
+    "line": 488
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.mergeFuel_perm",
+    "module": "CanadianLaw.UniquenessSupport",
+    "line": 14
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.increasing_pairwise",
+    "module": "CanadianLaw.UniquenessSupport",
+    "line": 35
+  },
+  {
+    "name": "CanadianLaw.UniquenessCertificate.increasing_nodup",
+    "module": "CanadianLaw.UniquenessSupport",
+    "line": 50
+  }
+]

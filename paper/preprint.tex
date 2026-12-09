@@ -1,0 +1,330 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlength{\emergencystretch}{2em}
+\title{A Structural Formalization of Canada's\allowbreak\ Constitution Acts in Lean 4}
+\author{Canadian Law Lean Project}
+\date{Source snapshot: 9 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This project formalizes a bounded constitutional corpus: the English
+\emph{Constitution Act, 1867}, the English and French \emph{Constitution
+Act, 1982}, and the English and French \emph{Canada Act 1982}. The
+formalization separates source extraction, provision identity, reference
+resolution, bilingual structural correspondence, and selected semantic
+models. It uses Lean 4.35.0 without Mathlib. The source is the Department
+of Justice's office consolidation; it is not represented as an independently
+authoritative enactment. The snapshot yields 889 nodes and 485 resolved
+reference edges from 358 internal-reference occurrences. A bilingual
+provision bijection covers 230 pairs; literal reference-target equality
+holds at 228 keys and fails at two documented translation differences.
+An arithmetic inconsistency in the printed Commons allocation is retained
+and checked. The kernel checks structure, references and stated arithmetic;
+interpretation remains human.
+\end{abstract}
+
+\section{Corpus boundary and provenance}
+
+The corpus is frozen to three Acts. The 1867 Act includes its preamble,
+Parts I--XI and all six schedules, in English. The 1982 Act includes its
+Charter, the remaining Parts and the modernization schedule, in both
+languages. The Canada Act contributes its four sections in both languages.
+Other constitutional documents listed in the modernization schedule are
+external targets, not recursively imported corpus members. Ordinary
+statutes, regulations, case law, and tax, CPP and EI models are outside
+the boundary.
+
+The bilingual asymmetry follows the source's stated authority. The
+conventional French translation of the 1867 Act is documentary. The
+alternative French version prepared by the constitutional drafting
+committee and tabled in 1990 has not been enacted as the consolidated
+French version under section 55 of the 1982 Act, although some amendments
+were enacted bilingually. In contrast, section 57 of the 1982 Act gives
+its two versions equal authority, and section 3 of the Canada Act gives
+its French version equal authority in Canada. Neither equality of
+authority nor structural correspondence proves equivalence of every
+legal interpretation.
+
+Every downloaded source has a URL, retrieval timestamp and SHA-256 in
+\path{sources/MANIFEST.json}. The Justice HTML is the extraction source.
+The Justice PDF provides an independently extracted section-label check.
+It states that it is current to 1 January 2024; a retrieval in 2026 does
+not change that stated currency. Matching inventory labels must therefore
+not be confused with a complete textual comparison of differently dated
+consolidations.
+
+CanLII's constitutional pages returned access-denied responses through
+both direct and independent web retrieval. The owner authorized the
+official PDF comparison in place of the initially required CanLII check.
+The access failures are preserved in \path{SOURCE-AUDIT.md}; no agreement
+with CanLII is asserted. The pinned Justice XML repository was also checked:
+its complete recursive tree and bilingual lookup contain related amending
+legislation but not the three consolidated target Acts.
+
+\section{Extraction and counting}
+
+The source-processing pipeline is deliberately separate from theorem
+proving. HTML extraction identifies provision boundaries and records
+act-qualified identities, source text, marginal notes, part membership,
+status and provenance. The data are retained independently of the generated
+Lean modules so that source decisions can be inspected without reading
+proof terms. Reproduction uses the pinned local files rather than live
+network responses.
+
+Section labels are strings, not integers. Thus \texttt{51A},
+\texttt{90Q.1}, \texttt{128Q.1}, \texttt{16.1} and \texttt{35.1}
+remain distinct labels; an identifier also contains its Act. Section 33
+of the 1867 Act and section 33 of the Charter cannot collide. Language
+identifies a textual witness to a provision, rather than making the
+English and French Acts unrelated corpora.
+
+\begin{table}[ht]
+\centering
+\caption{Independent PDF section inventory, also matched by the HTML
+section inventory. Counts include retained repealed section labels.}
+\begin{tabular}{llrr}
+\toprule
+Act & Language & Sections & Nodes \\
+\midrule
+Constitution Act, 1867 & English & 155 & 429 \\
+Constitution Act, 1982 & English & 65 & 224 \\
+Constitution Act, 1982 & French & 65 & 224 \\
+Canada Act 1982 & English & 4 & 6 \\
+Canada Act 1982 & French & 4 & 6 \\
+\midrule
+Total textual witnesses & & 293 & 889 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The 1867 total consists of 147 integer labels and eight inserted labels.
+The 1982 total consists of 61 integer labels and four decimal insertions;
+35 of those labels belong to the Charter. All six 1867 schedule headings
+are present. The modernization schedule has 30 items per language. These
+section-level figures are not the total node count: subsections,
+paragraphs, classes, schedule entries and structural containers require
+separate accounting. There are 224 distinct Act-qualified section keys;
+the larger section-instance total counts the bilingual witnesses separately.
+The node total includes structural containers and all extracted subordinate
+provisions. Counts by Act, language, Part, kind and status are preserved
+in \path{data/counts.json} and \path{PIN-MANIFEST.md}.
+
+The PDF extractor splits the English and French columns and retains the
+physical page and source line for each candidate. It records explicit
+rejections of numeric footers, regnal-year citations and wrapped dates.
+The compared section sequences agree exactly in every Act/language group.
+This check concerns labels and order; it does not certify paragraph
+boundaries, operative status, or the semantic adequacy of the model.
+
+\section{Structural proofs and bilingual correspondence}
+
+The structural layer treats provisions as finite data with Act-qualified
+keys, parent paths, status and source-local metadata. The data model keeps
+repealed and spent provisions addressable. A source
+that mentions such a target does not become unresolved merely because
+the target is no longer operative.
+
+\texttt{no\_coordinate\_collisions} proves that no two corpus entries
+share the same language and qualified key. Its finite arithmetic
+certificate checks the separating values and their distinctness inside
+the kernel; it assumes neither global injectivity of the numeric encoding
+nor collision resistance of a cryptographic hash.
+
+Internal references and external references require different claims.
+The 358 extracted internal-reference occurrences expand to 485
+occurrence--target edges, because a range or enumerated reference can have
+multiple targets. Each edge carries finite source and target indices and
+proofs that their keys and languages agree with the inventory and that the
+target's stored status agrees with the reference record. A
+reference to an excluded statute or constitutional instrument remains a
+typed external target. References to a range, a Part or a schedule require
+their declared expansion or container interpretation to be visible.
+There are 277 typed external-mention records; these are not 277 distinct
+statutes. Kernel verification of an extracted list cannot itself prove
+that human language extraction found every relevant phrase. The Python
+pipeline checks quoted spans against the normalized source-local text;
+that span check is distinct from the Lean target-resolution proof.
+
+English/French correspondence is structural. The index maps
+\texttt{toFrench} and \texttt{toEnglish} are inverse on 230 provision
+pairs. \texttt{bilingual\_numbering\_parts\_status} verifies equality
+of qualified key, Act, path, Part, kind, status and parent fields across
+all pairs. The content hashes of two
+translations normally differ. A bijection between provision witnesses
+must not be advertised as a proof of synonymous wording, equal legal
+effect in all contexts, or correctness of interpretive reconciliation.
+
+Unqualified equality of the literal bilingual reference graphs is false.
+English Canada Act s. 3 explicitly mentions Schedule B; French does not.
+French Constitution Act, 1982 s. 43 explicitly names the present article;
+English does not. \texttt{bilingual\_reference\_comparison} checks that
+outgoing target sets agree at every one of the 230 keys exactly when the
+key is outside these two exceptions. Thus 228 target sets agree.
+\texttt{literal\_graphs\_are\_not\_identical} verifies the two failures
+directly. Multiplicity of repeated mentions is not the compared property.
+
+\section{Semantic slice and faithful qualifications}
+
+The semantic slice is restricted to explicit enumerations and carefully
+stated numerical or logical conditions. Named theorems establish
+completeness of the declared enumerations, counts, threshold consequences,
+expiry limits and arithmetic. A separate semantic bridge checks the
+semantic source-key lists against the actual corpus. Section 91 has 31 enumerated
+classes, one repealed; the residual peace, order and good government
+clause is represented separately. Section 92 has 16 classes, one
+repealed. Its class 10 exceptions are subordinate entries, not additional
+classes. Section 92A includes resource powers, limits on discrimination,
+federal priority and preservation clauses; its content is not exhausted
+by the three subjects in subsection (1).
+
+The Charter's 35 section labels are partitioned among its 12 source
+headings, including section 16.1 within the language-rights group. These
+are headings inside Part I, not additional numbered Parts of the 1982
+Act. Finite subject lists encode the five unanimity subjects in section 41
+and the six subsection 42(1) subjects. Their qualifications, including
+the language-use exception and the distinction concerning Supreme Court
+composition, remain explicit.
+
+The amending procedure of section 38 refers to at least two-thirds of
+the provinces. Seven is the specialization to ten provinces, not a
+timeless replacement for the text. Population input is explicit and
+represents the latest general census; no census shares are hard-coded.
+Federal resolutions and the other procedural conditions remain separate
+from the numerical provincial threshold.
+
+Section 33 requires an express declaration concerning specified Charter
+provisions. The five-year rule is a maximum: an earlier specified date
+can terminate a declaration. Re-enactment is subject to the rule again.
+A model based on anniversary years does not identify five calendar years
+with a fixed number of days. Section 4's ordinary five-year legislative
+duration has the express subsection (2) emergency exception. An
+unconditional universal five-year bound would be false. The ordinary
+bound is proved only under the absence of permitted continuation
+circumstances, and a separate theorem preserves the exception.
+
+The Senate's ordinary distribution has four divisions of 24, six seats
+for Newfoundland, and one for each of the three territories:
+\[
+  4\cdot24+6+1+1+1=105.
+\]
+This matches the stated ordinary total, subject to the Act's additional
+seat provisions. Section 51A is an entitlement floor for provincial
+Commons representation, not a claim that every entitled seat is always
+occupied. Section 41(b) has a distinct reference-time qualification.
+
+\section{Faults and limits}
+
+The 21-entry fault catalogue distinguishes legislative or editorial anomalies,
+references to non-operative text, source-access and provenance limits,
+and false overstatements that the formalization must reject. A flagged
+reference is a candidate for human review, not a finding that the law is
+invalid. Amendment history is attached where the consolidation's
+endnotes support it. Editorial statements such as ``probably spent''
+must retain their uncertainty.
+
+Nine occurrence-level references from live or unmarked source nodes point
+to repealed targets. Three are the English/French mentions of Part IV in
+section 54; six are the modernization schedule's repeal instructions
+targeting section 20 and class 1 of sections 91 and 92 of the 1867 Act.
+These repeal references are expected. Section 80's citation to the spent
+Second Schedule is retained, but endnote 36 says the section itself no
+longer has effect; it is therefore classified as spent and excluded from
+that nine-occurrence count.
+
+The most direct source inconsistency occurs in Constitution Act, 1867
+section 37. Its provincial and territorial allocations are
+\[
+  [106,75,11,10,14,36,4,28,14,7,1,2,1],
+\]
+whose sum is 309, whereas the printed sentence states 308. Section 51(2)
+also assigns one Northwest Territories member while section 37 prints
+two. The HTML and PDF both contain the discrepancy. Endnote 20 traces
+the allocation's legislative background, but does not date the erroneous
+combination. \texttt{s37\_consolidation\_arithmetic\_discrepancy}
+checks the sum and inequality without correcting the source or claiming
+the current Commons size.
+
+Other entries record the two bilingual graph exceptions, inserted labels,
+provincial constitutional additions, retained spent text and uncertain
+status, the Quebec commencement exception, and source-provenance limits.
+The count of 21 is a count of catalogue findings, not 21 invalid laws.
+
+\section{Reproducibility and trust boundary}
+
+The project pins \texttt{leanprover/lean4:v4.35.0} and has no Mathlib
+dependency. Generators and snapshot checks are kept under \path{tools/};
+the exact count tables belong in \path{PIN-MANIFEST.md}. A clean build
+and the named-theorem axiom audit in \path{CanadianLaw/Audit.lean} are
+separate from source acquisition and parsing. The actual
+\texttt{\#print axioms} audit reports only subsets of
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound};
+some proofs use fewer or none of these axioms. No additional axiom appears
+in the audited named theorems. This reports actual dependencies rather
+than artificially making every proof depend on all three.
+
+Run \texttt{bash tools/build\_paper.sh} to reproduce this PDF. The script
+locates an existing Tectonic binary and compiles with
+\texttt{--only-cached --keep-logs}. It neither installs a compiler nor
+fetches TeX packages.
+
+SHA-256 strings are computed by the source-processing scripts and carried
+as data. The Lean kernel does not recompute cryptographic hashes of files.
+The provision hash concerns normalized, directly owned text: a structural
+container may have an empty local body while its children contain the
+section's text. Sections 50--51 of the 1982 Act are also printed without
+body text, with endnotes redirecting the amendments to section 92A and
+the Sixth Schedule of the 1867 Act. These are retained source-layout facts,
+not assertions that the enacted amendments were empty.
+
+The trusted process includes choosing the official source, parsing its
+layout, identifying references, classifying legal status and translating
+selected language into predicates. The Lean kernel checks consequences
+of those explicit choices. It does not authenticate the source against
+an enacted original, determine constitutional validity, or replace legal
+interpretation. This division is essential to the meaning of the result:
+the kernel checks structure, references and stated arithmetic;
+interpretation remains human.
+
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+\begin{thebibliography}{9}
+\bibitem{justice}
+Department of Justice Canada.
+\emph{The Constitution Acts, 1867 to 1982}, English office consolidation.
+\url{https://laws-lois.justice.gc.ca/eng/const/}.
+Snapshot retrieved 9 December 2026.
+
+\bibitem{justicefr}
+Ministère de la Justice du Canada.
+\emph{Lois constitutionnelles de 1867 à 1982}, French office consolidation.
+\url{https://laws-lois.justice.gc.ca/fra/const/}.
+Snapshot retrieved 9 December 2026.
+
+\bibitem{pdf}
+Department of Justice Canada.
+\emph{The Constitution Acts, 1867 to 1982 / Lois constitutionnelles
+de 1867 à 1982}, bilingual PDF, current to 1 January 2024.
+\url{https://laws-lois.justice.gc.ca/PDF/CONST_TRD.pdf}.
+
+\bibitem{foreword}
+Department of Justice Canada.
+\emph{Constitutional Documents (1990 Report version)}, foreword.
+\url{https://laws.justice.gc.ca/eng/ConstRpt/Const_index.html}.
+
+\bibitem{project}
+Canadian Law Lean Project. Source snapshot, generators and Lean modules.
+\url{https://github.com/derekblair/canadian-law-lean}.
+\end{thebibliography}
+\endgroup
+
+\end{document}

@@ -1,0 +1,6 @@
+name = "canadian-law-lean"
+version = "0.1.0"
+defaultTargets = ["CanadianLaw"]
+
+[[lean_lib]]
+name = "CanadianLaw"
