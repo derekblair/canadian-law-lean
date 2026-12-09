@@ -39,17 +39,23 @@ def main():
                   ROOT/'sources/m2/MANIFEST.md',ROOT/'sources/m2/MANIFEST.json',
                   ROOT/'PIN-MANIFEST.md',ROOT/'REFERENCE-REVIEW.md',OUT/'theorems.json',
                   ROOT/'PIN-MANIFEST-M2.md',ROOT/'M2-REFERENCE-REVIEW.md',ROOT/'M2-FAULT-DETAILS.md']
+    generated += [p for p in [ROOT/'paper/m2b-statistics.tex', ROOT/'M2B-COVERAGE.md', ROOT/'M2B-MENTION-REVIEW.md'] if p.exists()]
     before={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in generated}
     run(['python3','tools/snapshot_m2.py','--verify'])
     scripts=['source_manifest.py','source_audit.py','extract_corpus.py','update_counts.py','extract_references.py',
              'generate_lean.py','generate_references_lean.py']
     if (ROOT/'tools/generate_uniqueness.py').exists():scripts.append('generate_uniqueness.py')
     scripts += ['extract_m2_inventory.py','m2_repealed.py','m2_uk_simple.py','m2_canadian_small.py',
-                'm2_other.py','m2_complex.py','assemble_m2.py','generate_m2_lean.py',
+                'm2_other.py','m2_complex.py']
+    scripts += [p.name for p in sorted((ROOT/'tools').glob('m2b_*.py'))
+                if p.name in {'m2b_prairies.py', 'm2b_union_orders.py', 'm2b_boundary_resources_newfoundland.py'}]
+    scripts += ['assemble_m2.py','generate_m2_lean.py',
                 'extract_m2_new_references.py','assemble_m2_references.py','m2_fault_report.py']
+    if (ROOT/'data/m2b/retained-mentions-baseline.json').exists():scripts.append('m2b_mention_audit.py')
     for script in scripts:run(['python3','tools/'+script])
     run(['python3','tools/generate_references_lean.py','--joined'])
     run(['python3','tools/generate_audit.py'])
+    if (ROOT/'tools/m2b_report.py').exists():run(['python3','tools/m2b_report.py'])
     run(['python3','tools/pdf_inventory.py','--html-inventory','data/section-inventory.json'])
     changed=[p for p,digest in before.items() if hashlib.sha256((ROOT/p).read_bytes()).hexdigest()!=digest]
     if changed:raise SystemExit('Generated files were stale: '+', '.join(changed))
@@ -83,7 +89,7 @@ def main():
     run(['pdfinfo',str(pdf)],'pdfinfo.log')
     corpus=json.loads((ROOT/'data/corpus.json').read_text())
     refs=json.loads((ROOT/'data/references.json').read_text())
-    faults=len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+)',(ROOT/'FAULTS.md').read_text(),re.M))
+    faults=len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+|M2B-[\w-]+)',(ROOT/'FAULTS.md').read_text(),re.M))
     scheduled=json.loads((ROOT/'data/m2-corpus.json').read_text())
     inventory=json.loads((ROOT/'data/m2-inventory.json').read_text())
     joined_refs=json.loads((ROOT/'data/m2-references.json').read_text())
@@ -96,8 +102,10 @@ def main():
         external_occurrences=len(refs['external']),fault_catalogue_entries=faults,
         m2_inventory=inventory['counts'],m2_provision_instances=len(scheduled),
         joined_provision_instances=len(corpus)+len(scheduled),joined_references=joined_refs['counts'],
-        completeness_theorem='CanadianLaw.ScheduledCoverage.section52_ab_closed_subset_coverage',
-        coverage_scope='M1 plus20 source-closed additions;9 pending documents explicitly excluded',
+        completeness_theorem='CanadianLaw.ScheduledCoverage.' + ('section52_ab_full_document_coverage'
+            if inventory['counts']['pending_documents'] == 0 else 'section52_ab_exact_closed_subset_coverage'),
+        coverage_scope=f"M1 plus {inventory['counts']['additional_closed_documents']} source-closed additions; "
+            f"{inventory['counts']['pending_documents']} pending documents explicitly excluded",
         pdf_sha256=hashlib.sha256(pdf.read_bytes()).hexdigest(),reproducibility='PASS')
     (OUT/'result.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({k:v for k,v in result.items() if k!='axiom_dependencies'},indent=2))

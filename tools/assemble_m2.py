@@ -27,6 +27,8 @@ def main():
                 language_position='M1 English original; see PIN-MANIFEST.md for later bilingual-amendment limits',
                 amendment_chain=[], derived_provisions=[])
         elif number in packages:
+            for field, value in frozen.items():
+                assert packages[number].get(field, value) == value, ('Frozen schedule field drift', number, field)
             doc = {**frozen, **packages[number]}
             assert doc['act'] == act, ('Act tag drift', number)
         else:

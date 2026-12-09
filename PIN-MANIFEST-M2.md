@@ -5,7 +5,7 @@ from the Justice Laws schedule; full normalized amendment columns are in `data/m
 Raw source URL, retrieval timestamp and SHA-256 are in `sources/MANIFEST.json`.
 Derived documents are explicitly labelled; none is presented as a Justice Laws current consolidation.
 
-**20 additional documents closed; 9 pending; 198 M2 nodes; 1087 joined nodes.**
+**28 additional documents closed; 1 pending; 1624 M2 nodes; 2513 joined nodes.**
 M1 supplies CA1867 (schedule row 1), Canada Act 1982 and CA1982. Counts include structural nodes.
 Completeness means M1 plus the closed subset only. Source closure is an external editorial audit, not a theorem of legal interpretation.
 
@@ -18,25 +18,25 @@ separately enacted French amendments, where represented, are expressly identifie
 |---:|---|---|---|---|---|
 | 1 | British North America Act, 1867, 30-31 Vict., c. 3 (U.K.) | Constitution Act, 1867 | m1 | M1: 429 / 0 | M1: 276 / 12 / 141 |
 | 2 | An Act to amend and continue the Act 32-33 Victoria chapter 3; and to establish and provide for the Government of the Province of Manitoba, 1870, 33 Vict., c. 3 (Can.) | Manitoba Act, 1870 | pending | Pending | Pending |
-| 3 | Order of Her Majesty in Council admitting Rupert’s Land and the North-Western Territory into the Union, dated the 23rd day of June, 1870 | Rupert’s Land and North-Western Territory Order | pending | Pending | Pending |
-| 4 | Order of Her Majesty in Council admitting British Columbia into the Union, dated the 16th day of May, 1871. | British Columbia Terms of Union | pending | Pending | Pending |
+| 3 | Order of Her Majesty in Council admitting Rupert’s Land and the North-Western Territory into the Union, dated the 23rd day of June, 1870 | Rupert’s Land and North-Western Territory Order | closed | 93 / 0 | 90 / 0 / 3 |
+| 4 | Order of Her Majesty in Council admitting British Columbia into the Union, dated the 16th day of May, 1871. | British Columbia Terms of Union | closed | 40 / 0 | 34 / 0 / 6 |
 | 5 | British North America Act, 1871, 34-35 Vict., c. 28 (U.K.) | Constitution Act, 1871 | closed | 8 / 2 | 10 / 0 / 0 |
-| 6 | Order of Her Majesty in Council admitting Prince Edward Island into the Union, dated the 26th day of June, 1873. | Prince Edward Island Terms of Union | pending | Pending | Pending |
+| 6 | Order of Her Majesty in Council admitting Prince Edward Island into the Union, dated the 26th day of June, 1873. | Prince Edward Island Terms of Union | closed | 42 / 3 | 40 / 0 / 5 |
 | 7 | Parliament of Canada Act, 1875, 38-39 Vict., c. 38 (U.K.) | Parliament of Canada Act, 1875 | closed | 5 / 0 | 5 / 0 / 0 |
 | 8 | Order of Her Majesty in Council admitting all British possessions and Territories in North America and islands adjacent thereto into the Union, dated the 31st day of July, 1880. | Adjacent Territories Order | closed | 10 / 0 | 10 / 0 / 0 |
 | 9 | British North America Act, 1886, 49-50 Vict., c. 35 (U.K.) | Constitution Act, 1886 | closed | 5 / 2 | 7 / 0 / 0 |
-| 10 | Canada (Ontario Boundary) Act, 1889, 52-53 Vict., c. 28 (U.K.) | Canada (Ontario Boundary) Act, 1889 | pending | Pending | Pending |
+| 10 | Canada (Ontario Boundary) Act, 1889, 52-53 Vict., c. 28 (U.K.) | Canada (Ontario Boundary) Act, 1889 | closed | 13 / 0 | 13 / 0 / 0 |
 | 11 | Canadian Speaker (Appointment of Deputy) Act, 1895, 2nd Sess., 59 Vict., c. 3 (U.K.) | (blank: repealed) | closed | 4 / 0 | 0 / 4 / 0 |
-| 12 | The Alberta Act, 1905, 4-5 Edw. VII, c. 3 (Can.) | Alberta Act | pending | Pending | Pending |
-| 13 | The Saskatchewan Act, 1905, 4-5 Edw. VII, c. 42 (Can.) | Saskatchewan Act | pending | Pending | Pending |
+| 12 | The Alberta Act, 1905, 4-5 Edw. VII, c. 3 (Can.) | Alberta Act | closed | 69 / 69 | 68 / 0 / 70 |
+| 13 | The Saskatchewan Act, 1905, 4-5 Edw. VII, c. 42 (Can.) | Saskatchewan Act | closed | 69 / 69 | 66 / 2 / 70 |
 | 14 | British North America Act, 1907, 7 Edw. VII, c. 11 (U.K.) | Constitution Act, 1907 | closed | 26 / 2 | 27 / 0 / 1 |
 | 15 | British North America Act, 1915, 5-6 Geo. V, c. 45 (U.K.) | Constitution Act, 1915 | closed | 14 / 2 | 15 / 1 / 0 |
-| 16 | British North America Act, 1930, 20-21, Geo. V, c. 26 (U.K.) | Constitution Act, 1930 | pending | Pending | Pending |
+| 16 | British North America Act, 1930, 20-21, Geo. V, c. 26 (U.K.) | Constitution Act, 1930 | closed | 357 / 354 | 711 / 0 / 0 |
 | 17 | Statute of Westminster, 1931, 22 Geo. V, c. 4 (U.K.) | Statute of Westminster, 1931 | closed | 25 / 0 | 23 / 2 / 0 |
 | 18 | British North America Act, 1940, 3-4 Geo. VI, c. 36 (U.K.) | Constitution Act, 1940 | closed | 4 / 2 | 6 / 0 / 0 |
 | 19 | British North America Act, 1943, 6-7 Geo. VI, c. 30 (U.K.) | (blank: repealed) | closed | 4 / 0 | 0 / 4 / 0 |
 | 20 | British North America Act, 1946, 9-10 Geo. VI, c. 63 (U.K.) | (blank: repealed) | closed | 4 / 0 | 0 / 4 / 0 |
-| 21 | British North America Act, 1949, 12-13 Geo. VI, c. 22 (U.K.) | Newfoundland Act | pending | Pending | Pending |
+| 21 | British North America Act, 1949, 12-13 Geo. VI, c. 22 (U.K.) | Newfoundland Act | closed | 233 / 15 | 247 / 0 / 1 |
 | 22 | British North America (No. 2) Act, 1949, 13 Geo. VI, c. 81 (U.K.) | (blank: repealed) | closed | 4 / 0 | 0 / 4 / 0 |
 | 23 | British North America Act, 1951, 14-15 Geo. VI, c. 32 (U.K.) | (blank: repealed) | closed | 4 / 0 | 0 / 4 / 0 |
 | 24 | British North America Act, 1952, 1 Eliz. II, c. 15 (Can.) | (blank: repealed) | closed | 3 / 3 | 0 / 6 / 0 |
@@ -59,9 +59,10 @@ Sources: `sources/semantics/61997ed1.html`
 
 Authentic Canadian bilingual RSC base required and available.
 
-- Justice Table M expressly records Manitoba ss1,3–5,25,27–34,36 revision/repeal histories, s35 repeal1875 c49 s76, and s32 successor repeal1992 c1 s146 ScheduleIX item35. The corresponding1886/1906 revision/repeal instruments and successor texts have not been pinned and reconciled with the unchanged historical RSC1985 AppendixII text.
-- The provincial1876 Legislative Council abolition alters the current application of ss9–13; its official enacted text and relationship to the federal constitutional text must be reconciled. Current federal TableM alone does not close provincial changes.
-Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2b/prairies/public-statutes-m.html`
+- Pin and compare Manitoba-specific1886/1906 revision disposition entries and transferred texts:1886 c12 s1, c47 s3, c48 s2;1906 c99 ss21–22;1927 c124 ss19–20. Official general revision authorities and bilingual current successor repeal are now pinned, but qualified1886 repeal, savings and CA1871 s6 require section-specific constitutional reconciliation, especially original31–32.
+- Pin and integrate direct1877 c6 s1 and1875 c49 s76 modifying clauses. Justice Table M supplies their identities but not exact clauses or complete application to the constitutional host.
+- Authenticate provincial1876 Manitoba39 Vict c28 in the required languages and reconcile ssI–III with original9–13 and later provincial constitutional legislation. A labelled secondary English scan, official current bilingual Legislative Assembly Act s2 and official institutional history are now pinned; they do not yet establish the complete exact constitutional transformation.
+Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2b/prairies/public-statutes-m.html`, `sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf`, `sources/m2b/manitoba-followup/manitoba-supplementary-eng.xml`, `sources/m2b/manitoba-followup/manitoba-supplementary-fra.xml`, `sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf`, `sources/m2b/manitoba-followup/manitoba-assembly-official-history.pdf`, `sources/m2b/manitoba-followup/manitoba1876-secondary.pdf`, `sources/m2b/manitoba-followup/mb-metis-trial-judgment-regulator-record.pdf`
 
 ### 3. RupertLandOrder1870
 
@@ -69,8 +70,9 @@ UK original English; RSC French translation is not authoritative. Authoritative 
 
 RSC1985 Appendix II No.9 supplies the complete instrument. CA1982 s53(2) and schedule item3 rename it. Later territorial constitutions/boundary instruments operate separately and are not textual substitutions of the 1870 Order. Status inForce means unrepealed instrument text, not a judicial finding that each historic condition is presently executory.
 
-- Full provision transcription and audit of the Order, fifteen conditions and Schedules A–C, including the complete post/acreage table, remain to be integrated. The official RSC1985 base and current CA1982 renaming chain are pinned; no direct textual amendment was identified.
 Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/public-statutes-r.html`
+
+Derived snapshot: `sources/derived/m2b/RupertLandOrder1870.md`.
 
 ### 4. BritishColumbiaTerms1871
 
@@ -78,8 +80,9 @@ UK original English; RSC French translation is not authoritative. Authoritative 
 
 RSC1985 Appendix II No.10 supplies the complete Order and scheduled address. CA1907 s1 substitutes grants independently rather than directing a textual replacement of Term3; CA1930 s1 and Schedule(4) transfer the railway lands independently, and paragraph24 expressly continues the Term11 annual subsidy. Original wording is retained with scoped historical-operation qualifications; no current claim that the 1871 grant or representation amounts govern today.
 
-- Full provision transcription and audit of the Order, first-election districts, fourteen Terms and the complete scheduled address remain to be integrated.
 Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/public-statutes-c.html`
+
+Derived snapshot: `sources/derived/m2b/BritishColumbiaTerms1871.md`.
 
 ### 5. CA1871
 
@@ -93,10 +96,13 @@ Derived snapshot: `sources/derived/m2/CA1871.md`.
 
 ### 6. PrinceEdwardIslandTerms1873
 
-UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable.
+Complete1873 English base; French limited to the authoritative1982 scheduled name and the two1994 enacted amendment clauses. The Imperial original French translation is not authoritative. SI94-50 was enacted bilingually; the retained authentic French clauses are official adopted wording checked against the printed bilingual Gazette, not an assistant translation. English is the explicit target witness for references to original schedule text.
 
-- Officially hosted complete bilingual text of SI/94-50 (Canada Gazette Part II vol128 no9, 4 May1994, pp2021–2022) remains unpinned. The complete printed bilingual Gazette scan is pinned from PrimaryDocuments, a secondary host, and the official TableP identifies SI/94-50. Official Intergovernmental Affairs summaries corroborate the fixed-crossing clause but do not reproduce the complete proclamation/toll clause; they do not close the missing promulgated-source link. Justice fulltext/PDF endpoints fail; LAC pre1998 record access returns403. No node is promoted on this weaker chain.
-Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/public-statutes-p.html`, `sources/m2b/union-orders/pei1994-gazette-secondary.pdf`, `sources/m2b/union-orders/confederation-bridge.html`, `sources/m2b/union-orders/confederation-bridge-fr.html`
+DERIVED current text: complete official RSC1985 English base; CA1982 bilingual renaming; exact bilingual SI94-50 inserted operative words in the official adopted House resolution of16February1994 (Journals23,p163), with promulgated identity independently recorded by current official Justice TableP and wording compared to the complete printed Gazette scan from a labelled secondary host. No official-host proclamation scan was obtained. This is an editorial source-chain judgment, not a claim that the House resolution alone promulgated the amendment.
+
+Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/public-statutes-p.html`, `sources/m2b/union-orders/pei1994-gazette-secondary.pdf`, `sources/m2b/union-orders/confederation-bridge.html`, `sources/m2b/union-orders/confederation-bridge-fr.html`, `sources/m2b/union-orders/pei1994-house-adopted-resolution.pdf`
+
+Derived snapshot: `sources/derived/m2b/PrinceEdwardIslandTerms1873.md`.
 
 ### 7. ParliamentCanadaAct1875
 
@@ -130,10 +136,11 @@ Derived snapshot: `sources/derived/m2/CA1886.md`.
 
 ### 10. OntarioBoundaryAct1889
 
-UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable.
+UK original English only; ordinary RSC French translation excluded.
 
-- Full Ontario1912 c40 source still required: SCC-hosted Ontario minister factum Appendix excerpts section2 boundary description with ellipsis. Complete1950 c16 and1953-54 c9 original official prints acquired through University of Toronto digitization/Internet Archive; they change independent boundary instruments, not wording of1889 ss1–2/Schedule. Transcription of1889 complete base awaits node stage.
-Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/public-statutes-c.html`, `sources/m2/public-statutes-p.html`, `sources/m2/complex-ontario1889-uk.pdf`, `sources/m2/complex-ontario1889-uk.xml`, `sources/m2b/boundary-resources-newfoundland/ontario1950-officialprint.pdf`, `sources/m2b/boundary-resources-newfoundland/ontario1954-officialprint.pdf`, `sources/m2b/boundary-resources-newfoundland/ontario1912-scc-appendix.pdf`
+Sources: `sources/justice/fra-fulltext.html`, `sources/m2/complex-ontario1889-uk.pdf`, `sources/m2/complex-ontario1889-uk.xml`, `sources/m2/public-statutes-c.html`, `sources/m2/public-statutes-p.html`, `sources/m2/rsc-appendices-1985.pdf`, `sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf`, `sources/m2b/boundary-resources-newfoundland/ontario1950-officialprint.pdf`, `sources/m2b/boundary-resources-newfoundland/ontario1954-officialprint.pdf`, `sources/semantics/61997ed1.html`
+
+Derived snapshot: `sources/derived/m2b/OntarioBoundaryAct1889.md`.
 
 ### 11. CanadianSpeakerAct1895
 
@@ -147,17 +154,23 @@ Derived snapshot: `sources/derived/m2/CanadianSpeakerAct1895.md`.
 
 ### 12. AlbertaAct1905
 
-Authentic Canadian bilingual RSC base required and available.
+Authentic enacted Canadian English and French, from official RSC1985 AppendixII. No French Constitutional Drafting Committee rewrite.
 
-- Bilingual transcription and provision integration under review; official source chain identified.
-Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/public-statutes-a.html`
+Complete bilingual founding-instrument text and electoral Schedule; current Justice amendment table checked. CA1982 name modernization retained; Saskatchewan s24 authoritative2022 repeal applied where relevant. Later independent constitutional rules, provincial arrangements, and resource agreements qualify operation without being silently substituted into unamended founding text.
+
+Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/public-statutes-a.html`, `sources/m2/uk-simple-uk-14.pdf`, `sources/m2/uk-simple-uk-14.xml`
+
+Derived snapshot: `sources/derived/m2b/AlbertaAct1905.md`.
 
 ### 13. SaskatchewanAct1905
 
-Authentic Canadian bilingual RSC base required and available.
+Authentic enacted Canadian English and French, from official RSC1985 AppendixII. No French Constitutional Drafting Committee rewrite. Both authoritative languages of Saskatchewan2022 amendment applied.
 
-- Bilingual transcription and provision integration under review; official source chain identified.
-Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/public-statutes-s.html`, `sources/m2/saskatchewan-2022.html`, `sources/m2b/prairies/saskatchewan-2022-en.html`, `sources/m2b/prairies/saskatchewan-2022-fr.html`
+Complete bilingual founding-instrument text and electoral Schedule; current Justice amendment table checked. CA1982 name modernization retained; Saskatchewan s24 authoritative2022 repeal applied where relevant. Later independent constitutional rules, provincial arrangements, and resource agreements qualify operation without being silently substituted into unamended founding text.
+
+Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/public-statutes-s.html`, `sources/m2/saskatchewan-2022.html`, `sources/m2b/prairies/saskatchewan-2022-en.html`, `sources/m2b/prairies/saskatchewan-2022-fr.html`, `sources/m2/uk-simple-uk-14.pdf`, `sources/m2/uk-simple-uk-14.xml`
+
+Derived snapshot: `sources/derived/m2b/SaskatchewanAct1905.md`.
 
 ### 14. CA1907
 
@@ -181,11 +194,11 @@ Derived snapshot: `sources/derived/m2/CA1915.md`.
 
 ### 16. CA1930
 
-UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable.
+UK Act English; s3 Canadian enacted French replacement; four agreement texts reproduced as statutory schedules to bilingual Canadian approval enactments. This does not prove enactment of a French Imperial constitutional schedule or constitutional co-authority of its wording. Later1961 French agreement source labels itself Traduction; represented as statutory schedule wording, not asserted original negotiation language.
 
-- Newly located Justice current Alberta approving Act A-10.6 has amended scheduled agreement; reconcile with CA1930 Schedule(2), obtain authentic French counterpart, and compare separate1961 school-land amendment.
-- Acquire current federal Manitoba T-10.47 and Saskatchewan T-10.49 scheduled agreements in authentic languages plus British Columbia Railway Belt/Peace River Block agreement, reconcile all with1985 constitutional schedules and their later alterations. Complete schedules/subschedules and current-source qualification required before closure.
-Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/public-statutes-a.html`, `sources/m2/public-statutes-s.html`, `sources/m2b/boundary-resources-newfoundland/alberta-resources-en.html`, `sources/m2b/boundary-resources-newfoundland/manitoba-resources-base.pdf`, `sources/m2b/boundary-resources-newfoundland/manitoba-resources-1938.pdf`, `sources/m2b/boundary-resources-newfoundland/manitoba-resources-1951.pdf`, `sources/m2b/boundary-resources-newfoundland/schoollands1961-en.html`
+Sources: `sources/justice/fra-fulltext.html`, `sources/m2/public-statutes-a.html`, `sources/m2/public-statutes-s.html`, `sources/m2/rsc-appendices-1985.pdf`, `sources/m2b/boundary-resources-newfoundland/ab-resources-eng.xml`, `sources/m2b/boundary-resources-newfoundland/ab-resources-fra.xml`, `sources/m2b/boundary-resources-newfoundland/bc-resources-eng.xml`, `sources/m2b/boundary-resources-newfoundland/bc-resources-fra.xml`, `sources/m2b/boundary-resources-newfoundland/mb-resources-eng.xml`, `sources/m2b/boundary-resources-newfoundland/mb-resources-fra.xml`, `sources/m2b/boundary-resources-newfoundland/school-resources-eng.xml`, `sources/m2b/boundary-resources-newfoundland/school-resources-fra.xml`, `sources/m2b/boundary-resources-newfoundland/sk-resources-eng.xml`, `sources/m2b/boundary-resources-newfoundland/sk-resources-fra.xml`, `sources/m2b/prairies/ab-bill18-1962.pdf`, `sources/m2b/prairies/ab-journal-1962.pdf`, `sources/m2b/prairies/ab-journals-catalog-source.html`, `sources/m2b/prairies/canada-statutes-1930-private.pdf`, `sources/m2b/prairies/canada-statutes-1931.pdf`, `sources/m2b/prairies/canada-statutes-1940-1941.pdf`, `sources/m2b/prairies/mb-natural-resources-1961.html`, `sources/m2b/prairies/sk-hansard-1962-03-26.pdf`, `sources/m2b/prairies/sk-journal-1962.pdf`, `sources/m2b/prairies/sk-resources-1931-eng.xml`, `sources/m2b/prairies/sk-resources-1931-fra.xml`, `sources/semantics/61997ed1.html`
+
+Derived snapshot: `sources/derived/m2b/CA1930.md`.
 
 ### 17. StatuteWestminster1931
 
@@ -229,10 +242,11 @@ Derived snapshot: `sources/derived/m2/BNA1946.md`.
 
 ### 21. NewfoundlandAct1949
 
-UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable.
+UK original English plus Canadian enacted French s3 and1998Term17, and limited2001 French replacement strings. No French translation of the whole Imperial Act is asserted.
 
-- All named amendment texts acquired, but1987/1997 bilingual official reprint scans are held on PrimaryDocuments mirror rather than government host; provenance must be stated and authentic text visually checked. Apply s3 renumbering/new s3(2) (1987), Term17 (1997 then1998),2001 replacements through Schedule and Terms33/38/42/46; check complete electoral Schedule and RSC1950 s2 repeal before emitting nodes.
-Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2b/boundary-resources-newfoundland/public-statutes-n.html`, `sources/m2b/boundary-resources-newfoundland/newfoundland-uk-enacted.xml`, `sources/m2b/boundary-resources-newfoundland/newfoundland1987-reprint.pdf`, `sources/m2b/boundary-resources-newfoundland/newfoundland1997-reprint.pdf`, `sources/m2b/boundary-resources-newfoundland/newfoundland1998-direct.pdf`, `sources/m2b/boundary-resources-newfoundland/newfoundland2001-direct.pdf`, `sources/m2b/boundary-resources-newfoundland/newfoundland1998-errata.pdf`
+Sources: `sources/justice/fra-fulltext.html`, `sources/m2/rsc-appendices-1985.pdf`, `sources/m2b/boundary-resources-newfoundland/newfoundland-uk-enacted.xml`, `sources/m2b/boundary-resources-newfoundland/newfoundland1987-reprint.pdf`, `sources/m2b/boundary-resources-newfoundland/newfoundland1997-reprint.pdf`, `sources/m2b/boundary-resources-newfoundland/newfoundland1998-direct.pdf`, `sources/m2b/boundary-resources-newfoundland/newfoundland1998-errata.pdf`, `sources/m2b/boundary-resources-newfoundland/newfoundland2001-direct.pdf`, `sources/m2b/boundary-resources-newfoundland/public-statutes-n.html`, `sources/m2b/boundary-resources-newfoundland/statute-repeals1969.pdf`, `sources/semantics/61997ed1.html`
+
+Derived snapshot: `sources/derived/m2b/NewfoundlandAct1949.md`.
 
 ### 22. BNA1949No2
 

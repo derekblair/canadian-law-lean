@@ -504,5 +504,115 @@
     "file": "school-resources-fra.xml",
     "bytes": 30385,
     "sha256": "9e391dd4f70463ff4bf2abc787b71aa032afa1ea5dea60b4cb8d15c7aad6eb54"
+  },
+  {
+    "url": "https://laws.justice.gc.ca/eng/acts/T-10.48/FullText.html",
+    "retrieved_utc": "2026-12-09T23:36:46.212573+00:00",
+    "status": 200,
+    "final_url": "https://laws.justice.gc.ca/eng/acts/T-10.48/FullText.html",
+    "content_type": "text/html",
+    "file": "bc-resources-current-en.html",
+    "bytes": 43371,
+    "sha256": "b600ea6b32d81f80749a4b773bebd97c268d54174da497ff2aad67cd710b292e"
+  },
+  {
+    "url": "https://lois.justice.gc.ca/eng/acts/T-10.47/FullText.html",
+    "retrieved_utc": "2026-12-09T23:36:46.213268+00:00",
+    "status": 200,
+    "final_url": "https://lois.justice.gc.ca/eng/acts/T-10.47/FullText.html",
+    "content_type": "text/html",
+    "file": "manitoba-federal-resources-en.html",
+    "bytes": 56979,
+    "sha256": "c5c81cc4384d681dd59e0dc150422c919524d162490e7620416a9e56c4c37e31"
+  },
+  {
+    "url": "https://lois.justice.gc.ca/eng/acts/T-10.49/FullText.html",
+    "retrieved_utc": "2026-12-09T23:36:46.213578+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://lois.justice.gc.ca/fra/lois/A-10.6/TexteComplet.html",
+    "retrieved_utc": "2026-12-09T23:36:46.213891+00:00",
+    "status": 200,
+    "final_url": "https://lois.justice.gc.ca/fra/lois/A-10.6/TexteComplet.html",
+    "content_type": "text/html",
+    "file": "alberta-resources-fr.html",
+    "bytes": 54543,
+    "sha256": "dc9349493e8f34dbc9c586c7d2c93534859267a9669543364cd8537209d98957"
+  },
+  {
+    "url": "https://www.laws-lois.justice.gc.ca/eng/acts/T-10.49/FullText.html",
+    "retrieved_utc": "2026-12-09T23:38:00.569058+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://lois.justice.gc.ca/fra/lois/T-10.47/TexteComplet.html",
+    "retrieved_utc": "2026-12-09T23:38:00.569567+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://lois.justice.gc.ca/fra/lois/T-10.49/TexteComplet.html",
+    "retrieved_utc": "2026-12-09T23:38:00.569927+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://lois.justice.gc.ca/fra/lois/T-10.48/TexteComplet.html",
+    "retrieved_utc": "2026-12-09T23:38:00.570201+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://justice.canada.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t212.html",
+    "retrieved_utc": "2026-12-09T23:42:44.538058+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://justice.canada.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t213.html",
+    "retrieved_utc": "2026-12-09T23:42:44.540691+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://justice.canada.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t214.html",
+    "retrieved_utc": "2026-12-09T23:42:44.541808+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t212.html",
+    "retrieved_utc": "2026-12-09T23:42:48.617983+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t213.html",
+    "retrieved_utc": "2026-12-09T23:42:48.621827+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t214.html",
+    "retrieved_utc": "2026-12-09T23:42:48.622699+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "http://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t212.html",
+    "retrieved_utc": "2026-12-09T23:43:00.778666+00:00",
+    "error": "TimeoutError: timed out"
+  },
+  {
+    "url": "http://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t213.html",
+    "retrieved_utc": "2026-12-09T23:43:00.779818+00:00",
+    "error": "TimeoutError: timed out"
+  },
+  {
+    "url": "http://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t214.html",
+    "retrieved_utc": "2026-12-09T23:43:00.780633+00:00",
+    "error": "TimeoutError: timed out"
+  },
+  {
+    "url": "https://www.legislation.gov.uk/ukpga/1969/52/pdfs/ukpga_19690052_en.pdf",
+    "retrieved_utc": "2026-12-09T23:46:12.568821+00:00",
+    "status": 200,
+    "final_url": "https://www.legislation.gov.uk/ukpga/1969/52/pdfs/ukpga_19690052_en.pdf",
+    "content_type": "application/pdf",
+    "file": "statute-repeals1969.pdf",
+    "bytes": 309269,
+    "sha256": "32e58a7062948b8d626a6b98831c878f74130c7d25fe44f0f4ae97099c7aa0c9"
   }
 ]

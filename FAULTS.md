@@ -1,6 +1,7 @@
 # Fault and qualification catalogue
 
-This catalogue has **21 numbered findings (F001–F021)**. That count includes
+The original M1 catalogue has **21 numbered findings (F001–F021)**; M2 adds
+16 findings and M2b adds the separately labelled findings below. These counts include
 source inconsistencies, retained historical references, translation
 differences, false proposed generalizations, and engineering/provenance
 limitations. It is **not** a count of invalid laws or judicial conclusions.
@@ -463,3 +464,138 @@ statutory constituent, that the amendment search was exhaustive, or that interpr
 is correct. SHA verification and exact occurrence-span checks run outside Lean; recorded
 hash strings alone do not certify source bytes. The reproducible finite checks find no
 duplicate coordinates, missing parents or pending-node leakage.
+
+
+## M2B-F001 — Manitoba revision entries require constitutional reconciliation
+
+Justice Table M records numerous 1886/1906 revision/repeal chains, the 1875
+repeal of s35, and a 1992 terminal repeal in the s32 successor chain. The
+acquired 1886 revision Act expressly limits repeal to Parliament's legislative
+authority and preserves prior matters and rights. The RSC1985 constitutional
+appendix nevertheless prints historical wording. Provincial abolition of the
+Legislative Council also affects the application of ss9–13. Neither copying
+that appendix unqualified nor simply deleting every federal-table entry
+establishes current constitutional text. The follow-up acquired general
+revision authorities, current successor repeal text and provincial sources;
+the Manitoba-specific disposition clauses and constitutional reconciliation
+remain incomplete. Exact missing links are in the live inventory and
+`data/m2b/manitoba-followup.md`. This is a source-closure finding, not a ruling
+on constitutional validity.
+
+## M2B-F002 — A current approval-Act display may omit a separate agreement change
+
+The official resource-agreement displays retain a school-lands paragraph7
+whose replacement is specified by the separate1961 school-lands instrument.
+All four1930 agreements require their own subsequent-instrument audit;
+provincial approval conditions must be checked before applying the1961
+replacement. Original federal approval text, modified agreement text and
+independent later grants are distinct objects. The derivation records these
+separately; a website currency label alone is not a complete amendment audit.
+
+## M2B-F003 — PEI amendment identity and wording require more than a summary
+
+The official Justice table and printed Gazette identify SI/TR/94-50; some
+secondary references instead give94-45. The complete adopted bilingual House
+resolution includes both crossing and toll/private-operation clauses. Its
+words agree with the labelled secondary-host Gazette copy; the English
+terminal period versus semicolon is explicitly recorded. No official-host
+proclamation PDF was obtained. The source chain is an audited DERIVED chain,
+not a government consolidation. The official explanatory French summary
+uses `annexe`, whereas the adopted/promulgated clause says `cédule`.
+See the union-Order and integration reviews for exact pages and limits.
+
+## M2B-F004 — The previous Alberta/Saskatchewan section census was wrong
+
+The official bilingual RSC1985 originals end at section25 and each contain
+25 electoral divisions. M2's pending notes said ss1–27. M2b represents the
+actual1–25 section census in each language; no sections26–27 are invented.
+Structural and subordinate nodes are counted separately.
+
+## M2B-F005 — Printed bilingual founding-Act differences are preserved
+
+The Prairie author visually checked all36 source pages. Alberta s3 French
+omits the English express exception for variations by this Act (physical
+p282). Saskatchewan s2 French has the printed second-meridian phrasing
+`en conformité du méridien` and later `le dit parallèle` (p302). Alberta
+Schedule8 French prints38es where the corresponding English segment says
+28th (p293). Saskatchewan Schedule7 French omits an English east-boundary
+phrase (p311). These are preserved source differences, distinct from logged
+OCR corrections. No theorem claims bilingual semantic or geometric equality.
+
+## M2B-F006 — Survey sections and nested agreement paragraphs are different scopes
+
+Alberta/Saskatchewan electoral descriptions cite cadastral sections; they
+must not resolve to similarly numbered Act sections. Their s17 host references
+point to CA1867s93 paragraphs; Alberta s24 cites the external1881CPR contract
+s16. Resource agreements, surrender terms, nested schedules and Newfoundland
+Terms each have their own numbered scope. Source-specific reviewed rules run
+before generic syntax parsing, with exact spans retained. Successful lookup
+of an identically numbered but unrelated node would be a false resolution.
+
+## M2B-F007 — Every retained M2 pending mention needs an individual outcome
+
+The frozen baseline contains exactly53 occurrences, not53 distinct Acts.
+M2b matches them by source key, language, exact quotation and span, preserving
+identity even when generated reference ordinals change. Each is either
+resolved with checked target identity/language/status/territory or retained
+with an individual source-closure fault. A collective three-Act reference
+is not called resolved when only some members are closed. The complete
+outcome ledger is `M2B-MENTION-REVIEW.md` and
+`data/m2b/mention-dispositions.json`; catalogue and occurrence-fault counts
+are deliberately separate.
+
+## M2B-F008 — Source XML and PDF text layers are not lossless transcriptions
+
+The Newfoundland source review found OCR artifacts, a numeric grant table
+requiring separate cell nodes, and a nested electoral introduction that could
+duplicate district bodies if extracted recursively. These were checked
+against the printed RSC/Gazette sources and corrected as extraction defects,
+with provenance retained. Cryptographic hashes establish the identity of
+retrieved bytes and normalized text; they do not establish transcription
+accuracy by themselves.
+
+## M2B-F009 — Independent later boundary and resource rules are not textual substitutions
+
+The Ontario1912,1950 and1953–54 boundary instruments operate independently
+of the1889 instrument wording. Likewise later support grants, representation
+and resource transfers can supersede the application of early union terms
+without instructing a literal replacement in those terms. Derived nodes
+retain both their source text and explicit historical/territorial qualifications.
+No theorem equates surviving instrument words with today's boundaries,
+representation totals, grants or land ownership.
+
+## M2B-F010 — Exact document coverage retains the M1/M2 trust boundary
+
+The upgraded generator exposes exact closed and pending schedule-row lists,
+or full scheduled-document identity coverage when none remain pending.
+Document-root presence and traceability of every joined node do not prove
+exhaustive provision transcription or correctness of source-closure decisions.
+Every pending identity contributes zero corpus nodes; draft transcription data
+is not formal provision data. The final scope is recorded in
+`M2B-COVERAGE.md` and the DONE token. Interpretation remains human.
+
+## M2B-F011 — Newfoundland section 2 has a qualified territorial repeal history
+
+M2's pending note attributed repeal of Newfoundland Act section 2 to a 1950
+revision measure. The acquired UK Statute Law (Repeals) Act 1969, c52,
+section 1 and Schedule Part VI instead identify the UK repeal, effective
+1 January 1970 under section 7(2). The Canadian RSC1985 constitutional
+appendix still prints the full section 2, and Justice Table N does not
+record the asserted 1950 repeal. M2b retains the Canadian printed wording
+and classifies its completed 1949 repeal direction as editorially spent.
+The UK repeal is separate provenance; no automatic Canadian territorial
+effect is inferred. A blank Canadian repeal tombstone would assert more
+than the acquired sources establish.
+
+## M2B-F012 — Justice Table S contains a Saskatchewan citation anomaly
+
+Table S separately lists the Saskatchewan Natural Resources Act, No. 2 as
+1930 c51. The acquired 1930 annual statute at chapter 51 is instead an Act
+respecting the Algoma Central and Hudson Bay Railway Company, assented to
+30 May 1930. The later 1930 session (first session, Seventeenth Parliament)
+contains only chapters 1–3. The separately acquired bilingual Saskatchewan
+1931 c51 identifies the resource amendment and its date-reading rule.
+The source audit therefore records a table citation anomaly, supported by
+the primary printed annual editions; it does not invent a second 1930
+resource amendment or silently treat a finding aid as infallible. The
+incorrect table entry is retained as retrieved evidence.

@@ -1,0 +1,56 @@
+{
+  "scope": "Final owned package; common joined extractor run in isolated output directory. No shared generated files altered.",
+  "documents": {
+    "OntarioBoundaryAct1889": {
+      "nodes": 13,
+      "by_language": {
+        "en": 13
+      },
+      "by_status": {
+        "inForce": 13
+      }
+    },
+    "CA1930": {
+      "nodes": 711,
+      "by_language": {
+        "en": 357,
+        "fr": 354
+      },
+      "by_status": {
+        "inForce": 711
+      }
+    },
+    "NewfoundlandAct1949": {
+      "nodes": 248,
+      "by_language": {
+        "en": 233,
+        "fr": 15
+      },
+      "by_status": {
+        "inForce": 247,
+        "spent": 1
+      }
+    }
+  },
+  "joined_new_nodes_scanned": 1624,
+  "joined_internal": 526,
+  "joined_internal_pairs": 713,
+  "joined_external": 268,
+  "unresolved": 0,
+  "unclassified": 0,
+  "owned_internal": 144,
+  "owned_external": 171,
+  "validation": [
+    "Finalnodehashes",
+    "Act-qualifiedkeyuniqueness",
+    "Same-languageparentclosure",
+    "50NewfoundlandTerms",
+    "12annualgrantamounts",
+    "7electoraldivisions",
+    "Completefouragreementnumberranges",
+    "OriginalScheduleTextcoverageexceptintentional1961para7replacements",
+    "Reference-spans-and-target-identities",
+    "IndependentreadingofthegenericBRNreferenceedges",
+    "Bilingual1930Indian-reservepreceding-clausereferencespointtoMB11/AB10/SK10; incorporated1924agreementparagraphsremainexternal"
+  ]
+}

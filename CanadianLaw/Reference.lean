@@ -47,6 +47,7 @@ inductive ExternalKind where
   | outOfScopeStatute | outOfScopeProvision | historicalOutOfScopeProvision
   | historicalOutOfScopeProvisions | pendingScheduledDocument | pendingScheduledDocuments
   | foreignConstitutionalDocuments
+  | genericConstitutionalCompetence | mixedConstitutionalStatutes
   deriving Repr, DecidableEq, BEq
 
 /-- An external mention is intentionally not given a fabricated corpus witness. -/

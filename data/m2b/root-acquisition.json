@@ -17,5 +17,25 @@
     "bytes": 18509,
     "sha256": "83ef1522b309ce9869a32957769915429ea379e4db0f1bd5bfd384daad51b2cb",
     "is_pdf": false
+  },
+  {
+    "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/help/cangaz",
+    "retrieval_date": "2026-12-09",
+    "error": "HTTP403 on direct urllib HTTPS request; web retrieval read cached help text only."
+  },
+  {
+    "url": "http://recherche-collection-search.bac-lac.gc.ca/eng/help/cangaz",
+    "retrieval_date": "2026-12-09",
+    "error": "HTTP403 on direct urllib HTTP retry."
+  },
+  {
+    "url": "https://www.collectionscanada.gc.ca/databases/canada-gazette/index-e.html",
+    "retrieval_date": "2026-12-09",
+    "error": "HTTP403 on direct urllib legacy archive entry point."
+  },
+  {
+    "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=cangaz&IdNumber=14745&q=aircraft%20firefighting&ecopy=cgc_p2-0_v131_n025_t000_000_19971210_p00001",
+    "retrieval_date": "2026-12-09",
+    "error": "Web tool inaccessible record; browser API unavailable on this machine/session."
   }
 ]

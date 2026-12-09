@@ -471,6 +471,13 @@
       "bytes": 18551
     },
     {
+      "file": "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf",
+      "url": "https://publications.gc.ca/collections/collection_2017/aanc-inac/R5-158-1-1978-eng.pdf?download=1",
+      "retrieved_utc": "2026-12-09T23:38:10.796708+00:00",
+      "sha256": "2bccbd096e7207c051d91a632612869ed0ce6cf233ea54acfc8a9685d4bd72ff",
+      "bytes": 37407919
+    },
+    {
       "file": "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.response.html",
       "url": "https://publications.gc.ca/collections/collection_2017/aanc-inac/R5-158-1-1978-eng.pdf",
       "retrieved_utc": "2026-12-09T23:34:48.290394+00:00",
@@ -541,6 +548,139 @@
       "bytes": 51086
     },
     {
+      "file": "sources/m2b/boundary-resources-newfoundland/statute-repeals1969.pdf",
+      "url": "https://www.legislation.gov.uk/ukpga/1969/52/pdfs/ukpga_19690052_en.pdf",
+      "retrieved_utc": "2026-12-09T23:46:12.568821+00:00",
+      "sha256": "32e58a7062948b8d626a6b98831c878f74130c7d25fe44f0f4ae97099c7aa0c9",
+      "bytes": 309269
+    },
+    {
+      "file": "sources/m2b/manitoba-followup/manitoba-assembly-official-history.pdf",
+      "url": "https://www.gov.mb.ca/legislature/visiting/docs/insidetheassembly.pdf",
+      "retrieved_utc": "2026-12-09T23:49:12.988775+00:00",
+      "sha256": "44bb00576103155aa14417696ec7b4f8a8b3a2145b2a0f2b96c20a6b07471732",
+      "bytes": 61889649
+    },
+    {
+      "file": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
+      "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/_pdf.php?cap=l110",
+      "retrieved_utc": "2026-12-09T23:45:56.152002+00:00",
+      "sha256": "fe5918d1cc26dfa777985f830271db822d07ba598530738b97d48339009683b6",
+      "bytes": 816935
+    },
+    {
+      "file": "sources/m2b/manitoba-followup/manitoba-supplementary-eng.xml",
+      "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/855cdfc65207a6906c414e09a77d7f93267c5356/eng/acts/M-0.54.xml",
+      "retrieved_utc": "2026-12-09T23:48:17.356147+00:00",
+      "sha256": "7113df6094237ec5344472ab25e1a23497348bf503342260e0c81f8eb1e8dba3",
+      "bytes": 6796
+    },
+    {
+      "file": "sources/m2b/manitoba-followup/manitoba-supplementary-fra.xml",
+      "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/855cdfc65207a6906c414e09a77d7f93267c5356/fra/lois/M-0.54.xml",
+      "retrieved_utc": "2026-12-09T23:48:17.369380+00:00",
+      "sha256": "6f0a927fc58822806b01e032767a107ad49735c228255dcb7d65f94fd37fd7e3",
+      "bytes": 7010
+    },
+    {
+      "file": "sources/m2b/manitoba-followup/manitoba1876-secondary.pdf",
+      "url": "https://1e2733f0-61ee-4d97-b74b-25785500064d.filesusr.com/ugd/855ab7_f2f3dfb0839c4afd99786a285bb0309f.pdf",
+      "retrieved_utc": "2026-12-09T23:46:22.775631+00:00",
+      "sha256": "d0e287f752c4d837344ba6474aff66272f9685e9e07fd7c48d08a23ead3f9689",
+      "bytes": 69920
+    },
+    {
+      "file": "sources/m2b/manitoba-followup/mb-metis-trial-judgment-regulator-record.pdf",
+      "url": "https://docs2.cer-rec.gc.ca/ll-eng/llisapi.dll/2837197/C43-11-07_-_Affidavit_Tab_4_-_Manitoba_Metis_Federation_Inc_-_A4T8G5.pdf?func=doc.Fetch&nodeid=2837197",
+      "retrieved_utc": "2026-12-09T23:48:41.818554+00:00",
+      "sha256": "dda322a58a22af86d7b8318c372db6ff5758b76e7c206e4a3e00d74c97b864f5",
+      "bytes": 538530
+    },
+    {
+      "file": "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
+      "url": "https://publications.gc.ca/collections/collection_2018/aanc-inac/R32-384-1981-eng.pdf",
+      "retrieved_utc": "2026-12-09T23:48:41.718343+00:00",
+      "sha256": "ac67d7782e8c74f502c28de967b91c4690376ae47e95b5080872e7645c378f66",
+      "bytes": 27494835
+    },
+    {
+      "file": "sources/m2b/manitoba-followup/revision-authorities-1981-official.response.html",
+      "url": "https://publications.gc.ca/collections/collection_2018/aanc-inac/R32-384-1981-eng.pdf?download=1",
+      "retrieved_utc": "2026-12-09T23:45:41.116662+00:00",
+      "sha256": "4093b8dc9a34f5aa9cc66918657902a00a3e4a3562b7e2c0fb2310c27a630c88",
+      "bytes": 18613
+    },
+    {
+      "file": "sources/m2b/prairies/ab-acts-index.json",
+      "url": "https://api.github.com/repos/justicecanada/laws-lois-xml/contents/eng/acts?ref=855cdfc65207a6906c414e09a77d7f93267c5356",
+      "retrieved_utc": "2026-12-09T23:42:45.357771+00:00",
+      "sha256": "551eee6748402354c0b5889d63f47ebdaf281f092c4d9968e1803c9a7d9f88e7",
+      "bytes": 1007521
+    },
+    {
+      "file": "sources/m2b/prairies/ab-bill18-1962.pdf",
+      "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_14/session_4/19620215_bill-018.pdf",
+      "retrieved_utc": "2026-12-09T23:43:38.055524+00:00",
+      "sha256": "c8de797d398bd85ecc2ad477e726d509000a2b1c36d23bbc177dca5d5d3764f3",
+      "bytes": 158721
+    },
+    {
+      "file": "sources/m2b/prairies/ab-bill62-1962.pdf",
+      "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_14/session_4/19620215_bill-062.pdf",
+      "retrieved_utc": "2026-12-09T23:43:15.284362+00:00",
+      "sha256": "9e19c370f5aee35d407556ecdde9a97d2dc2144df6dfb9be1cddd0fa5f58fc25",
+      "bytes": 344690
+    },
+    {
+      "file": "sources/m2b/prairies/ab-bills-1962.html",
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=14&session=4",
+      "retrieved_utc": "2026-12-09T23:42:51.444299+00:00",
+      "sha256": "81da6a8daffd3b719c1937384ce09277a204b7f322a2cf9affcbbaf9a1c4e264",
+      "bytes": 215485
+    },
+    {
+      "file": "sources/m2b/prairies/ab-journal-1962.pdf",
+      "url": "https://archive.org/download/ableg_33398003529350_1/ableg_33398003529350_1.pdf",
+      "retrieved_utc": "2026-12-09T23:45:59.239918+00:00",
+      "sha256": "0098bc702a6619225bf0c72f1787c372147cf15db03c56ffa1771d5c19cb32f9",
+      "bytes": 11089316
+    },
+    {
+      "file": "sources/m2b/prairies/ab-journals-catalog-source.html",
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-records/journals",
+      "retrieved_utc": "2026-12-09T23:46:32.042433+00:00",
+      "sha256": "80b77d879c729c47a1d77d1fe94c163357d5c44e236f857ef1f23930679fcdb0",
+      "bytes": 133300
+    },
+    {
+      "file": "sources/m2b/prairies/canada-statutes-1930-private.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Acts_of_the_Parliament_of_Canada_%2816th_Parliament%2C_4th_Session%2C_Chapter_51-327%29%2C_1930_%28IA_actsofparl1930v02cana%29.pdf",
+      "retrieved_utc": "2026-12-09T23:50:24.377937+00:00",
+      "sha256": "507c40bfe9c59ed3ac1c07d97f32d4d0bc9d4b410ede2bb70678509c774eaff8",
+      "bytes": 23438669
+    },
+    {
+      "file": "sources/m2b/prairies/canada-statutes-1931.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Acts_of_the_Parliament_of_Canada_%2817th_Parliament_1st_Session%2C_Chapter_1_-_3_%26_2nd_Session%2C_Chapter_1-61%29%2C_1931_%28IA_actsofparl1931v01cana%29.pdf",
+      "retrieved_utc": "2026-12-09T23:43:56.995121+00:00",
+      "sha256": "e643565bf7a720f3a6cc6a51b589e011e5f252a63e629c8ce11f8337c2991c0a",
+      "bytes": 44054015
+    },
+    {
+      "file": "sources/m2b/prairies/canada-statutes-1940-1941.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Acts_of_the_Parliament_of_Canada_%2819th_Parliament%2C_2nd_Session%2C_Chapter_1-32%29%2C_1940-1941_%28IA_actsofparl194041v01cana%29.pdf",
+      "retrieved_utc": "2026-12-09T23:43:56.995639+00:00",
+      "sha256": "67fc3e1e87bde5db8342650fb8f88fe7c18b07c961cb0067d83be0a9b225b89a",
+      "bytes": 16359311
+    },
+    {
+      "file": "sources/m2b/prairies/mb-natural-resources-1961.html",
+      "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/n070.php",
+      "retrieved_utc": "2026-12-09T23:42:03.374332+00:00",
+      "sha256": "30fd5e675ed2ef138a53738887694a44ffe59014dfc5e0637313d42e487d515f",
+      "bytes": 27747
+    },
+    {
       "file": "sources/m2b/prairies/public-statutes-m.html",
       "url": "http://laws-lois.justice.gc.ca/eng/TablePublicStatutes/M.html",
       "retrieved_utc": "2026-12-09T23:34:04.478088+00:00",
@@ -560,6 +700,34 @@
       "retrieved_utc": "2026-12-09T23:32:53.147883+00:00",
       "sha256": "79c7b0423b8623c4f5d1f86ede3cb2057ceb402d97d7ec2bf89e461aaeb005e6",
       "bytes": 18963
+    },
+    {
+      "file": "sources/m2b/prairies/sk-hansard-1962-03-26.pdf",
+      "url": "https://docs.legassembly.sk.ca/legdocs/Legislative%20Assembly/Hansard/14L3S/620326Debates.pdf",
+      "retrieved_utc": "2026-12-09T23:46:32.041729+00:00",
+      "sha256": "7866b04b826a0dab95e0864a53271093e15e0d6b978277fc84790f8152e06a7c",
+      "bytes": 401568
+    },
+    {
+      "file": "sources/m2b/prairies/sk-journal-1962.pdf",
+      "url": "https://www.legassembly.sk.ca/media/1950/journal-14-3.pdf",
+      "retrieved_utc": "2026-12-09T23:42:03.371843+00:00",
+      "sha256": "eecc7817c75768c68b2c7dfdcc0e8a5cd48ddb7870ebd63de0671d7a91562f42",
+      "bytes": 6527503
+    },
+    {
+      "file": "sources/m2b/prairies/sk-resources-1931-eng.xml",
+      "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/855cdfc65207a6906c414e09a77d7f93267c5356/eng/acts/T-10.5.xml",
+      "retrieved_utc": "2026-12-09T23:42:45.348257+00:00",
+      "sha256": "bd84650eac98931178d9cfc7bc60ed29d7c6efc28dabca13a2adb83e21bdd1d7",
+      "bytes": 10206
+    },
+    {
+      "file": "sources/m2b/prairies/sk-resources-1931-fra.xml",
+      "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/855cdfc65207a6906c414e09a77d7f93267c5356/fra/lois/T-10.5.xml",
+      "retrieved_utc": "2026-12-09T23:42:45.352222+00:00",
+      "sha256": "6833f45377a5ab23628cd0598b0fac12f0d1c20f80c0b5636bd07b9bf62a6f48",
+      "bytes": 10613
     },
     {
       "file": "sources/m2b/union-orders/confederation-bridge-fr.html",
@@ -588,6 +756,13 @@
       "retrieved_utc": "2026-12-09T23:34:04.550932+00:00",
       "sha256": "1d157d221c5be694217cdc869210e1f76f8033d611d8eb0745e7c9d15a9fa195",
       "bytes": 225964
+    },
+    {
+      "file": "sources/m2b/union-orders/pei1994-house-adopted-resolution.pdf",
+      "url": "https://www.ourcommons.ca/Content/House/351/Journals/023/votes023.pdf",
+      "retrieved_utc": "2026-12-09T23:40:47.330414+00:00",
+      "sha256": "a8cb52914072a335b1b3a6648d15f54848b712e2f62ee49e227466cd82be3101",
+      "bytes": 19807
     },
     {
       "file": "sources/secondary/canlii-blog.html",

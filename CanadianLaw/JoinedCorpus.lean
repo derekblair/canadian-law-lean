@@ -16,8 +16,8 @@ def joinedCorpus : Array Provision := (corpus.toList ++ scheduledCorpus.toList).
 def joinedCoordinates : Array (Language × String) :=
   (joinedCorpus.toList.map Provision.coordinate).toArray
 
-theorem scheduled_corpus_size : scheduledCorpus.size = 198 := by decide
-theorem joined_corpus_size : joinedCorpus.size = 1087 := by decide
+theorem scheduled_corpus_size : scheduledCorpus.size = 1624 := by decide
+theorem joined_corpus_size : joinedCorpus.size = 2513 := by decide
 
 private theorem array_append_prefix (left right : Array Provision) :
     ((left.toList ++ right.toList).toArray).toList.take left.size = left.toList := by

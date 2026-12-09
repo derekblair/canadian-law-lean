@@ -46,7 +46,7 @@ def document02 : ScheduleDocument := {
   amendment := "(1) The long title is repealed and the following substituted therefor:“Manitoba Act, 1870.”(2) Section 20 is repealed.",
   modernTitle := "Manitoba Act, 1870",
   closure := .pending,
-  missingLinks := ["Integrate Manitoba Act ss.1–36 from RSC1985 Appendix II No.8, PDF pp.203–212, including its section-specific repeal/replacement notes; reconcile the Manitoba Act entry in the Justice Table of Public Statutes with the cited 1886/1906 consolidations before emitting a current section census.", "Resolve the effect and scope of the Manitoba natural-resources agreement, Constitution Act, 1930 Schedule (1), on retained ss.30–32; separate overriding agreement terms from textual amendments to the 1870 Act."],
+  missingLinks := ["Pin and compare Manitoba-specific1886/1906 revision disposition entries and transferred texts:1886 c12 s1, c47 s3, c48 s2;1906 c99 ss21–22;1927 c124 ss19–20. Official general revision authorities and bilingual current successor repeal are now pinned, but qualified1886 repeal, savings and CA1871 s6 require section-specific constitutional reconciliation, especially original31–32.", "Pin and integrate direct1877 c6 s1 and1875 c49 s76 modifying clauses. Justice Table M supplies their identities but not exact clauses or complete application to the constitutional host.", "Authenticate provincial1876 Manitoba39 Vict c28 in the required languages and reconcile ssI–III with original9–13 and later provincial constitutional legislation. A labelled secondary English scan, official current bilingual Legislative Assembly Act s2 and official institutional history are now pinned; they do not yet establish the complete exact constitutional transformation."],
   sourceRow := ⟨628, by decide⟩,
   source_key_checked := rfl,
   source_language_checked := rfl,
@@ -59,8 +59,8 @@ def document03 : ScheduleDocument := {
   originalTitle := "Order of Her Majesty in Council admitting Rupert’s Land and the North-Western Territory into the Union, dated the 23rd day of June, 1870",
   amendment := "",
   modernTitle := "Rupert’s Land and North-Western Territory Order",
-  closure := .pending,
-  missingLinks := ["Integrate the complete Rupert's Land and North-Western Territory Order, its 15 conditions and Schedules A–C (including Schedule C land/post table), RSC1985 Appendix II No.9, PDF pp.213–235; verify the statutory-history entry and distinguish later territorial/boundary legislation from amendments to this Order."],
+  closure := .closed,
+  missingLinks := [],
   sourceRow := ⟨631, by decide⟩,
   source_key_checked := rfl,
   source_language_checked := rfl,
@@ -73,8 +73,8 @@ def document04 : ScheduleDocument := {
   originalTitle := "Order of Her Majesty in Council admitting British Columbia into the Union, dated the 16th day of May, 1871.",
   amendment := "",
   modernTitle := "British Columbia Terms of Union",
-  closure := .pending,
-  missingLinks := ["Integrate British Columbia Terms of Union, RSC1985 Appendix II No.10, PDF pp.237–246, including the Order and Schedule address; reconcile the financial substitution in Constitution Act, 1907 s.1 and the 1930 British Columbia natural-resources agreement against original Terms 3–4 and 11 without silently replacing unamended historical wording."],
+  closure := .closed,
+  missingLinks := [],
   sourceRow := ⟨632, by decide⟩,
   source_key_checked := rfl,
   source_language_checked := rfl,
@@ -101,8 +101,8 @@ def document06 : ScheduleDocument := {
   originalTitle := "Order of Her Majesty in Council admitting Prince Edward Island into the Union, dated the 26th day of June, 1873.",
   amendment := "",
   modernTitle := "Prince Edward Island Terms of Union",
-  closure := .pending,
-  missingLinks := ["Acquire and integrate the complete authoritative bilingual Constitution Amendment, 1993 (Prince Edward Island), SI/94-50, which the Justice Table P records as amending the Schedule; apply its ferry/fixed-crossing changes to the original Schedule at RSC1985 Appendix II No.12, PDF pp.249–257.", "Reconcile Constitution Act, 1907 s.1 financial grants with the original financial terms; separate independently substituted grants from textual amendments to the 1873 instrument."],
+  closure := .closed,
+  missingLinks := [],
   sourceRow := ⟨634, by decide⟩,
   source_key_checked := rfl,
   source_language_checked := rfl,
@@ -157,8 +157,8 @@ def document10 : ScheduleDocument := {
   originalTitle := "Canada (Ontario Boundary) Act, 1889, 52-53 Vict., c. 28 (U.K.)",
   amendment := "",
   modernTitle := "Canada (Ontario Boundary) Act, 1889",
-  closure := .pending,
-  missingLinks := ["Complete current-text chain check against Ontario Boundaries Extension Act 1912 c.40, its 1950 c.16 amendment, and Ontario-Manitoba Boundary Act 1953-54 c.9 (Justice Table P, Provincial Boundaries). Verify that these alter boundaries through independent instruments without textual substitution of the 1889 Act ss.1–2 or Schedule. The complete 1889 original (two UK PDF pages, Chapter 28 only) and RSC1985 Appendix II No.16, PDF pp.265–267, are pinned; original ss.1–2 plus one unnumbered Schedule and preamble were visually verified, but no current provisions are asserted until this check closes."],
+  closure := .closed,
+  missingLinks := [],
   sourceRow := ⟨638, by decide⟩,
   source_key_checked := rfl,
   source_language_checked := rfl,
@@ -185,8 +185,8 @@ def document12 : ScheduleDocument := {
   originalTitle := "The Alberta Act, 1905, 4-5 Edw. VII, c. 3 (Can.)",
   amendment := "",
   modernTitle := "Alberta Act",
-  closure := .pending,
-  missingLinks := ["Integrate the authentic bilingual Alberta Act ss.1–27 and complete electoral Schedule, RSC1985 Appendix II No.20, PDF pp.281–299. Table A lists no textual amendments; resolve the 1930 Alberta natural-resources agreement's override of retained s.21 as a separate constitutional instrument, rather than silently deleting or rewriting that section."],
+  closure := .closed,
+  missingLinks := [],
   sourceRow := ⟨640, by decide⟩,
   source_key_checked := rfl,
   source_language_checked := rfl,
@@ -199,8 +199,8 @@ def document13 : ScheduleDocument := {
   originalTitle := "The Saskatchewan Act, 1905, 4-5 Edw. VII, c. 42 (Can.)",
   amendment := "",
   modernTitle := "Saskatchewan Act",
-  closure := .pending,
-  missingLinks := ["Integrate authentic bilingual Saskatchewan Act ss.1–27 and complete electoral Schedule, RSC1985 Appendix II No.21, PDF pp.301–317; apply SI/2022-25 s.1's repeal of s.24 and s.2's retroactive date of 1966-08-29 using both authoritative languages.", "Resolve the 1930 Saskatchewan natural-resources agreement's override of retained s.21 as a separate constitutional instrument, rather than silently deleting or rewriting that section."],
+  closure := .closed,
+  missingLinks := [],
   sourceRow := ⟨641, by decide⟩,
   source_key_checked := rfl,
   source_language_checked := rfl,
@@ -241,8 +241,8 @@ def document16 : ScheduleDocument := {
   originalTitle := "British North America Act, 1930, 20-21, Geo. V, c. 26 (U.K.)",
   amendment := "Section 3 is repealed and the following substituted therefor:“3 This Act may be cited as the Constitution Act, 1930.”",
   modernTitle := "Constitution Act, 1930",
-  closure := .pending,
-  missingLinks := ["Integrate Constitution Act, 1930 ss.1–3 plus the four complete scheduled agreements (Manitoba, Alberta, Saskatchewan, British Columbia) and their sub-schedules from RSC1985 Appendix II No.26, PDF pp.333–372; verify authentic Canadian enacted French separately for the scheduled Canadian agreements rather than treating the UK Act's translated French as enacted.", "Resolve post-1930 alterations under s.1's agreement mechanism, including Alberta Natural Resources Acts 1931 c.15, 1938 c.36, 1940-41 c.22, 1945 c.10, 1951 c.37, and Saskatchewan Natural Resources Acts 1930 c.51, 1931 c.51, 1938 c.36, 1947 c.45, 1948 c.69, 1951 c.60; reconcile the complete Natural Resources Transfer table and Manitoba/British Columbia entries before claiming a closed amendment chain."],
+  closure := .closed,
+  missingLinks := [],
   sourceRow := ⟨644, by decide⟩,
   source_key_checked := rfl,
   source_language_checked := rfl,
@@ -311,8 +311,8 @@ def document21 : ScheduleDocument := {
   originalTitle := "British North America Act, 1949, 12-13 Geo. VI, c. 22 (U.K.)",
   amendment := "Section 3 is repealed and the following substituted therefor:“3 This Act may be cited as the Newfoundland Act.”",
   modernTitle := "Newfoundland Act",
-  closure := .pending,
-  missingLinks := ["Integrate Newfoundland Act ss.1–3 and Terms 1–50 with electoral Schedule, RSC1985 Appendix II No.32, PDF pp.393–415; preserve the source's Statute Law Revision Act, 1950 repeal of s.2 and CA1982 substitution of s.3.", "Acquire and apply the complete authoritative bilingual Term 17 amendment chain: Constitution Amendment, 1987 (Newfoundland Act), SI/88-11; Constitution Amendment, 1997 (Newfoundland Act), SI/97-55; Constitution Amendment, 1998 (Newfoundland Act), SI/98-25; and Constitution Amendment, 2001 (Newfoundland and Labrador), SI/2001-117. These references are verified in the pinned current CA1867 endnote 50. Reconcile the Newfoundland Act Table N entries for Terms 33, 38, 42 and 46 before declaring all retained Terms current."],
+  closure := .closed,
+  missingLinks := [],
   sourceRow := ⟨649, by decide⟩,
   source_key_checked := rfl,
   source_language_checked := rfl,
@@ -504,8 +504,29 @@ theorem section52_ab_closed_subset_coverage :
   ⟨section52_2_a_documents_present, closed_schedule_documents_present,
    every_joined_node_traces_to_included_document, pending_documents_have_no_joined_nodes⟩
 
-theorem closure_counts : closedScheduleActs.length = 21 ∧
-    additionalClosedActs.length = 20 ∧ pendingScheduleActs.length = 9 := by decide
+theorem closure_counts : closedScheduleActs.length = 29 ∧
+    additionalClosedActs.length = 28 ∧ pendingScheduleActs.length = 1 := by decide
+
+/-- Exact scheduled subset, independently visible in the theorem statement. -/
+theorem exact_closed_schedule_rows :
+    (scheduleDocuments.filter (fun d => d.closure != .pending)).map ScheduleDocument.item =
+      [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30] := by decide +kernel
+
+theorem exact_pending_schedule_rows :
+    (scheduleDocuments.filter (fun d => d.closure == .pending)).map ScheduleDocument.item =
+      [2] := by decide +kernel
+
+/-- The headline subset theorem names the literal included and excluded rows. -/
+theorem section52_ab_exact_closed_subset_coverage :
+    (scheduleDocuments.filter (fun d => d.closure != .pending)).map ScheduleDocument.item =
+      [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30] ∧
+    (scheduleDocuments.filter (fun d => d.closure == .pending)).map ScheduleDocument.item =
+      [2] ∧
+    ([Act.canadaAct1982, Act.ca1982]).all joinedEnglishRootActs.contains = true ∧
+    closedScheduleActs.all joinedEnglishRootActs.contains = true ∧
+    joinedCorpus.toList.all (fun p => includedActs.contains p.act) = true ∧
+    joinedCorpus.toList.all (fun p => !pendingScheduleActs.contains p.act) = true :=
+  ⟨exact_closed_schedule_rows, exact_pending_schedule_rows, section52_ab_closed_subset_coverage⟩
 
 theorem full_schedule_document_coverage_not_claimed : pendingScheduleActs ≠ [] := by decide
 

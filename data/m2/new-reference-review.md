@@ -1,9 +1,9 @@
 # M2 new-reference audit
 
-`python tools/extract_m2_new_references.py` scans 198 nodes from the 20
-closed M2 documents in the four owned packages. M1 extraction remains unchanged.
-It records 159 internal occurrences, 186
-occurrence-target pairs, 31 typed external occurrences, zero missing
+`python tools/extract_m2_new_references.py` scans 1624 nodes from 28
+closed scheduled documents in the shared package registry. M1 extraction remains unchanged.
+It records 526 internal occurrences, 713
+occurrence-target pairs, 268 typed external occurrences, zero missing
 internal targets and zero unclassified subdivision-keyword candidates.
 
 Each reference retains its exact normalized-text quotation and character span.
@@ -21,10 +21,10 @@ to similarly numbered provisions of their amending instruments. Act headings
 are own labels; explicit cross-references in their descriptive long titles are
 separately captured. Historical text stored only as provenance is not scanned.
 
-Three occurrences are explicitly pending scheduled-document references: the
-Manitoba title in CA1871/5, its “last-mentioned Act” pointer in CA1871/6, and
-the founding Acts for Manitoba, Saskatchewan and Alberta in CA1907/1/3.
-They have no invented resolution nodes. Other external types identify statutes
+The three formerly pending references in CA1871/5, CA1871/6 and CA1907/1/3
+resolve only if all their target Acts are closed; otherwise they remain
+explicit pending-document faults. `M2B-MENTION-REVIEW.md` accounts for these
+and the fifty retained M1 schedule mentions. Other external types identify statutes
 outside the frozen schedule, foreign constitutions, or open sets of legislation.
 Historic references to RSC1970 chapters Y-2 and N-22 are not rewritten to the
 modern chapters used elsewhere in M1.
@@ -34,9 +34,9 @@ possible-referent sets of sections2–6. The model does not assert that a partic
 Dominion adopted every member. Geographic “part”, and generic rules/regulations,
 were reviewed individually; exclusion spans and reasons remain in the register.
 
-There are 14 status-fault candidate pairs: three citations of repealed
-CA1867/118, one of spent CA1867/147, two language versions citing the repealed
-BNA1952 Act, and eight pointers involving Westminster4. Westminster4's repeal
+There are 45 status-fault candidate pairs in the current extraction.
+Every pair is retained in the machine-readable status-fault register.
+Westminster4's repeal
 is expressly Canada-only; its Australian/other-Dominion references are not
 mistaken for proof of repeal in those jurisdictions. These are structural review
 candidates, not conclusions that the drafting is legally inconsistent.

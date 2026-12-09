@@ -61,8 +61,11 @@ def main():
         assert r['id'] not in ids,r['id'];ids.add(r['id'])
         source=lookup[r['language'],r['source_key']]
         assert source['text'][r['start']:r['end']]==r['quote'],r
-        for key,lang,status in zip(r['target_keys'],r['target_languages'],r['target_statuses'],strict=True):
-            assert lookup[lang,key]['status']==status,r
+        for key,lang,status,territory in zip(r['target_keys'],r['target_languages'],
+                r['target_statuses'],r['target_territorial_qualifications'],strict=True):
+            target_node=lookup[lang,key]
+            assert target_node['status']==status,r
+            assert target_node['territorialQualification']==territory,r
     for r in external:
         source=lookup[r['language'],r['source_key']]
         assert source['text'][r['start']:r['end']]==r['quote'],r

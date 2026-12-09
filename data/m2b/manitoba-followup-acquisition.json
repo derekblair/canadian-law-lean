@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://publications.gc.ca/collections/collection_2018/aanc-inac/R32-384-1981-eng.pdf",
+    "retrieved_utc": "2026-12-09T23:48:41.718343+00:00",
+    "status": 200,
+    "final_url": "https://publications.gc.ca/collections/collection_2018/aanc-inac/R32-384-1981-eng.pdf",
+    "content_type": "application/pdf",
+    "file": "revision-authorities-1981-official.pdf",
+    "bytes": 27494835,
+    "sha256": "ac67d7782e8c74f502c28de967b91c4690376ae47e95b5080872e7645c378f66"
+  },
+  {
+    "url": "https://docs2.cer-rec.gc.ca/ll-eng/llisapi.dll/2837197/C43-11-07_-_Affidavit_Tab_4_-_Manitoba_Metis_Federation_Inc_-_A4T8G5.pdf?func=doc.Fetch&nodeid=2837197",
+    "retrieved_utc": "2026-12-09T23:48:41.818554+00:00",
+    "status": 200,
+    "final_url": "https://docs2.cer-rec.gc.ca/ll-eng/llisapi.dll/fetch/2000/90464/90552/92263/2404881/2545522/2770578/2777004/2837101/C43%2D11%2D07_%2D_Affidavit_Tab_4_%2D_Manitoba_Metis_Federation_Inc_%2D_A4T8G5.pdf?nodeid=2837197&vernum=-2",
+    "content_type": "application/pdf",
+    "file": "mb-metis-trial-judgment-regulator-record.pdf",
+    "bytes": 538530,
+    "sha256": "dda322a58a22af86d7b8318c372db6ff5758b76e7c206e4a3e00d74c97b864f5"
+  },
+  {
+    "url": "https://www.gov.mb.ca/legislature/visiting/docs/insidetheassembly.pdf",
+    "retrieved_utc": "2026-12-09T23:49:12.988775+00:00",
+    "status": 200,
+    "final_url": "https://www.gov.mb.ca/legislature/visiting/docs/insidetheassembly.pdf",
+    "content_type": "application/pdf",
+    "file": "manitoba-assembly-official-history.pdf",
+    "bytes": 61889649,
+    "sha256": "44bb00576103155aa14417696ec7b4f8a8b3a2145b2a0f2b96c20a6b07471732"
+  }
+]
