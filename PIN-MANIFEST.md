@@ -27,7 +27,7 @@ The table title, enactment date and statute citation metadata are listed in `dat
 
 | Act / language | Sections | All nodes | In force | Repealed | Spent |
 |---|---:|---:|---:|---:|---:|
-| CA1867 / en | 155 | 429 | 277 | 12 | 140 |
+| CA1867 / en | 155 | 429 | 276 | 12 | 141 |
 | CA1982 / en | 65 | 224 | 219 | 5 | 0 |
 | CA1982 / fr | 65 | 224 | 219 | 5 | 0 |
 | CanadaAct1982 / en | 4 | 6 | 6 | 0 | 0 |
@@ -69,7 +69,7 @@ Counts below include every node kind; `data/counts.json` additionally separates 
 | CA1867 | en | Schedule 4 | 20 | 0 | 0 | 20 |
 | CA1867 | en | Schedule 5 | 6 | 0 | 0 | 6 |
 | CA1867 | en | Schedule 6 | 6 | 0 | 0 | 6 |
-| CA1867 | en | V | 29 | 2 | 9 | 40 |
+| CA1867 | en | V | 28 | 2 | 10 | 40 |
 | CA1867 | en | VI | 72 | 2 | 0 | 74 |
 | CA1867 | en | VII | 9 | 0 | 0 | 9 |
 | CA1867 | en | VIII | 22 | 1 | 3 | 26 |

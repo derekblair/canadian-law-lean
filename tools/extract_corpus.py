@@ -133,7 +133,11 @@ def extract(language):
                 if label is not None and parent:
                     lab = norm(label.text()).strip('()')
                     if lab.isdigit():
-                        add(parent['path']+[lab], 'subitem', txt, e, parent['key'], note='')
+                        add(parent['path']+[lab], 'subitem', txt[len(norm(label.text())):].strip(), e, parent['key'], note='')
+            elif e.tag == 'p':
+                parent=nearest_owner(e)
+                if parent and parent['kind']=='subitem':
+                    append(parent,txt,e)
             continue
         if e.tag == 'p' and (e.has('Section') or e.has('Subsection')):
             sec_label = next((x for x in e.walk() if x.tag == 'a' and x.has('sectionLabel')), None)
@@ -230,15 +234,15 @@ def extract(language):
             elif 'Probably spent.' in note:
                 row['statusBasis']='Editorial uncertainty: '+note
     for row in rows:
-        if row['act']=='CA1867' and (row['path'][0] in section_status or row['path'][0] in [str(n) for n in range(72,80)]):
-            status,note=section_status.get(row['path'][0],('spent','end35'))
+        if row['act']=='CA1867' and (row['path'][0] in section_status or row['path'][0] in [str(n) for n in range(72,81)]):
+            status,note=section_status.get(row['path'][0],('spent','end36' if row['path'][0]=='80' else 'end35'))
             row['status']=status;row['statusBasis']='Office-consolidation endnote '+note
         if row['act']=='CA1982' and row['path'] in [['part','IV'],['part','IV.1']]:
             row['status']='repealed';row['statusBasis']='Part contains only repealed section 37 or 37.1'
     (ROOT/'data').mkdir(exist_ok=True)
     (ROOT/'data'/f'endnotes-{language}.json').write_text(json.dumps(notes,ensure_ascii=False,indent=2)+'\n')
     ignored = [dict(tag=e.tag,classes=e.attrs.get('class',''),text=norm(e.text())) for e in body_elements
-               if e not in owners and not any(a in owners for a in e.ancestors()) and not e.has('MarginalNote')]
+               if e not in owners and not any(a in owners for a in e.ancestors()) and not e.has('MarginalNote') and not e.has('MarginalNoteDefinedTerm')]
     (ROOT/'data').mkdir(exist_ok=True)
     (ROOT/'data'/f'unassigned-{language}.json').write_text(json.dumps(ignored,ensure_ascii=False,indent=2)+'\n')
     return rows

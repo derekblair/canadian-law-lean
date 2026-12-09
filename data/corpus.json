@@ -2627,7 +2627,7 @@
     "kind": "section",
     "part": "V",
     "marginal": "Constitution of Legislative Assembly of Quebec",
-    "status": "inForce",
+    "status": "spent",
     "territorialQualification": "",
     "text": "The Legislative Assembly of Quebec shall be composed of Sixty-five Members, to be elected to represent the Sixty-five Electoral Divisions or Districts of Lower Canada in this Act referred to, subject to Alteration thereof by the Legislature of Quebec: Provided that it shall not be lawful to present to the Lieutenant Governor of Quebec for Assent any Bill for altering the Limits of any of the Electoral Divisions or Districts mentioned in the Second Schedule to this Act, unless the Second and Third Readings of such Bill have been passed in the Legislative Assembly with the Concurrence of the Majority of the Members representing all those Electoral Divisions or Districts, and the Assent shall not be given to such Bill unless an Address has been presented by the Legislative Assembly to the Lieutenant Governor stating that it has been so passed.",
     "source": "sources/semantics/61997ed1.html",
@@ -2638,7 +2638,7 @@
       "end36"
     ],
     "sha256": "6abb88b7910fc7e7154498e0f71fa8b4e2c4a8d7d976c7f6724249012909da26",
-    "statusBasis": "Unmarked in office-consolidation body; no independent validity adjudication"
+    "statusBasis": "Office-consolidation endnote end36"
   },
   {
     "key": "CA1867/81",
@@ -13975,13 +13975,15 @@
     "marginal": "",
     "status": "inForce",
     "territorialQualification": "",
-    "text": "(1) Section 1 is repealed and the following substituted therefor:",
+    "text": "Section 1 is repealed and the following substituted therefor: “1 This Act may be cited as the Constitution Act, 1867.”",
     "source": "sources/semantics/61997ed1.html",
     "anchor": "",
     "parent": "CA1982/schedule/1",
-    "citations": [],
+    "citations": [
+      "Constitution Act, 1867"
+    ],
     "endnotes": [],
-    "sha256": "6fd74ee2cde34a4a672019d6d0ac91e6a20a7661c38be241b9c7af958c453002",
+    "sha256": "021d1b38a27ce10f0e6fb7d0013c92901cd9b83d9c1ad2eefb27867aa9a52ccf",
     "statusBasis": "Unmarked in office-consolidation body; no independent validity adjudication"
   },
   {
@@ -13998,13 +14000,13 @@
     "marginal": "",
     "status": "inForce",
     "territorialQualification": "",
-    "text": "(2) Section 20 is repealed.",
+    "text": "Section 20 is repealed.",
     "source": "sources/semantics/61997ed1.html",
     "anchor": "",
     "parent": "CA1982/schedule/1",
     "citations": [],
     "endnotes": [],
-    "sha256": "932c8809650b98e72d93687754fab159642bedc014396e182b928abe54c71274",
+    "sha256": "cd2807892f911e178f49aef9e81cab1ddf50d4ddd0025d6919b002a21b919153",
     "statusBasis": "Unmarked in office-consolidation body; no independent validity adjudication"
   },
   {
@@ -14021,13 +14023,13 @@
     "marginal": "",
     "status": "inForce",
     "territorialQualification": "",
-    "text": "(3) Class 1 of section 91 is repealed.",
+    "text": "Class 1 of section 91 is repealed.",
     "source": "sources/semantics/61997ed1.html",
     "anchor": "",
     "parent": "CA1982/schedule/1",
     "citations": [],
     "endnotes": [],
-    "sha256": "03060a9f7424fb18f8b44b250d08b871e50ba38a82a01feb2e4a38c834e25175",
+    "sha256": "a274bc6b26ba8c58576cb1b0bbd5942f4224f6035a8c0f1f658944e98b42f430",
     "statusBasis": "Unmarked in office-consolidation body; no independent validity adjudication"
   },
   {
@@ -14044,13 +14046,13 @@
     "marginal": "",
     "status": "inForce",
     "territorialQualification": "",
-    "text": "(4) Class 1 of section 92 is repealed.",
+    "text": "Class 1 of section 92 is repealed.",
     "source": "sources/semantics/61997ed1.html",
     "anchor": "",
     "parent": "CA1982/schedule/1",
     "citations": [],
     "endnotes": [],
-    "sha256": "6cfc3654e2d1b9328fa54c4106e8369d858505c005d805b7b48de92c5f0bbfdd",
+    "sha256": "e8eead54d7601472303b2782d1b7c245abb279bda9e816d8a54bbdcda1df9b1a",
     "statusBasis": "Unmarked in office-consolidation body; no independent validity adjudication"
   },
   {
@@ -14091,13 +14093,15 @@
     "marginal": "",
     "status": "inForce",
     "territorialQualification": "",
-    "text": "(1) The long title is repealed and the following substituted therefor:",
+    "text": "The long title is repealed and the following substituted therefor: “Manitoba Act, 1870.”",
     "source": "sources/semantics/61997ed1.html",
     "anchor": "",
     "parent": "CA1982/schedule/2",
-    "citations": [],
+    "citations": [
+      "Manitoba Act, 1870"
+    ],
     "endnotes": [],
-    "sha256": "c06afed49883d7f6f0139635a2d1cdfe926db75795b794560e586b298b2be989",
+    "sha256": "06ca39f83648c3b7fe565945b1d4851a714338b139ceea49d52c599336399f0e",
     "statusBasis": "Unmarked in office-consolidation body; no independent validity adjudication"
   },
   {
@@ -14114,13 +14118,13 @@
     "marginal": "",
     "status": "inForce",
     "territorialQualification": "",
-    "text": "(2) Section 20 is repealed.",
+    "text": "Section 20 is repealed.",
     "source": "sources/semantics/61997ed1.html",
     "anchor": "",
     "parent": "CA1982/schedule/2",
     "citations": [],
     "endnotes": [],
-    "sha256": "932c8809650b98e72d93687754fab159642bedc014396e182b928abe54c71274",
+    "sha256": "cd2807892f911e178f49aef9e81cab1ddf50d4ddd0025d6919b002a21b919153",
     "statusBasis": "Unmarked in office-consolidation body; no independent validity adjudication"
   },
   {
@@ -19119,13 +19123,15 @@
     "marginal": "",
     "status": "inForce",
     "territorialQualification": "",
-    "text": "(1) L’article 1 est abrogé et remplacé par ce qui suit :",
+    "text": "L’article 1 est abrogé et remplacé par ce qui suit : « 1 Titre abrégé : Loi constitutionnelle de 1867. »",
     "source": "sources/justice/fra-fulltext.html",
     "anchor": "",
     "parent": "CA1982/schedule/1",
-    "citations": [],
+    "citations": [
+      "Loi constitutionnelle de 1867"
+    ],
     "endnotes": [],
-    "sha256": "464958a8d1e5487ee07979d37bfd7886b44e5934edb4a9051e077a81f00b3cca",
+    "sha256": "cfc07e9888f1bb25e323d8c3f87e451f5a14cc5b99893dbbddaef6105bfbc0fa",
     "statusBasis": "Unmarked in office-consolidation body; no independent validity adjudication"
   },
   {
@@ -19142,13 +19148,13 @@
     "marginal": "",
     "status": "inForce",
     "territorialQualification": "",
-    "text": "(2) L’article 20 est abrogé.",
+    "text": "L’article 20 est abrogé.",
     "source": "sources/justice/fra-fulltext.html",
     "anchor": "",
     "parent": "CA1982/schedule/1",
     "citations": [],
     "endnotes": [],
-    "sha256": "4fb1db6ba1cc01df8e9d1d50831b4c9d0ce777af2d3aa133c7f4cd23bb589c05",
+    "sha256": "6e7a4b928a3f34c6b269e9dc1ddad9f3d912854eea6088e7335b206a6ee96b1f",
     "statusBasis": "Unmarked in office-consolidation body; no independent validity adjudication"
   },
   {
@@ -19165,13 +19171,13 @@
     "marginal": "",
     "status": "inForce",
     "territorialQualification": "",
-    "text": "(3) La catégorie 1 de l’article 91 est abrogée.",
+    "text": "La catégorie 1 de l’article 91 est abrogée.",
     "source": "sources/justice/fra-fulltext.html",
     "anchor": "",
     "parent": "CA1982/schedule/1",
     "citations": [],
     "endnotes": [],
-    "sha256": "432437c232a85bc37d343d91541056594fb6c7ed2e0d67688b96b9c1ba7ae98f",
+    "sha256": "ee7f684af70284be6fb50ba469f4d9be291e5e25d348d311890e388bc84a081d",
     "statusBasis": "Unmarked in office-consolidation body; no independent validity adjudication"
   },
   {
@@ -19188,13 +19194,13 @@
     "marginal": "",
     "status": "inForce",
     "territorialQualification": "",
-    "text": "(4) La catégorie 1 de l’article 92 est abrogée.",
+    "text": "La catégorie 1 de l’article 92 est abrogée.",
     "source": "sources/justice/fra-fulltext.html",
     "anchor": "",
     "parent": "CA1982/schedule/1",
     "citations": [],
     "endnotes": [],
-    "sha256": "b53dbe7252a6157f793402b730c5a240fef196b21c83c96b26646f1f30670ea5",
+    "sha256": "f27496f61ee3cc5d09c20d2216ff1a0b75fb74a9901cfe212a33da77f17d4350",
     "statusBasis": "Unmarked in office-consolidation body; no independent validity adjudication"
   },
   {
@@ -19235,13 +19241,15 @@
     "marginal": "",
     "status": "inForce",
     "territorialQualification": "",
-    "text": "(1) Le titre complet est abrogé et remplacé par ce qui suit :",
+    "text": "Le titre complet est abrogé et remplacé par ce qui suit : « Loi de 1870 sur le Manitoba. »",
     "source": "sources/justice/fra-fulltext.html",
     "anchor": "",
     "parent": "CA1982/schedule/2",
-    "citations": [],
+    "citations": [
+      "Loi de 1870 sur le Manitoba"
+    ],
     "endnotes": [],
-    "sha256": "3b7ba087a8cfe428a489fdab49d5c0c5f0b124d81845b2f001e446ede1e81fce",
+    "sha256": "380ad313ba53220abdb0f7da5d40ea761393ef4dfe84fedc465e9319ab4efd46",
     "statusBasis": "Unmarked in office-consolidation body; no independent validity adjudication"
   },
   {
@@ -19258,13 +19266,13 @@
     "marginal": "",
     "status": "inForce",
     "territorialQualification": "",
-    "text": "(2) L’article 20 est abrogé.",
+    "text": "L’article 20 est abrogé.",
     "source": "sources/justice/fra-fulltext.html",
     "anchor": "",
     "parent": "CA1982/schedule/2",
     "citations": [],
     "endnotes": [],
-    "sha256": "4fb1db6ba1cc01df8e9d1d50831b4c9d0ce777af2d3aa133c7f4cd23bb589c05",
+    "sha256": "6e7a4b928a3f34c6b269e9dc1ddad9f3d912854eea6088e7335b206a6ee96b1f",
     "statusBasis": "Unmarked in office-consolidation body; no independent validity adjudication"
   },
   {
