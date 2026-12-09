@@ -1,0 +1,351 @@
+# Fault and qualification catalogue
+
+This catalogue has **21 numbered findings (F001–F021)**. That count includes
+source inconsistencies, retained historical references, translation
+differences, false proposed generalizations, and engineering/provenance
+limitations. It is **not** a count of invalid laws or judicial conclusions.
+No source text is silently corrected.
+
+The primary evidence is the pinned [English Justice office consolidation](sources/semantics/61997ed1.html)
+and [French Justice office consolidation](sources/justice/fra-fulltext.html).
+Act-qualified keys below identify records in [the extracted corpus](data/corpus.json).
+Numbered endnotes are reproduced in [English](data/endnotes-en.json) and
+[French](data/endnotes-fr.json); these are provenance evidence, not additional
+enacted corpus provisions. Source URLs and hashes are in the
+[source manifest](sources/MANIFEST.md).
+
+## F001 — Section 37's listed allocations sum to 309, not its stated 308
+
+**Kind:** confirmed arithmetic inconsistency in the office consolidation.
+**Provision:** `CA1867/37`.
+
+The listed counts for Ontario, Quebec, Nova Scotia, New Brunswick,
+Manitoba, British Columbia, Prince Edward Island, Alberta, Saskatchewan,
+Newfoundland, Yukon, Northwest Territories and Nunavut are respectively
+`106, 75, 11, 10, 14, 36, 4, 28, 14, 7, 1, 2, 1`.
+Their sum is **309**, whereas the same sentence states **308**. The
+Northwest Territories is assigned two and Nunavut one in that text.
+Both the HTML snapshot and the official PDF (physical page 23) reproduce
+the inconsistency, so it is not introduced by the HTML parser.
+The retained `CA1867/51/2` text independently assigns **one** member to
+the Northwest Territories, which conflicts with s. 37's displayed two.
+
+Endnote 20 attributes the displayed figures to s. 51 under the
+*Constitution Act, 1985 (Representation)*, S.C. 1986, c. 8, Part I,
+the *Constitution Act, 1999 (Nunavut)*, S.C. 1998, c. 15, Part 2,
+and readjustments under the *Electoral Boundaries Readjustment Act*.
+The endnote does **not** identify which editorial revision introduced
+the inconsistent combination. This finding makes no claim about the
+current number of constituencies or occupied Commons seats.
+
+## F002 — Section 80 has no effect despite remaining in the consolidated body
+
+**Kind:** operative-status qualification and extraction correction.
+**Provision:** `CA1867/80`; endnote 36.
+
+Endnote 36 says that *An Act respecting the electoral districts*,
+S.Q. 1970, c. 7, provides that s. 80 no longer has effect. A rule that labels
+every unrepealed body paragraph `inForce` therefore misclassifies this
+section. The retained-node classification has been corrected to `spent`,
+with the endnote as its explicit basis. This also changes the
+interpretation of the reference candidate discussed in F003: its source
+is not a live provision merely because the office consolidation prints it.
+
+## F003 — Both spent electoral schedules remain cited
+
+**Kind:** historical references to spent text; retained, not unresolved.
+**Provisions:** `CA1867/40/1 → CA1867/schedule/1` and
+`CA1867/80 → CA1867/schedule/2`.
+
+Section 40's Ontario paragraph refers to the First Schedule. Endnote 21
+marks s. 40 spent and explains that electoral districts are now established
+under later legislation; endnote 78 marks the First Schedule spent and
+cites Ontario's *Representation Act*, R.S.O. 1990, c. R.26. Section 80
+still cites the Second Schedule, retained as spent under the frozen corpus
+decision, while its own non-operative status is established by endnote 36
+(F002). The First Schedule citation is thus spent-source to spent-target;
+the Second Schedule citation is classified the same way after F002.
+Neither citation justifies deleting its target.
+
+## F004 — Section 54 continues to refer to repealed Part IV
+
+**Kind:** expected repeal instruction retained in the consolidation.
+**Provisions:** `CA1982/54 → CA1982/part/IV`, both languages.
+
+The English text mentions Part IV twice and the French text once.
+Reference records `I0196`, `I0200` and `I0321` therefore identify three
+occurrences, not three distinct defects. Endnote 100 explains that Part VII
+came into force on 17 April 1982 and Part IV (s. 37) was repealed on
+17 April 1983 under s. 54; endnote 106 cites the commencement proclamation
+SI/82-97. The retained repeal mechanism is not a failed reference and does
+not establish that Part IV remains in force.
+
+## F005 — Modernization instructions intentionally target repealed provisions
+
+**Kind:** expected references that enacted the target's repeal.
+**Provisions:** `CA1982/schedule/1/2 → CA1867/20`,
+`CA1982/schedule/1/3 → CA1867/91/1`, and
+`CA1982/schedule/1/4 → CA1867/92/1`, each in English and French.
+
+These are six occurrence records: `I0227–I0229` and `I0347–I0349`.
+All three targets are retained with status `repealed`. Their source
+instructions are themselves the repeal provisions of the 1982 Act, so
+this pattern is expected rather than evidence of a mistaken legislative
+cross-reference. Endnotes 10, 44 and 48 trace the repeals. Endnote 44 also
+traces the former federal class 1 to the *British North America (No. 2)
+Act, 1949*, 13 Geo. VI, c. 81 (U.K.).
+
+Together F004 and F005 account for nine occurrence-level
+live/unmarked-source-to-repealed-target candidates. The additional initial
+candidate `I0074` was resolved by the s. 80 status correction in F002–F003;
+it is retained as a spent-source reference and excluded from the final
+live-source candidate count.
+
+## F006 — Alphabetic insertions and decimal subsections defeat integer numbering
+
+**Kind:** preserved numbering; engineering trap, not invalid drafting.
+**Provisions and provenance:**
+
+| Label | Endnote and amendment |
+| --- | --- |
+| `CA1867/51A` | Endnote 29: *Constitution Act, 1915*, 5–6 Geo. V, c. 45 (U.K.). |
+| `CA1867/92A` | Endnote 49: s. 50 of the *Constitution Act, 1982*. |
+| `CA1867/93A` | Endnote 51: *Constitution Amendment, 1997 (Quebec)*, SI/97-141. |
+| `CA1867/94A` | Endnote 52: originally added in 1951; amended by the *Constitution Act, 1964*, 12–13 Eliz. II, c. 73 (U.K.). |
+| `CA1867/51/1.1` | Endnote 27 includes the 2011 re-enactment of s. 51(1.1) by the *Fair Representation Act*, S.C. 2011, c. 26. |
+
+Keys preserve these labels as strings. The section-level PDF check confirms
+their presence; subsection `51(1.1)` is below that check's scope.
+
+## F007 — Provincial insertions have province-qualified labels and limited provenance
+
+**Kind:** provincial constitutional additions; no validity adjudication.
+**Provisions:** `CA1867/90Q.1`, `90Q.2`, `90S.1`, and `128Q.1`.
+
+Endnote 113 traces ss. 90Q.1–90Q.2 to *An Act respecting French, the
+official and common language of Québec*, S.Q. 2022, c. 14. Endnote 114
+traces s. 90S.1 to *The Saskatchewan First Act*, S.S. 2023, c. 9.
+Endnote 115 traces s. 128Q.1 to *An Act to recognize the oath provided
+in the Act respecting the National Assembly as the sole oath required
+in order to sit in the Assembly*, S.Q. 2022, c. 30.
+
+The endnotes say these provisions aim to amend the respective provincial
+constitution under s. 45 of the 1982 Act. The foreword distinguishes them
+typographically and says the province marginal notes are administrative.
+The formalization retains the printed provisions and their numbering;
+it does not prove the scope or validity of the provincial amendments.
+
+## F008 — Decimal insertions and repealed Parts must remain addressable
+
+**Kind:** non-contiguous numbering and explicit historical tombstones.
+**Provisions:** `CA1982/16.1`, `35.1`, `37`, `37.1`, `54.1`,
+`CA1982/part/IV` and `CA1982/part/IV.1`.
+
+Endnote 86 traces s. 16.1 to the *Constitution Amendment, 1993
+(New Brunswick)*, SI/93-54. Endnotes 98, 101 and 107 trace s. 35.1,
+Part IV.1/s. 37.1, and s. 54.1 to the *Constitution Amendment
+Proclamation, 1983*, SI/84-102. Section 54.1 repealed Part IV.1 and itself
+on 18 April 1987. Part IV was separately repealed on 17 April 1983
+(F004). The English heading `IV.I` is normalized to the legal reference
+form `IV.1`; the original heading remains in the source text. None of
+these nodes is removed or renumbered by the extractor.
+
+## F009 — Section 91 is not a list numbered 1 through 31
+
+**Kind:** enumeration and residual-power modeling trap.
+**Provisions:** `CA1867/91`, its classes, and `CA1867/92`.
+
+The 31 printed class labels are `1, 1A, 2, 2A, 3, …, 29`, with class 1
+repealed and 30 live. Endnotes 44–45 trace the 1949 insertion and
+renumbering of the original class 1 to 1A; endnote 46 traces class 2A
+to the *Constitution Act, 1940*, 3–4 Geo. VI, c. 36 (U.K.). The
+introductory peace, order and good government power is a separate
+residual element, with its provincial-exclusivity condition, not an
+extra numbered class. Section 92 has 16 classes, class 1 repealed;
+its class 10 subparagraphs do not increase that top-level total.
+
+## F010 — An unconditional Charter five-year legislative maximum is false
+
+**Kind:** rejected overstatement, not a defect in the Act.
+**Provisions:** `CA1982/4/1`, `CA1982/4/2`; related `CA1867/50` and `85`.
+
+Subsection 4(1) states the ordinary maximum from the date fixed for return
+of the writs. Subsection 4(2) permits continuation in real or apprehended
+war, invasion or insurrection when opposition does not exceed one-third
+of members. A theorem asserting that every lawful term is at most five
+years, without this exception, is therefore false. Endnotes 82–83 link
+the provision to s. 50 and the former federal amending class; endnote 40
+also warns of the special-circumstances exception for legislative
+assemblies. The model must state ordinary and exceptional cases separately.
+
+## F011 — A section 33 declaration need not last exactly five years
+
+**Kind:** rejected overstatement and time-model qualification.
+**Provisions:** `CA1982/33/1`–`33/5`.
+
+Subsection 33(3) permits an earlier specified expiry date. Re-enactment
+under subsections (4)–(5) is subject to the expiry rule again. An express
+declaration concerns s. 2 or ss. 7–15; it is not a blanket override of
+every Charter provision. Five years is a ceiling measured from coming
+into force, not a guarantee of duration or an unqualified fixed number
+of days. These conditions are original 1982 text in the snapshot; no
+later amendment is identified by its endnotes.
+
+## F012 — Seven provinces is a specialization, not section 38's literal rule
+
+**Kind:** explicit model parameter and rejected generalization.
+**Provisions:** `CA1982/38/1/a`, `38/1/b`; related `38/2`–`38/4` and `47`.
+
+The constitutional rule is at least two-thirds of the provinces and at
+least half the aggregate provincial population according to the latest
+general census. Seven follows when there are ten provinces, as the
+consolidation's endnote 6 records; a theorem replacing two-thirds by seven
+for every possible province count is false. Census population is an
+explicit parameter. The numerical threshold alone does not establish all
+federal resolutions, majority/dissent rules or s. 47's Senate-bypass
+conditions. Endnote 102 gives the pre-1982 amendment background; no
+amendment to the displayed s. 38 wording is identified there.
+
+## F013 — Charter paragraph 23(1)(a) has a territorial commencement exception
+
+**Kind:** status cannot be represented faithfully by a global Boolean.
+**Provisions:** `CA1982/23/1/a` and `CA1982/59/1`–`59/3`, both languages.
+
+Endnotes 94, 109 and 110 state that paragraph 23(1)(a) is not in force
+in respect of Quebec and that no s. 59 proclamation has been issued.
+The general commencement proclamation was SI/82-97. The provision is
+retained with an explicit Quebec qualification; it must not be described
+as globally uncommenced or unqualifiedly operative throughout Canada.
+Reference metadata carries this qualification as well as the base status.
+
+## F014 — Unrepealed wording can be spent or editorially uncertain
+
+**Kind:** operative-status provenance limitation.
+**Provisions:** retained CA1867 historical sections.
+
+The consolidation expressly marks these sections spent through the
+indicated endnotes: 19 (9), 40 (21), 41 (22), 70 (34), 72–79 (35),
+119 (60), 122 (61), 123 (62), 130 (66), 134 (68), 141 (72), 142 (73),
+and 147 (77); s. 80 has the separate no-effect statement in endnote 36.
+Section 72–79's status is traced to the 1968 Quebec Legislative Council
+legislation. Other notes identify later replacement legislation or
+completed events, without asserting one universal repeal date.
+
+Spent s. 147 still describes three Senate divisions, a normal total of
+76 and a maximum of 82 in the Newfoundland admission scenario, and an
+additional-senator mechanism of three or six. The current printed
+ss. 21–22 and 26 instead describe four divisions, 105 ordinary members,
+and additional appointments of four or eight. Endnote 77 marks s. 147
+spent and refers to the amendment histories in endnotes 11–12 and 15–17;
+endnote 15 traces the s. 26 change to the *Constitution Act, 1915*.
+Resolution of the s. 147 reference to s. 26 does not make their historical
+numbers equal.
+
+Endnotes describe ss. 83, 84, 135, 139, 140 and 143 as **probably** spent
+(38, 39, 69, 70, 71, 74). The uncertainty is retained in `statusBasis`;
+an `inForce` base tag for otherwise unmarked text is not an independent
+opinion on current legal effect. Endnote 63 separately says the duties
+mentioned in s. 124 were repealed in 1873; that does not by itself state
+that the constitutional provision was textually repealed. Endnote 103
+records the s. 49 conference in 1996 without marking s. 49 repealed.
+
+## F015 — Sections 50 and 51 have no printed body in this consolidation
+
+**Kind:** consolidation layout and source-hash limitation.
+**Provisions:** `CA1982/50`, `CA1982/51`, both languages.
+
+The body contains the section labels and endnote markers. Endnotes
+104–105 explain that the amendment text is set out as `CA1867/92A`
+and `CA1867/schedule/6`, respectively. Empty local-body hashes on the
+retained 1982 section nodes reflect that layout; they do not assert that
+the enacted amendments had no text. Parent section containers with
+subsections can likewise have no directly owned text because their text
+is stored in child nodes. The SHA-256 field hashes the declared local
+text, not a recursively reconstructed complete section or an enacted
+original. The complete downloaded source has its own manifest hash.
+
+## F016 — Canada Act section 3 has different explicit bilingual reference targets
+
+**Kind:** translation expression difference; strict graph equality is false.
+**Provision:** `CanadaAct1982/3`.
+
+English explicitly mentions Schedule B before describing Schedule A;
+French describes the part of the French version appearing in Schedule A
+without explicitly naming Schedule B. Under the corpus mapping, Schedule B
+is `CA1982/act`, so the English target set has this additional target.
+Endnote 80 identifies French enactment as Schedule A to the Canada Act.
+The difference is original text in the snapshot, not a claim of unequal
+authority or a later amendment. A theorem asserting literal reference-set
+equality at every bilingual key would be false; the exception is retained
+in `data/reference-correspondence.json`.
+
+## F017 — French section 43 adds an explicit self-reference
+
+**Kind:** translation expression difference; strict graph equality is false.
+**Provision:** `CA1982/43`.
+
+The French lead-in explicitly refers to the present article, creating
+the self-target `CA1982/43`. English introduces the examples with an
+inclusive construction without a corresponding explicit self-reference.
+The underlying subsection/paragraph numbering corresponds. This is the
+second exception in `data/reference-correspondence.json`; it is not
+silently removed to obtain an unqualified graph-correspondence theorem.
+No later amendment is attached to the displayed provision by the endnotes.
+
+## F018 — The CanLII comparison was unavailable and expressly substituted
+
+**Kind:** source-access limitation, not a source disagreement.
+
+Correct constitutional routes, the index, alternate routes and independent
+web retrieval failed; the direct service returned HTTP 403 with DataDome
+protection. The attempts are recorded in `SOURCE-AUDIT.md` and secondary
+source metadata. No CanLII inventory or agreement is claimed. The owner
+subsequently authorized the official PDF text-layer check as the substitute.
+No access-control circumvention was attempted.
+
+## F019 — A 2026 retrieval does not make the PDF current to 2026
+
+**Kind:** provenance difference with no detected section-label disagreement.
+
+The PDF states that it is current to **1 January 2024**, while the HTML
+website carries a later modification date. The independent PDF/HTML
+inventory check found identical section labels and order in all five
+Act/language groups (155, 65, 65, 4, 4). That is narrower than full textual
+identity or a verified history of every later amendment. The s. 37
+arithmetic problem in F001 is present in both formats.
+
+## F020 — French 1867 cannot be silently treated like the bilingual 1982 Acts
+
+**Kind:** authority boundary and deliberate corpus exclusion.
+**Provisions:** `CA1982/55`–`57`, `CanadaAct1982/3`; Justice forewords.
+
+The conventional French 1867 translation has documentary status. The
+1990 committee text has not been enacted as the French consolidated
+version under s. 55; the foreword qualifies this for some bilingual
+amendments. The English-only 1867 boundary therefore cannot be extended
+by assuming the same equal-authority rule as s. 57 of the 1982 Act or
+s. 3 of the Canada Act. The excluded French translation may appear in
+downloaded bilingual source files, but it is not a formalized corpus
+witness. This is a scope decision, not a discovered repeal.
+
+## F021 — Bare section numbers and checked finite data do not establish source completeness
+
+**Kind:** prevented identity collision and extraction trust boundary.
+**Examples:** `CA1867/33` versus `CA1982/33`; each Act's s. 1.
+
+Keys must include the Act. Language is a separate textual-witness field,
+and schedules/parts use explicit paths. The formal data cannot be flattened
+to a map from integer section numbers without collisions and omitted
+insertions. This is an engineering requirement satisfied by qualified keys,
+not a defect in the constitutional numbering.
+
+The residual HTML audit found no unassigned numbered provision. Its three
+English residuals are the regnal citation, enactment date and modernization
+table title; its sole French residual is the modernization table title.
+Defined-term marginal notes are attached to their provisions and excluded
+from the residual lists. Editorial endnotes are not treated as a second enacted corpus.
+The reference extractor's recognized syntax and manual classifications
+remain reviewable source-processing choices: proving every stored target
+resolves does not, by itself, prove that every possible natural-language
+allusion was extracted. The same limitation applies to hashing normalized
+local text and to the PDF section-level cross-check.
