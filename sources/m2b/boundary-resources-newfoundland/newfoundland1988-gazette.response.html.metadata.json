@@ -1,0 +1,12 @@
+{
+  "url": "https://publications.gc.ca/collections/collection_2016/spac-pspc/SP2-2-122-2.pdf",
+  "retrieved_utc": "2026-12-09T23:33:28.780417+00:00",
+  "request_note": "Followed archive notice with transient cookie jar; no cookies persisted",
+  "status": 200,
+  "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2Fcollections%2Fcollection_2016%2Fspac-pspc%2FSP2-2-122-2.pdf",
+  "content_type": "text/html",
+  "content_validation": "Expected PDF; received non-PDF response, retained as evidence only",
+  "file": "newfoundland1988-gazette.response.html",
+  "bytes": 18509,
+  "sha256": "c76aaf3d2ae9dc76791634e0326961e8dcd3237ec016f05383c05580fb5f5543"
+}

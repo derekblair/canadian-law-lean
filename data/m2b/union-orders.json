@@ -1,0 +1,210 @@
+{
+  "status": "M2b union-Order source audit; derived text only for completely integrated documents",
+  "documents": [
+    {
+      "schedule_item": 3,
+      "act": "RupertLandOrder1870",
+      "closure_state": "pending",
+      "missing_links": [
+        "Full provision transcription and audit of the Order, fifteen conditions and Schedules A–C, including the complete post/acreage table, remain to be integrated. The official RSC1985 base and current CA1982 renaming chain are pinned; no direct textual amendment was identified."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-r.html"
+      ],
+      "schedule_name_en": "Order of Her Majesty in Council admitting Rupert’s Land and the North-Western Territory into the Union, dated the 23rd day of June, 1870",
+      "base_census": {
+        "rsc_appendix_ii_number": 9,
+        "rsc_pdf_pages": [
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.9, PDF pp.213–235",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 3",
+          "effect": "Renamed by Column III: Rupert’s Land and North-Western Territory Order"
+        }
+      ],
+      "language_position": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable."
+      },
+      "derived_provisions": [],
+      "counts": null,
+      "source_stage": "chain ready; full provision transcription pending",
+      "source_audit_date": "2026-12-09",
+      "closure_basis": "RSC1985 Appendix II No.9 supplies the complete instrument. CA1982 s53(2) and schedule item3 rename it. Later territorial constitutions/boundary instruments operate separately and are not textual substitutions of the 1870 Order. Status inForce means unrepealed instrument text, not a judicial finding that each historic condition is presently executory."
+    },
+    {
+      "schedule_item": 4,
+      "act": "BritishColumbiaTerms1871",
+      "closure_state": "pending",
+      "missing_links": [
+        "Full provision transcription and audit of the Order, first-election districts, fourteen Terms and the complete scheduled address remain to be integrated."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-c.html"
+      ],
+      "schedule_name_en": "Order of Her Majesty in Council admitting British Columbia into the Union, dated the 16th day of May, 1871.",
+      "base_census": {
+        "rsc_appendix_ii_number": 10,
+        "rsc_pdf_pages": [
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.10, PDF pp.237–246",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 4",
+          "effect": "Renamed by Column III: British Columbia Terms of Union"
+        },
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No.22, CA1907 s1(4)",
+          "effect": "Independent substitution of support grants; retained Term3 text is historical in operation, not current grant arithmetic."
+        },
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No.26, CA1930 s1 and Schedule(4) paragraphs1,24,26–27, PDF pp333,365–370",
+          "effect": "Separate agreement transfers railway lands; paragraph24 expressly continues the Term11 annual subsidy. Does not purport to replace the wording of Term11."
+        }
+      ],
+      "language_position": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable."
+      },
+      "derived_provisions": [],
+      "counts": null,
+      "source_stage": "chain ready; full provision transcription pending",
+      "source_audit_date": "2026-12-09",
+      "closure_basis": "RSC1985 Appendix II No.10 supplies the complete Order and scheduled address. CA1907 s1 substitutes grants independently rather than directing a textual replacement of Term3; CA1930 s1 and Schedule(4) transfer the railway lands independently, and paragraph24 expressly continues the Term11 annual subsidy. Original wording is retained with scoped historical-operation qualifications; no current claim that the 1871 grant or representation amounts govern today."
+    },
+    {
+      "schedule_item": 6,
+      "act": "PrinceEdwardIslandTerms1873",
+      "closure_state": "pending",
+      "missing_links": [
+        "Officially hosted complete bilingual text of SI/94-50 (Canada Gazette Part II vol128 no9, 4 May1994, pp2021–2022) remains unpinned. The complete printed bilingual Gazette scan is pinned from PrimaryDocuments, a secondary host, and the official TableP identifies SI/94-50. Official Intergovernmental Affairs summaries corroborate the fixed-crossing clause but do not reproduce the complete proclamation/toll clause; they do not close the missing promulgated-source link. Justice fulltext/PDF endpoints fail; LAC pre1998 record access returns403. No node is promoted on this weaker chain."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-p.html",
+        "sources/m2b/union-orders/pei1994-gazette-secondary.pdf",
+        "sources/m2b/union-orders/confederation-bridge.html",
+        "sources/m2b/union-orders/confederation-bridge-fr.html"
+      ],
+      "schedule_name_en": "Order of Her Majesty in Council admitting Prince Edward Island into the Union, dated the 26th day of June, 1873.",
+      "base_census": {
+        "rsc_appendix_ii_number": 12,
+        "rsc_pdf_pages": [
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.12, PDF pp.249–257",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 6",
+          "effect": "Renamed by Column III: Prince Edward Island Terms of Union"
+        },
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No.22, CA1907 s1(4)",
+          "effect": "Independent substitution of provincial support grants; no replacement instruction for the 1873 wording."
+        },
+        {
+          "source": "sources/m2b/union-orders/pei1994-gazette-secondary.pdf",
+          "provision": "Printed Gazette pp2021–2022; SI/TR/94-50",
+          "effect": "Secondary-host copy locates the complete bilingual addition, including permission for tolls and private operation; not accepted as the missing official-host source."
+        },
+        {
+          "source": "sources/m2b/union-orders/confederation-bridge.html",
+          "provision": "Intergovernmental Affairs: constitutional amendment before Confederation Bridge",
+          "effect": "Official historical account independently quotes the English fixed-crossing clause; not the whole proclamation."
+        }
+      ],
+      "language_position": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable."
+      },
+      "derived_provisions": [],
+      "counts": null,
+      "source_stage": "complete original available; official bilingual 1994 amendment source chain remains open",
+      "source_audit_date": "2026-12-09",
+      "source_access_qualification": "The secondary-host Gazette scan is evidence of the precise missing source, not an official consolidation. SI/94-45 appearing in some secondary citations is contradicted by the printed SI/TR/94-50 heading and current TableP."
+    }
+  ]
+}

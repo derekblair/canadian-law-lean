@@ -1,0 +1,21 @@
+[
+  {
+    "url": "https://www.collectionscanada.gc.ca/obj/001060/f2/1990/cgc_p2-0_v128_n009_t000_000_19940504_p00000.pdf",
+    "retrieved_utc": "2026-12-09T23:35:32.629440+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "http://www.collectionscanada.gc.ca/obj/001060/f2/1990/cgc_p2-0_v128_n009_t000_000_19940504_p00000.pdf",
+    "retrieved_utc": "2026-12-09T23:35:32.629813+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://publications.gc.ca/collections/collection_2017/spac-pspc/SP2-2-128-9.pdf",
+    "retrieved_utc": "2026-12-09T23:35:32.630091+00:00",
+    "status": 200,
+    "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2Fcollections%2Fcollection_2017%2Fspac-pspc%2FSP2-2-128-9.pdf",
+    "bytes": 18509,
+    "sha256": "83ef1522b309ce9869a32957769915429ea379e4db0f1bd5bfd384daad51b2cb",
+    "is_pdf": false
+  }
+]

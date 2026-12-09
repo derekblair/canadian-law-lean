@@ -1,0 +1,237 @@
+{
+  "status": "M2b source evidence; archive notices explicitly excluded as statutory text",
+  "sources": [
+    {
+      "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/N.html",
+      "retrieved_utc": "2026-12-09T23:32:36.430399+00:00",
+      "status": 200,
+      "final_url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/N.html",
+      "content_type": "text/html",
+      "file": "public-statutes-n.html",
+      "bytes": 295659,
+      "sha256": "1e21b1c50cc0c92c2039fbb85ea97fc131c21580182ed81de9caa4a783b4cbfb"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/22/enacted/data.xml",
+      "retrieved_utc": "2026-12-09T23:33:01.542456+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/22/enacted/data.xml",
+      "content_type": "application/xml",
+      "file": "newfoundland-uk-enacted.xml",
+      "bytes": 75119,
+      "sha256": "fb7d5dbdd618e748644c883ee3b30f6176547e5924071c62c24cc378321323ad"
+    },
+    {
+      "url": "https://publications.gc.ca/Collection/SP2-4-135-6.pdf",
+      "retrieved_utc": "2026-12-09T23:33:28.778972+00:00",
+      "request_note": "Followed archive notice with transient cookie jar; no cookies persisted",
+      "status": 200,
+      "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2FCollection%2FSP2-4-135-6.pdf",
+      "content_type": "text/html",
+      "content_validation": "Expected PDF; received non-PDF response, retained as evidence only",
+      "file": "newfoundland2001-gazette.response.html",
+      "bytes": 18339,
+      "sha256": "8313885c1a07d3e867307ac7ea095e114eb0ba0dca1171847d300bb8bf03f09d"
+    },
+    {
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/N-20.9/FullText.html",
+      "retrieved_utc": "2026-12-09T23:33:01.541770+00:00",
+      "status": 200,
+      "final_url": "https://laws-lois.justice.gc.ca/eng/acts/N-20.9/FullText.html",
+      "content_type": "text/html",
+      "file": "schoollands1961-en.html",
+      "bytes": 35176,
+      "sha256": "70669355d6f5cd7dae05efa5274ebfa38a0a477b0737e7afb136c41f2df3b17f"
+    },
+    {
+      "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/_pdf.php?cap=n30",
+      "retrieved_utc": "2026-12-09T23:33:01.737098+00:00",
+      "status": 200,
+      "final_url": "https://web2.gov.mb.ca/laws/statutes/ccsm/_pdf.php?cap=n30",
+      "content_type": "application/pdf",
+      "file": "manitoba-resources-base.pdf",
+      "bytes": 313551,
+      "sha256": "d36d42d4d9bae051ade44a8f39b39dde93e31c213b2e05731b684c1528924ce0"
+    },
+    {
+      "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/_pdf.php?cap=n40",
+      "retrieved_utc": "2026-12-09T23:33:02.006018+00:00",
+      "status": 200,
+      "final_url": "https://web2.gov.mb.ca/laws/statutes/ccsm/_pdf.php?cap=n40",
+      "content_type": "application/pdf",
+      "file": "manitoba-resources-1938.pdf",
+      "bytes": 204115,
+      "sha256": "c06b7b21fcd4488c2f393a7de9bfdd34b3256a96425bee9bf73a8a207a583b0e"
+    },
+    {
+      "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/_pdf.php?cap=n60",
+      "retrieved_utc": "2026-12-09T23:33:02.128965+00:00",
+      "status": 200,
+      "final_url": "https://web2.gov.mb.ca/laws/statutes/ccsm/_pdf.php?cap=n60",
+      "content_type": "application/pdf",
+      "file": "manitoba-resources-1951.pdf",
+      "bytes": 185854,
+      "sha256": "36f3a0179721e202198e2e580aa3d955cc5ed967ad6137afd872f19c39d79eff"
+    },
+    {
+      "url": "https://publications.gc.ca/collections/collection_2016/spac-pspc/SP2-2-122-2.pdf",
+      "retrieved_utc": "2026-12-09T23:33:28.780417+00:00",
+      "request_note": "Followed archive notice with transient cookie jar; no cookies persisted",
+      "status": 200,
+      "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2Fcollections%2Fcollection_2016%2Fspac-pspc%2FSP2-2-122-2.pdf",
+      "content_type": "text/html",
+      "content_validation": "Expected PDF; received non-PDF response, retained as evidence only",
+      "file": "newfoundland1988-gazette.response.html",
+      "bytes": 18509,
+      "sha256": "c76aaf3d2ae9dc76791634e0326961e8dcd3237ec016f05383c05580fb5f5543"
+    },
+    {
+      "url": "https://publications.gc.ca/Collection/SP2-4-131-4.pdf",
+      "retrieved_utc": "2026-12-09T23:33:28.779552+00:00",
+      "request_note": "Followed archive notice with transient cookie jar; no cookies persisted",
+      "status": 200,
+      "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2FCollection%2FSP2-4-131-4.pdf",
+      "content_type": "text/html",
+      "content_validation": "Expected PDF; received non-PDF response, retained as evidence only",
+      "file": "newfoundland1997-gazette.response.html",
+      "bytes": 18339,
+      "sha256": "ffc2f0ca0ae5c3ebc01057e4148d8a11ebbecb1ef8fef450ef2e2c5a22bbaee2"
+    },
+    {
+      "url": "https://publications.gc.ca/Collection/SP2-4-132-1.pdf",
+      "retrieved_utc": "2026-12-09T23:33:28.779982+00:00",
+      "request_note": "Followed archive notice with transient cookie jar; no cookies persisted",
+      "status": 200,
+      "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2FCollection%2FSP2-4-132-1.pdf",
+      "content_type": "text/html",
+      "content_validation": "Expected PDF; received non-PDF response, retained as evidence only",
+      "file": "newfoundland1998-gazette.response.html",
+      "bytes": 18339,
+      "sha256": "75d8affba5073f7519e24833fa2692c3227f124640f7ef4aa9fb59b75f7e2298"
+    },
+    {
+      "url": "https://gazette.gc.ca/rp-pr/p2/2001/2001-12-06-x1/pdf/g2-135x6.pdf",
+      "retrieved_utc": "2026-12-09T23:33:46.566171+00:00",
+      "status": 200,
+      "final_url": "https://gazette.gc.ca/rp-pr/p2/2001/2001-12-06-x1/pdf/g2-135x6.pdf",
+      "content_type": "application/pdf",
+      "file": "newfoundland2001-direct.pdf",
+      "bytes": 78465,
+      "sha256": "bfa91c81bea346856df387870d1bd8843c471a15302fababbe37c21526fe5985"
+    },
+    {
+      "url": "https://gazette.gc.ca/rp-pr/p2/1998/1998-01-21/pdf/g2-13202.pdf",
+      "retrieved_utc": "2026-12-09T23:33:46.566660+00:00",
+      "status": 200,
+      "final_url": "https://gazette.gc.ca/rp-pr/p2/1998/1998-01-21/pdf/g2-13202.pdf",
+      "content_type": "application/pdf",
+      "file": "newfoundland1998-regular.pdf",
+      "bytes": 2053824,
+      "sha256": "331e55bdae2405f808c6aec06395809b0c6d2caaae2462a7b0de4a1ef2037888"
+    },
+    {
+      "url": "https://gazette.gc.ca/rp-pr/p2/1998/1998-01-14-x/pdf/g2-132x1.pdf",
+      "retrieved_utc": "2026-12-09T23:34:03.665011+00:00",
+      "status": 200,
+      "final_url": "https://gazette.gc.ca/rp-pr/p2/1998/1998-01-14-x/pdf/g2-132x1.pdf",
+      "content_type": "application/pdf",
+      "file": "newfoundland1998-direct.pdf",
+      "bytes": 30125,
+      "sha256": "28121dd74360e8419103e003a52e0fa22be2741c1092cbbeafee5689ba418ad8"
+    },
+    {
+      "url": "https://gazette.gc.ca/rp-pr/p2/1998/1998-02-04/pdf/g2-13203.pdf",
+      "retrieved_utc": "2026-12-09T23:34:03.665166+00:00",
+      "status": 200,
+      "final_url": "https://gazette.gc.ca/rp-pr/p2/1998/1998-02-04/pdf/g2-13203.pdf",
+      "content_type": "application/pdf",
+      "file": "newfoundland1998-errata.pdf",
+      "bytes": 440905,
+      "sha256": "46af4ac6860892655e2e92e9368cdda32c74d7151610d2939dbf0eb0c2c2bd25"
+    },
+    {
+      "url": "https://publications.gc.ca/collections/collection_2017/rncan-nrcan/M52-4-1-1996-eng.pdf",
+      "retrieved_utc": "2026-12-09T23:34:03.665990+00:00",
+      "request_note": "Followed archive notice with transient cookie jar; no cookies persisted",
+      "status": 200,
+      "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2Fcollections%2Fcollection_2017%2Frncan-nrcan%2FM52-4-1-1996-eng.pdf",
+      "content_type": "text/html",
+      "content_validation": "Expected PDF; received non-PDF response, retained as evidence only",
+      "file": "nrcan-boundary-manual.response.html",
+      "bytes": 18551,
+      "sha256": "096547c2b9af0559374f824bc92860b4f0b1f9ac89bfea37147e467fee46b65c"
+    },
+    {
+      "url": "https://primarydocuments.ca/wp-content/uploads/2018/04/ConstAmendNFLD1988Jan22.pdf",
+      "retrieved_utc": "2026-12-09T23:34:47.984547+00:00",
+      "status": 200,
+      "final_url": "https://primarydocuments.ca/wp-content/uploads/2018/04/ConstAmendNFLD1988Jan22.pdf",
+      "content_type": "application/pdf",
+      "file": "newfoundland1987-reprint.pdf",
+      "bytes": 122456,
+      "sha256": "424bb59da50d6b2d6a7cd72136076f48c923f88f240ab3107854bf0ca597bb31"
+    },
+    {
+      "url": "https://primarydocuments.ca/wp-content/uploads/2018/04/ConstAmendNFLD1997May2.pdf",
+      "retrieved_utc": "2026-12-09T23:34:47.984701+00:00",
+      "status": 200,
+      "final_url": "https://primarydocuments.ca/wp-content/uploads/2018/04/ConstAmendNFLD1997May2.pdf",
+      "content_type": "application/pdf",
+      "file": "newfoundland1997-reprint.pdf",
+      "bytes": 207334,
+      "sha256": "2636aabfcfdf29ddc83ae04454348d2d1c1a75dfbe1d4d1de4d844a76b921d2b"
+    },
+    {
+      "url": "https://publications.gc.ca/collections/collection_2017/aanc-inac/R5-158-1-1978-eng.pdf",
+      "retrieved_utc": "2026-12-09T23:34:48.290394+00:00",
+      "request_note": "Followed archive notice with transient cookie jar; no cookies persisted",
+      "status": 200,
+      "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2Fcollections%2Fcollection_2017%2Faanc-inac%2FR5-158-1-1978-eng.pdf",
+      "content_type": "text/html",
+      "content_validation": "Expected PDF; received non-PDF response, retained as evidence only",
+      "file": "ontario1912-official-compilation.response.html",
+      "bytes": 18545,
+      "sha256": "b3b98d20fd862be025a1b8032730c55b683f8b1ff17c6dcdd3cee76245a8d8db"
+    },
+    {
+      "url": "https://archive.org/download/actsofparl1950v01cana/actsofparl1950v01cana.pdf",
+      "retrieved_utc": "2026-12-09T23:34:47.985526+00:00",
+      "status": 200,
+      "final_url": "https://dn710105.ca.archive.org/0/items/actsofparl1950v01cana/actsofparl1950v01cana.pdf",
+      "content_type": "application/pdf",
+      "file": "ontario1950-officialprint.pdf",
+      "bytes": 52182605,
+      "sha256": "79a7ece0254c6e9eef0c84b2e893b98f26d72ffee7cdc0b55933f1af33b28a7c"
+    },
+    {
+      "url": "https://archive.org/download/actsofparl195354v01cana/actsofparl195354v01cana.pdf",
+      "retrieved_utc": "2026-12-09T23:34:47.985923+00:00",
+      "status": 200,
+      "final_url": "https://dn790006.ca.archive.org/0/items/actsofparl195354v01cana/actsofparl195354v01cana.pdf",
+      "content_type": "application/pdf",
+      "file": "ontario1954-officialprint.pdf",
+      "bytes": 63796112,
+      "sha256": "304e8110027841cd0e0400e3ea1f483768be013d31ec3539578ceab461f422c6"
+    },
+    {
+      "url": "https://www.scc-csc.ca/pdf/case-documents/35379/FM060_Respondent_Minister-of-Natural-Resources.pdf",
+      "retrieved_utc": "2026-12-09T23:35:16.958239+00:00",
+      "status": 200,
+      "final_url": "https://www.scc-csc.ca/pdf/case-documents/35379/FM060_Respondent_Minister-of-Natural-Resources.pdf",
+      "content_type": "application/pdf",
+      "file": "ontario1912-scc-appendix.pdf",
+      "bytes": 660852,
+      "sha256": "ac14ed299b9ab805f1540c137573912159302b158afbe594280b60416b515e22"
+    },
+    {
+      "url": "https://laws.justice.gc.ca/eng/acts/A-10.6/FullText.html",
+      "retrieved_utc": "2026-12-09T23:35:43.047010+00:00",
+      "status": 200,
+      "final_url": "https://laws.justice.gc.ca/eng/acts/A-10.6/FullText.html",
+      "content_type": "text/html",
+      "file": "alberta-resources-en.html",
+      "bytes": 50940,
+      "sha256": "aeaeeacae5d6dd44555c086603eb08913ab795fc86029b8a8e0ffe46704516b9"
+    }
+  ]
+}

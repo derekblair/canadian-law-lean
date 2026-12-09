@@ -1,0 +1,10 @@
+{
+  "url": "https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/22/enacted/data.xml",
+  "retrieved_utc": "2026-12-09T23:33:01.542456+00:00",
+  "status": 200,
+  "final_url": "https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/22/enacted/data.xml",
+  "content_type": "application/xml",
+  "file": "newfoundland-uk-enacted.xml",
+  "bytes": 75119,
+  "sha256": "fb7d5dbdd618e748644c883ee3b30f6176547e5924071c62c24cc378321323ad"
+}

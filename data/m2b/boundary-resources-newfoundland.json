@@ -1,0 +1,254 @@
+{
+  "status": "M2b source stage, nodes intentionally not emitted until integration",
+  "documents": [
+    {
+      "schedule_item": 10,
+      "column_i_act_affected": "Canada (Ontario Boundary) Act, 1889, 52-53 Vict., c. 28 (U.K.)",
+      "column_ii_amendment": "",
+      "column_iii_new_name": "Canada (Ontario Boundary) Act, 1889",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "OntarioBoundaryAct1889",
+      "closure_state": "pending",
+      "missing_links": [
+        "Full Ontario1912 c40 source still required: SCC-hosted Ontario minister factum Appendix excerpts section2 boundary description with ellipsis. Complete1950 c16 and1953-54 c9 original official prints acquired through University of Toronto digitization/Internet Archive; they change independent boundary instruments, not wording of1889 ss1–2/Schedule. Transcription of1889 complete base awaits node stage."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-c.html",
+        "sources/m2/public-statutes-p.html",
+        "sources/m2/complex-ontario1889-uk.pdf",
+        "sources/m2/complex-ontario1889-uk.xml",
+        "sources/m2b/boundary-resources-newfoundland/ontario1950-officialprint.pdf",
+        "sources/m2b/boundary-resources-newfoundland/ontario1954-officialprint.pdf",
+        "sources/m2b/boundary-resources-newfoundland/ontario1912-scc-appendix.pdf"
+      ],
+      "schedule_name_en": "Canada (Ontario Boundary) Act, 1889, 52-53 Vict., c. 28 (U.K.)",
+      "base_census": {
+        "rsc_appendix_ii_number": 16,
+        "rsc_pdf_pages": [
+          265,
+          266,
+          267
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.16, PDF pp.265–267",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 10",
+          "effect": "Renamed by Column III: Canada (Ontario Boundary) Act, 1889"
+        },
+        {
+          "source": "sources/m2/complex-ontario1889-uk.pdf",
+          "provision": "Original Chapter 28 only, pp.1–2; predecessor/successor Acts excluded",
+          "effect": "Visually verified complete original top-level census: preamble, ss.1–2, one unnumbered Schedule; establishes base only."
+        }
+      ],
+      "language_position": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable."
+      },
+      "representation": "PENDING; no formal provision nodes",
+      "derived_provisions": [],
+      "source_stage": "source evidence acquired; transcription and source-chain review ongoing"
+    },
+    {
+      "schedule_item": 16,
+      "column_i_act_affected": "British North America Act, 1930, 20-21, Geo. V, c. 26 (U.K.)",
+      "column_ii_amendment": "Section 3 is repealed and the following substituted therefor:“3 This Act may be cited as the Constitution Act, 1930.”",
+      "column_iii_new_name": "Constitution Act, 1930",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "CA1930",
+      "closure_state": "pending",
+      "missing_links": [
+        "Newly located Justice current Alberta approving Act A-10.6 has amended scheduled agreement; reconcile with CA1930 Schedule(2), obtain authentic French counterpart, and compare separate1961 school-land amendment.",
+        "Acquire current federal Manitoba T-10.47 and Saskatchewan T-10.49 scheduled agreements in authentic languages plus British Columbia Railway Belt/Peace River Block agreement, reconcile all with1985 constitutional schedules and their later alterations. Complete schedules/subschedules and current-source qualification required before closure."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-a.html",
+        "sources/m2/public-statutes-s.html",
+        "sources/m2b/boundary-resources-newfoundland/alberta-resources-en.html",
+        "sources/m2b/boundary-resources-newfoundland/manitoba-resources-base.pdf",
+        "sources/m2b/boundary-resources-newfoundland/manitoba-resources-1938.pdf",
+        "sources/m2b/boundary-resources-newfoundland/manitoba-resources-1951.pdf",
+        "sources/m2b/boundary-resources-newfoundland/schoollands1961-en.html"
+      ],
+      "schedule_name_en": "British North America Act, 1930, 20-21, Geo. V, c. 26 (U.K.)",
+      "base_census": {
+        "rsc_appendix_ii_number": 26,
+        "rsc_pdf_pages": [
+          333,
+          334,
+          335,
+          336,
+          337,
+          338,
+          339,
+          340,
+          341,
+          342,
+          343,
+          344,
+          345,
+          346,
+          347,
+          348,
+          349,
+          350,
+          351,
+          352,
+          353,
+          354,
+          355,
+          356,
+          357,
+          358,
+          359,
+          360,
+          361,
+          362,
+          363,
+          364,
+          365,
+          366,
+          367,
+          368,
+          369,
+          370,
+          371,
+          372
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.26, PDF pp.333–372",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 16",
+          "effect": "Section 3 is repealed and the following substituted therefor:“3 This Act may be cited as the Constitution Act, 1930.”"
+        }
+      ],
+      "language_position": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable."
+      },
+      "representation": "PENDING; no formal provision nodes",
+      "derived_provisions": [],
+      "source_stage": "source evidence acquired; transcription and source-chain review ongoing"
+    },
+    {
+      "schedule_item": 21,
+      "column_i_act_affected": "British North America Act, 1949, 12-13 Geo. VI, c. 22 (U.K.)",
+      "column_ii_amendment": "Section 3 is repealed and the following substituted therefor:“3 This Act may be cited as the Newfoundland Act.”",
+      "column_iii_new_name": "Newfoundland Act",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "NewfoundlandAct1949",
+      "closure_state": "pending",
+      "missing_links": [
+        "All named amendment texts acquired, but1987/1997 bilingual official reprint scans are held on PrimaryDocuments mirror rather than government host; provenance must be stated and authentic text visually checked. Apply s3 renumbering/new s3(2) (1987), Term17 (1997 then1998),2001 replacements through Schedule and Terms33/38/42/46; check complete electoral Schedule and RSC1950 s2 repeal before emitting nodes."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2b/boundary-resources-newfoundland/public-statutes-n.html",
+        "sources/m2b/boundary-resources-newfoundland/newfoundland-uk-enacted.xml",
+        "sources/m2b/boundary-resources-newfoundland/newfoundland1987-reprint.pdf",
+        "sources/m2b/boundary-resources-newfoundland/newfoundland1997-reprint.pdf",
+        "sources/m2b/boundary-resources-newfoundland/newfoundland1998-direct.pdf",
+        "sources/m2b/boundary-resources-newfoundland/newfoundland2001-direct.pdf",
+        "sources/m2b/boundary-resources-newfoundland/newfoundland1998-errata.pdf"
+      ],
+      "schedule_name_en": "British North America Act, 1949, 12-13 Geo. VI, c. 22 (U.K.)",
+      "base_census": {
+        "rsc_appendix_ii_number": 32,
+        "rsc_pdf_pages": [
+          393,
+          394,
+          395,
+          396,
+          397,
+          398,
+          399,
+          400,
+          401,
+          402,
+          403,
+          404,
+          405,
+          406,
+          407,
+          408,
+          409,
+          410,
+          411,
+          412,
+          413,
+          414,
+          415
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.32, PDF pp.393–415",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 21",
+          "effect": "Section 3 is repealed and the following substituted therefor:“3 This Act may be cited as the Newfoundland Act.”"
+        }
+      ],
+      "language_position": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable."
+      },
+      "representation": "PENDING; no formal provision nodes",
+      "derived_provisions": [],
+      "source_stage": "source evidence acquired; transcription and source-chain review ongoing"
+    }
+  ]
+}

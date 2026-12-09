@@ -4,22 +4,15 @@ from collections import Counter
 from hashlib import sha256
 from pathlib import Path
 import json
+from scheduled_packages import load_packages, FOLLOWUP_ITEMS
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUPS = ['repealed', 'uk-simple', 'canadian-small', 'other', 'complex']
 
 
 def main():
     inventory = json.loads((ROOT / 'data/m2-inventory.json').read_text())
     tags = json.loads((ROOT / 'data/m2-act-tags.json').read_text())
-    packages = {}
-    for group in GROUPS:
-        path = ROOT / f'data/m2/{group}.json'
-        if path.exists():
-            for doc in json.loads(path.read_text())['documents']:
-                item = doc['schedule_item']
-                assert item not in packages, ('Duplicate document owner', item)
-                packages[item] = doc
+    packages = load_packages()
     corpus = []
     docs = []
     for old in inventory['documents']:
@@ -70,7 +63,7 @@ def main():
             by_status=dict(sorted(Counter(p['status'] for p in rows).items())),
             by_language=dict(sorted(Counter(p['language'] for p in rows).items()))) if rows else None
         if rows:
-            folder = ROOT / 'sources/derived/m2'
+            folder = ROOT / ('sources/derived/m2b' if number in FOLLOWUP_ITEMS else 'sources/derived/m2')
             folder.mkdir(parents=True, exist_ok=True)
             lines = [f'# DERIVED consolidation — {act}', '',
                 'Audited project transformation of official source evidence. This is not a Justice Laws consolidation.', '',
@@ -104,7 +97,7 @@ def main():
         'Derived documents are explicitly labelled; none is presented as a Justice Laws current consolidation.', '',
         f'**{len(closed)} additional documents closed; {len(pending)} pending; {len(corpus)} M2 nodes; {889+len(corpus)} joined nodes.**',
         'M1 supplies CA1867 (schedule row 1), Canada Act 1982 and CA1982. Counts include structural nodes.',
-        'Completeness means M1 plus the closed subset only. Source closure is an external editorial audit, not a theorem of legal interpretation.', '',
+        ('Completeness means M1 plus the closed subset only.' if pending else 'All thirty scheduled document identities and the M1 Acts are present.') + ' Source closure is an external editorial audit, not a theorem of legal interpretation.', '',
         'Original Canadian enactments require authentic French bases. UK French translations are excluded;',
         'separately enacted French amendments, where represented, are expressly identified as limited slices.', '',
         '## All thirty schedule documents', '',
