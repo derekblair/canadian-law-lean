@@ -1,4 +1,4 @@
-# BLOCKED — canadian-law-m2
+# Source-gate history — canadian-law-m2
 
 **SUPERSEDED SOURCE GATE — 2026-12-09 ~14:57 PST.** The owner's BOSSMAN
 steer authorizes option 2 below: audited **DERIVED consolidations** from
@@ -12,6 +12,8 @@ must be committed and pushed; completeness is restricted to closed documents,
 with pending documents expressly excluded. Clean-build, zero-placeholder,
 standard-axiom and paper-PDF requirements remain in force.
 
+Current work has20 closed additions and9 document-level pending chains. These pending records do not block the authorized subset milestone; see `PIN-MANIFEST-M2.md` and `M2-SOURCE-REVIEW.md`. The source milestone is pushed and draft PR#2 is open.
+
 The following initial source-gate record is historical. It no longer prevents
 work. Current per-document closure and pending evidence will be recorded in
 `data/m2-inventory.json` and `PIN-MANIFEST-M2.md`.
@@ -19,7 +21,7 @@ work. Current per-document closure and pending evidence will be recorded in
 Date: 2026-12-09. Owner: Derek. Branch: `canadian-law-m2`.
 Base/head: `80579d1c69eed05602262bf28b9a86e2977c7d17`.
 
-## Current failed requirement
+## Historical failed requirement
 
 The M2 brief requires **consolidated current text**, sourced from **each scheduled
 document's consolidation on Justice Laws**, with authoritative French where it

@@ -81,6 +81,8 @@ Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`
 
 English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.
 
+Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.
+
 Sources: `sources/m2/uk-simple-uk-5-enacted.xml`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/uk-simple-uk-5.xml`
 
 Derived snapshot: `sources/derived/m2/CA1871.md`.
@@ -96,6 +98,8 @@ Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`
 ### 7. ParliamentCanadaAct1875
 
 English original; bilingual1982 repeal independently verified where applicable UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.
+
+Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.
 
 Sources: `sources/m2/uk-simple-uk-7.pdf`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/uk-simple-uk-7.xml`
 
@@ -115,6 +119,8 @@ Derived snapshot: `sources/derived/m2/AdjacentTerritoriesOrder1880.md`.
 
 English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.
 
+Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.
+
 Sources: `sources/m2/uk-simple-uk-9-enacted.xml`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/uk-simple-uk-9.xml`, `sources/m2/uk-simple-uk-9.pdf`
 
 Derived snapshot: `sources/derived/m2/CA1886.md`.
@@ -129,6 +135,8 @@ Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`
 ### 11. CanadianSpeakerAct1895
 
 UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982.
+
+Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.
 
 Sources: `sources/m2/repealed-uk-1895.pdf`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`
 
@@ -153,6 +161,8 @@ Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`
 
 English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.
 
+Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.
+
 Sources: `sources/m2/uk-simple-uk-14.pdf`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/uk-simple-uk-14.xml`
 
 Derived snapshot: `sources/derived/m2/CA1907.md`.
@@ -160,6 +170,8 @@ Derived snapshot: `sources/derived/m2/CA1907.md`.
 ### 15. CA1915
 
 English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.
+
+Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.
 
 Sources: `sources/m2/uk-simple-uk-15-enacted.xml`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/uk-simple-uk-15.xml`, `sources/m2/uk-simple-uk-15.pdf`
 
@@ -177,6 +189,8 @@ Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`
 
 English original; bilingual1982 repeal independently verified where applicable UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.
 
+Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.
+
 Sources: `sources/m2/uk-simple-uk-17-enacted.xml`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/uk-simple-uk-17.xml`
 
 Derived snapshot: `sources/derived/m2/StatuteWestminster1931.md`.
@@ -184,6 +198,8 @@ Derived snapshot: `sources/derived/m2/StatuteWestminster1931.md`.
 ### 18. CA1940
 
 English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.
+
+Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.
 
 Sources: `sources/m2/uk-simple-uk-18.pdf`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`
 
@@ -193,6 +209,8 @@ Derived snapshot: `sources/derived/m2/CA1940.md`.
 
 UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982.
 
+Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.
+
 Sources: `sources/m2/repealed-uk-1943.pdf`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`
 
 Derived snapshot: `sources/derived/m2/BNA1943.md`.
@@ -200,6 +218,8 @@ Derived snapshot: `sources/derived/m2/BNA1943.md`.
 ### 20. BNA1946
 
 UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982.
+
+Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.
 
 Sources: `sources/m2/repealed-uk-1946.pdf`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`
 
@@ -217,6 +237,8 @@ Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`
 
 UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982.
 
+Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.
+
 Sources: `sources/m2/repealed-uk-1949-no2.pdf`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`
 
 Derived snapshot: `sources/derived/m2/BNA1949No2.md`.
@@ -224,6 +246,8 @@ Derived snapshot: `sources/derived/m2/BNA1949No2.md`.
 ### 23. BNA1951
 
 UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982.
+
+Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.
 
 Sources: `sources/m2/repealed-uk-1951.pdf`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`
 
@@ -233,6 +257,8 @@ Derived snapshot: `sources/derived/m2/BNA1951.md`.
 
 Canadian Act enacted in English and French; authentic historical French retained in official RSC1985 Appendix II No.36, not the Committee redraft. Current repeal supplied by authoritative CA1982 English/French schedule.
 
+Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.
+
 Sources: `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`
 
 Derived snapshot: `sources/derived/m2/BNA1952.md`.
@@ -241,6 +267,8 @@ Derived snapshot: `sources/derived/m2/BNA1952.md`.
 
 English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.
 
+Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.
+
 Sources: `sources/m2/uk-simple-uk-25-enacted.xml`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/uk-simple-uk-25.xml`
 
 Derived snapshot: `sources/derived/m2/CA1960.md`.
@@ -248,6 +276,8 @@ Derived snapshot: `sources/derived/m2/CA1960.md`.
 ### 26. CA1964
 
 English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.
+
+Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.
 
 Sources: `sources/m2/uk-simple-uk-26-enacted.xml`, `sources/m2/rsc-appendices-1985.pdf`, `sources/semantics/61997ed1.html`, `sources/justice/fra-fulltext.html`, `sources/m2/uk-simple-uk-26.xml`
 

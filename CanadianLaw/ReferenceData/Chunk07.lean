@@ -16,6 +16,7 @@ def ref_I0326_0 : ResolvedReference corpus := {
   targetKey := "CA1982/55",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "article 55",
   startOffset := 208,
   endOffset := 218,
@@ -24,7 +25,8 @@ def ref_I0326_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0327_0 : ResolvedReference corpus := {
@@ -36,6 +38,7 @@ def ref_I0327_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "la présente loi",
   startOffset := 38,
   endOffset := 53,
@@ -44,7 +47,8 @@ def ref_I0327_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0328_0 : ResolvedReference corpus := {
@@ -56,6 +60,7 @@ def ref_I0328_0 : ResolvedReference corpus := {
   targetKey := "CA1982/59",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "article 59",
   startOffset := 18,
   endOffset := 28,
@@ -64,7 +69,8 @@ def ref_I0328_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0329_0 : ResolvedReference corpus := {
@@ -76,6 +82,7 @@ def ref_I0329_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "la présente loi",
   startOffset := 30,
   endOffset := 45,
@@ -84,7 +91,8 @@ def ref_I0329_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0330_0 : ResolvedReference corpus := {
@@ -96,6 +104,7 @@ def ref_I0330_0 : ResolvedReference corpus := {
   targetKey := "CA1982/23/1/a",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "Not in force in respect of Quebec under section 59; in force elsewhere.",
   quote := "alinéa 23(1)a)",
   startOffset := 2,
   endOffset := 16,
@@ -104,7 +113,8 @@ def ref_I0330_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0331_0 : ResolvedReference corpus := {
@@ -116,6 +126,7 @@ def ref_I0331_0 : ResolvedReference corpus := {
   targetKey := "CA1982/59/1",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "paragraphe (1)",
   startOffset := 25,
   endOffset := 39,
@@ -124,7 +135,8 @@ def ref_I0331_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0332_0 : ResolvedReference corpus := {
@@ -136,6 +148,7 @@ def ref_I0332_0 : ResolvedReference corpus := {
   targetKey := "CA1982/59",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Le présent article",
   startOffset := 0,
   endOffset := 18,
@@ -144,7 +157,8 @@ def ref_I0332_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0333_0 : ResolvedReference corpus := {
@@ -156,6 +170,7 @@ def ref_I0333_0 : ResolvedReference corpus := {
   targetKey := "CA1982/23/1/a",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "Not in force in respect of Quebec under section 59; in force elsewhere.",
   quote := "alinéa 23(1)a)",
   startOffset := 71,
   endOffset := 85,
@@ -164,7 +179,8 @@ def ref_I0333_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0334_0 : ResolvedReference corpus := {
@@ -176,6 +192,7 @@ def ref_I0334_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "la présente loi",
   startOffset := 105,
   endOffset := 120,
@@ -184,7 +201,8 @@ def ref_I0334_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0335_0 : ResolvedReference corpus := {
@@ -196,6 +214,7 @@ def ref_I0335_0 : ResolvedReference corpus := {
   targetKey := "CA1982/6/2",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "paragraphe (2)",
   startOffset := 25,
   endOffset := 39,
@@ -204,7 +223,8 @@ def ref_I0335_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0336_0 : ResolvedReference corpus := {
@@ -216,6 +236,7 @@ def ref_I0336_0 : ResolvedReference corpus := {
   targetKey := "CA1982/6/2",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "paragraphes (2) et (3)",
   startOffset := 4,
   endOffset := 26,
@@ -224,7 +245,8 @@ def ref_I0336_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0336_1 : ResolvedReference corpus := {
@@ -236,6 +258,7 @@ def ref_I0336_1 : ResolvedReference corpus := {
   targetKey := "CA1982/6/3",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "paragraphes (2) et (3)",
   startOffset := 4,
   endOffset := 26,
@@ -244,7 +267,8 @@ def ref_I0336_1 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0337_0 : ResolvedReference corpus := {
@@ -256,6 +280,7 @@ def ref_I0337_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "la présente loi",
   startOffset := 16,
   endOffset := 31,
@@ -264,7 +289,8 @@ def ref_I0337_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0338_0 : ResolvedReference corpus := {
@@ -276,6 +302,7 @@ def ref_I0338_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Loi constitutionnelle de 1982",
   startOffset := 34,
   endOffset := 63,
@@ -284,7 +311,8 @@ def ref_I0338_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0339_0 : ResolvedReference corpus := {
@@ -296,6 +324,7 @@ def ref_I0339_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "la présente loi",
   startOffset := 134,
   endOffset := 149,
@@ -304,7 +333,8 @@ def ref_I0339_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0340_0 : ResolvedReference corpus := {
@@ -316,6 +346,7 @@ def ref_I0340_0 : ResolvedReference corpus := {
   targetKey := "CA1982/part/I",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Charte canadienne des droits et libertés",
   startOffset := 8,
   endOffset := 48,
@@ -324,7 +355,8 @@ def ref_I0340_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0341_0 : ResolvedReference corpus := {
@@ -336,6 +368,7 @@ def ref_I0341_0 : ResolvedReference corpus := {
   targetKey := "CA1867/act",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Loi constitutionnelle de 1867",
   startOffset := 28,
   endOffset := 57,
@@ -344,7 +377,8 @@ def ref_I0341_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0342_0 : ResolvedReference corpus := {
@@ -356,6 +390,7 @@ def ref_I0342_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Loi constitutionnelle de 1982",
   startOffset := 13,
   endOffset := 42,
@@ -364,7 +399,8 @@ def ref_I0342_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0343_0 : ResolvedReference corpus := {
@@ -376,6 +412,7 @@ def ref_I0343_0 : ResolvedReference corpus := {
   targetKey := "CA1982/53",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "article 53",
   startOffset := 43,
   endOffset := 53,
@@ -384,7 +421,8 @@ def ref_I0343_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0344_0 : ResolvedReference corpus := {
@@ -396,6 +434,7 @@ def ref_I0344_0 : ResolvedReference corpus := {
   targetKey := "CA1867/act",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Loi constitutionnelle de 1867",
   startOffset := 77,
   endOffset := 106,
@@ -404,7 +443,8 @@ def ref_I0344_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0345_0 : ResolvedReference corpus := {
@@ -416,6 +456,7 @@ def ref_I0345_0 : ResolvedReference corpus := {
   targetKey := "CA1867/1",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "article 1",
   startOffset := 2,
   endOffset := 11,
@@ -424,7 +465,8 @@ def ref_I0345_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0346_0 : ResolvedReference corpus := {
@@ -436,6 +478,7 @@ def ref_I0346_0 : ResolvedReference corpus := {
   targetKey := "CA1867/act",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Loi constitutionnelle de 1867",
   startOffset := 72,
   endOffset := 101,
@@ -444,7 +487,8 @@ def ref_I0346_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0347_0 : ResolvedReference corpus := {
@@ -456,6 +500,7 @@ def ref_I0347_0 : ResolvedReference corpus := {
   targetKey := "CA1867/20",
   targetLanguage := .en,
   targetStatus := .repealed,
+  targetTerritorialQualification := "",
   quote := "article 20",
   startOffset := 2,
   endOffset := 12,
@@ -464,7 +509,8 @@ def ref_I0347_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0348_0 : ResolvedReference corpus := {
@@ -476,6 +522,7 @@ def ref_I0348_0 : ResolvedReference corpus := {
   targetKey := "CA1867/91/1",
   targetLanguage := .en,
   targetStatus := .repealed,
+  targetTerritorialQualification := "",
   quote := "catégorie 1 de l’article 91",
   startOffset := 3,
   endOffset := 30,
@@ -484,7 +531,8 @@ def ref_I0348_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0349_0 : ResolvedReference corpus := {
@@ -496,6 +544,7 @@ def ref_I0349_0 : ResolvedReference corpus := {
   targetKey := "CA1867/92/1",
   targetLanguage := .en,
   targetStatus := .repealed,
+  targetTerritorialQualification := "",
   quote := "catégorie 1 de l’article 92",
   startOffset := 3,
   endOffset := 30,
@@ -504,7 +553,8 @@ def ref_I0349_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0350_0 : ResolvedReference corpus := {
@@ -516,6 +566,7 @@ def ref_I0350_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Loi constitutionnelle de 1982",
   startOffset := 3,
   endOffset := 32,
@@ -524,7 +575,8 @@ def ref_I0350_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0351_0 : ResolvedReference corpus := {
@@ -536,6 +588,7 @@ def ref_I0351_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "annexe B",
   startOffset := 46,
   endOffset := 54,
@@ -544,7 +597,8 @@ def ref_I0351_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0352_0 : ResolvedReference corpus := {
@@ -556,6 +610,7 @@ def ref_I0352_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "ses dispositions",
   startOffset := 141,
   endOffset := 157,
@@ -564,7 +619,8 @@ def ref_I0352_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0353_0 : ResolvedReference corpus := {
@@ -576,6 +632,7 @@ def ref_I0353_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Loi constitutionnelle de 1982",
   startOffset := 82,
   endOffset := 111,
@@ -584,7 +641,8 @@ def ref_I0353_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0354_0 : ResolvedReference corpus := {
@@ -596,6 +654,7 @@ def ref_I0354_0 : ResolvedReference corpus := {
   targetKey := "CanadaAct1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "la présente loi",
   startOffset := 37,
   endOffset := 52,
@@ -604,7 +663,8 @@ def ref_I0354_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0355_0 : ResolvedReference corpus := {
@@ -616,6 +676,7 @@ def ref_I0355_0 : ResolvedReference corpus := {
   targetKey := "CanadaAct1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "annexe A",
   startOffset := 68,
   endOffset := 76,
@@ -624,7 +685,8 @@ def ref_I0355_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0356_0 : ResolvedReference corpus := {
@@ -636,6 +698,7 @@ def ref_I0356_0 : ResolvedReference corpus := {
   targetKey := "CanadaAct1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "la présente loi",
   startOffset := 16,
   endOffset := 31,
@@ -644,7 +707,8 @@ def ref_I0356_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0357_0 : ResolvedReference corpus := {
@@ -656,6 +720,7 @@ def ref_I0357_0 : ResolvedReference corpus := {
   targetKey := "CanadaAct1982/act",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Loi de 1982 sur le Canada",
   startOffset := 34,
   endOffset := 59,
@@ -664,7 +729,8 @@ def ref_I0357_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0358_0 : ResolvedReference corpus := {
@@ -676,6 +742,7 @@ def ref_I0358_0 : ResolvedReference corpus := {
   targetKey := "CanadaAct1982/1",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "dispositions énoncées ci-après",
   startOffset := 185,
   endOffset := 215,
@@ -684,7 +751,8 @@ def ref_I0358_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0358_1 : ResolvedReference corpus := {
@@ -696,6 +764,7 @@ def ref_I0358_1 : ResolvedReference corpus := {
   targetKey := "CanadaAct1982/2",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "dispositions énoncées ci-après",
   startOffset := 185,
   endOffset := 215,
@@ -704,7 +773,8 @@ def ref_I0358_1 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0358_2 : ResolvedReference corpus := {
@@ -716,6 +786,7 @@ def ref_I0358_2 : ResolvedReference corpus := {
   targetKey := "CanadaAct1982/3",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "dispositions énoncées ci-après",
   startOffset := 185,
   endOffset := 215,
@@ -724,7 +795,8 @@ def ref_I0358_2 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0358_3 : ResolvedReference corpus := {
@@ -736,6 +808,7 @@ def ref_I0358_3 : ResolvedReference corpus := {
   targetKey := "CanadaAct1982/4",
   targetLanguage := .fr,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "dispositions énoncées ci-après",
   startOffset := 185,
   endOffset := 215,
@@ -744,7 +817,8 @@ def ref_I0358_3 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 end CanadianLaw

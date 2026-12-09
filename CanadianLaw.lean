@@ -4,3 +4,9 @@ import CanadianLaw.Charter
 import CanadianLaw.Correspondence
 import CanadianLaw.SemanticBridge
 import CanadianLaw.Audit
+import CanadianLaw.JoinedCorpus
+import CanadianLaw.ScheduleInventory
+import CanadianLaw.ScheduledParents
+import CanadianLaw.JoinedUniqueness
+import CanadianLaw.ScheduledSemantics
+import CanadianLaw.JoinedReferences

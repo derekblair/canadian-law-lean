@@ -13,10 +13,240 @@
 'CanadianLaw.bilingual_numbering_parts_status' does not depend on any axioms
 'CanadianLaw.bilingual_reference_comparison' depends on axioms: [propext, Quot.sound]
 'CanadianLaw.literal_graphs_are_not_identical' depends on axioms: [propext, Quot.sound]
+'CanadianLaw.scheduled_corpus_size' does not depend on any axioms
+'CanadianLaw.joined_corpus_size' does not depend on any axioms
+'CanadianLaw.joined_m1_prefix' depends on axioms: [propext]
+'CanadianLaw.scheduled_all_keys_qualified' depends on axioms: [propext]
+'CanadianLaw.joined_all_keys_qualified' depends on axioms: [propext]
+'CanadianLaw.scheduled_source_records_present' does not depend on any axioms
+'CanadianLaw.joined_resolved_edge_count' depends on axioms: [propext, Quot.sound]
+'CanadianLaw.joined_every_internal_reference_resolves' depends on axioms: [propext, Quot.sound]
+'CanadianLaw.joined_references_preserve_territorial_qualification' depends on axioms: [propext, Quot.sound]
+'CanadianLaw.joined_external_reference_count' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.agree000' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree001' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree002' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm002' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree003' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm003' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree004' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm004' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree005' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree006' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm006' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree007' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm007' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree008' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm008' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree009' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm009' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree010' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm010' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree011' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm011' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree012' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm012' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree013' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree014' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree015' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm015' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree016' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm016' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree017' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm017' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree018' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm018' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree019' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm019' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree020' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm020' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree021' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm021' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree022' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm022' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree023' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm023' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree024' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree025' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm025' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree026' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm026' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree027' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm027' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree028' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree029' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree030' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree031' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm031' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree032' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm032' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree033' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm033' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree034' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm034' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree035' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm035' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree036' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm036' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree037' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm037' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree038' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm038' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree039' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm039' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree040' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm040' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree041' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm041' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree042' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm042' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree043' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm043' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree044' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm044' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree045' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm045' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree000' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree001' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree002' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm002' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree003' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm003' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree004' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm004' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree005' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree006' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm006' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree007' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm007' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree008' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm008' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree009' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm009' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree010' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm010' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree011' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm011' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree012' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm012' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree013' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree014' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree015' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm015' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree016' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm016' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree017' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm017' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree018' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm018' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree019' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm019' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree020' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm020' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree021' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm021' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree022' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm022' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree023' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm023' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree024' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree025' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm025' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree026' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm026' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree027' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm027' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree028' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree029' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree030' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree031' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm031' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree032' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm032' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree033' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm033' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree034' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm034' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree035' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm035' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree036' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm036' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree037' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm037' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree038' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm038' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree039' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm039' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree040' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm040' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree041' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm041' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree042' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm042' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree043' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm043' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree044' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm044' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.codes_agree' depends on axioms: [propext]
+'CanadianLaw.JoinedUniquenessCertificate.sorted_increasing' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.codes_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.compact_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.coordinates_agree' does not depend on any axioms
+'CanadianLaw.joined_no_coordinate_collisions' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CanadianLaw.ResolvedReference.resolves' depends on axioms: [propext, Quot.sound]
+'CanadianLaw.ResolvedReference.resolvesQualified' depends on axioms: [propext, Quot.sound]
 'CanadianLaw.resolved_edge_count' depends on axioms: [propext, Quot.sound]
 'CanadianLaw.every_internal_reference_resolves' depends on axioms: [propext, Quot.sound]
 'CanadianLaw.external_reference_count' does not depend on any axioms
+'CanadianLaw.ScheduledCoverage.schedule_inventory_exactly_thirty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.ScheduledCoverage.schedule_document_identities_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.ScheduledCoverage.closure_partition_exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.ScheduledCoverage.only_row_one_is_m1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.ScheduledCoverage.closed_schedule_documents_present' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.ScheduledCoverage.section52_2_a_documents_present' depends on axioms: [propext]
+'CanadianLaw.ScheduledCoverage.every_joined_node_traces_to_included_document' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.ScheduledCoverage.pending_documents_have_no_joined_nodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.ScheduledCoverage.section52_ab_closed_subset_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.ScheduledCoverage.closure_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.ScheduledCoverage.full_schedule_document_coverage_not_claimed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.scheduled_parent_certificate_length' does not depend on any axioms
+'CanadianLaw.scheduled_parents_resolve' depends on axioms: [propext]
+'CanadianLaw.ScheduledSemantics.retirement_sources_checked' does not depend on any axioms
+'CanadianLaw.ScheduledSemantics.historical_senate_sources_checked' does not depend on any axioms
+'CanadianLaw.ScheduledSemantics.source_linked_retirement_threshold' does not depend on any axioms
+'CanadianLaw.ScheduledSemantics.source_linked_historical_senate_arithmetic' does not depend on any axioms
 'CanadianLaw.SemanticBridge.s91_source_classes_match' depends on axioms: [propext]
 'CanadianLaw.SemanticBridge.s92_source_classes_match' depends on axioms: [propext]
 'CanadianLaw.SemanticBridge.s92A_source_enumerations_match' does not depend on any axioms

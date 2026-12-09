@@ -33,16 +33,23 @@ def run(args,log=None):
 
 
 def main():
-    generated=list((ROOT/'data').glob('*.json'))+list((ROOT/'CanadianLaw').rglob('*.lean'))
-    generated+=list((ROOT/'sources/derived').glob('*'))
+    generated=list((ROOT/'data').rglob('*.json'))+list((ROOT/'CanadianLaw').rglob('*.lean'))
+    generated += [p for p in (ROOT/'sources/derived').rglob('*') if p.is_file()]
     generated += [ROOT/'sources/MANIFEST.md',ROOT/'sources/MANIFEST.json',
-                  ROOT/'PIN-MANIFEST.md',ROOT/'REFERENCE-REVIEW.md',OUT/'theorems.json']
+                  ROOT/'sources/m2/MANIFEST.md',ROOT/'sources/m2/MANIFEST.json',
+                  ROOT/'PIN-MANIFEST.md',ROOT/'REFERENCE-REVIEW.md',OUT/'theorems.json',
+                  ROOT/'PIN-MANIFEST-M2.md',ROOT/'M2-REFERENCE-REVIEW.md',ROOT/'M2-FAULT-DETAILS.md']
     before={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in generated}
+    run(['python3','tools/snapshot_m2.py','--verify'])
     scripts=['source_manifest.py','source_audit.py','extract_corpus.py','update_counts.py','extract_references.py',
              'generate_lean.py','generate_references_lean.py']
     if (ROOT/'tools/generate_uniqueness.py').exists():scripts.append('generate_uniqueness.py')
-    scripts.append('generate_audit.py')
+    scripts += ['extract_m2_inventory.py','m2_repealed.py','m2_uk_simple.py','m2_canadian_small.py',
+                'm2_other.py','m2_complex.py','assemble_m2.py','generate_m2_lean.py',
+                'extract_m2_new_references.py','assemble_m2_references.py','m2_fault_report.py']
     for script in scripts:run(['python3','tools/'+script])
+    run(['python3','tools/generate_references_lean.py','--joined'])
+    run(['python3','tools/generate_audit.py'])
     run(['python3','tools/pdf_inventory.py','--html-inventory','data/section-inventory.json'])
     changed=[p for p,digest in before.items() if hashlib.sha256((ROOT/p).read_bytes()).hexdigest()!=digest]
     if changed:raise SystemExit('Generated files were stale: '+', '.join(changed))
@@ -71,11 +78,15 @@ def main():
     bad={name:axs for name,axs in found.items() if set(axs)-allowed}
     if bad:raise SystemExit('Unexpected axioms: '+repr(bad))
     pdf=ROOT/'paper/preprint.pdf'
+    run(['bash','tools/build_paper.sh'],'paper-build.log')
     if not pdf.exists():raise SystemExit('Paper PDF missing')
     run(['pdfinfo',str(pdf)],'pdfinfo.log')
     corpus=json.loads((ROOT/'data/corpus.json').read_text())
     refs=json.loads((ROOT/'data/references.json').read_text())
-    faults=len(re.findall(r'^## F\d{3}',(ROOT/'FAULTS.md').read_text(),re.M))
+    faults=len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+)',(ROOT/'FAULTS.md').read_text(),re.M))
+    scheduled=json.loads((ROOT/'data/m2-corpus.json').read_text())
+    inventory=json.loads((ROOT/'data/m2-inventory.json').read_text())
+    joined_refs=json.loads((ROOT/'data/m2-references.json').read_text())
     result=dict(verified_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
         lean_version=run(['lean','--version']).strip(),clean_build_exit_code=0,forbidden_proof_count=0,
         named_theorems=len(expected),axiom_audit='PASS: all dependencies are permitted standard axioms',
@@ -83,6 +94,10 @@ def main():
         unique_sections=len({r['key'] for r in corpus if r['kind']=='section'}),
         internal_occurrences=len(refs['internal']),resolved_reference_edges=sum(len(r['target_keys']) for r in refs['internal']),
         external_occurrences=len(refs['external']),fault_catalogue_entries=faults,
+        m2_inventory=inventory['counts'],m2_provision_instances=len(scheduled),
+        joined_provision_instances=len(corpus)+len(scheduled),joined_references=joined_refs['counts'],
+        completeness_theorem='CanadianLaw.ScheduledCoverage.section52_ab_closed_subset_coverage',
+        coverage_scope='M1 plus20 source-closed additions;9 pending documents explicitly excluded',
         pdf_sha256=hashlib.sha256(pdf.read_bytes()).hexdigest(),reproducibility='PASS')
     (OUT/'result.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({k:v for k,v in result.items() if k!='axiom_dependencies'},indent=2))

@@ -300,6 +300,7 @@
         "scope": "English original plus authoritative French1982 replacement short-title slice",
         "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
       },
+      "closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/CA1871.md",
       "derived_snapshot_sha256": "96177fb9735db7c32da36479fda2912affe27670fc063b9fcad85b6669236897"
@@ -433,6 +434,7 @@
         "scope": "English original; bilingual1982 repeal independently verified where applicable",
         "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
       },
+      "closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/ParliamentCanadaAct1875.md",
       "derived_snapshot_sha256": "7936c2703b22864ffe5403913606ffa82de6b7937d166395e0cd14f0105f4ff7"
@@ -554,6 +556,7 @@
         "scope": "English original plus authoritative French1982 replacement short-title slice",
         "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
       },
+      "closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/CA1886.md",
       "derived_snapshot_sha256": "4cbc99f26004e9372f9084db3834f0612e4346fd6f5f0e2766163363d95d92a7"
@@ -695,6 +698,7 @@
         ],
         "basis": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982."
       },
+      "closure_basis": "Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/CanadianSpeakerAct1895.md",
       "derived_snapshot_sha256": "08607bb3162bbb7f29e76329436240ca3255fc6cd5e30ef0aa8459e8324d4a45"
@@ -918,6 +922,7 @@
         "scope": "English original plus authoritative French1982 replacement short-title slice",
         "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
       },
+      "closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/CA1907.md",
       "derived_snapshot_sha256": "c2f3883c21ab7172b83af7a42b28e39eaf87450db4715f613634af70279d9bc3"
@@ -999,6 +1004,7 @@
         "scope": "English original plus authoritative French1982 replacement short-title slice",
         "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
       },
+      "closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/CA1915.md",
       "derived_snapshot_sha256": "3c2dfd18a859cf7fd806e5b64dfa1bd6b0fc913bf88685110021504a28dd8509"
@@ -1184,6 +1190,7 @@
         "scope": "English original; bilingual1982 repeal independently verified where applicable",
         "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
       },
+      "closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/StatuteWestminster1931.md",
       "derived_snapshot_sha256": "a64299bfcc805f193befab98a72a235dda801b664ef06588c2fd94ae86e838a1"
@@ -1256,6 +1263,7 @@
         "scope": "English original plus authoritative French1982 replacement short-title slice",
         "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
       },
+      "closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/CA1940.md",
       "derived_snapshot_sha256": "102ca93300068624420c56cde59adf280225b6e539e47c59fe3e079587733f5b"
@@ -1335,6 +1343,7 @@
         ],
         "basis": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982."
       },
+      "closure_basis": "Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/BNA1943.md",
       "derived_snapshot_sha256": "71e18204054cf198ed7caa70ad107cca573f986be69a57931ecad27345fbce84"
@@ -1416,6 +1425,7 @@
         ],
         "basis": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982."
       },
+      "closure_basis": "Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/BNA1946.md",
       "derived_snapshot_sha256": "fcd391dd2f427d38d5b89d2f76ee6efc3f157dc739c0b9df228dcee319039be4"
@@ -1569,6 +1579,7 @@
         ],
         "basis": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982."
       },
+      "closure_basis": "Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/BNA1949No2.md",
       "derived_snapshot_sha256": "90e7f5d6f6519bdd667de9e2fa4783dc59c12f8807a358e23f9a6a8908512992"
@@ -1649,6 +1660,7 @@
         ],
         "basis": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982."
       },
+      "closure_basis": "Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/BNA1951.md",
       "derived_snapshot_sha256": "54c0935d801b24242af4fa7d34da510c70a06c44f8c59bd9574e2e04de5e9815"
@@ -1729,6 +1741,7 @@
         ],
         "basis": "Canadian Act enacted in English and French; authentic historical French retained in official RSC1985 Appendix II No.36, not the Committee redraft. Current repeal supplied by authoritative CA1982 English/French schedule."
       },
+      "closure_basis": "Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/BNA1952.md",
       "derived_snapshot_sha256": "28f0244ae0e9e25a38880f50ed5752539ee277ec098d7d668cb3512d121a5b2e"
@@ -1804,6 +1817,7 @@
         "scope": "English original plus authoritative French1982 replacement short-title slice",
         "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
       },
+      "closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/CA1960.md",
       "derived_snapshot_sha256": "23305e50408a073ae6cbfa28ec32fba5004a1ab646a1a062dc5ea647178027aa"
@@ -1877,6 +1891,7 @@
         "scope": "English original plus authoritative French1982 replacement short-title slice",
         "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
       },
+      "closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
       "representation": "DERIVED consolidation",
       "derived_snapshot": "sources/derived/m2/CA1964.md",
       "derived_snapshot_sha256": "aa621ede2a4e6fea1767e34f5d0c49a51e19371adf418661486389819b7ae293"

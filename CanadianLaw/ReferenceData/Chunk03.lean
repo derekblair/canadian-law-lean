@@ -16,6 +16,7 @@ def ref_I0139_3 : ResolvedReference corpus := {
   targetKey := "CA1982/10",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "sections 7 to 15",
   startOffset := 236,
   endOffset := 252,
@@ -24,7 +25,8 @@ def ref_I0139_3 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0139_4 : ResolvedReference corpus := {
@@ -36,6 +38,7 @@ def ref_I0139_4 : ResolvedReference corpus := {
   targetKey := "CA1982/11",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "sections 7 to 15",
   startOffset := 236,
   endOffset := 252,
@@ -44,7 +47,8 @@ def ref_I0139_4 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0139_5 : ResolvedReference corpus := {
@@ -56,6 +60,7 @@ def ref_I0139_5 : ResolvedReference corpus := {
   targetKey := "CA1982/12",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "sections 7 to 15",
   startOffset := 236,
   endOffset := 252,
@@ -64,7 +69,8 @@ def ref_I0139_5 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0139_6 : ResolvedReference corpus := {
@@ -76,6 +82,7 @@ def ref_I0139_6 : ResolvedReference corpus := {
   targetKey := "CA1982/13",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "sections 7 to 15",
   startOffset := 236,
   endOffset := 252,
@@ -84,7 +91,8 @@ def ref_I0139_6 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0139_7 : ResolvedReference corpus := {
@@ -96,6 +104,7 @@ def ref_I0139_7 : ResolvedReference corpus := {
   targetKey := "CA1982/14",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "sections 7 to 15",
   startOffset := 236,
   endOffset := 252,
@@ -104,7 +113,8 @@ def ref_I0139_7 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0139_8 : ResolvedReference corpus := {
@@ -116,6 +126,7 @@ def ref_I0139_8 : ResolvedReference corpus := {
   targetKey := "CA1982/15",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "sections 7 to 15",
   startOffset := 236,
   endOffset := 252,
@@ -124,7 +135,8 @@ def ref_I0139_8 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0140_0 : ResolvedReference corpus := {
@@ -136,6 +148,7 @@ def ref_I0140_0 : ResolvedReference corpus := {
   targetKey := "CA1982/part/I",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "this Charter",
   startOffset := 256,
   endOffset := 268,
@@ -144,7 +157,8 @@ def ref_I0140_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0141_0 : ResolvedReference corpus := {
@@ -156,6 +170,7 @@ def ref_I0141_0 : ResolvedReference corpus := {
   targetKey := "CA1982/33",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "this section",
   startOffset := 77,
   endOffset := 89,
@@ -164,7 +179,8 @@ def ref_I0141_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0142_0 : ResolvedReference corpus := {
@@ -176,6 +192,7 @@ def ref_I0142_0 : ResolvedReference corpus := {
   targetKey := "CA1982/part/I",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "this Charter",
   startOffset := 171,
   endOffset := 183,
@@ -184,7 +201,8 @@ def ref_I0142_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0143_0 : ResolvedReference corpus := {
@@ -196,6 +214,7 @@ def ref_I0143_0 : ResolvedReference corpus := {
   targetKey := "CA1982/33/1",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection (1)",
   startOffset := 25,
   endOffset := 39,
@@ -204,7 +223,8 @@ def ref_I0143_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0144_0 : ResolvedReference corpus := {
@@ -216,6 +236,7 @@ def ref_I0144_0 : ResolvedReference corpus := {
   targetKey := "CA1982/33/1",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection (1)",
   startOffset := 82,
   endOffset := 96,
@@ -224,7 +245,8 @@ def ref_I0144_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0145_0 : ResolvedReference corpus := {
@@ -236,6 +258,7 @@ def ref_I0145_0 : ResolvedReference corpus := {
   targetKey := "CA1982/33/3",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Subsection (3)",
   startOffset := 0,
   endOffset := 14,
@@ -244,7 +267,8 @@ def ref_I0145_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0146_0 : ResolvedReference corpus := {
@@ -256,6 +280,7 @@ def ref_I0146_0 : ResolvedReference corpus := {
   targetKey := "CA1982/33/4",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection (4)",
   startOffset := 63,
   endOffset := 77,
@@ -264,7 +289,8 @@ def ref_I0146_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0147_0 : ResolvedReference corpus := {
@@ -276,6 +302,7 @@ def ref_I0147_0 : ResolvedReference corpus := {
   targetKey := "CA1982/part/I",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "This Part",
   startOffset := 0,
   endOffset := 9,
@@ -284,7 +311,8 @@ def ref_I0147_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0148_0 : ResolvedReference corpus := {
@@ -296,6 +324,7 @@ def ref_I0148_0 : ResolvedReference corpus := {
   targetKey := "CA1982/part/I",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Canadian Charter of Rights and Freedoms",
   startOffset := 30,
   endOffset := 69,
@@ -304,7 +333,8 @@ def ref_I0148_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0149_0 : ResolvedReference corpus := {
@@ -316,6 +346,7 @@ def ref_I0149_0 : ResolvedReference corpus := {
   targetKey := "CA1867/91/24",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Class 24 of section 91 of the Constitution Act, 1867",
   startOffset := 125,
   endOffset := 177,
@@ -324,7 +355,8 @@ def ref_I0149_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0150_0 : ResolvedReference corpus := {
@@ -336,6 +368,7 @@ def ref_I0150_0 : ResolvedReference corpus := {
   targetKey := "CA1982/25",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "section 25",
   startOffset := 182,
   endOffset := 192,
@@ -344,7 +377,8 @@ def ref_I0150_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0151_0 : ResolvedReference corpus := {
@@ -356,6 +390,7 @@ def ref_I0151_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "this Act",
   startOffset := 196,
   endOffset := 204,
@@ -364,7 +399,8 @@ def ref_I0151_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0152_0 : ResolvedReference corpus := {
@@ -376,6 +412,7 @@ def ref_I0152_0 : ResolvedReference corpus := {
   targetKey := "CA1982/part/II",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "this Part",
   startOffset := 211,
   endOffset := 220,
@@ -384,7 +421,8 @@ def ref_I0152_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0153_0 : ResolvedReference corpus := {
@@ -396,6 +434,7 @@ def ref_I0153_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "this Act",
   startOffset := 3,
   endOffset := 11,
@@ -404,7 +443,8 @@ def ref_I0153_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0154_0 : ResolvedReference corpus := {
@@ -416,6 +456,7 @@ def ref_I0154_0 : ResolvedReference corpus := {
   targetKey := "CA1982/35/1",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection (1)",
   startOffset := 26,
   endOffset := 40,
@@ -424,7 +465,8 @@ def ref_I0154_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0155_0 : ResolvedReference corpus := {
@@ -436,6 +478,7 @@ def ref_I0155_0 : ResolvedReference corpus := {
   targetKey := "CA1982/act",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "this Act",
   startOffset := 39,
   endOffset := 47,
@@ -444,7 +487,8 @@ def ref_I0155_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0156_0 : ResolvedReference corpus := {
@@ -456,6 +500,7 @@ def ref_I0156_0 : ResolvedReference corpus := {
   targetKey := "CA1982/35/1",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection (1)",
   startOffset := 97,
   endOffset := 111,
@@ -464,7 +509,8 @@ def ref_I0156_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0157_0 : ResolvedReference corpus := {
@@ -476,6 +522,7 @@ def ref_I0157_0 : ResolvedReference corpus := {
   targetKey := "CA1982/38/1",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection (1)",
   startOffset := 24,
   endOffset := 38,
@@ -484,7 +531,8 @@ def ref_I0157_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0158_0 : ResolvedReference corpus := {
@@ -496,6 +544,7 @@ def ref_I0158_0 : ResolvedReference corpus := {
   targetKey := "CA1982/38/1",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection (1)",
   startOffset := 343,
   endOffset := 357,
@@ -504,7 +553,8 @@ def ref_I0158_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0159_0 : ResolvedReference corpus := {
@@ -516,6 +566,7 @@ def ref_I0159_0 : ResolvedReference corpus := {
   targetKey := "CA1982/38/2",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection (2)",
   startOffset := 28,
   endOffset := 42,
@@ -524,7 +575,8 @@ def ref_I0159_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0160_0 : ResolvedReference corpus := {
@@ -536,6 +588,7 @@ def ref_I0160_0 : ResolvedReference corpus := {
   targetKey := "CA1982/38/3",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection (3)",
   startOffset := 49,
   endOffset := 63,
@@ -544,7 +597,8 @@ def ref_I0160_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0161_0 : ResolvedReference corpus := {
@@ -556,6 +610,7 @@ def ref_I0161_0 : ResolvedReference corpus := {
   targetKey := "CA1982/38/1",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection 38(1)",
   startOffset := 41,
   endOffset := 57,
@@ -564,7 +619,8 @@ def ref_I0161_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0162_0 : ResolvedReference corpus := {
@@ -576,6 +632,7 @@ def ref_I0162_0 : ResolvedReference corpus := {
   targetKey := "CA1982/38/1",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection 38(1)",
   startOffset := 41,
   endOffset := 57,
@@ -584,7 +641,8 @@ def ref_I0162_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0163_0 : ResolvedReference corpus := {
@@ -596,6 +654,7 @@ def ref_I0163_0 : ResolvedReference corpus := {
   targetKey := "CA1982/38/1",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection 38(1)",
   startOffset := 33,
   endOffset := 49,
@@ -604,7 +663,8 @@ def ref_I0163_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0164_0 : ResolvedReference corpus := {
@@ -616,6 +676,7 @@ def ref_I0164_0 : ResolvedReference corpus := {
   targetKey := "CA1982/41/a",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "following matters",
   startOffset := 62,
   endOffset := 79,
@@ -624,7 +685,8 @@ def ref_I0164_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0164_1 : ResolvedReference corpus := {
@@ -636,6 +698,7 @@ def ref_I0164_1 : ResolvedReference corpus := {
   targetKey := "CA1982/41/b",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "following matters",
   startOffset := 62,
   endOffset := 79,
@@ -644,7 +707,8 @@ def ref_I0164_1 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0164_2 : ResolvedReference corpus := {
@@ -656,6 +720,7 @@ def ref_I0164_2 : ResolvedReference corpus := {
   targetKey := "CA1982/41/c",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "following matters",
   startOffset := 62,
   endOffset := 79,
@@ -664,7 +729,8 @@ def ref_I0164_2 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0164_3 : ResolvedReference corpus := {
@@ -676,6 +742,7 @@ def ref_I0164_3 : ResolvedReference corpus := {
   targetKey := "CA1982/41/d",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "following matters",
   startOffset := 62,
   endOffset := 79,
@@ -684,7 +751,8 @@ def ref_I0164_3 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0164_4 : ResolvedReference corpus := {
@@ -696,6 +764,7 @@ def ref_I0164_4 : ResolvedReference corpus := {
   targetKey := "CA1982/41/e",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "following matters",
   startOffset := 62,
   endOffset := 79,
@@ -704,7 +773,8 @@ def ref_I0164_4 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0165_0 : ResolvedReference corpus := {
@@ -716,6 +786,7 @@ def ref_I0165_0 : ResolvedReference corpus := {
   targetKey := "CA1982/part/V",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "this Part",
   startOffset := 172,
   endOffset := 181,
@@ -724,7 +795,8 @@ def ref_I0165_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0166_0 : ResolvedReference corpus := {
@@ -736,6 +808,7 @@ def ref_I0166_0 : ResolvedReference corpus := {
   targetKey := "CA1982/43",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "section 43",
   startOffset := 11,
   endOffset := 21,
@@ -744,7 +817,8 @@ def ref_I0166_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0167_0 : ResolvedReference corpus := {
@@ -756,6 +830,7 @@ def ref_I0167_0 : ResolvedReference corpus := {
   targetKey := "CA1982/part/V",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "this Part",
   startOffset := 16,
   endOffset := 25,
@@ -764,7 +839,8 @@ def ref_I0167_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0168_0 : ResolvedReference corpus := {
@@ -776,6 +852,7 @@ def ref_I0168_0 : ResolvedReference corpus := {
   targetKey := "CA1982/42/1/a",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "following matters",
   startOffset := 62,
   endOffset := 79,
@@ -784,7 +861,8 @@ def ref_I0168_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0168_1 : ResolvedReference corpus := {
@@ -796,6 +874,7 @@ def ref_I0168_1 : ResolvedReference corpus := {
   targetKey := "CA1982/42/1/b",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "following matters",
   startOffset := 62,
   endOffset := 79,
@@ -804,7 +883,8 @@ def ref_I0168_1 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0168_2 : ResolvedReference corpus := {
@@ -816,6 +896,7 @@ def ref_I0168_2 : ResolvedReference corpus := {
   targetKey := "CA1982/42/1/c",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "following matters",
   startOffset := 62,
   endOffset := 79,
@@ -824,7 +905,8 @@ def ref_I0168_2 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0168_3 : ResolvedReference corpus := {
@@ -836,6 +918,7 @@ def ref_I0168_3 : ResolvedReference corpus := {
   targetKey := "CA1982/42/1/d",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "following matters",
   startOffset := 62,
   endOffset := 79,
@@ -844,7 +927,8 @@ def ref_I0168_3 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0168_4 : ResolvedReference corpus := {
@@ -856,6 +940,7 @@ def ref_I0168_4 : ResolvedReference corpus := {
   targetKey := "CA1982/42/1/e",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "following matters",
   startOffset := 62,
   endOffset := 79,
@@ -864,7 +949,8 @@ def ref_I0168_4 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0168_5 : ResolvedReference corpus := {
@@ -876,6 +962,7 @@ def ref_I0168_5 : ResolvedReference corpus := {
   targetKey := "CA1982/42/1/f",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "following matters",
   startOffset := 62,
   endOffset := 79,
@@ -884,7 +971,8 @@ def ref_I0168_5 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0169_0 : ResolvedReference corpus := {
@@ -896,6 +984,7 @@ def ref_I0169_0 : ResolvedReference corpus := {
   targetKey := "CA1982/38/1",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection 38(1)",
   startOffset := 116,
   endOffset := 132,
@@ -904,7 +993,8 @@ def ref_I0169_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0170_0 : ResolvedReference corpus := {
@@ -916,6 +1006,7 @@ def ref_I0170_0 : ResolvedReference corpus := {
   targetKey := "CA1982/41/d",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "paragraph 41(d)",
   startOffset := 11,
   endOffset := 26,
@@ -924,7 +1015,8 @@ def ref_I0170_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0171_0 : ResolvedReference corpus := {
@@ -936,6 +1028,7 @@ def ref_I0171_0 : ResolvedReference corpus := {
   targetKey := "CA1982/38/2",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Subsections 38(2) to (4)",
   startOffset := 0,
   endOffset := 24,
@@ -944,7 +1037,8 @@ def ref_I0171_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0171_1 : ResolvedReference corpus := {
@@ -956,6 +1050,7 @@ def ref_I0171_1 : ResolvedReference corpus := {
   targetKey := "CA1982/38/3",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Subsections 38(2) to (4)",
   startOffset := 0,
   endOffset := 24,
@@ -964,7 +1059,8 @@ def ref_I0171_1 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0171_2 : ResolvedReference corpus := {
@@ -976,6 +1072,7 @@ def ref_I0171_2 : ResolvedReference corpus := {
   targetKey := "CA1982/38/4",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "Subsections 38(2) to (4)",
   startOffset := 0,
   endOffset := 24,
@@ -984,7 +1081,8 @@ def ref_I0171_2 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0172_0 : ResolvedReference corpus := {
@@ -996,6 +1094,7 @@ def ref_I0172_0 : ResolvedReference corpus := {
   targetKey := "CA1982/42/1",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection (1)",
   startOffset := 101,
   endOffset := 115,
@@ -1004,7 +1103,8 @@ def ref_I0172_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0173_0 : ResolvedReference corpus := {
@@ -1016,6 +1116,7 @@ def ref_I0173_0 : ResolvedReference corpus := {
   targetKey := "CA1982/41",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "sections 41 and 42",
   startOffset := 11,
   endOffset := 29,
@@ -1024,7 +1125,8 @@ def ref_I0173_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0173_1 : ResolvedReference corpus := {
@@ -1036,6 +1138,7 @@ def ref_I0173_1 : ResolvedReference corpus := {
   targetKey := "CA1982/42",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "sections 41 and 42",
   startOffset := 11,
   endOffset := 29,
@@ -1044,7 +1147,8 @@ def ref_I0173_1 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0174_0 : ResolvedReference corpus := {
@@ -1056,6 +1160,7 @@ def ref_I0174_0 : ResolvedReference corpus := {
   targetKey := "CA1982/41",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "section 41",
   startOffset := 11,
   endOffset := 21,
@@ -1064,7 +1169,8 @@ def ref_I0174_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0175_0 : ResolvedReference corpus := {
@@ -1076,6 +1182,7 @@ def ref_I0175_0 : ResolvedReference corpus := {
   targetKey := "CA1982/38",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "sections 38, 41, 42 and 43",
   startOffset := 35,
   endOffset := 61,
@@ -1084,7 +1191,8 @@ def ref_I0175_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0175_1 : ResolvedReference corpus := {
@@ -1096,6 +1204,7 @@ def ref_I0175_1 : ResolvedReference corpus := {
   targetKey := "CA1982/41",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "sections 38, 41, 42 and 43",
   startOffset := 35,
   endOffset := 61,
@@ -1104,7 +1213,8 @@ def ref_I0175_1 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0175_2 : ResolvedReference corpus := {
@@ -1116,6 +1226,7 @@ def ref_I0175_2 : ResolvedReference corpus := {
   targetKey := "CA1982/42",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "sections 38, 41, 42 and 43",
   startOffset := 35,
   endOffset := 61,
@@ -1124,7 +1235,8 @@ def ref_I0175_2 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0175_3 : ResolvedReference corpus := {
@@ -1136,6 +1248,7 @@ def ref_I0175_3 : ResolvedReference corpus := {
   targetKey := "CA1982/43",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "sections 38, 41, 42 and 43",
   startOffset := 35,
   endOffset := 61,
@@ -1144,7 +1257,8 @@ def ref_I0175_3 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0176_0 : ResolvedReference corpus := {
@@ -1156,6 +1270,7 @@ def ref_I0176_0 : ResolvedReference corpus := {
   targetKey := "CA1982/part/V",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "this Part",
   startOffset := 48,
   endOffset := 57,
@@ -1164,7 +1279,8 @@ def ref_I0176_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0177_0 : ResolvedReference corpus := {
@@ -1176,6 +1292,7 @@ def ref_I0177_0 : ResolvedReference corpus := {
   targetKey := "CA1982/38",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "section 38, 41, 42 or 43",
   startOffset := 70,
   endOffset := 94,
@@ -1184,7 +1301,8 @@ def ref_I0177_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0177_1 : ResolvedReference corpus := {
@@ -1196,6 +1314,7 @@ def ref_I0177_1 : ResolvedReference corpus := {
   targetKey := "CA1982/41",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "section 38, 41, 42 or 43",
   startOffset := 70,
   endOffset := 94,
@@ -1204,7 +1323,8 @@ def ref_I0177_1 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0177_2 : ResolvedReference corpus := {
@@ -1216,6 +1336,7 @@ def ref_I0177_2 : ResolvedReference corpus := {
   targetKey := "CA1982/42",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "section 38, 41, 42 or 43",
   startOffset := 70,
   endOffset := 94,
@@ -1224,7 +1345,8 @@ def ref_I0177_2 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0177_3 : ResolvedReference corpus := {
@@ -1236,6 +1358,7 @@ def ref_I0177_3 : ResolvedReference corpus := {
   targetKey := "CA1982/43",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "section 38, 41, 42 or 43",
   startOffset := 70,
   endOffset := 94,
@@ -1244,7 +1367,8 @@ def ref_I0177_3 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0178_0 : ResolvedReference corpus := {
@@ -1256,6 +1380,7 @@ def ref_I0178_0 : ResolvedReference corpus := {
   targetKey := "CA1982/47/1",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "subsection (1)",
   startOffset := 140,
   endOffset := 154,
@@ -1264,7 +1389,8 @@ def ref_I0178_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 def ref_I0179_0 : ResolvedReference corpus := {
@@ -1276,6 +1402,7 @@ def ref_I0179_0 : ResolvedReference corpus := {
   targetKey := "CA1982/part/V",
   targetLanguage := .en,
   targetStatus := .inForce,
+  targetTerritorialQualification := "",
   quote := "this Part",
   startOffset := 101,
   endOffset := 110,
@@ -1284,7 +1411,8 @@ def ref_I0179_0 : ResolvedReference corpus := {
   source_language_checked := rfl,
   target_key_checked := rfl,
   target_language_checked := rfl,
-  target_status_checked := rfl
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
  }
 
 end CanadianLaw

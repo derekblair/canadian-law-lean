@@ -408,7 +408,10 @@
     "source_pages": [
       261,
       262
-    ]
+    ],
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "AdjacentTerritoriesOrder1880/heading/date",
@@ -431,7 +434,10 @@
     "source_pages": [
       261,
       262
-    ]
+    ],
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "AdjacentTerritoriesOrder1880/heading/present",
@@ -454,7 +460,10 @@
     "source_pages": [
       261,
       262
-    ]
+    ],
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "AdjacentTerritoriesOrder1880/preamble",
@@ -476,7 +485,10 @@
     "source_pages": [
       261,
       262
-    ]
+    ],
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "AdjacentTerritoriesOrder1880/preamble/1",
@@ -499,7 +511,10 @@
     "source_pages": [
       261,
       262
-    ]
+    ],
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "AdjacentTerritoriesOrder1880/preamble/2",
@@ -522,7 +537,10 @@
     "source_pages": [
       261,
       262
-    ]
+    ],
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "AdjacentTerritoriesOrder1880/preamble/3",
@@ -545,7 +563,10 @@
     "source_pages": [
       261,
       262
-    ]
+    ],
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "AdjacentTerritoriesOrder1880/order",
@@ -567,7 +588,10 @@
     "source_pages": [
       261,
       262
-    ]
+    ],
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "AdjacentTerritoriesOrder1880/operative",
@@ -589,7 +613,10 @@
     "source_pages": [
       261,
       262
-    ]
+    ],
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "AdjacentTerritoriesOrder1880/signature",
@@ -611,7 +638,10 @@
     "source_pages": [
       261,
       262
-    ]
+    ],
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "CA1886/act",
@@ -3770,7 +3800,8 @@
       431
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1965/preamble",
@@ -3793,7 +3824,8 @@
       431
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1965/part/I",
@@ -3817,7 +3849,8 @@
       431
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1965/1",
@@ -3841,7 +3874,8 @@
     ],
     "citations": [],
     "endnotes": [],
-    "amends": "CA1867/29"
+    "amends": "CA1867/29",
+    "anchor": ""
   },
   {
     "key": "CA1965/1/quoted/29",
@@ -3874,7 +3908,8 @@
     "reference_scope": "CA1867",
     "reference_path": [
       "29"
-    ]
+    ],
+    "anchor": ""
   },
   {
     "key": "CA1965/1/quoted/29/1",
@@ -3910,7 +3945,8 @@
     "reference_path": [
       "29",
       "1"
-    ]
+    ],
+    "anchor": ""
   },
   {
     "key": "CA1965/1/quoted/29/2",
@@ -3946,7 +3982,8 @@
     "reference_path": [
       "29",
       "2"
-    ]
+    ],
+    "anchor": ""
   },
   {
     "key": "CA1965/2",
@@ -3969,7 +4006,8 @@
       432
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1965/act",
@@ -3992,7 +4030,8 @@
       431
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1965/preamble",
@@ -4015,7 +4054,8 @@
       431
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1965/part/I",
@@ -4039,7 +4079,8 @@
       431
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1965/1",
@@ -4063,7 +4104,8 @@
     ],
     "citations": [],
     "endnotes": [],
-    "amends": "CA1867/29"
+    "amends": "CA1867/29",
+    "anchor": ""
   },
   {
     "key": "CA1965/1/quoted/29",
@@ -4096,7 +4138,8 @@
     "reference_scope": "CA1867",
     "reference_path": [
       "29"
-    ]
+    ],
+    "anchor": ""
   },
   {
     "key": "CA1965/1/quoted/29/1",
@@ -4132,7 +4175,8 @@
     "reference_path": [
       "29",
       "1"
-    ]
+    ],
+    "anchor": ""
   },
   {
     "key": "CA1965/1/quoted/29/2",
@@ -4168,7 +4212,8 @@
     "reference_path": [
       "29",
       "2"
-    ]
+    ],
+    "anchor": ""
   },
   {
     "key": "CA1965/2",
@@ -4191,7 +4236,8 @@
       432
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1974/act",
@@ -4209,7 +4255,10 @@
     "source": "sources/m2/representation1974-en.xml",
     "parent": null,
     "territorialQualification": "",
-    "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text."
+    "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "CA1974/part/I",
@@ -4228,7 +4277,10 @@
     "source": "sources/m2/representation1974-en.xml",
     "parent": "CA1974/act",
     "territorialQualification": "",
-    "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text."
+    "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "CA1974/2",
@@ -4247,7 +4299,10 @@
     "parent": "CA1974/part/I",
     "territorialQualification": "",
     "statusBasis": "Official unmarked Part I text. [Amendment]/[Modification] is the publication marker for an executed amendment; it is not a current Commons allocation formula.",
-    "historical_note": ""
+    "historical_note": "",
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "CA1974/3",
@@ -4266,7 +4321,10 @@
     "parent": "CA1974/part/I",
     "territorialQualification": "",
     "statusBasis": "Official unmarked Part I text. [Amendment]/[Modification] is the publication marker for an executed amendment; it is not a current Commons allocation formula.",
-    "historical_note": "1974-75-76, c. 13, s. 3; 1976-77, c. 28, s. 38; Constitution Act, 1982, Sch., item 28"
+    "historical_note": "1974-75-76, c. 13, s. 3; 1976-77, c. 28, s. 38; Constitution Act, 1982, Sch., item 28",
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "CA1974/act",
@@ -4284,7 +4342,10 @@
     "source": "sources/m2/representation1974-fr.xml",
     "parent": null,
     "territorialQualification": "",
-    "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text."
+    "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "CA1974/part/I",
@@ -4303,7 +4364,10 @@
     "source": "sources/m2/representation1974-fr.xml",
     "parent": "CA1974/act",
     "territorialQualification": "",
-    "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text."
+    "statusBasis": "Unmarked source text; no claim about applicability beyond the recorded text.",
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "CA1974/2",
@@ -4322,7 +4386,10 @@
     "parent": "CA1974/part/I",
     "territorialQualification": "",
     "statusBasis": "Official unmarked Part I text. [Amendment]/[Modification] is the publication marker for an executed amendment; it is not a current Commons allocation formula.",
-    "historical_note": ""
+    "historical_note": "",
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "CA1974/3",
@@ -4341,7 +4408,10 @@
     "parent": "CA1974/part/I",
     "territorialQualification": "",
     "statusBasis": "Official unmarked Part I text. [Amendment]/[Modification] is the publication marker for an executed amendment; it is not a current Commons allocation formula.",
-    "historical_note": "1974-75-76, ch. 13, art. 3; 1976-77, ch. 28, art. 38; Loi constitutionnelle de 1982, ann., art. 28"
+    "historical_note": "1974-75-76, ch. 13, art. 3; 1976-77, ch. 28, art. 38; Loi constitutionnelle de 1982, ann., art. 28",
+    "anchor": "",
+    "citations": [],
+    "endnotes": []
   },
   {
     "key": "CA1975No1/act",
@@ -4364,7 +4434,8 @@
       439
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No1/preamble",
@@ -4387,7 +4458,8 @@
       439
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No1/part/I",
@@ -4411,7 +4483,8 @@
       439
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No1/2",
@@ -4435,7 +4508,8 @@
     ],
     "citations": [],
     "endnotes": [],
-    "amends": "CA1867/51/2"
+    "amends": "CA1867/51/2",
+    "anchor": ""
   },
   {
     "key": "CA1975No1/2/quoted/51/2",
@@ -4471,7 +4545,8 @@
     "reference_path": [
       "51",
       "2"
-    ]
+    ],
+    "anchor": ""
   },
   {
     "key": "CA1975No1/3",
@@ -4494,7 +4569,8 @@
       440
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No1/act",
@@ -4517,7 +4593,8 @@
       439
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No1/preamble",
@@ -4540,7 +4617,8 @@
       439
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No1/part/I",
@@ -4564,7 +4642,8 @@
       439
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No1/2",
@@ -4588,7 +4667,8 @@
     ],
     "citations": [],
     "endnotes": [],
-    "amends": "CA1867/51/2"
+    "amends": "CA1867/51/2",
+    "anchor": ""
   },
   {
     "key": "CA1975No1/2/quoted/51/2",
@@ -4624,7 +4704,8 @@
     "reference_path": [
       "51",
       "2"
-    ]
+    ],
+    "anchor": ""
   },
   {
     "key": "CA1975No1/3",
@@ -4647,7 +4728,8 @@
       440
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/act",
@@ -4670,7 +4752,8 @@
       441
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/preamble",
@@ -4693,7 +4776,8 @@
       441
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/1",
@@ -4716,7 +4800,8 @@
       441
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/1/a",
@@ -4740,7 +4825,8 @@
       441
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/1/b",
@@ -4764,7 +4850,8 @@
       441
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/1/c",
@@ -4788,7 +4875,8 @@
       441
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/2",
@@ -4812,7 +4900,8 @@
     ],
     "citations": [],
     "endnotes": [],
-    "interpretation_context": "Original cross-reference is Interpretation Act RSC1970 cI-23 s28; current Act definition and Nunavut expansion are distinct references; see CA1867 endnote13."
+    "interpretation_context": "Original cross-reference is Interpretation Act RSC1970 cI-23 s28; current Act definition and Nunavut expansion are distinct references; see CA1867 endnote13.",
+    "anchor": ""
   },
   {
     "key": "CA1975No2/3",
@@ -4835,7 +4924,8 @@
       442
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/act",
@@ -4858,7 +4948,8 @@
       441
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/preamble",
@@ -4881,7 +4972,8 @@
       441
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/1",
@@ -4904,7 +4996,8 @@
       441
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/1/a",
@@ -4928,7 +5021,8 @@
       441
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/1/b",
@@ -4952,7 +5046,8 @@
       441
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/1/c",
@@ -4976,7 +5071,8 @@
       441
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   },
   {
     "key": "CA1975No2/2",
@@ -5000,7 +5096,8 @@
     ],
     "citations": [],
     "endnotes": [],
-    "interpretation_context": "Original cross-reference is Interpretation Act RSC1970 cI-23 s28; current Act definition and Nunavut expansion are distinct references; see CA1867 endnote13."
+    "interpretation_context": "Original cross-reference is Interpretation Act RSC1970 cI-23 s28; current Act definition and Nunavut expansion are distinct references; see CA1867 endnote13.",
+    "anchor": ""
   },
   {
     "key": "CA1975No2/3",
@@ -5023,6 +5120,7 @@
       442
     ],
     "citations": [],
-    "endnotes": []
+    "endnotes": [],
+    "anchor": ""
   }
 ]

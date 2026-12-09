@@ -8,6 +8,17 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.55em}
 \setlength{\emergencystretch}{2em}
+\newcommand{\MtwoReferenceSummary}{The joined reference inventory contains
+659 resolved occurrences expanding to 813 occurrence--target edges:
+485 retained M1 edges, 142 promoted M1 external occurrences, and 186
+new edges from 159 newly extracted occurrences. It retains 166 external
+occurrences, including 53 mentions of pending documents (50 inherited
+from M1 and three newly extracted). The stored target statuses comprise
+757 \texttt{inForce}, six \texttt{spent} and 50 \texttt{repealed} edges.
+Resolution checks coordinates and recorded target status, not current
+legal applicability. Python checks source spans; neither this extraction
+nor its finite resolution theorem proves exhaustive discovery of all
+natural-language references.}
 \title{A Structural Formalization of Canada's\allowbreak\ Constitution Acts in Lean 4}
 \author{Canadian Law Lean Project}
 \date{Source snapshot: 9 December 2026}
@@ -16,14 +27,20 @@
 \maketitle
 
 \begin{abstract}
-This project formalizes a bounded constitutional corpus: the English
+This project formalizes a bounded constitutional corpus. Its first milestone
+(M1) contains the English
 \emph{Constitution Act, 1867}, the English and French \emph{Constitution
-Act, 1982}, and the English and French \emph{Canada Act 1982}. The
+Act, 1982}, and the English and French \emph{Canada Act 1982}. A second
+milestone (M2) adds 20 scheduled documents through explicitly labelled
+derived consolidations from official bases and recorded amendment chains;
+nine scheduled documents remain pending. The joined corpus contains
+23 document identities and 1,087 nodes. Its coverage theorem establishes
+the declared closed subset, not full coverage of section 52(2)(b). The
 formalization separates source extraction, provision identity, reference
 resolution, bilingual structural correspondence, and selected semantic
-models. It uses Lean 4.35.0 without Mathlib. The source is the Department
+models. It uses Lean 4.35.0 without Mathlib. The M1 source is the Department
 of Justice's office consolidation; it is not represented as an independently
-authoritative enactment. The snapshot yields 889 nodes and 485 resolved
+authoritative enactment. The unchanged M1 snapshot yields 889 nodes and 485 resolved
 reference edges from 358 internal-reference occurrences. A bilingual
 provision bijection covers 230 pairs; literal reference-target equality
 holds at 228 keys and fails at two documented translation differences.
@@ -34,12 +51,15 @@ interpretation remains human.
 
 \section{Corpus boundary and provenance}
 
-The corpus is frozen to three Acts. The 1867 Act includes its preamble,
+The M1 baseline is frozen to three Acts. The 1867 Act includes its preamble,
 Parts I--XI and all six schedules, in English. The 1982 Act includes its
 Charter, the remaining Parts and the modernization schedule, in both
 languages. The Canada Act contributes its four sections in both languages.
-Other constitutional documents listed in the modernization schedule are
-external targets, not recursively imported corpus members. Ordinary
+M2 freezes the exact 30-document inventory from the modernization schedule:
+the 1867 Act is already in M1, 20 further documents have closed source
+packages, and nine remain explicitly pending. Closure records and their
+limits are discussed below; an absent pending document is not represented
+by an invented placeholder provision. Ordinary
 statutes, regulations, case law, and tax, CPP and EI models are outside
 the boundary.
 
@@ -55,8 +75,8 @@ authority nor structural correspondence proves equivalence of every
 legal interpretation.
 
 Every downloaded source has a URL, retrieval timestamp and SHA-256 in
-\path{sources/MANIFEST.json}. The Justice HTML is the extraction source.
-The Justice PDF provides an independently extracted section-label check.
+\path{sources/MANIFEST.json}, now containing 54 raw files. The Justice HTML
+is the M1 extraction source. The Justice PDF provides an independently extracted section-label check.
 It states that it is current to 1 January 2024; a retrieval in 2026 does
 not change that stated currency. Matching inventory labels must therefore
 not be confused with a complete textual comparison of differently dated
@@ -89,7 +109,7 @@ English and French Acts unrelated corpora.
 
 \begin{table}[ht]
 \centering
-\caption{Independent PDF section inventory, also matched by the HTML
+\caption{M1 independent PDF section inventory, also matched by the HTML
 section inventory. Counts include retained repealed section labels.}
 \begin{tabular}{llrr}
 \toprule
@@ -221,9 +241,104 @@ seat provisions. Section 51A is an entitlement floor for provincial
 Commons representation, not a claim that every entitled seat is always
 occupied. Section 41(b) has a distinct reference-time qualification.
 
+\section{M2: scheduled documents and conditional coverage}
+
+The owner authorized derived consolidations where a complete current
+Justice Laws consolidation was not located through the checked routes.
+Historical original enactments, the official bilingual \emph{Revised
+Statutes of Canada, 1985}, Appendix II, and separately identified
+amendment instruments form the source chains. An artifact marked
+DERIVED is the project's editorial transformation of those sources,
+not an official Justice consolidation. The per-document chain, language
+position, counts and exact pending links are recorded in
+\path{PIN-MANIFEST-M2.md} and \path{data/m2-inventory.json}.
+
+\begin{table}[ht]
+\centering
+\caption{M2's declared scope. Counts include structural nodes and language
+witnesses; pending documents contribute no provision nodes.}
+\begin{tabular}{lrr}
+\toprule
+Corpus group & Document identities & Nodes \\
+\midrule
+Unchanged M1 baseline & 3 & 889 \\
+Additional closed scheduled documents & 20 & 198 \\
+Joined included corpus & 23 & 1,087 \\
+Additional pending scheduled documents & 9 & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The nine pending entries are schedule rows 2, 3, 4, 6, 10, 12, 13, 16
+and 21: respectively the Manitoba Act; Rupert's Land and North-Western
+Territory Order; British Columbia Terms of Union; Prince Edward Island
+Terms of Union; Canada (Ontario Boundary) Act, 1889; Alberta Act;
+Saskatchewan Act; Constitution Act, 1930; and Newfoundland Act. Their
+gaps include complete constituent extraction, authentic parallel-language
+integration and specified amendment-chain checks. For example, Saskatchewan's
+section 24 repeal under SI/2022-25 is retroactive to 29 August 1966;
+the original 1905 text cannot simply be promoted to current text.
+Newfoundland requires the Term 17 chain and the 2001 name amendment.
+These are explicit remaining obligations, not zero-provision documents.
+
+The 198 added nodes comprise 155 English and 43 French witnesses.
+Authentic Canadian French comes from the official bilingual enactment
+reprints. Proposed committee redrafts and whole-text French translations
+of UK Acts are excluded. Where a UK Act's short-title provision was
+replaced in both languages in 1982, its authoritative French replacement
+is represented as a limited slice; this is not a bilingual reconstruction
+of the whole UK Act. The six wholly repealed scheduled enactments retain
+their original top-level section coordinates, printed preambles and
+document roots with the authoritative whole-Act repeal sentence as current
+text. Historical inserted quotations remain source provenance; this
+convention does not purport to enumerate every superseded version or
+repeal effects already incorporated into another Act.
+
+There are 151 added nodes classified \texttt{inForce}, 29
+\texttt{repealed} and 18 \texttt{spent}. Classification is an external
+editorial choice with a per-node basis. Some unrepealed UK amending
+directions use \texttt{inForce} for textual survival, with explicit
+historical-operation qualifications; Canadian directions whose single
+act of substitution has occurred may use \texttt{spent}. The Justice
+\texttt{[Amendment]} marker in Constitution Act, 1974 section 2 is retained.
+These counts are not a uniform adjudication of present legal operation.
+In particular, an obsolete quoted allocation is not silently interpreted
+as the current allocation in the amended 1867 Act.
+
+The inventory proves that its 30 rows and Act identities are distinct
+and that closed and pending classes form an exhaustive partition.
+\texttt{section52\_ab\_closed\_subset\_coverage} proves that the M1
+section 52(2)(a) document roots and the 21 scheduled roots classified
+M1/closed are present, that every joined node belongs to an included
+document, and that no pending document contributes a node.
+\texttt{full\_schedule\_document\_coverage\_not\_claimed} proves that
+the pending list is nonempty. Thus the original full section 52(2)(b)
+completeness target remains unmet. Root presence and node provenance do
+not prove exhaustive statutory transcription, amendment correctness or
+the truth of the source-closure classifications.
+
+\MtwoReferenceSummary
+
+Each resolved edge also carries a kernel-checked copy of its target's
+territorial qualification. Westminster references from foreign-context
+provisions resolve to the Canadian-view coordinate, whose repeal is
+expressly Canada-only; they assert no foreign repeal. Conditional
+references retain their reviewed possible-target interpretation.
+
+M2's finite semantic slice links literal source clauses to the joined
+corpus. The Senate retirement example preserves both the qualification
+for appointments after commencement and an input for the other
+constitutional requirements, and checks the age-74/75 boundary. It does
+not calculate birthdays or appointment dates. The 1975 Senate arithmetic
+checks the historical increases $102+2=104$ and $110+2=112$ and their
+difference; it expressly makes no assertion that 104 or 112 is a current
+constitutional total. Literal source bridges are kernel checked; the
+interpretation of number words and legislative qualifications remains
+human.
+
 \section{Faults and limits}
 
-The 21-entry fault catalogue distinguishes legislative or editorial anomalies,
+The original 21-entry M1 fault catalogue distinguishes legislative or editorial anomalies,
 references to non-operative text, source-access and provenance limits,
 and false overstatements that the formalization must reject. A flagged
 reference is a candidate for human review, not a finding that the law is
@@ -256,20 +371,30 @@ the current Commons size.
 Other entries record the two bilingual graph exceptions, inserted labels,
 provincial constitutional additions, retained spent text and uncertain
 status, the Quebec commencement exception, and source-provenance limits.
-The count of 21 is a count of catalogue findings, not 21 invalid laws.
+The M1 count of 21 is a count of catalogue findings, not 21 invalid laws.
+M2 adds 16 separately identified findings, bringing the catalogue to 37,
+about source closure, authentic
+French, jurisdiction-specific revisions, historical amendment directions,
+pending targets and conditional coverage. The current full catalogue is
+\path{FAULTS.md}; the independent source review and its remaining
+qualifications are in \path{M2-SOURCE-REVIEW.md}.
 
 \section{Reproducibility and trust boundary}
 
 The project pins \texttt{leanprover/lean4:v4.35.0} and has no Mathlib
 dependency. Generators and snapshot checks are kept under \path{tools/};
-the exact count tables belong in \path{PIN-MANIFEST.md}. A clean build
+the exact count tables belong in \path{PIN-MANIFEST.md} and
+\path{PIN-MANIFEST-M2.md}. A clean build
 and the named-theorem axiom audit in \path{CanadianLaw/Audit.lean} are
-separate from source acquisition and parsing. The actual
-\texttt{\#print axioms} audit reports only subsets of
+separate from source acquisition and parsing. The M2 release gate completed
+a fresh clean build with exit code zero and audited all 441 public named
+theorems. The \texttt{\#print axioms} read-back reports only subsets of
 \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound};
-some proofs use fewer or none of these axioms. No additional axiom appears
-in the audited named theorems. This reports actual dependencies rather
-than artificially making every proof depend on all three.
+some proofs use fewer or none of these axioms. No additional axiom,
+proof placeholder or forbidden proof escape was found. Exact results and
+logs are in \path{verification/result.json} and \path{verification/}.
+This reports actual dependencies rather than artificially making every
+proof depend on all three.
 
 Run \texttt{bash tools/build\_paper.sh} to reproduce this PDF. The script
 locates an existing Tectonic binary and compiles with
@@ -320,6 +445,19 @@ de 1867 à 1982}, bilingual PDF, current to 1 January 2024.
 Department of Justice Canada.
 \emph{Constitutional Documents (1990 Report version)}, foreword.
 \url{https://laws.justice.gc.ca/eng/ConstRpt/Const_index.html}.
+
+\bibitem{rsc1985}
+Government of Canada.
+\emph{Revised Statutes of Canada, 1985}, Appendices, including
+Appendix II: Constitutional Acts and Documents, bilingual official reprint.
+\url{https://publications.gc.ca/collections/collection_2014/lois-statutes/YX44-1985-9-1.pdf}.
+
+\bibitem{ukoriginals}
+The National Archives, United Kingdom.
+\emph{Legislation.gov.uk}, original UK enactments and diagnostic revised
+versions. Individual URLs and retrieval hashes appear in the source
+manifest; UK revisions are not automatically applied as Canadian law.
+\url{https://www.legislation.gov.uk/}.
 
 \bibitem{project}
 Canadian Law Lean Project. Source snapshot, generators and Lean modules.

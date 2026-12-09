@@ -54,6 +54,8 @@ def main():
             assert rows and not doc['missing_links'], ('Closed document lacks data or has gaps', number)
             assert all(row['act'] == act for row in rows)
             for row in rows:
+                for field, default in [('anchor',''), ('citations',[]), ('endnotes',[])]:
+                    row.setdefault(field, default)
                 assert row['sha256'] == sha256(row['text'].encode()).hexdigest()
                 assert (ROOT / row['source']).exists(), row['source']
             corpus.extend(rows)
@@ -61,6 +63,8 @@ def main():
             assert (ROOT / source).is_file(), source
         for event in doc['amendment_chain']:
             assert (ROOT / event['source']).is_file(), event
+        if doc.get('chain_closure_basis') and not doc.get('closure_basis'):
+            doc['closure_basis'] = doc['chain_closure_basis']
         doc['representation'] = 'M1' if number == 1 else 'DERIVED consolidation' if rows else 'PENDING; no formal provision nodes'
         doc['counts'] = dict(nodes=len(rows), sections=sum(p['kind']=='section' for p in rows),
             by_status=dict(sorted(Counter(p['status'] for p in rows).items())),

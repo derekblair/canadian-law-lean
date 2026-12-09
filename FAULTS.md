@@ -353,7 +353,7 @@ local text and to the PDF section-level cross-check.
 ## M2-S001 — Historical scheduled texts do not establish current provision status
 
 **Kind:** source-gate finding; not a newly proved legislative defect.
-**Status:** unresolved prerequisite for M2; no M2 corpus loaded.
+**Status:** source-method gate superseded by the2026-12-09 steer. Twenty closed additions are now derived; nine exact per-document gaps remain pending.
 
 The DOJ French Constitutional Drafting Committee collection is a historical
 source. Its Saskatchewan Act text prints section 24, whereas the official
@@ -371,7 +371,7 @@ the frozen source policy was verified. See `BLOCKED.md` and the source reviews.
 ## M2-S002 — Committee French redrafts are not the authentic Canadian enactments
 
 **Kind:** authority distinction; prevented unsupported parallel-text inclusion.
-**Status:** authoritative French source acquisition remains incomplete.
+**Status:** authentic French bases acquired in the official RSC1985 volume; closed Canadian instruments represented bilingually. Manitoba, Alberta and Saskatchewan remain pending for document-level integration.
 
 The [committee introduction](https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/intro.html?wbdisable=true)
 explains that its work includes proposed redrafts of Canadian enactments that
@@ -382,7 +382,7 @@ and any later bilingual amendments require separate authority treatment under
 CA1982 ss.55–57. `PIN-MANIFEST-M2.md` records the original-language distinction
 for all 30 rows without asserting complete current bilingual coverage.
 
-These two M2 source findings are separate from the 21 completed M1 findings.
+M2 source findings extend the21 M1 findings. The original source-gate limitation is retained as history; the current subset is recorded in PIN-MANIFEST-M2.md.
 
 ## M2-S003 — official UK XML rejected by push protection
 
@@ -391,3 +391,75 @@ a credential-like Mailgun pattern. The files and their metadata were removed bef
 the initial commit was published; no bypass was used. CA1940 derives from the separately
 pinned official original PDF and RSC reprint. The rejected bytes are not required for
 reproduction and are not distributed. No claim is made about the flagged value’s validity.
+
+## M2-UK-1886-DATE
+
+UK enacted XML1886 DateText reads25June1880; official RSC1985 AppendixII No15 and UK metadata identify1886. DateText is not imported into provision text.
+
+## M2-UK-1940-METADATA
+
+UK metadata pending-effects table associates a2003 Northern Ireland article with nonexistent s5 of the two-section1940Act. No Canadian amendment inferred from it. The diagnostic XML was omitted from the published snapshot after push protection rejected its unrelated metadata value (M2-S003); CA1940 uses its original PDF and RSC sources.
+
+## M2-UK-1907-LABELS
+
+DOJ web rendered historical text turns the1907 schedule printed letters A–D/a–f into numeric HTML list labels. Original UK PDF and RSC source preserve actual letters; corpus uses those letters.
+
+## M2-UK-1915-REPEAL
+
+CA1915 s1(2) was repealed by Statute Law Revision Act1927, before1982. Historical as-enacted XML retains it; derived corpus carries an explicit repeal marker.
+
+## M2-UK-WESTMINSTER-SCOPE
+
+Current UK XML differs from Canadian RSC text through UK-only SouthAfrica1962, Interpretation1978 and MerchantShipping1995 changes. It also does not encode Canadian1982s4/s7(1) repeal. UK revision status is not Canadian consolidation status.
+
+## M2-UK-TRANSCRIPTION
+
+UK PDF1875 OCR reads section3 as8; original visual glyph and RSC verify3. Original1871 XML embeds line-start quote artifacts in s5; curated normalized transcription removes them and applies Manitoba Act1870 statutory-name replacement.
+
+## M2-UK-EMBEDDED-AMENDMENTS
+
+Original amendment quotations retain the historical wording enacted then; they do not purport to be present target-Act text. E.g1915 original96senator count is not the current CA1867 Senate total.
+
+## M2-UK-1915-TITLE
+
+UK enacted XML1915 long title contains British. North America with an extraneous full stop. Original printed UK PDF and official RSC1985 omit it. Curated normalization records the correction before applying the1982statutory-name replacement.
+
+## M2-F001 — nine pending documents are excluded from completeness
+
+All30 schedule rows are present in the inventory. Nine additional documents lack a closed
+integration/amendment audit and supply no provision nodes. Their precise missing links are
+in `PIN-MANIFEST-M2.md` and `M2-SOURCE-REVIEW.md`. The headline theorem covers M1 and the
+20 closed additions, not all s.52(2)(b) documents. Pending does not mean zero legal provisions.
+
+## M2-F002 — schedule provenance references target the1977 amending Act
+
+Six M1 occurrences in schedule rows28–29 concern the1976-77 c.28 amendments (s.38(1),
+s.31, and two French mentions of that Act). Their old scheduled-document/provision
+classification cannot justify a target in CA1974 or CA1975No1. The joined reference
+inventory retains them as external statute provenance, with exact reasons.
+
+## M2-F003 — status labels record source-specific editorial decisions
+
+UK directives retained as unrepealed text have `inForce` with express historical-operation
+qualifications; Canadian executed directives may have `spent`. CA1974 s.2 retains the
+published `[Amendment]` marker. These labels are not a uniform adjudication of current
+legal operation. Quoted1915/1975 Senate numbers are enactment-time numbers, not current totals.
+The source-linked semantic slice checks historical arithmetic under that explicit scope.
+
+## M2-F004 — marked targets and residual external mentions
+
+The joined fault hunt lists every extracted edge to repealed or spent targets in
+`M2-FAULT-DETAILS.md`, with exact occurrence/source/target/status. Repeal instructions
+correctly point to repealed markers; such edges are not automatically defects. All
+remaining external or pending mentions and reasons are in `M2-REFERENCE-REVIEW.md`.
+No missing target is given an invented kernel witness. Westminster’s Canada-only repeal qualification is printed beside each marked target and now carried by a checked reference field; a foreign-context reference asserts no repeal in another jurisdiction.
+
+## M2-F005 — finite coverage and text hashes have an external trust boundary
+
+The kernel checks frozen-row witnesses, root presence for the closed subset, node
+provenance, absence of pending nodes, parent links, distinct coordinates, references
+and explicit arithmetic. It does not prove that historical transcription captured every
+statutory constituent, that the amendment search was exhaustive, or that interpretation
+is correct. SHA verification and exact occurrence-span checks run outside Lean; recorded
+hash strings alone do not certify source bytes. The reproducible finite checks find no
+duplicate coordinates, missing parents or pending-node leakage.
