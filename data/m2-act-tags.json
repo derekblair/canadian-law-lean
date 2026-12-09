@@ -1,0 +1,122 @@
+{
+  "1": {
+    "act": "CA1867",
+    "lean_constructor": "ca1867"
+  },
+  "2": {
+    "act": "ManitobaAct1870",
+    "lean_constructor": "manitobaAct1870"
+  },
+  "3": {
+    "act": "RupertLandOrder1870",
+    "lean_constructor": "rupertLandOrder1870"
+  },
+  "4": {
+    "act": "BritishColumbiaTerms1871",
+    "lean_constructor": "britishColumbiaTerms1871"
+  },
+  "5": {
+    "act": "CA1871",
+    "lean_constructor": "ca1871"
+  },
+  "6": {
+    "act": "PrinceEdwardIslandTerms1873",
+    "lean_constructor": "princeEdwardIslandTerms1873"
+  },
+  "7": {
+    "act": "ParliamentCanadaAct1875",
+    "lean_constructor": "parliamentCanadaAct1875"
+  },
+  "8": {
+    "act": "AdjacentTerritoriesOrder1880",
+    "lean_constructor": "adjacentTerritoriesOrder1880"
+  },
+  "9": {
+    "act": "CA1886",
+    "lean_constructor": "ca1886"
+  },
+  "10": {
+    "act": "OntarioBoundaryAct1889",
+    "lean_constructor": "ontarioBoundaryAct1889"
+  },
+  "11": {
+    "act": "CanadianSpeakerAct1895",
+    "lean_constructor": "canadianSpeakerAct1895"
+  },
+  "12": {
+    "act": "AlbertaAct1905",
+    "lean_constructor": "albertaAct1905"
+  },
+  "13": {
+    "act": "SaskatchewanAct1905",
+    "lean_constructor": "saskatchewanAct1905"
+  },
+  "14": {
+    "act": "CA1907",
+    "lean_constructor": "ca1907"
+  },
+  "15": {
+    "act": "CA1915",
+    "lean_constructor": "ca1915"
+  },
+  "16": {
+    "act": "CA1930",
+    "lean_constructor": "ca1930"
+  },
+  "17": {
+    "act": "StatuteWestminster1931",
+    "lean_constructor": "statuteWestminster1931"
+  },
+  "18": {
+    "act": "CA1940",
+    "lean_constructor": "ca1940"
+  },
+  "19": {
+    "act": "BNA1943",
+    "lean_constructor": "bna1943"
+  },
+  "20": {
+    "act": "BNA1946",
+    "lean_constructor": "bna1946"
+  },
+  "21": {
+    "act": "NewfoundlandAct1949",
+    "lean_constructor": "newfoundlandAct1949"
+  },
+  "22": {
+    "act": "BNA1949No2",
+    "lean_constructor": "bna1949No2"
+  },
+  "23": {
+    "act": "BNA1951",
+    "lean_constructor": "bna1951"
+  },
+  "24": {
+    "act": "BNA1952",
+    "lean_constructor": "bna1952"
+  },
+  "25": {
+    "act": "CA1960",
+    "lean_constructor": "ca1960"
+  },
+  "26": {
+    "act": "CA1964",
+    "lean_constructor": "ca1964"
+  },
+  "27": {
+    "act": "CA1965",
+    "lean_constructor": "ca1965"
+  },
+  "28": {
+    "act": "CA1974",
+    "lean_constructor": "ca1974"
+  },
+  "29": {
+    "act": "CA1975No1",
+    "lean_constructor": "ca1975No1"
+  },
+  "30": {
+    "act": "CA1975No2",
+    "lean_constructor": "ca1975No2"
+  }
+}

@@ -1,0 +1,157 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45" NumberOfProvisions="4" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="1.0"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/enacted</dc:identifier><dc:title>British North America Act 1915</dc:title><dc:subject>UK Parliament</dc:subject><dc:contributor/><dc:creator/><dc:rights/><dc:publisher>King's Printer of Acts of Parliament</dc:publisher><dc:modified>2021-02-10</dc:modified>
+					
+					<atom:link rel="self" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/enacted/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/resources" title="More Resources"/>
+					
+					
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/enacted" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/introduction/enacted" title="introduction"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/body/enacted" title="body"/>
+					
+					
+										
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/enacted/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/enacted/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/enacted/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/enacted/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/enacted/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/enacted/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/enacted/data.html" title="HTML5 snippet"/>
+
+					<atom:link rel="alternate" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/pdfs/ukpga_19150045_en.pdf" type="application/pdf" title="Original PDF"/>
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/contents/enacted" title="Table of Contents"/>
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/1991-02-01" title="1991-02-01"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45" title="current"/>
+					
+					
+					<ukm:PrimaryMetadata><ukm:DocumentClassification>
+<ukm:DocumentCategory Value="primary"/>
+<ukm:DocumentMainType Value="UnitedKingdomPublicGeneralAct"/>
+<ukm:DocumentStatus Value="final"/>
+</ukm:DocumentClassification><ukm:Year Value="1915"/><ukm:Number Value="45"/><ukm:EnactmentDate Date="1915-05-19"/></ukm:PrimaryMetadata>
+					
+
+                    
+									 
+					<ukm:Alternatives><ukm:Alternative Date="2025-03-24" Size="153580" URI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/pdfs/ukpga_19150045_en.pdf" Print="true"/></ukm:Alternatives>
+					
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="4"/>
+									<ukm:BodyParagraphs Value="4"/>
+									<ukm:ScheduleParagraphs Value="0"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="0"/>
+								</ukm:Statistics>
+				</ukm:Metadata><Primary>
+<PrimaryPrelims DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/introduction/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/introduction">
+<Title>British North America Act 1915</Title>
+<Number>1915 Chapter 45</Number>
+<LongTitle>An Act to amend the British. North America Act, 1867.</LongTitle>
+<DateOfEnactment>
+<DateText>[19th May 1915]</DateText>
+</DateOfEnactment>
+<PrimaryPreamble>
+<EnactingText>
+<Para>
+<Text><SmallCaps>Be it enacted</SmallCaps> by the King's most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows :</Text>
+</Para>
+</EnactingText>
+</PrimaryPreamble>
+</PrimaryPrelims>
+<Body DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/body/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/body" NumberOfProvisions="4">
+<P1group>
+<Title>Alteration of constitution of Senate.</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/section/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/section/1" id="section-1">
+<Pnumber>1</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/section/1/1/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/section/1/1" id="section-1-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>Notwithstanding anything in the <MarginNoteRef Ref="m00001"/>British North America Act, 1867, or in any Act amending the same, or in any Order in Council or terms or conditions of union made or approved under the said Acts or in any Act of the Canadian Parliament—</Text>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/section/1/1/i/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/section/1/1/i" id="section-1-1-i">
+<Pnumber>i</Pnumber>
+<P4para>
+<Text>The number of senators provided for under section twenty-one of the British North America Act, 1867, is increased from seventy-two to ninety-six :</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/section/1/1/ii/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/section/1/1/ii" id="section-1-1-ii">
+<Pnumber>ii</Pnumber>
+<P4para>
+<Text>The Divisions of Canada in relation to the constitution of the Senate provided for by section twenty-two of the said Act are increased from three to four, the fourth division to comprise the Western Provinces of Manitoba, British Columbia, Saskatchewan, and Alberta, which four Divisions shall (subject to the provisions of the said Act and of this Act) be equally represented in the Senate, as follows :—Ontario by twenty-four senators ; Quebec by twenty-four senators ; the Maritime Provinces and Prince Edward Island by twenty-four senators, ten thereof representing Nova Scotia, ten thereof representing New Brunswick, and four thereof representing Prince Edward Island; the Western Provinces by twenty-four senators, six thereof representing Manitoba, six thereof representing British Columbia, six thereof representing Saskatchewan, and six thereof representing Alberta :</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/section/1/1/iii/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/section/1/1/iii" id="section-1-1-iii">
+<Pnumber>iii</Pnumber>
+<P4para>
+<Text>The number of persons whom by section twenty-six of the said Act the Governor-General of Canada may, upon the direction of His Majesty the King, add to the Senate is increased from three or six to four or eight, representing equally the four divisions of Canada:</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/section/1/1/iv/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/section/1/1/iv" id="section-1-1-iv">
+<Pnumber>iv</Pnumber>
+<P4para>
+<Text>In case of such addition being at any time made the Governor-General of Canada shall not summon any person to the Senate except upon a further like direction by His Majesty the King on the like recommendation to represent one of the four Divisions until such Division is represented by twenty-four senators and no more :</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/section/1/1/v/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/section/1/1/v" id="section-1-1-v">
+<Pnumber>v</Pnumber>
+<P4para>
+<Text>The number of senators shall not at any time exceed one hundred and four :</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/section/1/1/vi/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/section/1/1/vi" id="section-1-1-vi">
+<Pnumber>vi</Pnumber>
+<P4para>
+<Text>The representation in the Senate to which by section one hundred and forty-seven of the British North America Act, 1867, Newfoundland would be entitled, in case of its admission to the Union is increased from four to six members, and in case of the admission of Newfoundland into the Union, notwithstanding anything in the said Act or in this Act, the normal number of senators shall be one hundred and two, and their maximum number one hundred and ten :</Text>
+</P4para>
+</P4>
+<P4 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/section/1/1/vii/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/section/1/1/vii" id="section-1-1-vii">
+<Pnumber>vii</Pnumber>
+<P4para>
+<Text>Nothing herein contained shall affect the powers of the Canadian Parliament under the <MarginNoteRef Ref="m00002"/>British North America Act, 1886.</Text>
+</P4para>
+</P4>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/section/1/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/section/1/2" id="section-1-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Paragraphs (i) to (vi) inclusive of subsection (1) of this section shall not take effect before the termination of the now existing Canadian Parliament.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Constitution of House of Commons.</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/section/2/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/section/2" id="section-2">
+<Pnumber>2</Pnumber>
+<P1para>
+<Text>The British North America Act, 1867, is amended by adding thereto the following section immediately after section fifty-one of the said Act :—</Text>
+<BlockAmendment TargetClass="primary" TargetSubClass="unknown" Context="main" Format="none">
+<P1>
+<Pnumber>51A</Pnumber>
+<P1para>
+<Text>Notwithstanding anything in this Act, a province shall always be entitled to a number of members in the House of Commons not less than the number of senators representing such province.</Text>
+</P1para>
+</P1>
+</BlockAmendment>
+</P1para>
+</P1>
+</P1group>
+<P1group>
+<Title>Short title.</Title>
+<P1 DocumentURI="http://www.legislation.gov.uk/ukpga/Geo5/5-6/45/section/3/enacted" IdURI="http://www.legislation.gov.uk/id/ukpga/Geo5/5-6/45/section/3" id="section-3">
+<Pnumber>3</Pnumber>
+<P1para>
+<Text>This Act may be cited as the British North America Act, 1915, and the British North America Acts, 1867 to 1886, and this Act may be cited together as the British North America Acts, 1867 to 1915.</Text>
+</P1para>
+</P1>
+</P1group>
+</Body>
+</Primary><MarginNotes><MarginNote id="m00001">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1867/3" id="c00001" Class="UnitedKingdomPublicGeneralAct" Year="1867" Number="0003">30 &amp; 31 Vict. c. 3</Citation>.</Text>
+</Para>
+</MarginNote><MarginNote id="m00002">
+<Para>
+<Text><Citation URI="http://www.legislation.gov.uk/id/ukpga/1886/35" id="c00002" Class="UnitedKingdomPublicGeneralAct" Year="1886" Number="0035">49 &amp; 50 Vict. c. 35</Citation>.</Text>
+</Para>
+</MarginNote></MarginNotes></Legislation>

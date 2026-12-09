@@ -1,0 +1,213 @@
+Part I: British North America Act, 1940 - Enactment No. 18 (https://canada.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t181.html)
+citeturn55view0 [wordlim: 200] Crawled: 1.3 years ago; Content type: text/html; Source: open({"ref_id":"https://canada.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t181.html","lineno":null}); Total lines: 112
+L0: 
+L1:   * 【0†Skip to main content】
+L2:   * 【1†Skip to "About government"】
+L3:   * 【2†Switch to basic HTML version】
+L4: 
+L5: ## Language selection
+L6: 
+L7:   * 【3†Français】
+L8: 
+L9: 【42†Image: Government of Canada】
+L10: 
+L11: ## Search
+L12: 
+L13: Search Canada.ca
+L14: 
+L15: Search
+L16: ## Menu
+L17: 
+L18: Main Menu
+L19:   * 【4†Jobs and the workplace†www.canada.ca】
+L20:   * 【5†Immigration and citizenship†www.canada.ca】
+L21:   * 【6†Travel and tourism†travel.gc.ca】
+L22:   * 【7†Business and industry†www.canada.ca】
+L23:   * 【8†Benefits†www.canada.ca】
+L24:   * 【9†Health†www.canada.ca】
+L25:   * 【10†Taxes†www.canada.ca】
+L26:   * 【11†Environment and natural resources†www.canada.ca】
+L27:   * 【12†National security and defence†www.canada.ca】
+L28:   * 【13†Culture, history and sport†www.canada.ca】
+L29:   * 【14†Policing, justice and emergencies†www.canada.ca】
+L30:   * 【15†Transport and infrastructure†www.canada.ca】
+L31:   * 【16†Canada and the world†international.gc.ca】
+L32:   * 【17†Money and finances†www.canada.ca】
+L33:   * 【18†Science and innovation†www.canada.ca】
+L34: ### Phone Scam Warning
+L35: 
+L36: 【19†Fraudsters are pretending to be from the Department of Justice】
+L37: 
+L38: ## Breadcrumb trail
+L39: 
+L40:   1. 【20†Home】
+L41:   2. 【21†Reports and Publications】
+L42:   3. 【22†Canada's System of Justice】
+L43:   4. 【23†Constitutions】
+L44:   5. 【24†Final Report of the French Constitutional Drafting Committee responsible for providing the Minister of Justice of Canada with a draft official French version of certain constitution enactments】
+L45: 
+L46: #  British North America Act, 1940 -
+L47: Enactment No. 18
+L48: 
+L49: 【24†Table of Contents】
+L50: ## British North America Act, 1940, 3-4 Geo. VI, c. 36 (U.K.)
+L51: 
+L52: An Act to include unemployment insurance among the classes of subjects enumerated in section ninety-one of the British North America Act, 1867
+L53: 
+L54: [10th July, 1940]
+L55: WHEREAS the Senate and Commons of Canada in Parliament assembled have submitted an address to His Majesty praying that His Majesty may graciously be pleased to cause a Bill to be laid before the Parliament of the United Kingdom for the enactment of the provisions hereinafter set forth:
+L56: Be it therefore enacted by the King's most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:--
+L57: 
+L58:   1. Extension of exclusive legislative authority of Parliament of Canada 30 & 31 Vict. c. 3.
+L59: 
+L60: Section ninety-one of the British North America Act, 1867, is amended by inserting therein, after item 2 "The regulation of trade and commerce", the following item:
+L61: ""2A Unemployment insurance.""
+L62: 
+L63:   2. Short title and citation 7 Edw. 7. c. 11.
+L64: 
+L65: This Act may be cited as the British North America Act, 1940, and the British North America Acts, 1867 to 1930, the British North America Act, 1907, and this Act, may be cited together as the British North America Acts, 1867 to 1940.
+L66: 
+L67: 【24†Table of Contents】
+L68: 
+L69:  Date modified:
+L70:      2022-08-17
+L71: ### Department of Justice Canada
+L72: 
+L73:   * 【25†Family Law】
+L74:   * 【26†Criminal Justice】
+L75:   * 【27†Funding】
+L76:   * 【28†Canada's System of Justice】
+L77:   * 【29†Laws†laws-lois.justice.gc.ca】
+L78: 
+L79: ### Government of Canada
+L80: 
+L81:   * 【30†All contacts†www.canada.ca】
+L82:   * 【31†Departments and agencies†www.canada.ca】
+L83:   * 【32†About government†www.canada.ca】
+L84: #### Themes and topics
+L85:   * 【4†Jobs†www.canada.ca】
+L86:   * 【5†Immigration and citizenship†www.canada.ca】
+L87:   * 【6†Travel and tourism†travel.gc.ca】
+L88:   * 【7†Business†www.canada.ca】
+L89:   * 【8†Benefits†www.canada.ca】
+L90:   * 【9†Health†www.canada.ca】
+L91:   * 【10†Taxes†www.canada.ca】
+L92:   * 【11†Environment and natural resources†www.canada.ca】
+L93:   * 【12†National security and defence†www.canada.ca】
+L94:   * 【13†Culture, history and sport†www.canada.ca】
+L95:   * 【14†Policing, justice and emergencies†www.canada.ca】
+L96:   * 【15†Transport and infrastructure†www.canada.ca】
+L97:   * 【33†Canada and the world†international.gc.ca】
+L98:   * 【17†Money and finance†www.canada.ca】
+L99:   * 【18†Science and innovation†www.canada.ca】
+L100:   * 【34†Indigenous peoples†www.canada.ca】
+L101:   * 【35†Veterans and military†www.canada.ca】
+L102:   * 【36†Youth†www.canada.ca】
+L103:   * 【37†Social media†www.canada.ca】
+L104:   * 【38†Mobile applications†www.canada.ca】
+L105:   * 【39†About Canada.ca†www.canada.ca】
+L106:   * 【40†Terms and conditions†www.canada.ca】
+L107:   * 【41†Privacy†www.canada.ca】
+L108: 
+L109: 【0†Top of Page 】
+L110: 
+L111: 【43†Image: Symbol of the Government of Canada†canada.justice.gc.ca】
+--------------------------------------------------------------------------------
+Part I: British North America Act, 1960 - Enactment No. 25 (https://canada.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t251.html)
+citeturn55view1 [wordlim: 200] Crawled: 2 months ago; Content type: text/html; Source: open({"ref_id":"https://canada.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t251.html","lineno":null}); Total lines: 92
+L0:   * 【0†Skip to main content】
+L1:   * 【1†Skip to "About government"】
+L2:   * 【2†Switch to basic HTML version】
+L3: 
+L4: ## Language selection
+L5: 
+L6:   * 【3†Français】
+L7: 
+L8: ## Search
+L9: 
+L10: Search Canada.ca [Input] [Input] [Input] [Input] [Input] [Input] [Input: Search Canada.ca] [Input]
+L11: 
+L12: Search
+L13: 
+L14: ## Menu
+L15: 
+L16: Main Menu
+L17: 
+L18: ### Phone Scam Warning
+L19: 
+L20: 【4†Fraudsters are pretending to be from the Department of Justice】
+L21: 
+L22: ## Breadcrumb trail
+L23: 
+L24: # British North America Act, 1960 -
+L25: Enactment No. 25
+L26: 
+L27: 【5†Table of Contents】
+L28: ## British North America Act, 1960, 9 Eliz. II, c. 2 (U.K.)
+L29: ### An Act to amend the British North America Act, 1867
+L30: 
+L31: [20th December 1960]
+L32: 
+L33: WHEREAS the Senate and House of Commons of Canada in Parliament assembled have submitted addresses to Her Majesty praying that Her Majesty may graciously be pleased to cause a measure to be laid before the Parliament of the United Kingdom for the enactment of the provisions hereinafter set forth:
+L34: Be it therefore enacted by the Queen's most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:--
+L35: 
+L36:   1. Amendment as to tenure of office of judges. 30 & 31 Vict. c. 3.
+L37: 
+L38: Section ninety-nine of the British North America Act, 1867, is hereby repealed and the following substituted therefor:--
+L39: 
+L40: Tenure of office of judges.
+L41:      * "99 (1) Subject to subsection (2) of this section, the judges of the superior courts shall hold office during good behaviour, but shall be removable by the Governor General on address of the Senate and House of Commons.
+L42:      * (2) A judge of a superior court, whether appointed before or after the coming into force of this section, shall cease to hold office upon attaining the age of seventy-five years, or upon the coming into force of this section if at that time he has already attained that age."
+L43:   2. Short title and citation.
+L44: This Act may be cited as the British North America Act, 1960; and the British North America Acts, 1867 to 1952, and this Act may be cited together as the British North America Acts, 1867 to 1960.
+L45: 
+L46:   3. Commencement.
+L47: 
+L48: This Act shall come into force on the first day of March, nineteen hundred and sixty-one.
+L49: 
+L50: 【5†Table of Contents】
+L51: ### Department of Justice Canada
+L52: 
+L53:   * 【6†Family Law】
+L54:   * 【7†Criminal Justice】
+L55:   * 【8†Funding】
+L56:   * 【9†Canada's System of Justice】
+L57:   * 【10†Laws†laws-lois.justice.gc.ca】
+L58: 
+L59: ### Government of Canada
+L60: 
+L61:   * 【11†All contacts†www.canada.ca】
+L62:   * 【12†Departments and agencies†www.canada.ca】
+L63:   * 【13†About government†www.canada.ca】
+L64: #### Themes and topics
+L65:   * 【14†Jobs†www.canada.ca】
+L66:   * 【15†Immigration and citizenship†www.canada.ca】
+L67:   * 【16†Travel and tourism†travel.gc.ca】
+L68:   * 【17†Business†www.canada.ca】
+L69:   * 【18†Benefits†www.canada.ca】
+L70:   * 【19†Health†www.canada.ca】
+L71:   * 【20†Taxes†www.canada.ca】
+L72:   * 【21†Environment and natural resources†www.canada.ca】
+L73:   * 【22†National security and defence†www.canada.ca】
+L74:   * 【23†Culture, history and sport†www.canada.ca】
+L75:   * 【24†Policing, justice and emergencies†www.canada.ca】
+L76:   * 【25†Transport and infrastructure†www.canada.ca】
+L77:   * 【26†Canada and the world†international.gc.ca】
+L78:   * 【27†Money and finance†www.canada.ca】
+L79:   * 【28†Science and innovation†www.canada.ca】
+L80:   * 【29†Indigenous peoples†www.canada.ca】
+L81:   * 【30†Veterans and military†www.canada.ca】
+L82:   * 【31†Youth†www.canada.ca】
+L83:   * 【32†Social media†www.canada.ca】
+L84:   * 【33†Mobile applications†www.canada.ca】
+L85:   * 【34†About Canada.ca†www.canada.ca】
+L86:   * 【35†Terms and conditions†www.canada.ca】
+L87:   * 【36†Privacy†www.canada.ca】
+L88: 
+L89: 【0†Top of Page】
+L90: 
+L91: 【37†Image: Symbol of the Government of Canada†wet-boew.github.io】
+--------------------------------------------------------------------------------
+Internal Error ()
+citeturn55view2 [wordlim: 200] Source: open({"ref_id":"https://canada.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t261.html","lineno":null}); 
+URL https://canada.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t261.html is not accessible via this tool.

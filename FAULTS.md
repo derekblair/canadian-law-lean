@@ -349,3 +349,45 @@ remain reviewable source-processing choices: proving every stored target
 resolves does not, by itself, prove that every possible natural-language
 allusion was extracted. The same limitation applies to hashing normalized
 local text and to the PDF section-level cross-check.
+
+## M2-S001 — Historical scheduled texts do not establish current provision status
+
+**Kind:** source-gate finding; not a newly proved legislative defect.
+**Status:** unresolved prerequisite for M2; no M2 corpus loaded.
+
+The DOJ French Constitutional Drafting Committee collection is a historical
+source. Its Saskatchewan Act text prints section 24, whereas the official
+[Constitution Amendment, 2022 (Saskatchewan Act)](https://laws-lois.justice.gc.ca/eng/regulations/SI-2022-25/FullText.html)
+repeals that provision retroactively to 1966-08-29. The amendment and current
+Public Statutes S table are preserved under `sources/m2/`. Newfoundland's
+Terms also have later replacement text and schedule-wide substitutions.
+
+This is an expected difference between historical and current source states,
+not an error allegation against the historical publication. Loading historical
+unmarked text as currently in force would produce false status counts and
+misleading reference-status checks. No complete current-document set meeting
+the frozen source policy was verified. See `BLOCKED.md` and the source reviews.
+
+## M2-S002 — Committee French redrafts are not the authentic Canadian enactments
+
+**Kind:** authority distinction; prevented unsupported parallel-text inclusion.
+**Status:** authoritative French source acquisition remains incomplete.
+
+The [committee introduction](https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/intro.html?wbdisable=true)
+explains that its work includes proposed redrafts of Canadian enactments that
+already have official French versions. Schedule rows 2, 12, 13, 24, 27, 28, 29
+and 30 are Canadian enactments. Their authentic French texts must not be
+replaced with the report's proposed versions. Original UK enactments/orders
+and any later bilingual amendments require separate authority treatment under
+CA1982 ss.55–57. `PIN-MANIFEST-M2.md` records the original-language distinction
+for all 30 rows without asserting complete current bilingual coverage.
+
+These two M2 source findings are separate from the 21 completed M1 findings.
+
+## M2-S003 — official UK XML rejected by push protection
+
+GitHub rejected two CA1940 official UK XML snapshots because their metadata contained
+a credential-like Mailgun pattern. The files and their metadata were removed before
+the initial commit was published; no bypass was used. CA1940 derives from the separately
+pinned official original PDF and RSC reprint. The rejected bytes are not required for
+reproduction and are not distributed. No claim is made about the flagged value’s validity.

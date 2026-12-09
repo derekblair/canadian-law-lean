@@ -1,0 +1,10 @@
+{
+  "url": "https://www.legislation.gov.uk/ukpga/Eliz2/9-10/2/enacted/data.xml",
+  "retrieved_utc": "2026-12-09T22:56:39.562785+00:00",
+  "status": 200,
+  "final_url": "https://www.legislation.gov.uk/ukpga/Eliz2/9-10/2/enacted/data.xml",
+  "content_type": "application/xml",
+  "file": "uk-simple-uk-25-enacted.xml",
+  "bytes": 8064,
+  "sha256": "75209adc851e4c738be3a1410425d3909b1dcdcf17c9d09057d46e817ab6a467"
+}

@@ -1,0 +1,12 @@
+{
+  "file": "uk-simple-doj-render-18-25.txt",
+  "url": "https://canada.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t181.html",
+  "additional_urls": [
+    "https://canada.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t251.html",
+    "https://canada.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t261.html"
+  ],
+  "retrieved_utc": "2026-12-09T22:56:30.892685+00:00",
+  "bytes": 10788,
+  "sha256": "142a15ea6bac127bd6f2921b9f4e73966dd0f0072e95c5fa40e5bec4b3d5a851",
+  "source_representation": "Web retrieval tool rendered text, not original HTTP bytes. Complete rendered lines for 1940 and 1960 including navigation; 1964 retrieval failed and has no body text."
+}

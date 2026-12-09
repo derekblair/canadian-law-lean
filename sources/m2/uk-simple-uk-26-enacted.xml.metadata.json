@@ -1,0 +1,10 @@
+{
+  "url": "https://www.legislation.gov.uk/ukpga/1964/73/enacted/data.xml",
+  "retrieved_utc": "2026-12-09T22:56:39.568555+00:00",
+  "status": 200,
+  "final_url": "https://www.legislation.gov.uk/ukpga/1964/73/enacted/data.xml",
+  "content_type": "application/xml",
+  "file": "uk-simple-uk-26-enacted.xml",
+  "bytes": 7286,
+  "sha256": "a53b3e36030102770bec9b089191f702fadfcebada351cd7aa0618256066d093"
+}

@@ -1,0 +1,10 @@
+{
+  "url": "https://publications.gc.ca/collections/collection_2014/lois-statutes/YX44-1985-9-1.pdf",
+  "retrieved_utc": "2026-12-09T22:36:20.911224+00:00",
+  "status": 200,
+  "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2Fcollections%2Fcollection_2014%2Flois-statutes%2FYX44-1985-9-1.pdf",
+  "file": "rsc-appendices-1985.response.html",
+  "bytes": 18545,
+  "sha256": "953a578e57b8cf32173a69884753323ae14816d5ac4cfa640ae8ac2f6dba005e",
+  "content_validation": "Expected PDF; received archive-notice HTML, retained as evidence only"
+}

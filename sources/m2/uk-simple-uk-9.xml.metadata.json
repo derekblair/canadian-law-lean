@@ -1,0 +1,10 @@
+{
+  "url": "https://www.legislation.gov.uk/ukpga/Vict/49-50/35/data.xml",
+  "retrieved_utc": "2026-12-09T22:56:02.766139+00:00",
+  "status": 200,
+  "final_url": "https://www.legislation.gov.uk/ukpga/Vict/49-50/35/data.xml",
+  "content_type": "application/xml",
+  "file": "uk-simple-uk-9.xml",
+  "bytes": 9131,
+  "sha256": "50c98da50e711929502cd13e06bd8eb3cf287c758e6f9499b884cbc43f425f21"
+}

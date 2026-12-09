@@ -1,0 +1,31 @@
+{
+  "lean --version": {
+    "exit_code": 0,
+    "stdout": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "stderr": ""
+  },
+  "lake --version": {
+    "exit_code": 0,
+    "stdout": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "stderr": ""
+  },
+  "python3 tools/extract_m2_inventory.py": {
+    "exit_code": 0,
+    "stdout": "Frozen 30 schedule rows, including 29 M2 additions; fresh inventory matches M1.",
+    "stderr": ""
+  },
+  "python3 tools/snapshot_m2.py --verify": {
+    "exit_code": 0,
+    "stdout": "Verified 8 M2 evidence files; source gate remains incomplete.",
+    "stderr": ""
+  },
+  "invariants": {
+    "schedule_rows": 30,
+    "additional_documents": 29,
+    "whole_act_repeals": 6,
+    "original_bilingual_documents": 8,
+    "current_counts_pending": 29,
+    "M1_Lean_unchanged": true,
+    "M1_blocker_preserved_verbatim": true
+  }
+}

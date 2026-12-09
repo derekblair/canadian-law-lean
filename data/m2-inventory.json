@@ -1,0 +1,2168 @@
+{
+  "status": "AUTHORIZED DERIVED consolidations; completeness restricted to closed documents",
+  "inventory_source": "sources/m2/schedule-en.html",
+  "inventory_sha256": "3b027d8f88303e1ee3362a03556227bd3ce06a11feeea9057cc7cfd5570a6f68",
+  "schedule_documents": 30,
+  "m1_schedule_documents": 1,
+  "additional_documents_required": 29,
+  "fresh_schedule_matches_m1": true,
+  "language_basis_url": "https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/intro.html?wbdisable=true",
+  "documents": [
+    {
+      "schedule_item": 1,
+      "column_i_act_affected": "British North America Act, 1867, 30-31 Vict., c. 3 (U.K.)",
+      "column_ii_amendment": "(1) Section 1 is repealed and the following substituted therefor:“1 This Act may be cited as the Constitution Act, 1867.”(2) Section 20 is repealed.(3) Class 1 of section 91 is repealed.(4) Class 1 of section 92 is repealed.",
+      "column_iii_new_name": "Constitution Act, 1867",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "CA1867",
+      "closure_state": "m1",
+      "missing_links": [],
+      "source_files": [
+        "sources/semantics/61997ed1.html"
+      ],
+      "language_position": "M1 English original; see PIN-MANIFEST.md for later bilingual-amendment limits",
+      "amendment_chain": [],
+      "representation": "M1",
+      "counts": null
+    },
+    {
+      "schedule_item": 2,
+      "column_i_act_affected": "An Act to amend and continue the Act 32-33 Victoria chapter 3; and to establish and provide for the Government of the Province of Manitoba, 1870, 33 Vict., c. 3 (Can.)",
+      "column_ii_amendment": "(1) The long title is repealed and the following substituted therefor:“Manitoba Act, 1870.”(2) Section 20 is repealed.",
+      "column_iii_new_name": "Manitoba Act, 1870",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en",
+        "fr"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "ManitobaAct1870",
+      "closure_state": "pending",
+      "missing_links": [
+        "Integrate Manitoba Act ss.1–36 from RSC1985 Appendix II No.8, PDF pp.203–212, including its section-specific repeal/replacement notes; reconcile the Manitoba Act entry in the Justice Table of Public Statutes with the cited 1886/1906 consolidations before emitting a current section census.",
+        "Resolve the effect and scope of the Manitoba natural-resources agreement, Constitution Act, 1930 Schedule (1), on retained ss.30–32; separate overriding agreement terms from textual amendments to the 1870 Act."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html"
+      ],
+      "schedule_name_en": "An Act to amend and continue the Act 32-33 Victoria chapter 3; and to establish and provide for the Government of the Province of Manitoba, 1870, 33 Vict., c. 3 (Can.)",
+      "base_census": {
+        "rsc_appendix_ii_number": 8,
+        "rsc_pdf_pages": [
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.8, PDF pp.203–212",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 2",
+          "effect": "(1) The long title is repealed and the following substituted therefor:“Manitoba Act, 1870.”(2) Section 20 is repealed."
+        }
+      ],
+      "language_position": "Authentic Canadian bilingual RSC base required and available.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "basis": "Authentic Canadian bilingual RSC base required and available."
+      },
+      "representation": "PENDING; no formal provision nodes"
+    },
+    {
+      "schedule_item": 3,
+      "column_i_act_affected": "Order of Her Majesty in Council admitting Rupert’s Land and the North-Western Territory into the Union, dated the 23rd day of June, 1870",
+      "column_ii_amendment": "",
+      "column_iii_new_name": "Rupert’s Land and North-Western Territory Order",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "RupertLandOrder1870",
+      "closure_state": "pending",
+      "missing_links": [
+        "Integrate the complete Rupert's Land and North-Western Territory Order, its 15 conditions and Schedules A–C (including Schedule C land/post table), RSC1985 Appendix II No.9, PDF pp.213–235; verify the statutory-history entry and distinguish later territorial/boundary legislation from amendments to this Order."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-r.html"
+      ],
+      "schedule_name_en": "Order of Her Majesty in Council admitting Rupert’s Land and the North-Western Territory into the Union, dated the 23rd day of June, 1870",
+      "base_census": {
+        "rsc_appendix_ii_number": 9,
+        "rsc_pdf_pages": [
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.9, PDF pp.213–235",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 3",
+          "effect": "Renamed by Column III: Rupert’s Land and North-Western Territory Order"
+        }
+      ],
+      "language_position": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable."
+      },
+      "representation": "PENDING; no formal provision nodes"
+    },
+    {
+      "schedule_item": 4,
+      "column_i_act_affected": "Order of Her Majesty in Council admitting British Columbia into the Union, dated the 16th day of May, 1871.",
+      "column_ii_amendment": "",
+      "column_iii_new_name": "British Columbia Terms of Union",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "BritishColumbiaTerms1871",
+      "closure_state": "pending",
+      "missing_links": [
+        "Integrate British Columbia Terms of Union, RSC1985 Appendix II No.10, PDF pp.237–246, including the Order and Schedule address; reconcile the financial substitution in Constitution Act, 1907 s.1 and the 1930 British Columbia natural-resources agreement against original Terms 3–4 and 11 without silently replacing unamended historical wording."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-c.html"
+      ],
+      "schedule_name_en": "Order of Her Majesty in Council admitting British Columbia into the Union, dated the 16th day of May, 1871.",
+      "base_census": {
+        "rsc_appendix_ii_number": 10,
+        "rsc_pdf_pages": [
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.10, PDF pp.237–246",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 4",
+          "effect": "Renamed by Column III: British Columbia Terms of Union"
+        }
+      ],
+      "language_position": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable."
+      },
+      "representation": "PENDING; no formal provision nodes"
+    },
+    {
+      "schedule_item": 5,
+      "column_i_act_affected": "British North America Act, 1871, 34-35 Vict., c. 28 (U.K.)",
+      "column_ii_amendment": "Section 1 is repealed and the following substituted therefor:“1 This Act may be cited as the Constitution Act, 1871.”",
+      "column_iii_new_name": "Constitution Act, 1871",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "CA1871",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "British North America Act, 1871, 34-35 Vict., c. 28 (U.K.)",
+      "schedule_name_fr": "Acte de l’Amérique du Nord britannique, 1871, 34-35 Victoria, c. 28 (R.-U.)",
+      "source_files": [
+        "sources/m2/uk-simple-uk-5-enacted.xml",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/uk-simple-uk-5.xml"
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/uk-simple-uk-5-enacted.xml",
+          "provision": "Complete original enactment, including preamble and schedule if any",
+          "effect": "Historical base; not itself asserted to be Canadian current consolidation."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item5",
+          "effect": "Enact listed replacement short title or Canada-only repeal; substitute statutory names in enactment references under s.53(2)."
+        }
+      ],
+      "chain_closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "AppendixII No.11; PDF pages[247, 248]",
+        "result": "English section census, printed text, renamed references and repeal notes reviewed against original UK source. RSC French translation not treated as an enacted complete French version."
+      },
+      "language_position": "English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.",
+      "base_census": {
+        "nodes": 8,
+        "top_level_sections": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "quoted_amendments": "Preserved in host section text, not enumerated as independent provisions of the host Act."
+      },
+      "counts": {
+        "nodes": 10,
+        "sections": 7,
+        "by_status": {
+          "inForce": 10
+        },
+        "by_language": {
+          "en": 8,
+          "fr": 2
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "scope": "English original plus authoritative French1982 replacement short-title slice",
+        "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/CA1871.md",
+      "derived_snapshot_sha256": "96177fb9735db7c32da36479fda2912affe27670fc063b9fcad85b6669236897"
+    },
+    {
+      "schedule_item": 6,
+      "column_i_act_affected": "Order of Her Majesty in Council admitting Prince Edward Island into the Union, dated the 26th day of June, 1873.",
+      "column_ii_amendment": "",
+      "column_iii_new_name": "Prince Edward Island Terms of Union",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "PrinceEdwardIslandTerms1873",
+      "closure_state": "pending",
+      "missing_links": [
+        "Acquire and integrate the complete authoritative bilingual Constitution Amendment, 1993 (Prince Edward Island), SI/94-50, which the Justice Table P records as amending the Schedule; apply its ferry/fixed-crossing changes to the original Schedule at RSC1985 Appendix II No.12, PDF pp.249–257.",
+        "Reconcile Constitution Act, 1907 s.1 financial grants with the original financial terms; separate independently substituted grants from textual amendments to the 1873 instrument."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-p.html"
+      ],
+      "schedule_name_en": "Order of Her Majesty in Council admitting Prince Edward Island into the Union, dated the 26th day of June, 1873.",
+      "base_census": {
+        "rsc_appendix_ii_number": 12,
+        "rsc_pdf_pages": [
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.12, PDF pp.249–257",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 6",
+          "effect": "Renamed by Column III: Prince Edward Island Terms of Union"
+        }
+      ],
+      "language_position": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable."
+      },
+      "representation": "PENDING; no formal provision nodes"
+    },
+    {
+      "schedule_item": 7,
+      "column_i_act_affected": "Parliament of Canada Act, 1875, 38-39 Vict., c. 38 (U.K.)",
+      "column_ii_amendment": "",
+      "column_iii_new_name": "Parliament of Canada Act, 1875",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "ParliamentCanadaAct1875",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "Parliament of Canada Act, 1875, 38-39 Vict., c. 38 (U.K.)",
+      "schedule_name_fr": "Acte du Parlement du Canada, 1875, 38-39 Victoria, c. 38 (R.-U.)",
+      "source_files": [
+        "sources/m2/uk-simple-uk-7.pdf",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/uk-simple-uk-7.xml"
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/uk-simple-uk-7.pdf",
+          "provision": "Complete original enactment, including preamble and schedule if any",
+          "effect": "Historical base; not itself asserted to be Canadian current consolidation."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item7",
+          "effect": "Enact listed replacement short title or Canada-only repeal; substitute statutory names in enactment references under s.53(2)."
+        }
+      ],
+      "chain_closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "AppendixII No.13; PDF pages[259, 260]",
+        "result": "English section census, printed text, renamed references and repeal notes reviewed against original UK source. RSC French translation not treated as an enacted complete French version."
+      },
+      "language_position": "English original; bilingual1982 repeal independently verified where applicable UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.",
+      "base_census": {
+        "nodes": 5,
+        "top_level_sections": [
+          "1",
+          "2",
+          "3"
+        ],
+        "quoted_amendments": "Preserved in host section text, not enumerated as independent provisions of the host Act."
+      },
+      "counts": {
+        "nodes": 5,
+        "sections": 3,
+        "by_status": {
+          "inForce": 5
+        },
+        "by_language": {
+          "en": 5
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "scope": "English original; bilingual1982 repeal independently verified where applicable",
+        "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/ParliamentCanadaAct1875.md",
+      "derived_snapshot_sha256": "7936c2703b22864ffe5403913606ffa82de6b7937d166395e0cd14f0105f4ff7"
+    },
+    {
+      "schedule_item": 8,
+      "column_i_act_affected": "Order of Her Majesty in Council admitting all British possessions and Territories in North America and islands adjacent thereto into the Union, dated the 31st day of July, 1880.",
+      "column_ii_amendment": "",
+      "column_iii_new_name": "Adjacent Territories Order",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "AdjacentTerritoriesOrder1880",
+      "closure_state": "closed",
+      "missing_links": [],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html"
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No14, physical PDF pages261–262",
+          "effect": "Official English historical Order, including the complete operative annexation paragraph"
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "provision": "CA1982 s53(1), schedule item8",
+          "effect": "Continue under new name Adjacent Territories Order; no textual amendment in column II"
+        }
+      ],
+      "language_position": "Original English Order. Conventional French translation in RSC is excluded; French schedule name is inventory metadata, not a translated Order.",
+      "closure_basis": "The full Order and its s53 name change are represented. No subsequent textual amendment to this Order was identified in the inspected official sources. Later admission of Newfoundland and later territorial organization are separate instruments, not silently inserted into this original annexation rule. Closure is the recorded editorial source audit, not a theorem that future or unknown amendments do not exist.",
+      "cross_check": "M1 Justice endnote6 independently describes the1880 Order and September1,1880 effective date; this is an event-level cross-check, not a second full-text comparison.",
+      "representation": "DERIVED consolidation",
+      "counts": {
+        "nodes": 10,
+        "sections": 0,
+        "by_status": {
+          "inForce": 10
+        },
+        "by_language": {
+          "en": 10
+        }
+      },
+      "derived_snapshot": "sources/derived/m2/AdjacentTerritoriesOrder1880.md",
+      "derived_snapshot_sha256": "601cf408583818558047f5c1cdb8b70029ffe404aa3416cbe3d492c84de172b0"
+    },
+    {
+      "schedule_item": 9,
+      "column_i_act_affected": "British North America Act, 1886, 49-50 Vict., c. 35 (U.K.)",
+      "column_ii_amendment": "Section 3 is repealed and the following substituted therefor:“3 This Act may be cited as the Constitution Act, 1886.”",
+      "column_iii_new_name": "Constitution Act, 1886",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "CA1886",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "British North America Act, 1886, 49-50 Vict., c. 35 (U.K.)",
+      "schedule_name_fr": "Acte de l’Amérique du Nord britannique, 1886, 49-50 Victoria, c. 35 (R.-U.)",
+      "source_files": [
+        "sources/m2/uk-simple-uk-9-enacted.xml",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/uk-simple-uk-9.xml",
+        "sources/m2/uk-simple-uk-9.pdf"
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/uk-simple-uk-9-enacted.xml",
+          "provision": "Complete original enactment, including preamble and schedule if any",
+          "effect": "Historical base; not itself asserted to be Canadian current consolidation."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item9",
+          "effect": "Enact listed replacement short title or Canada-only repeal; substitute statutory names in enactment references under s.53(2)."
+        }
+      ],
+      "chain_closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "AppendixII No.15; PDF pages[263, 264]",
+        "result": "English section census, printed text, renamed references and repeal notes reviewed against original UK source. RSC French translation not treated as an enacted complete French version."
+      },
+      "language_position": "English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.",
+      "base_census": {
+        "nodes": 5,
+        "top_level_sections": [
+          "1",
+          "2",
+          "3"
+        ],
+        "quoted_amendments": "Preserved in host section text, not enumerated as independent provisions of the host Act."
+      },
+      "counts": {
+        "nodes": 7,
+        "sections": 4,
+        "by_status": {
+          "inForce": 7
+        },
+        "by_language": {
+          "en": 5,
+          "fr": 2
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "scope": "English original plus authoritative French1982 replacement short-title slice",
+        "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/CA1886.md",
+      "derived_snapshot_sha256": "4cbc99f26004e9372f9084db3834f0612e4346fd6f5f0e2766163363d95d92a7"
+    },
+    {
+      "schedule_item": 10,
+      "column_i_act_affected": "Canada (Ontario Boundary) Act, 1889, 52-53 Vict., c. 28 (U.K.)",
+      "column_ii_amendment": "",
+      "column_iii_new_name": "Canada (Ontario Boundary) Act, 1889",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "OntarioBoundaryAct1889",
+      "closure_state": "pending",
+      "missing_links": [
+        "Complete current-text chain check against Ontario Boundaries Extension Act 1912 c.40, its 1950 c.16 amendment, and Ontario-Manitoba Boundary Act 1953-54 c.9 (Justice Table P, Provincial Boundaries). Verify that these alter boundaries through independent instruments without textual substitution of the 1889 Act ss.1–2 or Schedule. The complete 1889 original (two UK PDF pages, Chapter 28 only) and RSC1985 Appendix II No.16, PDF pp.265–267, are pinned; original ss.1–2 plus one unnumbered Schedule and preamble were visually verified, but no current provisions are asserted until this check closes."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-c.html",
+        "sources/m2/public-statutes-p.html",
+        "sources/m2/complex-ontario1889-uk.pdf",
+        "sources/m2/complex-ontario1889-uk.xml"
+      ],
+      "schedule_name_en": "Canada (Ontario Boundary) Act, 1889, 52-53 Vict., c. 28 (U.K.)",
+      "base_census": {
+        "rsc_appendix_ii_number": 16,
+        "rsc_pdf_pages": [
+          265,
+          266,
+          267
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.16, PDF pp.265–267",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 10",
+          "effect": "Renamed by Column III: Canada (Ontario Boundary) Act, 1889"
+        },
+        {
+          "source": "sources/m2/complex-ontario1889-uk.pdf",
+          "provision": "Original Chapter 28 only, pp.1–2; predecessor/successor Acts excluded",
+          "effect": "Visually verified complete original top-level census: preamble, ss.1–2, one unnumbered Schedule; establishes base only."
+        }
+      ],
+      "language_position": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable."
+      },
+      "representation": "PENDING; no formal provision nodes"
+    },
+    {
+      "schedule_item": 11,
+      "column_i_act_affected": "Canadian Speaker (Appointment of Deputy) Act, 1895, 2nd Sess., 59 Vict., c. 3 (U.K.)",
+      "column_ii_amendment": "The Act is repealed.",
+      "column_iii_new_name": "",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": true,
+      "act": "CanadianSpeakerAct1895",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "Canadian Speaker (Appointment of Deputy) Act, 1895, 2nd Sess., 59 Vict., c. 3 (U.K.)",
+      "schedule_name_fr": "Acte concernant l’Orateur canadien (nomination d’un suppléant) 1895, 2e session, 59 Victoria, c. 3 (R.-U.)",
+      "historical_title": "Canadian Speaker (Appointment of Deputy) Act, 1895, Session 2",
+      "base_date": "1895-09-05",
+      "source_files": [
+        "sources/m2/repealed-uk-1895.pdf",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html"
+      ],
+      "base_census": {
+        "sections": [
+          "1",
+          "2"
+        ],
+        "preamble_printed": true,
+        "rsc_appendix_ii_number": 18,
+        "rsc_pdf_pages": [
+          271,
+          272
+        ],
+        "original_pdf_pages": [
+          1
+        ],
+        "scope": "Entire original top-level section census, Act container and printed preamble. Nested text quoted for insertion into CA1867 is not a separate current provision; it remains preserved in base-source pages."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/repealed-uk-1895.pdf",
+          "provision": "Complete Act ss.1–2; original UK printing",
+          "effect": "Base identity and exact original top-level numbering only; historical wording is not current law."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1) and Schedule item 11, Column II",
+          "effect": "Repeal entire enactment, verified in both authoritative languages."
+        }
+      ],
+      "chain_closure_basis": "Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "Appendix II No.18, PDF pages [271, 272]",
+        "result": "Same two top-level section coordinates and an explicit whole-Act 1982 repeal note; no full historical-text identity claim."
+      },
+      "language_position": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982.",
+      "counts": {
+        "nodes": 4,
+        "sections": 2,
+        "by_status": {
+          "repealed": 4
+        },
+        "by_language": {
+          "en": 4
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/CanadianSpeakerAct1895.md",
+      "derived_snapshot_sha256": "08607bb3162bbb7f29e76329436240ca3255fc6cd5e30ef0aa8459e8324d4a45"
+    },
+    {
+      "schedule_item": 12,
+      "column_i_act_affected": "The Alberta Act, 1905, 4-5 Edw. VII, c. 3 (Can.)",
+      "column_ii_amendment": "",
+      "column_iii_new_name": "Alberta Act",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en",
+        "fr"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "AlbertaAct1905",
+      "closure_state": "pending",
+      "missing_links": [
+        "Integrate the authentic bilingual Alberta Act ss.1–27 and complete electoral Schedule, RSC1985 Appendix II No.20, PDF pp.281–299. Table A lists no textual amendments; resolve the 1930 Alberta natural-resources agreement's override of retained s.21 as a separate constitutional instrument, rather than silently deleting or rewriting that section."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-a.html"
+      ],
+      "schedule_name_en": "The Alberta Act, 1905, 4-5 Edw. VII, c. 3 (Can.)",
+      "base_census": {
+        "rsc_appendix_ii_number": 20,
+        "rsc_pdf_pages": [
+          281,
+          282,
+          283,
+          284,
+          285,
+          286,
+          287,
+          288,
+          289,
+          290,
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298,
+          299
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.20, PDF pp.281–299",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 12",
+          "effect": "Renamed by Column III: Alberta Act"
+        }
+      ],
+      "language_position": "Authentic Canadian bilingual RSC base required and available.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "basis": "Authentic Canadian bilingual RSC base required and available."
+      },
+      "representation": "PENDING; no formal provision nodes"
+    },
+    {
+      "schedule_item": 13,
+      "column_i_act_affected": "The Saskatchewan Act, 1905, 4-5 Edw. VII, c. 42 (Can.)",
+      "column_ii_amendment": "",
+      "column_iii_new_name": "Saskatchewan Act",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en",
+        "fr"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "SaskatchewanAct1905",
+      "closure_state": "pending",
+      "missing_links": [
+        "Integrate authentic bilingual Saskatchewan Act ss.1–27 and complete electoral Schedule, RSC1985 Appendix II No.21, PDF pp.301–317; apply SI/2022-25 s.1's repeal of s.24 and s.2's retroactive date of 1966-08-29 using both authoritative languages.",
+        "Resolve the 1930 Saskatchewan natural-resources agreement's override of retained s.21 as a separate constitutional instrument, rather than silently deleting or rewriting that section."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-s.html",
+        "sources/m2/saskatchewan-2022.html"
+      ],
+      "schedule_name_en": "The Saskatchewan Act, 1905, 4-5 Edw. VII, c. 42 (Can.)",
+      "base_census": {
+        "rsc_appendix_ii_number": 21,
+        "rsc_pdf_pages": [
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314,
+          315,
+          316,
+          317
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.21, PDF pp.301–317",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 13",
+          "effect": "Renamed by Column III: Saskatchewan Act"
+        },
+        {
+          "source": "sources/m2/saskatchewan-2022.html",
+          "provision": "Constitution Amendment, 2022 (Saskatchewan Act), SI/2022-25 ss.1–2",
+          "effect": "Repeal Saskatchewan Act s.24 with retroactive effect to 1966-08-29; English source pinned, bilingual integration pending."
+        }
+      ],
+      "language_position": "Authentic Canadian bilingual RSC base required and available.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "basis": "Authentic Canadian bilingual RSC base required and available."
+      },
+      "representation": "PENDING; no formal provision nodes"
+    },
+    {
+      "schedule_item": 14,
+      "column_i_act_affected": "British North America Act, 1907, 7 Edw. VII, c. 11 (U.K.)",
+      "column_ii_amendment": "Section 2 is repealed and the following substituted therefor:“2 This Act may be cited as the Constitution Act, 1907.”",
+      "column_iii_new_name": "Constitution Act, 1907",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "CA1907",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "British North America Act, 1907, 7 Edw. VII, c. 11 (U.K.)",
+      "schedule_name_fr": "Acte de l’Amérique du Nord britannique, 1907, 7 Édouard VII, c. 11 (R.-U.)",
+      "source_files": [
+        "sources/m2/uk-simple-uk-14.pdf",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/uk-simple-uk-14.xml"
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/uk-simple-uk-14.pdf",
+          "provision": "Complete original enactment, including preamble and schedule if any",
+          "effect": "Historical base; not itself asserted to be Canadian current consolidation."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item14",
+          "effect": "Enact listed replacement short title or Canada-only repeal; substitute statutory names in enactment references under s.53(2)."
+        }
+      ],
+      "chain_closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "AppendixII No.22; PDF pages[319, 320, 321, 322, 323]",
+        "result": "English section census, printed text, renamed references and repeal notes reviewed against original UK source. RSC French translation not treated as an enacted complete French version."
+      },
+      "language_position": "English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.",
+      "base_census": {
+        "nodes": 26,
+        "top_level_sections": [
+          "1",
+          "2"
+        ],
+        "quoted_amendments": "Preserved in host section text, not enumerated as independent provisions of the host Act."
+      },
+      "counts": {
+        "nodes": 28,
+        "sections": 3,
+        "by_status": {
+          "inForce": 27,
+          "spent": 1
+        },
+        "by_language": {
+          "en": 26,
+          "fr": 2
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "scope": "English original plus authoritative French1982 replacement short-title slice",
+        "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/CA1907.md",
+      "derived_snapshot_sha256": "c2f3883c21ab7172b83af7a42b28e39eaf87450db4715f613634af70279d9bc3"
+    },
+    {
+      "schedule_item": 15,
+      "column_i_act_affected": "British North America Act, 1915, 5-6 Geo. V, c. 45 (U.K.)",
+      "column_ii_amendment": "Section 3 is repealed and the following substituted therefor:“3 This Act may be cited as the Constitution Act, 1915.”",
+      "column_iii_new_name": "Constitution Act, 1915",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "CA1915",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "British North America Act, 1915, 5-6 Geo. V, c. 45 (U.K.)",
+      "schedule_name_fr": "Acte de l’Amérique du Nord britannique, 1915, 5-6 George V, c. 45 (R.-U.)",
+      "source_files": [
+        "sources/m2/uk-simple-uk-15-enacted.xml",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/uk-simple-uk-15.xml",
+        "sources/m2/uk-simple-uk-15.pdf"
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/uk-simple-uk-15-enacted.xml",
+          "provision": "Complete original enactment, including preamble and schedule if any",
+          "effect": "Historical base; not itself asserted to be Canadian current consolidation."
+        },
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No.25, Statute Law Revision Act, 1927 s.1 and Schedule; PDF pages331–332",
+          "effect": "Repeal CA1915 s.1(2); verified independently by UK revised XML commentary c580222."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item15",
+          "effect": "Enact listed replacement short title or Canada-only repeal; substitute statutory names in enactment references under s.53(2)."
+        }
+      ],
+      "chain_closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "AppendixII No.23; PDF pages[325, 326, 327]",
+        "result": "English section census, printed text, renamed references and repeal notes reviewed against original UK source. RSC French translation not treated as an enacted complete French version."
+      },
+      "language_position": "English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.",
+      "base_census": {
+        "nodes": 14,
+        "top_level_sections": [
+          "1",
+          "2",
+          "3"
+        ],
+        "quoted_amendments": "Preserved in host section text, not enumerated as independent provisions of the host Act."
+      },
+      "counts": {
+        "nodes": 16,
+        "sections": 4,
+        "by_status": {
+          "inForce": 15,
+          "repealed": 1
+        },
+        "by_language": {
+          "en": 14,
+          "fr": 2
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "scope": "English original plus authoritative French1982 replacement short-title slice",
+        "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/CA1915.md",
+      "derived_snapshot_sha256": "3c2dfd18a859cf7fd806e5b64dfa1bd6b0fc913bf88685110021504a28dd8509"
+    },
+    {
+      "schedule_item": 16,
+      "column_i_act_affected": "British North America Act, 1930, 20-21, Geo. V, c. 26 (U.K.)",
+      "column_ii_amendment": "Section 3 is repealed and the following substituted therefor:“3 This Act may be cited as the Constitution Act, 1930.”",
+      "column_iii_new_name": "Constitution Act, 1930",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "CA1930",
+      "closure_state": "pending",
+      "missing_links": [
+        "Integrate Constitution Act, 1930 ss.1–3 plus the four complete scheduled agreements (Manitoba, Alberta, Saskatchewan, British Columbia) and their sub-schedules from RSC1985 Appendix II No.26, PDF pp.333–372; verify authentic Canadian enacted French separately for the scheduled Canadian agreements rather than treating the UK Act's translated French as enacted.",
+        "Resolve post-1930 alterations under s.1's agreement mechanism, including Alberta Natural Resources Acts 1931 c.15, 1938 c.36, 1940-41 c.22, 1945 c.10, 1951 c.37, and Saskatchewan Natural Resources Acts 1930 c.51, 1931 c.51, 1938 c.36, 1947 c.45, 1948 c.69, 1951 c.60; reconcile the complete Natural Resources Transfer table and Manitoba/British Columbia entries before claiming a closed amendment chain."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-a.html",
+        "sources/m2/public-statutes-s.html"
+      ],
+      "schedule_name_en": "British North America Act, 1930, 20-21, Geo. V, c. 26 (U.K.)",
+      "base_census": {
+        "rsc_appendix_ii_number": 26,
+        "rsc_pdf_pages": [
+          333,
+          334,
+          335,
+          336,
+          337,
+          338,
+          339,
+          340,
+          341,
+          342,
+          343,
+          344,
+          345,
+          346,
+          347,
+          348,
+          349,
+          350,
+          351,
+          352,
+          353,
+          354,
+          355,
+          356,
+          357,
+          358,
+          359,
+          360,
+          361,
+          362,
+          363,
+          364,
+          365,
+          366,
+          367,
+          368,
+          369,
+          370,
+          371,
+          372
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.26, PDF pp.333–372",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 16",
+          "effect": "Section 3 is repealed and the following substituted therefor:“3 This Act may be cited as the Constitution Act, 1930.”"
+        }
+      ],
+      "language_position": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable."
+      },
+      "representation": "PENDING; no formal provision nodes"
+    },
+    {
+      "schedule_item": 17,
+      "column_i_act_affected": "Statute of Westminster, 1931, 22 Geo. V, c. 4 (U.K.)",
+      "column_ii_amendment": "In so far as they apply to Canada,(a) section 4 is repealed; and(b) subsection 7(1) is repealed.",
+      "column_iii_new_name": "Statute of Westminster, 1931",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "StatuteWestminster1931",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "Statute of Westminster, 1931, 22 Geo. V, c. 4 (U.K.)",
+      "schedule_name_fr": "Statut de Westminster, 1931, 22 George V, c. 4 (R.-U.)",
+      "source_files": [
+        "sources/m2/uk-simple-uk-17-enacted.xml",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/uk-simple-uk-17.xml"
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/uk-simple-uk-17-enacted.xml",
+          "provision": "Complete original enactment, including preamble and schedule if any",
+          "effect": "Historical base; not itself asserted to be Canadian current consolidation."
+        },
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No.32, Newfoundland Act, Terms of Union term48; PDF413",
+          "effect": "From and after Union, Statute of Westminster applies to the Province of Newfoundland as it applies to other Canadian provinces. Application effect, no wording replacement."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "provision": "Canada Act1982 s.2",
+          "effect": "Later UK Acts do not extend to Canada as part of its law. Thus UK Merchant Shipping Act1995 repeal of Westminster s.5 is not imported. RSC1985 also preserves Canadian s.11 and SouthAfrica references despite earlier UK-only revisions shown by UK revised XML."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item17",
+          "effect": "Enact listed replacement short title or Canada-only repeal; substitute statutory names in enactment references under s.53(2)."
+        }
+      ],
+      "chain_closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "AppendixII No.27; PDF pages[373, 374, 375, 376, 377]",
+        "result": "English section census, printed text, renamed references and repeal notes reviewed against original UK source. RSC French translation not treated as an enacted complete French version."
+      },
+      "language_position": "English original; bilingual1982 repeal independently verified where applicable UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.",
+      "base_census": {
+        "nodes": 25,
+        "top_level_sections": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "quoted_amendments": "Preserved in host section text, not enumerated as independent provisions of the host Act."
+      },
+      "counts": {
+        "nodes": 25,
+        "sections": 12,
+        "by_status": {
+          "inForce": 23,
+          "repealed": 2
+        },
+        "by_language": {
+          "en": 25
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "scope": "English original; bilingual1982 repeal independently verified where applicable",
+        "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/StatuteWestminster1931.md",
+      "derived_snapshot_sha256": "a64299bfcc805f193befab98a72a235dda801b664ef06588c2fd94ae86e838a1"
+    },
+    {
+      "schedule_item": 18,
+      "column_i_act_affected": "British North America Act, 1940, 3-4 Geo. VI, c. 36 (U.K.)",
+      "column_ii_amendment": "Section 2 is repealed and the following substituted therefor:“2 This Act may be cited as the Constitution Act, 1940.”",
+      "column_iii_new_name": "Constitution Act, 1940",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "CA1940",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "British North America Act, 1940, 3-4 Geo. VI, c. 36 (U.K.)",
+      "schedule_name_fr": "Acte de l’Amérique du Nord britannique, 1940, 3-4 George VI, c. 36 (R.-U.)",
+      "source_files": [
+        "sources/m2/uk-simple-uk-18.pdf",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html"
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/uk-simple-uk-18.pdf",
+          "provision": "Complete original enactment, including preamble and schedule if any",
+          "effect": "Historical base; not itself asserted to be Canadian current consolidation."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item18",
+          "effect": "Enact listed replacement short title or Canada-only repeal; substitute statutory names in enactment references under s.53(2)."
+        }
+      ],
+      "chain_closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "AppendixII No.28; PDF pages[379, 380]",
+        "result": "English section census, printed text, renamed references and repeal notes reviewed against original UK source. RSC French translation not treated as an enacted complete French version."
+      },
+      "language_position": "English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.",
+      "base_census": {
+        "nodes": 4,
+        "top_level_sections": [
+          "1",
+          "2"
+        ],
+        "quoted_amendments": "Preserved in host section text, not enumerated as independent provisions of the host Act."
+      },
+      "counts": {
+        "nodes": 6,
+        "sections": 3,
+        "by_status": {
+          "inForce": 6
+        },
+        "by_language": {
+          "en": 4,
+          "fr": 2
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "scope": "English original plus authoritative French1982 replacement short-title slice",
+        "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/CA1940.md",
+      "derived_snapshot_sha256": "102ca93300068624420c56cde59adf280225b6e539e47c59fe3e079587733f5b"
+    },
+    {
+      "schedule_item": 19,
+      "column_i_act_affected": "British North America Act, 1943, 6-7 Geo. VI, c. 30 (U.K.)",
+      "column_ii_amendment": "The Act is repealed.",
+      "column_iii_new_name": "",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": true,
+      "act": "BNA1943",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "British North America Act, 1943, 6-7 Geo. VI, c. 30 (U.K.)",
+      "schedule_name_fr": "Acte de l’Amérique du Nord britannique, 1943, 6-7 George VI, c. 30 (R.-U.)",
+      "historical_title": "British North America Act, 1943",
+      "base_date": "1943-07-22",
+      "source_files": [
+        "sources/m2/repealed-uk-1943.pdf",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html"
+      ],
+      "base_census": {
+        "sections": [
+          "1",
+          "2"
+        ],
+        "preamble_printed": true,
+        "rsc_appendix_ii_number": 29,
+        "rsc_pdf_pages": [
+          381,
+          382
+        ],
+        "original_pdf_pages": [
+          1
+        ],
+        "scope": "Entire original top-level section census, Act container and printed preamble. Nested text quoted for insertion into CA1867 is not a separate current provision; it remains preserved in base-source pages."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/repealed-uk-1943.pdf",
+          "provision": "Complete Act ss.1–2; original UK printing",
+          "effect": "Base identity and exact original top-level numbering only; historical wording is not current law."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1) and Schedule item 19, Column II",
+          "effect": "Repeal entire enactment, verified in both authoritative languages."
+        }
+      ],
+      "chain_closure_basis": "Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "Appendix II No.29, PDF pages [381, 382]",
+        "result": "Same two top-level section coordinates and an explicit whole-Act 1982 repeal note; no full historical-text identity claim."
+      },
+      "language_position": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982.",
+      "counts": {
+        "nodes": 4,
+        "sections": 2,
+        "by_status": {
+          "repealed": 4
+        },
+        "by_language": {
+          "en": 4
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/BNA1943.md",
+      "derived_snapshot_sha256": "71e18204054cf198ed7caa70ad107cca573f986be69a57931ecad27345fbce84"
+    },
+    {
+      "schedule_item": 20,
+      "column_i_act_affected": "British North America Act, 1946, 9-10 Geo. VI, c. 63 (U.K.)",
+      "column_ii_amendment": "The Act is repealed.",
+      "column_iii_new_name": "",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": true,
+      "act": "BNA1946",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "British North America Act, 1946, 9-10 Geo. VI, c. 63 (U.K.)",
+      "schedule_name_fr": "Acte de l’Amérique du Nord britannique, 1946, 9-10 George VI, c. 63 (R.-U.)",
+      "historical_title": "British North America Act, 1946",
+      "base_date": "1946-07-26",
+      "source_files": [
+        "sources/m2/repealed-uk-1946.pdf",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html"
+      ],
+      "base_census": {
+        "sections": [
+          "1",
+          "2"
+        ],
+        "preamble_printed": true,
+        "rsc_appendix_ii_number": 30,
+        "rsc_pdf_pages": [
+          383,
+          384,
+          385
+        ],
+        "original_pdf_pages": [
+          1,
+          2
+        ],
+        "scope": "Entire original top-level section census, Act container and printed preamble. Nested text quoted for insertion into CA1867 is not a separate current provision; it remains preserved in base-source pages."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/repealed-uk-1946.pdf",
+          "provision": "Complete Act ss.1–2; original UK printing",
+          "effect": "Base identity and exact original top-level numbering only; historical wording is not current law."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1) and Schedule item 20, Column II",
+          "effect": "Repeal entire enactment, verified in both authoritative languages."
+        }
+      ],
+      "chain_closure_basis": "Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "Appendix II No.30, PDF pages [383, 384, 385]",
+        "result": "Same two top-level section coordinates and an explicit whole-Act 1982 repeal note; no full historical-text identity claim."
+      },
+      "language_position": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982.",
+      "counts": {
+        "nodes": 4,
+        "sections": 2,
+        "by_status": {
+          "repealed": 4
+        },
+        "by_language": {
+          "en": 4
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/BNA1946.md",
+      "derived_snapshot_sha256": "fcd391dd2f427d38d5b89d2f76ee6efc3f157dc739c0b9df228dcee319039be4"
+    },
+    {
+      "schedule_item": 21,
+      "column_i_act_affected": "British North America Act, 1949, 12-13 Geo. VI, c. 22 (U.K.)",
+      "column_ii_amendment": "Section 3 is repealed and the following substituted therefor:“3 This Act may be cited as the Newfoundland Act.”",
+      "column_iii_new_name": "Newfoundland Act",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "NewfoundlandAct1949",
+      "closure_state": "pending",
+      "missing_links": [
+        "Integrate Newfoundland Act ss.1–3 and Terms 1–50 with electoral Schedule, RSC1985 Appendix II No.32, PDF pp.393–415; preserve the source's Statute Law Revision Act, 1950 repeal of s.2 and CA1982 substitution of s.3.",
+        "Acquire and apply the complete authoritative bilingual Term 17 amendment chain: Constitution Amendment, 1987 (Newfoundland Act), SI/88-11; Constitution Amendment, 1997 (Newfoundland Act), SI/97-55; Constitution Amendment, 1998 (Newfoundland Act), SI/98-25; and Constitution Amendment, 2001 (Newfoundland and Labrador), SI/2001-117. These references are verified in the pinned current CA1867 endnote 50. Reconcile the Newfoundland Act Table N entries for Terms 33, 38, 42 and 46 before declaring all retained Terms current."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html"
+      ],
+      "schedule_name_en": "British North America Act, 1949, 12-13 Geo. VI, c. 22 (U.K.)",
+      "base_census": {
+        "rsc_appendix_ii_number": 32,
+        "rsc_pdf_pages": [
+          393,
+          394,
+          395,
+          396,
+          397,
+          398,
+          399,
+          400,
+          401,
+          402,
+          403,
+          404,
+          405,
+          406,
+          407,
+          408,
+          409,
+          410,
+          411,
+          412,
+          413,
+          414,
+          415
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.32, PDF pp.393–415",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 21",
+          "effect": "Section 3 is repealed and the following substituted therefor:“3 This Act may be cited as the Newfoundland Act.”"
+        }
+      ],
+      "language_position": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK original English; RSC French translation is not authoritative. Authoritative bilingual Canadian amendments require separate integration where applicable."
+      },
+      "representation": "PENDING; no formal provision nodes"
+    },
+    {
+      "schedule_item": 22,
+      "column_i_act_affected": "British North America (No. 2) Act, 1949, 13 Geo. VI, c. 81 (U.K.)",
+      "column_ii_amendment": "The Act is repealed.",
+      "column_iii_new_name": "",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": true,
+      "act": "BNA1949No2",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "British North America (No. 2) Act, 1949, 13 Geo. VI, c. 81 (U.K.)",
+      "schedule_name_fr": "Acte de l’Amérique du Nord britannique (n° 2) 1949, 13 George VI, c. 81 (R.-U.)",
+      "historical_title": "British North America (No. 2) Act, 1949",
+      "base_date": "1949-12-16",
+      "source_files": [
+        "sources/m2/repealed-uk-1949-no2.pdf",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html"
+      ],
+      "base_census": {
+        "sections": [
+          "1",
+          "2"
+        ],
+        "preamble_printed": true,
+        "rsc_appendix_ii_number": 33,
+        "rsc_pdf_pages": [
+          417,
+          418
+        ],
+        "original_pdf_pages": [
+          1
+        ],
+        "scope": "Entire original top-level section census, Act container and printed preamble. Nested text quoted for insertion into CA1867 is not a separate current provision; it remains preserved in base-source pages."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/repealed-uk-1949-no2.pdf",
+          "provision": "Complete Act ss.1–2; original UK printing",
+          "effect": "Base identity and exact original top-level numbering only; historical wording is not current law."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1) and Schedule item 22, Column II",
+          "effect": "Repeal entire enactment, verified in both authoritative languages."
+        }
+      ],
+      "chain_closure_basis": "Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "Appendix II No.33, PDF pages [417, 418]",
+        "result": "Same two top-level section coordinates and an explicit whole-Act 1982 repeal note; no full historical-text identity claim."
+      },
+      "language_position": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982.",
+      "counts": {
+        "nodes": 4,
+        "sections": 2,
+        "by_status": {
+          "repealed": 4
+        },
+        "by_language": {
+          "en": 4
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/BNA1949No2.md",
+      "derived_snapshot_sha256": "90e7f5d6f6519bdd667de9e2fa4783dc59c12f8807a358e23f9a6a8908512992"
+    },
+    {
+      "schedule_item": 23,
+      "column_i_act_affected": "British North America Act, 1951, 14-15 Geo. VI, c. 32 (U.K.)",
+      "column_ii_amendment": "The Act is repealed.",
+      "column_iii_new_name": "",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": true,
+      "act": "BNA1951",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "British North America Act, 1951, 14-15 Geo. VI, c. 32 (U.K.)",
+      "schedule_name_fr": "Acte de l’Amérique du Nord britannique, 1951, 14-15 George VI, c. 32 (R.-U.)",
+      "historical_title": "British North America Act, 1951",
+      "base_date": "1951-05-31",
+      "source_files": [
+        "sources/m2/repealed-uk-1951.pdf",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html"
+      ],
+      "base_census": {
+        "sections": [
+          "1",
+          "2"
+        ],
+        "preamble_printed": true,
+        "rsc_appendix_ii_number": 35,
+        "rsc_pdf_pages": [
+          421,
+          422
+        ],
+        "original_pdf_pages": [
+          1,
+          2
+        ],
+        "scope": "Entire original top-level section census, Act container and printed preamble. Nested text quoted for insertion into CA1867 is not a separate current provision; it remains preserved in base-source pages."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/repealed-uk-1951.pdf",
+          "provision": "Complete Act ss.1–2; original UK printing",
+          "effect": "Base identity and exact original top-level numbering only; historical wording is not current law."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1) and Schedule item 23, Column II",
+          "effect": "Repeal entire enactment, verified in both authoritative languages."
+        }
+      ],
+      "chain_closure_basis": "Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "Appendix II No.35, PDF pages [421, 422]",
+        "result": "Same two top-level section coordinates and an explicit whole-Act 1982 repeal note; no full historical-text identity claim."
+      },
+      "language_position": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982.",
+      "counts": {
+        "nodes": 4,
+        "sections": 2,
+        "by_status": {
+          "repealed": 4
+        },
+        "by_language": {
+          "en": 4
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en"
+        ],
+        "basis": "UK enactment in English only. RSC's French translation is source context and excluded from the corpus; current repeal is independently verified in both authoritative languages of CA1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/BNA1951.md",
+      "derived_snapshot_sha256": "54c0935d801b24242af4fa7d34da510c70a06c44f8c59bd9574e2e04de5e9815"
+    },
+    {
+      "schedule_item": 24,
+      "column_i_act_affected": "British North America Act, 1952, 1 Eliz. II, c. 15 (Can.)",
+      "column_ii_amendment": "The Act is repealed.",
+      "column_iii_new_name": "",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en",
+        "fr"
+      ],
+      "whole_act_repeal_in_schedule": true,
+      "act": "BNA1952",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "British North America Act, 1952, 1 Eliz. II, c. 15 (Can.)",
+      "schedule_name_fr": "Acte de l’Amérique du Nord britannique, 1952, 1 Elizabeth II, c. 15 (Canada)",
+      "historical_title": "British North America Act, 1952",
+      "base_date": "1952",
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html"
+      ],
+      "base_census": {
+        "sections": [
+          "1",
+          "2"
+        ],
+        "preamble_printed": false,
+        "rsc_appendix_ii_number": 36,
+        "rsc_pdf_pages": [
+          423,
+          424,
+          425
+        ],
+        "original_pdf_pages": [],
+        "scope": "Entire original top-level section census, Act container and printed preamble. Nested text quoted for insertion into CA1867 is not a separate current provision; it remains preserved in base-source pages."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Complete Act ss.1–2; RSC1985 Appendix II No.36 authentic Canadian bilingual reprint",
+          "effect": "Base identity and exact original top-level numbering only; historical wording is not current law."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1) and Schedule item 24, Column II",
+          "effect": "Repeal entire enactment, verified in both authoritative languages."
+        }
+      ],
+      "chain_closure_basis": "Terminal whole-Act repeal absorbs any prior textual amendments for the current-status derivation. No historical version chain or continued repeal of effects previously incorporated into another Act is asserted. The present state of CA1867 is separately modeled in M1.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "Appendix II No.36, PDF pages [423, 424, 425]",
+        "result": "Same two top-level section coordinates and an explicit whole-Act 1982 repeal note; no full historical-text identity claim."
+      },
+      "language_position": "Canadian Act enacted in English and French; authentic historical French retained in official RSC1985 Appendix II No.36, not the Committee redraft. Current repeal supplied by authoritative CA1982 English/French schedule.",
+      "counts": {
+        "nodes": 6,
+        "sections": 4,
+        "by_status": {
+          "repealed": 6
+        },
+        "by_language": {
+          "en": 3,
+          "fr": 3
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "basis": "Canadian Act enacted in English and French; authentic historical French retained in official RSC1985 Appendix II No.36, not the Committee redraft. Current repeal supplied by authoritative CA1982 English/French schedule."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/BNA1952.md",
+      "derived_snapshot_sha256": "28f0244ae0e9e25a38880f50ed5752539ee277ec098d7d668cb3512d121a5b2e"
+    },
+    {
+      "schedule_item": 25,
+      "column_i_act_affected": "British North America Act, 1960, 9 Eliz. II, c. 2 (U.K.)",
+      "column_ii_amendment": "Section 2 is repealed and the following substituted therefor:“2 This Act may be cited as the Constitution Act, 1960.”",
+      "column_iii_new_name": "Constitution Act, 1960",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "CA1960",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "British North America Act, 1960, 9 Eliz. II, c. 2 (U.K.)",
+      "schedule_name_fr": "Acte de l’Amérique du Nord britannique, 1960, 9 Elizabeth II, c. 2 (R.-U.)",
+      "source_files": [
+        "sources/m2/uk-simple-uk-25-enacted.xml",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/uk-simple-uk-25.xml"
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/uk-simple-uk-25-enacted.xml",
+          "provision": "Complete original enactment, including preamble and schedule if any",
+          "effect": "Historical base; not itself asserted to be Canadian current consolidation."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item25",
+          "effect": "Enact listed replacement short title or Canada-only repeal; substitute statutory names in enactment references under s.53(2)."
+        }
+      ],
+      "chain_closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "AppendixII No.37; PDF pages[427, 428]",
+        "result": "English section census, printed text, renamed references and repeal notes reviewed against original UK source. RSC French translation not treated as an enacted complete French version."
+      },
+      "language_position": "English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.",
+      "base_census": {
+        "nodes": 5,
+        "top_level_sections": [
+          "1",
+          "2",
+          "3"
+        ],
+        "quoted_amendments": "Preserved in host section text, not enumerated as independent provisions of the host Act."
+      },
+      "counts": {
+        "nodes": 7,
+        "sections": 4,
+        "by_status": {
+          "inForce": 6,
+          "spent": 1
+        },
+        "by_language": {
+          "en": 5,
+          "fr": 2
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "scope": "English original plus authoritative French1982 replacement short-title slice",
+        "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/CA1960.md",
+      "derived_snapshot_sha256": "23305e50408a073ae6cbfa28ec32fba5004a1ab646a1a062dc5ea647178027aa"
+    },
+    {
+      "schedule_item": 26,
+      "column_i_act_affected": "British North America Act, 1964, 12-13 Eliz. II, c. 73 (U.K.)",
+      "column_ii_amendment": "Section 2 is repealed and the following substituted therefor:“2 This Act may be cited as the Constitution Act, 1964.”",
+      "column_iii_new_name": "Constitution Act, 1964",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "CA1964",
+      "closure_state": "closed",
+      "missing_links": [],
+      "schedule_name_en": "British North America Act, 1964, 12-13 Eliz. II, c. 73 (U.K.)",
+      "schedule_name_fr": "Acte de l’Amérique du Nord britannique, 1964, 12-13 Elizabeth II, c. 73 (R.-U.)",
+      "source_files": [
+        "sources/m2/uk-simple-uk-26-enacted.xml",
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/uk-simple-uk-26.xml"
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/uk-simple-uk-26-enacted.xml",
+          "provision": "Complete original enactment, including preamble and schedule if any",
+          "effect": "Historical base; not itself asserted to be Canadian current consolidation."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item26",
+          "effect": "Enact listed replacement short title or Canada-only repeal; substitute statutory names in enactment references under s.53(2)."
+        }
+      ],
+      "chain_closure_basis": "Canadian historical text checked against official RSC1985 reprint; current authoritative CA1982 schedule supplies the Canadian amendments. Later UK-only revisions are not imported. The derivation covers the scheduled enactment's surviving text, with embedded amendments retaining their enactment-time setting; it does not treat those embedded quotations as the present text of CA1867. No additional direct Canadian textual amendment was identified in the official sources reviewed.",
+      "official_cross_check": {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "locator": "AppendixII No.38; PDF pages[429, 430]",
+        "result": "English section census, printed text, renamed references and repeal notes reviewed against original UK source. RSC French translation not treated as an enacted complete French version."
+      },
+      "language_position": "English original plus authoritative French1982 replacement short-title slice UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982.",
+      "base_census": {
+        "nodes": 4,
+        "top_level_sections": [
+          "1",
+          "2"
+        ],
+        "quoted_amendments": "Preserved in host section text, not enumerated as independent provisions of the host Act."
+      },
+      "counts": {
+        "nodes": 6,
+        "sections": 3,
+        "by_status": {
+          "inForce": 6
+        },
+        "by_language": {
+          "en": 4,
+          "fr": 2
+        }
+      },
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "scope": "English original plus authoritative French1982 replacement short-title slice",
+        "basis": "UK enactment originally in English only. The RSC and Committee whole-text French translations are not enacted counterparts. CA1982s.53 replacement text and s.57 support only the French amendments expressly enacted in1982."
+      },
+      "representation": "DERIVED consolidation",
+      "derived_snapshot": "sources/derived/m2/CA1964.md",
+      "derived_snapshot_sha256": "aa621ede2a4e6fea1767e34f5d0c49a51e19371adf418661486389819b7ae293"
+    },
+    {
+      "schedule_item": 27,
+      "column_i_act_affected": "British North America Act, 1965, 14 Eliz. II, c. 4, Part I (Can.)",
+      "column_ii_amendment": "Section 2 is repealed and the following substituted therefor:“2 This Part may be cited as the Constitution Act, 1965.”",
+      "column_iii_new_name": "Constitution Act, 1965",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en",
+        "fr"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/m2/schedule-en.html",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-c.html"
+      ],
+      "language_position": "English and French enacted Canadian legislation, preserved in the official bilingual RSC1985 Appendix II reprint; the committee proposed French redraft is not used.",
+      "source_method": "Visually reviewed transcription of official bilingual reprint. Superseded italic short-title versions retained as provenance only. Normalized whitespace, unwrapped line-end hyphenation, and verified OCR digit/letter corrections.",
+      "current_effect_qualification": "These are texts of the named amending instruments. Quoted host text and historically enacted representation totals are not silently promoted to current host rules; M1 supplies the current CA1867 text.",
+      "act": "CA1965",
+      "closure_state": "closed",
+      "missing_links": [],
+      "source_pages": [
+        431,
+        432
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No.39, physical pp.431–432",
+          "effect": "Official bilingual base text with replaced short title shown separately from italic superseded version."
+        },
+        {
+          "source": "sources/m2/schedule-en.html",
+          "provision": "CA1982/53 and schedule item27",
+          "effect": "Replace short-title section 2 and rename scheduled instrument."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "provision": "CA1867 s29, endnote18",
+          "effect": "Check implemented amendment and distinguish current host text from the historical direction."
+        }
+      ],
+      "closure_basis": "Official bilingual RSC1985 instrument text with all named later short-title replacements applied; current Justice schedule and host consolidation confirm the source chain. Later host amendments do not rewrite the wording of the earlier amending directions.",
+      "authenticity_basis": "Canadian parliamentary enactment; bilingual official reprint. No committee French redraft used.",
+      "superseded_versions_policy": "Italic obsolete short-title provisions excluded from current provision count; their source pages and amendment chain remain recorded.",
+      "representation": "DERIVED consolidation",
+      "counts": {
+        "nodes": 16,
+        "sections": 4,
+        "by_status": {
+          "inForce": 8,
+          "spent": 8
+        },
+        "by_language": {
+          "en": 8,
+          "fr": 8
+        }
+      },
+      "derived_snapshot": "sources/derived/m2/CA1965.md",
+      "derived_snapshot_sha256": "b72852932a6f8ed461511628d45b69708b631befac613024c2f32f42fcec61b6"
+    },
+    {
+      "schedule_item": 28,
+      "column_i_act_affected": "British North America Act, 1974, 23 Eliz. II, c. 13, Part I (Can.)",
+      "column_ii_amendment": "Section 3, as amended by 25-26 Eliz. II, c. 28, s. 38(1) (Can.), is repealed and the following substituted therefor:“3 This Part may be cited as the Constitution Act, 1974.”",
+      "column_iii_new_name": "Constitution Act, 1974",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en",
+        "fr"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "CA1974",
+      "closure_state": "closed",
+      "missing_links": [],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-r.html",
+        "sources/m2/representation1974-en.xml",
+        "sources/m2/representation1974-fr.xml"
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No40, physical PDF pages433–437, Part I only",
+          "effect": "Official historical bilingual reprint of Part I; parent s1 and Part II excluded"
+        },
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No43, physical PDF page443, s38(1)",
+          "effect": "1977 replacement of Part I s3 short title"
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "provision": "CA1982 s53; schedule item28",
+          "effect": "1982 replacement of Part I s3; s53(2) name-reference modernization"
+        },
+        {
+          "source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 annexe item28",
+          "effect": "Authentic French replacement short-title text"
+        },
+        {
+          "source": "sources/m2/representation1974-en.xml",
+          "provision": "Body, Part I ss2–3, official pinned Justice XML",
+          "effect": "Independent current-consolidation series comparison: executed-amendment marker and short title; metadata current-date2025-07-24, not a claim of2026 XML currency"
+        },
+        {
+          "source": "sources/m2/representation1974-fr.xml",
+          "provision": "Body, Partie I art2–3",
+          "effect": "Authentic parallel French text, not committee redraft"
+        },
+        {
+          "source": "sources/m2/public-statutes-r.html",
+          "provision": "Representation Act, 1974, entries for ss2–3",
+          "effect": "Current official amendment table lists s2 as consequential amendments and s3 amended by1976-77 c28 s38 and CA1982 schedule28; confirms the Part I chain against the later table"
+        }
+      ],
+      "language_position": "Authentic enacted English and French Canadian Part I, checked against official RSC1985 and Justice XML. The scheduled document is Part I only.",
+      "closure_basis": "The chain for the Part I instrument text is1974 enactment →1977 s38(1) →1982 schedule28, with the same final text in the Justice XML series. Subsequent replacement of the host CA1867 s51(1) is represented in M1; original1974 inserted rules are historical provenance, not current rules of this document. XML pin currency is explicitly2025-07-24; latest website/PDF comparison is separately recorded when retrieved.",
+      "representation": "DERIVED consolidation",
+      "counts": {
+        "nodes": 8,
+        "sections": 4,
+        "by_status": {
+          "inForce": 8
+        },
+        "by_language": {
+          "en": 4,
+          "fr": 4
+        }
+      },
+      "derived_snapshot": "sources/derived/m2/CA1974.md",
+      "derived_snapshot_sha256": "ceed0675059950db7dd2378b0e27b9e7f4cea44498c46dada4b56794cfe3ea85"
+    },
+    {
+      "schedule_item": 29,
+      "column_i_act_affected": "British North America Act, 1975, 23-24 Eliz. II, c. 28, Part I (Can.)",
+      "column_ii_amendment": "Section 3, as amended by 25-26 Eliz. II, c. 28, s. 31 (Can.), is repealed and the following substituted therefor:“3 This Part may be cited as the Constitution Act (No. 1), 1975.”",
+      "column_iii_new_name": "Constitution Act (No. 1), 1975",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en",
+        "fr"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/m2/schedule-en.html",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-c.html"
+      ],
+      "language_position": "English and French enacted Canadian legislation, preserved in the official bilingual RSC1985 Appendix II reprint; the committee proposed French redraft is not used.",
+      "source_method": "Visually reviewed transcription of official bilingual reprint. Superseded italic short-title versions retained as provenance only. Normalized whitespace, unwrapped line-end hyphenation, and verified OCR digit/letter corrections.",
+      "current_effect_qualification": "These are texts of the named amending instruments. Quoted host text and historically enacted representation totals are not silently promoted to current host rules; M1 supplies the current CA1867 text.",
+      "act": "CA1975No1",
+      "closure_state": "closed",
+      "missing_links": [],
+      "source_pages": [
+        439,
+        440
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No.41, physical pp.439–440",
+          "effect": "Official bilingual base text with replaced short title shown separately from italic superseded version."
+        },
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No.43 s31, physical p443",
+          "effect": "1977 replacement of s3 before its 1982 replacement; retained as provenance."
+        },
+        {
+          "source": "sources/m2/schedule-en.html",
+          "provision": "CA1982/53 and schedule item29",
+          "effect": "Replace short-title section 3 and rename scheduled instrument."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "provision": "CA1867 s51(2), endnote28",
+          "effect": "Check implemented amendment and distinguish current host text from the historical direction."
+        }
+      ],
+      "closure_basis": "Official bilingual RSC1985 instrument text with all named later short-title replacements applied; current Justice schedule and host consolidation confirm the source chain. Later host amendments do not rewrite the wording of the earlier amending directions.",
+      "authenticity_basis": "Canadian parliamentary enactment; bilingual official reprint. No committee French redraft used.",
+      "superseded_versions_policy": "Italic obsolete short-title provisions excluded from current provision count; their source pages and amendment chain remain recorded.",
+      "representation": "DERIVED consolidation",
+      "counts": {
+        "nodes": 12,
+        "sections": 4,
+        "by_status": {
+          "inForce": 8,
+          "spent": 4
+        },
+        "by_language": {
+          "en": 6,
+          "fr": 6
+        }
+      },
+      "derived_snapshot": "sources/derived/m2/CA1975No1.md",
+      "derived_snapshot_sha256": "e6bb9fb5a25ddb7adba6fd90f46651cf3510a3404497d5e1444e0aa38e1fc5ba"
+    },
+    {
+      "schedule_item": 30,
+      "column_i_act_affected": "British North America Act (No. 2), 1975, 23-24 Eliz. II, c. 53 (Can.)",
+      "column_ii_amendment": "Section 3 is repealed and the following substituted therefor:“3 This Act may be cited as the Constitution Act (No. 2), 1975.”",
+      "column_iii_new_name": "Constitution Act (No. 2), 1975",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en",
+        "fr"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/m2/schedule-en.html",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-c.html"
+      ],
+      "language_position": "English and French enacted Canadian legislation, preserved in the official bilingual RSC1985 Appendix II reprint; the committee proposed French redraft is not used.",
+      "source_method": "Visually reviewed transcription of official bilingual reprint. Superseded italic short-title versions retained as provenance only. Normalized whitespace, unwrapped line-end hyphenation, and verified OCR digit/letter corrections.",
+      "current_effect_qualification": "These are texts of the named amending instruments. Quoted host text and historically enacted representation totals are not silently promoted to current host rules; M1 supplies the current CA1867 text.",
+      "act": "CA1975No2",
+      "closure_state": "closed",
+      "missing_links": [],
+      "source_pages": [
+        441,
+        442
+      ],
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "Appendix II No.42, physical pp.441–442",
+          "effect": "Official bilingual base text with replaced short title shown separately from italic superseded version."
+        },
+        {
+          "source": "sources/m2/schedule-en.html",
+          "provision": "CA1982/53 and schedule item30",
+          "effect": "Replace short-title section 3 and rename scheduled instrument."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "provision": "CA1867 ss21–23,28; endnotes11–13,17",
+          "effect": "Check implemented amendment and distinguish current host text from the historical direction."
+        }
+      ],
+      "closure_basis": "Official bilingual RSC1985 instrument text with all named later short-title replacements applied; current Justice schedule and host consolidation confirm the source chain. Later host amendments do not rewrite the wording of the earlier amending directions.",
+      "authenticity_basis": "Canadian parliamentary enactment; bilingual official reprint. No committee French redraft used.",
+      "superseded_versions_policy": "Italic obsolete short-title provisions excluded from current provision count; their source pages and amendment chain remain recorded.",
+      "representation": "DERIVED consolidation",
+      "counts": {
+        "nodes": 16,
+        "sections": 6,
+        "by_status": {
+          "inForce": 12,
+          "spent": 4
+        },
+        "by_language": {
+          "en": 8,
+          "fr": 8
+        }
+      },
+      "derived_snapshot": "sources/derived/m2/CA1975No2.md",
+      "derived_snapshot_sha256": "1ec9691d64dbb6bd4c92b85c8f08f2f649b5b84341bedac08f544a88454e6ab0"
+    }
+  ],
+  "source_method": "2026-12-09 BOSSMAN option 2; official bases plus individually provenanced amendment/repeal chains",
+  "counts": {
+    "schedule_rows": 30,
+    "m1_schedule_documents": 1,
+    "additional_closed_documents": 20,
+    "pending_documents": 9,
+    "included_document_identities": 23,
+    "m2_nodes": 198,
+    "joined_nodes": 1087
+  }
+}

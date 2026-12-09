@@ -1,0 +1,10 @@
+{
+  "url": "https://www.legislation.gov.uk/ukpga/Vict/38-39/38/data.xml",
+  "retrieved_utc": "2026-12-09T22:56:02.765812+00:00",
+  "status": 200,
+  "final_url": "https://www.legislation.gov.uk/ukpga/Vict/38-39/38/enacted/data.xml",
+  "content_type": "application/xml",
+  "file": "uk-simple-uk-7.xml",
+  "bytes": 2381,
+  "sha256": "59aff22f854559a64273784e13f80a3bb69e1a54d9a1c0e9ff1dac329deae4dc"
+}
