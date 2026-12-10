@@ -10,3 +10,4 @@ import CanadianLaw.ScheduledParents
 import CanadianLaw.JoinedUniqueness
 import CanadianLaw.ScheduledSemantics
 import CanadianLaw.JoinedReferences
+import CanadianLaw.CriminalCode

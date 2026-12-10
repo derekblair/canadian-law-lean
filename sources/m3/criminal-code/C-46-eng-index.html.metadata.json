@@ -1,0 +1,17 @@
+{
+  "file": "C-46-eng-index.html",
+  "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/index.html",
+  "final_url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/index.html",
+  "requested_urls": [
+    "https://laws-lois.justice.gc.ca/eng/acts/C-46/index.html",
+    "https://laws.justice.gc.ca/eng/acts/C-46/index.html"
+  ],
+  "retrieved_utc": "2026-12-10T07:51:39.874555+00:00",
+  "retrieval_date": "2026-12-10",
+  "status": 200,
+  "content_type": "text/html",
+  "bytes": 116063,
+  "sha256": "acf4816739518240ab0aaca92f365673f649f5a101ca18b499f2f521388870cc",
+  "role": "English Act index page: currency and last-amended dates",
+  "publisher": "Department of Justice Canada, Justice Laws Website"
+}

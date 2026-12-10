@@ -62,17 +62,3062 @@
   {
     "name": "CanadianLaw.bilingual_numbering_parts_status",
     "module": "CanadianLaw.Correspondence",
-    "line": 48
+    "line": 35
   },
   {
     "name": "CanadianLaw.bilingual_reference_comparison",
     "module": "CanadianLaw.Correspondence",
-    "line": 68
+    "line": 55
   },
   {
     "name": "CanadianLaw.literal_graphs_are_not_identical",
     "module": "CanadianLaw.Correspondence",
+    "line": 60
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.english_partner_certificate",
+    "module": "CanadianLaw.CriminalCode.Bilingual",
+    "line": 23
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.french_partner_certificate",
+    "module": "CanadianLaw.CriminalCode.Bilingual",
+    "line": 29
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.partners_inverse",
+    "module": "CanadianLaw.CriminalCode.Bilingual",
+    "line": 36
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.one_language_lists_exact",
+    "module": "CanadianLaw.CriminalCode.Bilingual",
+    "line": 44
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.one_language_nodes_unmatched",
+    "module": "CanadianLaw.CriminalCode.Bilingual",
+    "line": 52
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.bilingual_pair_completeness",
+    "module": "CanadianLaw.CriminalCode.Bilingual",
+    "line": 59
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.pair_counts",
+    "module": "CanadianLaw.CriminalCode.Bilingual",
+    "line": 74
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree000",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 26
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm000",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 28
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree001",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 32
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm001",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 34
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree002",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 38
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm002",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 40
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree003",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 44
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm003",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 46
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree004",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 50
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm004",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 52
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree005",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 56
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm005",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 58
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree006",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 62
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm006",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 64
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree007",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 68
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm007",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 70
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree008",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 74
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm008",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 76
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree009",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 80
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm009",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 82
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree010",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 86
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm010",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 88
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree011",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 92
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm011",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 94
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree012",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 98
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm012",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 100
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree013",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 104
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm013",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 106
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree014",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 110
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm014",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 112
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree015",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 116
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm015",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 118
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree016",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 122
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm016",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 124
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree017",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 128
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm017",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 130
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree018",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 134
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm018",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 136
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree019",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 140
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm019",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 142
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree020",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 146
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm020",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 148
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree021",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 152
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm021",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 154
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree022",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 158
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm022",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 160
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree023",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 164
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm023",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 166
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree024",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 170
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm024",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 172
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree025",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 176
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm025",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 178
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree026",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 182
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm026",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 184
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree027",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 188
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm027",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 190
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree028",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 194
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm028",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 196
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree029",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 200
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm029",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 202
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree030",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 206
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm030",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 208
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree031",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 212
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm031",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 214
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree032",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 218
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm032",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 220
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree033",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 224
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm033",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 226
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree034",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 230
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm034",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 232
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree035",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 236
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm035",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 238
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree036",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 242
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm036",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 244
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree037",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 248
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm037",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 250
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree038",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 254
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm038",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 256
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree039",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 260
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm039",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 262
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree040",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 266
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm040",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 268
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree041",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 272
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm041",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 274
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree042",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 278
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm042",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 280
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree043",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 284
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm043",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 286
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree044",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 290
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm044",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 292
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree045",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 296
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm045",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 298
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree046",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 302
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm046",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 304
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree047",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 308
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm047",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 310
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree048",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 314
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm048",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 316
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree049",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 320
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm049",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 322
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree050",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 326
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm050",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 328
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree051",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 332
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm051",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 334
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree052",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 338
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm052",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 340
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree053",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 344
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm053",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 346
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree054",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 350
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm054",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 352
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree055",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 356
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm055",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 358
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree056",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 362
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm056",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 364
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree057",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 368
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm057",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 370
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree058",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 374
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm058",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 376
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree059",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 380
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm059",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 382
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree060",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 386
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm060",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 388
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree061",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 392
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm061",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 394
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree062",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 398
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm062",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 400
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree063",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 404
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm063",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 406
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree064",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 410
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm064",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 412
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree065",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 416
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm065",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 418
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree066",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 422
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm066",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 424
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree067",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 428
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm067",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 430
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree068",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 434
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm068",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 436
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree069",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 440
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm069",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 442
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.agree070",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 446
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.perm070",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 448
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree000",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 451
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm000",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 452
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree001",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 457
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm001",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 458
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree002",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 463
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm002",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 464
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree003",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 469
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm003",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 470
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree004",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 475
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm004",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 476
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree005",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 481
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm005",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 482
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree006",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 487
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm006",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 488
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree007",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 493
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm007",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 494
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree008",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 499
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm008",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 500
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree009",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 505
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm009",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 506
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree010",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 511
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm010",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 512
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree011",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 517
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm011",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 518
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree012",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 523
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm012",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 524
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree013",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 529
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm013",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 530
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree014",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 535
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm014",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 536
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree015",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 541
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm015",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 542
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree016",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 547
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm016",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 548
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree017",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 553
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm017",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 554
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree018",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 559
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm018",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 560
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree019",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 565
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm019",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 566
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree020",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 571
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm020",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 572
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree021",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 577
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm021",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 578
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree022",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 583
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm022",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 584
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree023",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 589
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm023",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 590
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree024",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 595
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm024",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 596
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree025",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 601
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm025",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 602
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree026",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 607
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm026",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 608
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree027",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 613
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm027",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 614
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree028",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 619
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm028",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 620
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree029",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 625
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm029",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 626
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree030",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 631
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm030",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 632
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree031",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 637
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm031",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 638
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree032",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 643
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm032",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 644
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree033",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 649
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm033",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 650
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree034",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 655
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm034",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 656
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree035",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 661
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm035",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 662
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree036",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 667
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm036",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 668
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree037",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 673
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm037",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 674
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree038",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 679
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm038",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 680
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree039",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 685
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm039",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 686
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree040",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 691
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm040",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 692
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree041",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 697
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm041",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 698
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree042",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 703
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm042",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 704
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree043",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 709
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm043",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 710
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree044",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 715
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm044",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 716
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree045",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 721
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm045",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 722
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree046",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 727
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm046",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 728
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree047",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 733
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm047",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 734
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree048",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 739
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm048",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 740
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree049",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 745
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm049",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 746
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree050",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 751
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm050",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 752
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree051",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 757
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm051",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 758
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree052",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 763
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm052",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 764
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree053",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 769
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm053",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 770
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree054",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 775
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm054",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 776
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree055",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 781
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm055",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 782
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree056",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 787
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm056",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 788
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree057",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 793
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm057",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 794
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree058",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 799
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm058",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 800
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree059",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 805
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm059",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 806
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree060",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 811
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm060",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 812
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree061",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 817
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm061",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 818
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree062",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 823
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm062",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 824
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree063",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 829
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm063",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 830
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree064",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 835
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm064",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 836
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree065",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 841
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm065",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 842
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree066",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 847
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm066",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 848
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree067",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 853
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm067",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 854
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree068",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 859
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm068",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 860
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree069",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 865
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm069",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 866
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.codes_agree",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 873
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.sorted_increasing",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 876
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.codes_nodup",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 877
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.compact_nodup",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 881
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.CensusLabelCertificate.labels_agree",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 888
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.census_sizes",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 906
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.census_bilingual_agreement",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 910
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.census_status_counts",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 912
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.census_labels_unique",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 920
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.census_division_order",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 927
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.tranche_map_covers_code",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 932
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.tranche_one_is_first",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 939
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.tranche_one_sections_complete",
+    "module": "CanadianLaw.CriminalCode.Census",
+    "line": 944
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.corpus_sizes",
+    "module": "CanadianLaw.CriminalCode.Corpus",
+    "line": 19
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.languages_separated",
+    "module": "CanadianLaw.CriminalCode.Corpus",
+    "line": 21
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.all_keys_qualified",
+    "module": "CanadianLaw.CriminalCode.Corpus",
+    "line": 25
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.single_act",
+    "module": "CanadianLaw.CriminalCode.Corpus",
+    "line": 27
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.tranche_one_scope",
+    "module": "CanadianLaw.CriminalCode.Corpus",
+    "line": 32
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.source_records",
+    "module": "CanadianLaw.CriminalCode.Corpus",
+    "line": 38
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.consolidation_statuses_only",
+    "module": "CanadianLaw.CriminalCode.Corpus",
+    "line": 46
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.repealed_exact",
+    "module": "CanadianLaw.CriminalCode.Corpus",
+    "line": 52
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.kind_counts",
+    "module": "CanadianLaw.CriminalCode.Corpus",
+    "line": 59
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.terms00_sites",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 23
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.terms01_sites",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 27
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.terms02_sites",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 31
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.terms03_sites",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 35
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.terms04_sites",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 39
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.term_sites_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 45
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses00_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 49
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses01_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 52
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses02_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 55
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses03_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 58
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses04_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 61
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses05_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 64
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses06_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 67
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses07_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 70
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses08_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
     "line": 73
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses09_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 76
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses10_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 79
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses11_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 82
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses12_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 85
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.uses_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 92
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.use_counts",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 95
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.term_counts",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 101
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.ungoverned_uses_exact",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 107
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.ambiguous_uses_exact",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 111
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.conditional_uses_exact",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 115
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.self_uses_exact",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 119
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.defined_but_unused_exact",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 123
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.every_use_governed_or_reported",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 127
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.incorporations_checked",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 132
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.english_sites_paired",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 135
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.french_only_sites_exact",
+    "module": "CanadianLaw.CriminalCode.Definitions",
+    "line": 140
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.parent_certificate",
+    "module": "CanadianLaw.CriminalCode.Parents",
+    "line": 17
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.parents_precede",
+    "module": "CanadianLaw.CriminalCode.Parents",
+    "line": 24
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.roots_exact",
+    "module": "CanadianLaw.CriminalCode.Parents",
+    "line": 31
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.every_parent_resolves",
+    "module": "CanadianLaw.CriminalCode.Parents",
+    "line": 36
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.internalEdges00_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 12
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.internalEdges01_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 15
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.internalEdges02_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 18
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.internalEdges03_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 21
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.internalEdges04_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 24
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.internalEdges05_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 27
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.internalEdges06_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 30
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.internal_edges_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 34
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.internal_reference_count",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 41
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.every_internal_reference_resolves",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 44
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.internal_targets_in_force",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 49
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.forwardEdges00_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 70
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.forwardEdges01_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 75
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.forwardEdges02_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 80
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.forwardEdges03_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 85
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.forwardEdges04_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 90
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.forwardEdges05_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 95
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.forwardEdges06_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 100
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.forward_edges_checked",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 108
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.forward_edges_target_later_tranches",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 112
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.forward_edge_count",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 119
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.forward_tranche_counts",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 122
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.forward_repealed_targets_exact",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 127
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.external_reference_count",
+    "module": "CanadianLaw.CriminalCode.References",
+    "line": 135
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.exists_of_witnessed",
+    "module": "CanadianLaw.CriminalCode.Support",
+    "line": 58
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.resolveAll_length",
+    "module": "CanadianLaw.CriminalCode.Support",
+    "line": 136
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.ForwardEdge.later_of_targetCheck",
+    "module": "CanadianLaw.CriminalCode.Support",
+    "line": 200
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree000",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 18
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm000",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 20
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree001",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 24
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm001",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 26
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree002",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 30
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm002",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 32
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree003",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 36
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm003",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 38
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree004",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 42
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm004",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 44
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree005",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 48
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm005",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 50
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree006",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 54
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm006",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 56
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree007",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 60
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm007",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 62
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree008",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 66
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm008",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 68
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree009",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 72
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm009",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 74
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree010",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 78
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm010",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 80
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree011",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 84
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm011",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 86
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree012",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 90
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm012",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 92
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree013",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 96
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm013",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 98
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree014",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 102
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm014",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 104
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree015",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 108
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm015",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 110
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree016",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 114
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm016",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 116
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree017",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 120
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm017",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 122
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree018",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 126
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm018",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 128
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree019",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 132
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm019",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 134
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree020",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 138
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm020",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 140
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree021",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 144
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm021",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 146
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree022",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 150
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm022",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 152
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree023",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 156
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm023",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 158
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree024",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 162
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm024",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 164
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree025",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 168
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm025",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 170
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree026",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 174
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm026",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 176
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree027",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 180
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm027",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 182
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree028",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 186
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm028",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 188
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree029",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 192
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm029",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 194
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree030",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 198
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm030",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 200
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree031",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 204
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm031",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 206
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree032",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 210
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm032",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 212
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree033",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 216
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm033",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 218
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree034",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 222
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm034",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 224
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree035",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 228
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm035",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 230
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree036",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 234
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm036",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 236
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree037",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 240
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm037",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 242
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree038",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 246
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm038",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 248
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree039",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 252
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm039",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 254
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree040",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 258
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm040",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 260
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree041",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 264
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm041",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 266
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree042",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 270
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm042",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 272
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree043",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 276
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm043",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 278
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree044",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 282
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm044",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 284
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree045",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 288
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm045",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 290
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree046",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 294
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm046",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 296
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree047",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 300
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm047",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 302
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree048",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 306
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm048",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 308
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree049",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 312
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm049",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 314
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree050",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 318
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm050",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 320
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree051",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 324
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm051",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 326
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree052",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 330
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm052",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 332
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree053",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 336
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm053",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 338
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree054",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 342
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm054",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 344
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree055",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 348
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm055",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 350
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree056",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 354
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm056",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 356
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.agree057",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 360
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.perm057",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 362
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree000",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 365
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm000",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 366
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree001",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 371
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm001",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 372
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree002",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 377
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm002",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 378
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree003",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 383
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm003",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 384
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree004",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 389
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm004",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 390
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree005",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 395
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm005",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 396
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree006",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 401
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm006",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 402
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree007",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 407
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm007",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 408
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree008",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 413
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm008",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 414
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree009",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 419
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm009",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 420
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree010",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 425
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm010",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 426
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree011",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 431
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm011",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 432
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree012",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 437
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm012",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 438
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree013",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 443
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm013",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 444
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree014",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 449
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm014",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 450
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree015",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 455
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm015",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 456
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree016",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 461
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm016",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 462
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree017",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 467
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm017",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 468
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree018",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 473
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm018",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 474
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree019",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 479
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm019",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 480
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree020",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 485
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm020",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 486
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree021",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 491
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm021",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 492
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree022",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 497
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm022",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 498
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree023",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 503
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm023",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 504
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree024",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 509
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm024",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 510
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree025",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 515
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm025",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 516
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree026",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 521
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm026",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 522
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree027",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 527
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm027",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 528
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree028",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 533
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm028",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 534
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree029",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 539
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm029",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 540
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree030",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 545
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm030",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 546
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree031",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 551
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm031",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 552
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree032",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 557
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm032",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 558
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree033",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 563
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm033",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 564
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree034",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 569
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm034",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 570
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree035",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 575
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm035",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 576
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree036",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 581
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm036",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 582
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree037",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 587
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm037",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 588
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree038",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 593
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm038",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 594
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree039",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 599
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm039",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 600
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree040",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 605
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm040",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 606
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree041",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 611
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm041",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 612
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree042",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 617
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm042",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 618
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree043",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 623
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm043",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 624
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree044",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 629
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm044",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 630
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree045",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 635
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm045",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 636
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree046",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 641
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm046",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 642
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree047",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 647
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm047",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 648
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree048",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 653
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm048",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 654
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree049",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 659
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm049",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 660
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree050",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 665
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm050",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 666
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree051",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 671
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm051",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 672
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree052",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 677
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm052",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 678
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree053",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 683
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm053",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 684
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree054",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 689
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm054",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 690
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree055",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 695
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm055",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 696
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree056",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 701
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm056",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 702
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.codes_agree",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 709
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.sorted_increasing",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 712
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.codes_nodup",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 713
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.compact_nodup",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 717
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.UniquenessCertificate.coordinates_agree",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 724
+  },
+  {
+    "name": "CanadianLaw.CriminalCode.no_coordinate_collisions",
+    "module": "CanadianLaw.CriminalCode.Uniqueness",
+    "line": 731
   },
   {
     "name": "CanadianLaw.scheduled_corpus_size",

@@ -1,6 +1,6 @@
 # Source manifest
 
-Pinned source evidence for M1 and M2; see `../PIN-MANIFEST.md` and `../PIN-MANIFEST-M2.md` for counts and scope.
+Pinned source evidence for M1, M2 and M3; see `../PIN-MANIFEST.md`, `../PIN-MANIFEST-M2.md` and `../PIN-MANIFEST-M3.md` for counts and scope.
 CanLII was inaccessible; the owner waived that gate on 2026-12-09 (see `../BLOCKED.md`).
 The official PDF text-layer inventory cross-check is recorded in `../PDF-INVENTORY.md`.
 Justice files are office-consolidation materials. The French CA1867 translation
@@ -403,6 +403,12 @@ Retrieved bytes are retained unchanged; hashes below were verified offline.
 | `sources/m2e/tables/index1942b-n142.jpg` | 2026-12-10T07:16:40.250711+00:00 | 580206 | `45046f741ce70827f8d6f81e08034bf0b5957544476d9539f45a87561ae6dcd4` | https://archive.org/download/31761117110775/page/n142.jpg |
 | `sources/m2e/tables/index1942b-n143.jpg` | 2026-12-10T07:16:41.174375+00:00 | 638514 | `95fab0482000ee094228c1a358c2040263f5124d8428f90d600ddc1b561a0cdb` | https://archive.org/download/31761117110775/page/n143.jpg |
 | `sources/m2e/tables/index1942b-page-numbers.json` | 2026-12-10T07:16:17.519007+00:00 | 25905 | `d31a4ac0e20e3152a727caed1e08781289c667bf55f9804c32d2505fca125546` | https://archive.org/download/31761117110775/31761117110775_page_numbers.json |
+| `sources/m3/criminal-code/C-46-eng-fulltext.html` | 2026-12-10T07:18:45.783786+00:00 | 4985488 | `801d5f4d472155088d3d1c557ee954f71591faf5378dd130fbaaea6b88897b22` | https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html |
+| `sources/m3/criminal-code/C-46-eng-index.html` | 2026-12-10T07:51:39.874555+00:00 | 116063 | `acf4816739518240ab0aaca92f365673f649f5a101ca18b499f2f521388870cc` | https://laws-lois.justice.gc.ca/eng/acts/C-46/index.html |
+| `sources/m3/criminal-code/C-46-eng.xml` | 2026-12-10T07:13:06.845523+00:00 | 5786751 | `b66ca89ff640b400f77d38fae60b43b380d32abc7b03992efa94c1296b6e6fc2` | https://laws-lois.justice.gc.ca/eng/XML/C-46.xml |
+| `sources/m3/criminal-code/C-46-fra-index.html` | 2026-12-10T07:51:55.769164+00:00 | 122044 | `008d0361473c0cef118e4317d6703eac61df59b9abc40495c1073d564b64c399` | https://laws-lois.justice.gc.ca/fra/lois/C-46/index.html |
+| `sources/m3/criminal-code/C-46-fra-textecomplet.html` | 2026-12-10T07:37:16.747640+00:00 | 5234537 | `ef66dd02810d6e1c1001eb8a2e4807a838ff36db7464513d45b6fa4af35b7144` | https://laws-lois.justice.gc.ca/fra/lois/C-46/TexteComplet.html |
+| `sources/m3/criminal-code/C-46-fra.xml` | 2026-12-10T07:16:03.136663+00:00 | 5999016 | `f797cf28a86b0e214ec95115f029933cd5e8e2e7b293a0a51304d100cf67c7f2` | https://laws-lois.justice.gc.ca/fra/XML/C-46.xml |
 | `sources/secondary/canlii-blog.html` | 2026-12-09T19:00:13.390124+00:00 | 51410 | `5defe94584bef64a5761c6534ad02a34fdbdcb6c96cd0768c75e486e5d5629fe` | https://blog.canlii.org/2022/05/05/a-primer-to-legislation-on-canlii/amp/ |
 | `sources/secondary/doj-foreword-en.html` | 2026-12-09T19:00:13.418425+00:00 | 25255 | `a09acee7aec18bfcc71999560aded8917fe017b5505e56047d9ad8a2b2f4e8bc` | https://laws.justice.gc.ca/eng/ConstRpt/Const_index.html |
 | `sources/secondary/github-commit.json` | 2026-12-09T19:00:58.141329+00:00 | 1214159 | `abf7f2b0132c0dd9e9465ca8d6b56ded243fa0a9721f5f0d9288a5ebfa527725` | https://api.github.com/repos/justicecanada/laws-lois-xml/commits/main |

@@ -33,6 +33,8 @@ inductive Act where
   | ca1974
   | ca1975No1
   | ca1975No2
+  /-- M3: the Criminal Code, R.S.C. 1985, c. C-46 (built in tranches by Part). -/
+  | criminalCode
   deriving Repr, DecidableEq, BEq
 
 def Act.tag : Act → String
@@ -68,6 +70,7 @@ def Act.tag : Act → String
   | .ca1974 => "CA1974"
   | .ca1975No1 => "CA1975No1"
   | .ca1975No2 => "CA1975No2"
+  | .criminalCode => "CriminalCode"
 
 inductive Language where
   | en | fr
@@ -100,6 +103,22 @@ def Provision.coordinate (p : Provision) : Language × String := (p.language, p.
 
 def Provision.qualified (p : Provision) : Bool :=
   p.key == p.act.tag ++ "/" ++ String.intercalate "/" p.path
+
+/-- The language-independent structure of a node: identity, numbering, hierarchy
+and status. Bilingual correspondence compares shapes; words and marginal notes
+are never asserted equal. -/
+structure ProvisionShape where
+  key : String
+  act : Act
+  path : List String
+  part : String
+  kind : String
+  status : Status
+  parent : Option String
+  deriving DecidableEq, BEq
+
+def Provision.shape (p : Provision) : ProvisionShape :=
+  ⟨p.key, p.act, p.path, p.part, p.kind, p.status, p.parent⟩
 
 /-- Section 59 is a territorial commencement qualification, not a repeal. -/
 def Provision.statusInQuebec (p : Provision) : Status :=

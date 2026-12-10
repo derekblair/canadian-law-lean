@@ -13,6 +13,873 @@
 'CanadianLaw.bilingual_numbering_parts_status' does not depend on any axioms
 'CanadianLaw.bilingual_reference_comparison' depends on axioms: [propext, Quot.sound]
 'CanadianLaw.literal_graphs_are_not_identical' depends on axioms: [propext, Quot.sound]
+'CanadianLaw.CriminalCode.english_partner_certificate' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.french_partner_certificate' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.partners_inverse' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.one_language_lists_exact' does not depend on any axioms
+'CanadianLaw.CriminalCode.one_language_nodes_unmatched' does not depend on any axioms
+'CanadianLaw.CriminalCode.bilingual_pair_completeness' depends on axioms: [propext, Quot.sound]
+'CanadianLaw.CriminalCode.pair_counts' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree000' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree001' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree002' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm002' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree003' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm003' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree004' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm004' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree005' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree006' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm006' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree007' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm007' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree008' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm008' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree009' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm009' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree010' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm010' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree011' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm011' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree012' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm012' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree013' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree014' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree015' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm015' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree016' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm016' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree017' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm017' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree018' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm018' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree019' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm019' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree020' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm020' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree021' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm021' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree022' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm022' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree023' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm023' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree024' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree025' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm025' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree026' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm026' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree027' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm027' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree028' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree029' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree030' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree031' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm031' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree032' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm032' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree033' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm033' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree034' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm034' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree035' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm035' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree036' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm036' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree037' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm037' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree038' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm038' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree039' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm039' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree040' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm040' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree041' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm041' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree042' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm042' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree043' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm043' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree044' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm044' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree045' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm045' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree046' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm046' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree047' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm047' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree048' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm048' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree049' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm049' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree050' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm050' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree051' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm051' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree052' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm052' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree053' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm053' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree054' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm054' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree055' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm055' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree056' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm056' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree057' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm057' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree058' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm058' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree059' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm059' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree060' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm060' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree061' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm061' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree062' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm062' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree063' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm063' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree064' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm064' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree065' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm065' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree066' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm066' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree067' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm067' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree068' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm068' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree069' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm069' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.agree070' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.perm070' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree000' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree001' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm001' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree002' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm002' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree003' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm003' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree004' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm004' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree005' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm005' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree006' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm006' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree007' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm007' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree008' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm008' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree009' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm009' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree010' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm010' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree011' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm011' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree012' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm012' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree013' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm013' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree014' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm014' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree015' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm015' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree016' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm016' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree017' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm017' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree018' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm018' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree019' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm019' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree020' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm020' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree021' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm021' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree022' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm022' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree023' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm023' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree024' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm024' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree025' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm025' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree026' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm026' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree027' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm027' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree028' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm028' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree029' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm029' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree030' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm030' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree031' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm031' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree032' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm032' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree033' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm033' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree034' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm034' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree035' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm035' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree036' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm036' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree037' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm037' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree038' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm038' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree039' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm039' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree040' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm040' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree041' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm041' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree042' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm042' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree043' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm043' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree044' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm044' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree045' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm045' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree046' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm046' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree047' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm047' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree048' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm048' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree049' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm049' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree050' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm050' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree051' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm051' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree052' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm052' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree053' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm053' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree054' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm054' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree055' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm055' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree056' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm056' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree057' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm057' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree058' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm058' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree059' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm059' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree060' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm060' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree061' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm061' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree062' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm062' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree063' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm063' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree064' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm064' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree065' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm065' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree066' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm066' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree067' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm067' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree068' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm068' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree069' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm069' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.codes_agree' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.sorted_increasing' does not depend on any axioms
+'CanadianLaw.CriminalCode.CensusLabelCertificate.codes_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.compact_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.CensusLabelCertificate.labels_agree' does not depend on any axioms
+'CanadianLaw.CriminalCode.census_sizes' does not depend on any axioms
+'CanadianLaw.CriminalCode.census_bilingual_agreement' does not depend on any axioms
+'CanadianLaw.CriminalCode.census_status_counts' does not depend on any axioms
+'CanadianLaw.CriminalCode.census_labels_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.census_division_order' does not depend on any axioms
+'CanadianLaw.CriminalCode.tranche_map_covers_code' does not depend on any axioms
+'CanadianLaw.CriminalCode.tranche_one_is_first' does not depend on any axioms
+'CanadianLaw.CriminalCode.tranche_one_sections_complete' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.corpus_sizes' does not depend on any axioms
+'CanadianLaw.CriminalCode.languages_separated' does not depend on any axioms
+'CanadianLaw.CriminalCode.all_keys_qualified' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.single_act' does not depend on any axioms
+'CanadianLaw.CriminalCode.tranche_one_scope' does not depend on any axioms
+'CanadianLaw.CriminalCode.source_records' does not depend on any axioms
+'CanadianLaw.CriminalCode.consolidation_statuses_only' does not depend on any axioms
+'CanadianLaw.CriminalCode.repealed_exact' does not depend on any axioms
+'CanadianLaw.CriminalCode.kind_counts' does not depend on any axioms
+'CanadianLaw.CriminalCode.terms00_sites' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.terms01_sites' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.terms02_sites' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.terms03_sites' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.terms04_sites' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.term_sites_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses00_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses01_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses02_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses03_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses04_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses05_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses06_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses07_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses08_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses09_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses10_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses11_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses12_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.uses_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.use_counts' does not depend on any axioms
+'CanadianLaw.CriminalCode.term_counts' does not depend on any axioms
+'CanadianLaw.CriminalCode.ungoverned_uses_exact' does not depend on any axioms
+'CanadianLaw.CriminalCode.ambiguous_uses_exact' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.conditional_uses_exact' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.self_uses_exact' does not depend on any axioms
+'CanadianLaw.CriminalCode.defined_but_unused_exact' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.every_use_governed_or_reported' does not depend on any axioms
+'CanadianLaw.CriminalCode.incorporations_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.english_sites_paired' does not depend on any axioms
+'CanadianLaw.CriminalCode.french_only_sites_exact' does not depend on any axioms
+'CanadianLaw.CriminalCode.parent_certificate' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.parents_precede' does not depend on any axioms
+'CanadianLaw.CriminalCode.roots_exact' does not depend on any axioms
+'CanadianLaw.CriminalCode.every_parent_resolves' depends on axioms: [propext, Quot.sound]
+'CanadianLaw.CriminalCode.internalEdges00_checked' does not depend on any axioms
+'CanadianLaw.CriminalCode.internalEdges01_checked' does not depend on any axioms
+'CanadianLaw.CriminalCode.internalEdges02_checked' does not depend on any axioms
+'CanadianLaw.CriminalCode.internalEdges03_checked' does not depend on any axioms
+'CanadianLaw.CriminalCode.internalEdges04_checked' does not depend on any axioms
+'CanadianLaw.CriminalCode.internalEdges05_checked' does not depend on any axioms
+'CanadianLaw.CriminalCode.internalEdges06_checked' does not depend on any axioms
+'CanadianLaw.CriminalCode.internal_edges_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.internal_reference_count' depends on axioms: [propext, Quot.sound]
+'CanadianLaw.CriminalCode.every_internal_reference_resolves' depends on axioms: [propext, Quot.sound]
+'CanadianLaw.CriminalCode.internal_targets_in_force' does not depend on any axioms
+'CanadianLaw.CriminalCode.forwardEdges00_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.forwardEdges01_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.forwardEdges02_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.forwardEdges03_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.forwardEdges04_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.forwardEdges05_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.forwardEdges06_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.forward_edges_checked' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.forward_edges_target_later_tranches' depends on axioms: [propext, Quot.sound]
+'CanadianLaw.CriminalCode.forward_edge_count' does not depend on any axioms
+'CanadianLaw.CriminalCode.forward_tranche_counts' does not depend on any axioms
+'CanadianLaw.CriminalCode.forward_repealed_targets_exact' does not depend on any axioms
+'CanadianLaw.CriminalCode.external_reference_count' does not depend on any axioms
+'CanadianLaw.CriminalCode.exists_of_witnessed' depends on axioms: [propext, Quot.sound]
+'CanadianLaw.CriminalCode.resolveAll_length' depends on axioms: [propext, Quot.sound]
+'CanadianLaw.CriminalCode.ForwardEdge.later_of_targetCheck' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree000' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree001' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree002' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm002' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree003' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm003' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree004' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm004' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree005' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree006' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm006' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree007' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm007' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree008' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm008' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree009' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm009' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree010' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm010' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree011' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm011' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree012' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm012' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree013' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree014' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree015' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm015' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree016' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm016' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree017' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm017' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree018' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm018' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree019' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm019' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree020' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm020' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree021' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm021' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree022' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm022' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree023' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm023' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree024' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree025' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm025' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree026' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm026' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree027' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm027' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree028' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree029' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree030' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree031' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm031' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree032' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm032' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree033' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm033' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree034' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm034' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree035' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm035' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree036' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm036' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree037' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm037' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree038' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm038' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree039' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm039' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree040' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm040' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree041' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm041' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree042' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm042' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree043' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm043' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree044' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm044' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree045' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm045' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree046' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm046' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree047' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm047' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree048' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm048' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree049' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm049' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree050' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm050' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree051' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm051' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree052' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm052' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree053' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm053' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree054' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm054' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree055' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm055' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree056' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm056' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.agree057' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.perm057' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree000' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree001' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm001' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree002' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm002' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree003' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm003' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree004' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm004' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree005' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm005' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree006' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm006' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree007' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm007' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree008' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm008' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree009' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm009' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree010' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm010' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree011' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm011' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree012' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm012' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree013' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm013' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree014' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm014' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree015' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm015' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree016' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm016' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree017' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm017' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree018' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm018' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree019' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm019' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree020' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm020' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree021' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm021' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree022' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm022' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree023' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm023' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree024' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm024' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree025' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm025' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree026' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm026' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree027' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm027' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree028' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm028' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree029' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm029' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree030' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm030' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree031' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm031' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree032' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm032' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree033' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm033' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree034' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm034' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree035' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm035' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree036' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm036' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree037' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm037' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree038' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm038' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree039' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm039' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree040' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm040' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree041' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm041' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree042' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm042' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree043' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm043' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree044' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm044' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree045' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm045' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree046' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm046' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree047' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm047' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree048' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm048' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree049' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm049' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree050' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm050' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree051' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm051' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree052' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm052' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree053' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm053' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree054' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm054' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree055' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm055' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree056' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm056' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.codes_agree' depends on axioms: [propext]
+'CanadianLaw.CriminalCode.UniquenessCertificate.sorted_increasing' does not depend on any axioms
+'CanadianLaw.CriminalCode.UniquenessCertificate.codes_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.compact_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanadianLaw.CriminalCode.UniquenessCertificate.coordinates_agree' does not depend on any axioms
+'CanadianLaw.CriminalCode.no_coordinate_collisions' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CanadianLaw.scheduled_corpus_size' does not depend on any axioms
 'CanadianLaw.joined_corpus_size' does not depend on any axioms
 'CanadianLaw.joined_m1_prefix' depends on axioms: [propext]

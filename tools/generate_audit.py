@@ -20,7 +20,7 @@ for path in sorted((ROOT/'CanadianLaw').rglob('*.lean')):
             name='.'.join(namespace+[m.group(1)])
             theorems.append(dict(name=name,module=module,line=number))
         if re.match(r'end(?:\s|$)',line) and namespace:namespace.pop()
-lines=['-- Generated: every public named theorem in the M1 and M2 library is audited.']
+lines=['-- Generated: every public named theorem in the library (M1, M2 and M3) is audited.']
 lines += ['import '+module for module in modules]
 lines+=['']+['#print axioms '+t['name'] for t in theorems]+['']
 (ROOT/'CanadianLaw/Audit.lean').write_text('\n'.join(lines))

@@ -1,0 +1,17 @@
+{
+  "file": "C-46-fra.xml",
+  "url": "https://laws-lois.justice.gc.ca/fra/XML/C-46.xml",
+  "final_url": "https://laws-lois.justice.gc.ca/fra/XML/C-46.xml",
+  "requested_urls": [
+    "https://laws-lois.justice.gc.ca/fra/XML/C-46.xml",
+    "https://lois.justice.gc.ca/fra/XML/C-46.xml"
+  ],
+  "retrieved_utc": "2026-12-10T07:16:03.136663+00:00",
+  "retrieval_date": "2026-12-10",
+  "status": 200,
+  "content_type": "text/xml",
+  "bytes": 5999016,
+  "sha256": "f797cf28a86b0e214ec95115f029933cd5e8e2e7b293a0a51304d100cf67c7f2",
+  "role": "Primary structured French consolidation (Justice Laws XML)",
+  "publisher": "Department of Justice Canada, Justice Laws Website"
+}

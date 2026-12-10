@@ -9,6 +9,7 @@
 \setlength{\parskip}{0.55em}
 \setlength{\emergencystretch}{2em}
 \input{m2b-statistics.tex}
+\input{m3-statistics.tex}
 \newcommand{\MtwoReferenceSummary}{The joined reference inventory contains
 \JoinedOccurrences{} resolved occurrences expanding to \JoinedEdges{}
 occurrence--target edges: 485 retained M1 edges, \PromotedOccurrences{}
@@ -45,7 +46,13 @@ official reprints of the 1927 chapter, and admits the \emph{Manitoba Act,
 1870}.
 The joined corpus now contains \IncludedDocuments{} document identities
 and \JoinedNodes{} nodes. The number of scheduled identities still
-pending is \PendingDocuments{}. \CoverageClaim{} The
+pending is \PendingDocuments{}. \CoverageClaim{} A third milestone (M3)
+begins the \emph{Criminal Code}, built in tranches by Part. Its first
+tranche pins the bilingual consolidation and builds Part~I as
+\MthreePartOneEnglish{} English and \MthreePartOneFrench{} French
+provision nodes. It adds kernel-checked cross-references within and
+beyond Part~I, and a definition graph that resolves \MthreeUses{} Part~I
+use sites to their governing definitions. The
 formalization separates source extraction, provision identity, reference
 resolution, bilingual structural correspondence, and selected semantic
 models. It uses Lean 4.35.0 without Mathlib. The M1 source is the Department
@@ -252,7 +259,7 @@ seat provisions. Section 51A is an entitlement floor for provincial
 Commons representation, not a claim that every entitled seat is always
 occupied. Section 41(b) has a distinct reference-time qualification.
 
-\section{M2: scheduled documents and conditional coverage}
+\section{M2: scheduled documents and full document coverage}
 
 The owner authorized derived consolidations where a complete current
 Justice Laws consolidation was not located through the checked routes.
@@ -430,6 +437,101 @@ constitutional total. Literal source bridges are kernel checked; the
 interpretation of number words and legislative qualifications remains
 human.
 
+\section{M3 tranche 1: the Criminal Code, Part I}
+
+Milestone 3 extends the project to the \emph{Criminal Code}, R.S.C. 1985,
+c.~C-46. The Code is built in tranches by Part. The source is the Justice
+Laws consolidated current text~\cite{cc,ccfr}: the English and French XML,
+the English and French full-text HTML, and the two index pages. Each was
+pinned on \MthreeRetrievalDates{} with its URL, retrieval time and SHA-256.
+Both language versions are authoritative. English is the working text and
+French is carried as parallel text. The XML is consolidated to
+\MthreeConsolidationDate{}. Amendments are provenance metadata, and repealed
+text stays as marked nodes. A whole-Code census records \MthreeSections{}
+Body sections across \MthreeDivisions{} level-1 divisions:
+\MthreeSectionsInForce{} in force, \MthreeSectionsRepealed{} repealed and
+\MthreeSectionsPlaceholder{} placeholder. \path{PIN-MANIFEST-M3.md} assigns
+every Part to one of \MthreeTranches{} tranches. The kernel checks that the
+census covers tranche~1 exactly.
+
+Tranche~1 is the short title, the interpretation provisions and Part~I
+(General), sections 1 to 45. It has \MthreePartOneEnglish{} English and
+\MthreePartOneFrench{} French provision nodes of the M1/M2 type, with
+act-qualified keys, Part, marginal note, status and source-text hash.
+Pairing is by key. \MthreeEnglishOnly{} English keys and
+\MthreeFrenchOnly{} French keys have no partner, because the versions
+divide some provisions differently. Each case is a catalogue finding. In
+subsection~7(2.2), for example, key-paired paragraphs~(a) are not parallel
+texts.
+
+\paragraph{Cross-references.} A citation grammar finds
+\MthreeOccurrencesEnglish{} English and \MthreeOccurrencesFrench{} French
+citation occurrences in tranche-1 text. Every occurrence is classified,
+and none is unresolved.
+\begin{itemize}
+\item Internal: \MthreeInternalEnglish{} English and \MthreeInternalFrench{}
+French edges stay inside tranche~1. The kernel builds them as M1
+\texttt{ResolvedReference} values from one chunked certificate.
+\item Forward: \MthreeForwardEnglish{} English and \MthreeForwardFrench{}
+French edges are typed forward references to Parts built by later tranches.
+Each is checked against a census row of the same language whose division
+belongs to a later tranche.
+\item External: \MthreeExternalEnglish{} English and \MthreeExternalFrench{}
+French occurrences cite other instruments.
+\end{itemize}
+In each language, the citation of subsection~718.3(8) from
+paragraph~3.01(2)(d) targets text the consolidation marks repealed. It is
+fault-reported, not dropped. Two citations appear in one version only. At
+three nodes, the versions place the same citations in different units.
+
+\paragraph{Definition graph.} The graph indexes all
+\MthreeDefinitionSites{} definition sites of the Code, with the scope each
+lead-in states (the Act, a Part, or units), parsed by the same citation
+grammar. It has \MthreeTermNodesEnglish{} English term nodes:
+\begin{itemize}
+\item \MthreeTermNodesPartOne{} are defined in tranche~1: the section~2
+definitions, section~2.1, and the local definitions of Part~I.
+\item \MthreeTermNodesLater{} are later-tranche definitions that reach
+Part~I. They do so by stated scope (subsection~467.1(1) applies ``in this
+Act''), by incorporation (section~2.1 adopts subsection~84(1)), or by an
+explicit pointer (``a judge as defined in section 493'').
+\end{itemize}
+Every occurrence of a term-node surface form in Part~I English text is a
+use site. There are \MthreeUses{}:
+\begin{itemize}
+\item \MthreeScopeUses{} resolve by stated scope, where a narrower scope
+displaces the Act-wide one;
+\item \MthreeMentionUses{} are named inside a definition citation;
+\item \MthreePointerUses{} resolve through an explicit pointer;
+\item \MthreeExternalUses{} is followed by a pointer to another instrument.
+\end{itemize}
+For every use, the kernel recomputes the governing term nodes from the
+stated scopes and the corpus node's path and Part
+(\texttt{uses\_checked}).
+
+The findings are exact lists:
+\begin{itemize}
+\item \MthreeUngoverned{} uses of \MthreeUngovernedTerms{} terms fall
+outside every definition's scope. Examples are ``takes flight'' in
+subsection~25(4), outside the aircraft sense of ``flight'' in
+subsection~7(8), and ``Convention'' in the second sentence of
+subsection~7(2.02), outside the scope that subsection gives its own
+definition.
+\item \MthreeAmbiguous{} uses of ``counsel'' resolve both to the section~2
+noun and to the subsection~22(3) verb.
+\item \MthreeConditional{} uses depend only on section~2.1's conditional
+definition.
+\item \MthreeUnused{} Part~I definitions govern no Part~I use. One
+in-force definition, ``Her Majesty's Forces'', is used nowhere in the
+Code.
+\item \MthreeElsewhereSurfaces{} terms that the Code defines only for other
+Parts occur \MthreeElsewhereOccurrences{} times in Part~I.
+\end{itemize}
+These are catalogue observations. Matching is textual, and whether an
+occurrence carries the defined sense is interpretation. As in M1 and M2,
+the kernel checks structure, references and the stated resolution rule;
+interpretation remains human.
+
 \section{Faults and limits}
 
 The original 21-entry M1 fault catalogue distinguishes legislative or editorial anomalies,
@@ -468,7 +570,7 @@ status, the Quebec commencement exception, and source-provenance limits.
 The M1 count of 21 is a count of catalogue findings, not 21 invalid laws.
 M2 added 16 separately identified findings. M2b adds
 \FollowupFaults{} further catalogue findings, M2c adds
-\ManitobaFaults{} and M2e adds \ContinuityFaults{}; the total is
+\ManitobaFaults{} and M2e adds \ContinuityFaults{}; the M1--M2e total is
 \CatalogueFaults{}. Findings concern source closure, authentic French,
 printed bilingual differences, historical operation, nested reference
 scope and exact residual obligations. Individual retained-mention faults
@@ -476,14 +578,18 @@ are counted separately from catalogue entries. The current catalogue is
 \path{FAULTS.md}; author-team source and integration reviews are linked
 from \path{M2B-COVERAGE.md} and \path{M2B-INTEGRATION-REVIEW.md}. The earlier
 M1/M2 trust boundary is unchanged: the kernel checks recorded structure
-and stated consequences; interpretation remains human.
+and stated consequences; interpretation remains human. M3 tranche~1
+adds \MthreeFaults{} generated findings in the M3-F series. They cover
+source-metadata and markup observations, bilingual structure and citation
+asymmetries, the citation of repealed text, and the definition-graph
+catalogue.
 
 \section{Reproducibility and trust boundary}
 
 The project pins \texttt{leanprover/lean4:v4.35.0} and has no Mathlib
 dependency. Generators and snapshot checks are kept under \path{tools/};
-the exact count tables belong in \path{PIN-MANIFEST.md} and
-\path{PIN-MANIFEST-M2.md}. A clean build
+the exact count tables belong in \path{PIN-MANIFEST.md},
+\path{PIN-MANIFEST-M2.md} and \path{PIN-MANIFEST-M3.md}. A clean build
 and the named-theorem axiom audit in \path{CanadianLaw/Audit.lean} are
 separate from source acquisition and parsing. The release gate requires
 a fresh clean build with exit code zero and audits all \NamedTheorems{}
@@ -533,6 +639,20 @@ Ministère de la Justice du Canada.
 \emph{Lois constitutionnelles de 1867 à 1982}, French office consolidation.
 \url{https://laws-lois.justice.gc.ca/fra/const/}.
 Snapshot retrieved 9 December 2026.
+
+\bibitem{cc}
+Department of Justice Canada.
+\emph{Criminal Code}, R.S.C. 1985, c.~C-46, consolidated XML and full text.
+\url{https://laws-lois.justice.gc.ca/eng/XML/C-46.xml},
+\url{https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html}.
+Snapshot retrieved \MthreeRetrievalDates{}.
+
+\bibitem{ccfr}
+Ministère de la Justice du Canada.
+\emph{Code criminel}, L.R.C. (1985), ch.~C-46, XML et texte complet.
+\url{https://laws-lois.justice.gc.ca/fra/XML/C-46.xml},
+\url{https://laws-lois.justice.gc.ca/fra/lois/C-46/TexteComplet.html}.
+Snapshot retrieved \MthreeRetrievalDates{}.
 
 \bibitem{pdf}
 Department of Justice Canada.

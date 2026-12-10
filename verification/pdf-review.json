@@ -1,6 +1,6 @@
 {
- "stage": "M2e final release PDF verified",
- "pages": 9,
+ "stage": "M3 tranche-1 release PDF verified after merging main (M2e)",
+ "pages": 11,
  "render_dpi": 110,
  "author_team_review": {
   "integrating_author": [
@@ -12,24 +12,28 @@
    6,
    7,
    8,
-   9
+   9,
+   10,
+   11
   ]
  },
- "layout_result": "PASS: all pages visually inspected; no clipping, overlap, missing glyphs or unreadable tables. Abstract, scope table (new M2e row), Manitoba paragraphs, coverage-theorem description, fault counts and the two new references checked.",
+ "layout_result": "PASS: all pages visually inspected; no clipping, overlap, missing glyphs or unreadable tables. Checked: the abstract M2e and M3 sentences, the section 5 heading (full document coverage), the M2e scope table and Manitoba paragraphs, the M3 section and its lists, the fault summary (M1-M2e total 62; M3 adds 34), the 1,308-theorem audit statement and the two Criminal Code references.",
  "layout_adjustment": "None needed.",
  "page_png_sha256": {
-  "1": "1b9964ac69ccdcc24daf087062426421417330b6a6bed8d398584b9c742ca1a4",
-  "2": "3c95e1677357b858fb277375a003bbc7aad209e2a469c060bc82cc1273330b53",
-  "3": "651210b49c0ad13d92132b97aef6e205b0e5b2a57fd95ac81796899acaa665fd",
-  "4": "11517144a09ed865e0dfff5db8b30fe80ed99c13e2033640c216f3d314d3584f",
-  "5": "7011cfa87cb21de4fec4b92a3955fcebff39f86d70f12a76546f7b1de3bb6125",
-  "6": "5349be8b4d713819033cdd1a3f6adce1b28cd73deec2d170298e6003a3cf380f",
-  "7": "5c3dd20b63cf66dab69ff0a1d19b725da56a26534798f2539c9e68d19b06ff93",
-  "8": "b0266cfdcd72449577e89d1f9b7734eb991ccc60e8cf03a48ea06fa25c96e4d2",
-  "9": "bd42e87c4af435a1ec62d67fbd9029f5943f05eccf9d0d1842e88fe2e7cbb8e3"
+  "1": "9f2aa1da8185b65eb3192b9aca56eddf57d2bf8e7c6f9b45072766270d887107",
+  "2": "0aba276d74c404109823045336077b6ad5bd3b42a9581b6d81353da0e22e130c",
+  "3": "bd04abc33486a46065f2253a85aedc367d5f458de8d87a6b1f16cbb75a2ae2c7",
+  "4": "a6fe9c17f105c34c1a0c21da1ae53fb3b8d6655e77b29f5ba7d0cc7ef5b2deeb",
+  "5": "d399995578abaf2d4b79b7ea1d5658c94a69e9bd2d00d0e7f81c386c0f8dceb2",
+  "6": "9f880115895c5b004ff29de6b94562cd4fce5003462dcc609afef53e689afaa9",
+  "7": "232d4f9d54ce39b97cd33ec39560fa6be11d9b3d2c67b2120813e751c238201d",
+  "8": "d371d69612b554730909ce8e9a71657f3fd7ad0d73462a58f480b5c32d33238a",
+  "9": "1a0cedf1906def8bc84bff0b05dfa6573459fee8a346cb0c08578b72b668566f",
+  "10": "0c8b1cef9c293bd1b68e33cfa049341ffad41aa98f629127c5b39db87eeed7ac",
+  "11": "4bf7f88266e4b503fe8230d0b44634cc9cf3d76a8376797c9d27c1e0ca86216e"
  },
- "pdf_sha256_at_inspection": "7a646b185a38b57d252f51abb77dc5658d11f07346a49c1774d6012a53326c9f",
- "verified_utc": "2026-12-10T09:06:15.355159+00:00",
- "final_pdf_sha256": "7a646b185a38b57d252f51abb77dc5658d11f07346a49c1774d6012a53326c9f",
+ "pdf_sha256_at_inspection": "cb8075a1dbd12b490731bcee38c30c01bb87ec59eb9e7ed0874976a1bc4c6eb6",
+ "verified_utc": "2026-12-10T10:11:18.566464+00:00",
+ "final_pdf_sha256": "cb8075a1dbd12b490731bcee38c30c01bb87ec59eb9e7ed0874976a1bc4c6eb6",
  "final_render_identical_to_inspected": true
 }
