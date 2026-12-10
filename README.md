@@ -1,5 +1,22 @@
 # Canadian constitutional law in Lean 4
 
+M3 begins the **Criminal Code** (R.S.C. 1985, c. C-46), built in tranches by Part
+([PIN-MANIFEST-M3.md](PIN-MANIFEST-M3.md)). Tranche 1 pins the English and French
+Justice Laws consolidation, current to 2026-07-18: the XML, the full-text HTML and
+the index pages. It builds the short title, the interpretation provisions and
+Part I (ss. 1–45) as **708 English and 681 French provision nodes**, with
+pair-completeness certificates and exact one-language exceptions.
+
+Its citation layer classifies 307 English and 306 French occurrences, and none
+is unresolved. Internal edges are M1 `ResolvedReference`s. Forward edges into
+later Parts are typed and checked against the whole-Code census.
+
+The definition graph resolves **831 Part I use sites** to 151 English term
+nodes. For every use, the kernel recomputes the resolution from the definitions'
+stated scopes. The findings are M3-F001–M3-F034 in [FAULTS.md](FAULTS.md). They
+include terms defined but unused, terms used but undefined, homonyms,
+conditional definitions, and bilingual structure asymmetries.
+
 M2c narrows Manitoba's source gap but keeps it **pending**: the actual
 pre-repeal wording of RSC1927 c124 ss19–20 remains unpinned. The primary
 revision entries,1875/1877 modifiers and authentic1876 French witness were
@@ -65,7 +82,7 @@ states 308; a theorem verifies the discrepancy without changing the source.
 
 Read [CONTENTS.md](CONTENTS.md) for the module catalogue,
 [PIN-MANIFEST.md](PIN-MANIFEST.md) for exact scope and counts,
-[FAULTS.md](FAULTS.md) for M1, M2 and M2b findings and qualifications, and the
+[FAULTS.md](FAULTS.md) for M1, M2, M2b and M3 findings and qualifications, and the
 [preprint](paper/preprint.pdf) for the methods and trust boundary.
 
 ## Build and reproduce

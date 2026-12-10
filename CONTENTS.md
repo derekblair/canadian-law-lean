@@ -1,4 +1,4 @@
-# M1, M2 and M2b catalogue
+# M1, M2, M2b and M3 catalogue
 
 | Module | Contents |
 |---|---|
@@ -26,7 +26,7 @@
 | [data/corpus.json](data/corpus.json) | Reproducible normalized provision data and status provenance. |
 | [data/references.json](data/references.json) | Exact occurrence spans, resolved target metadata, typed external mentions and per-node review register. |
 | [REFERENCE-REVIEW.md](REFERENCE-REVIEW.md) | Extraction grammar, manual classifications, completeness boundary and bilingual exceptions. |
-| [FAULTS.md](FAULTS.md) | M1, M2 and M2b findings with source and amendment provenance. |
+| [FAULTS.md](FAULTS.md) | M1, M2, M2b and M3 findings with source and amendment provenance. |
 | [SEMANTIC-NOTES.md](SEMANTIC-NOTES.md) | Explicit modeling assumptions and source qualifications. |
 | [paper/preprint.tex](paper/preprint.tex) | Editable preprint source. |
 | [paper/preprint.pdf](paper/preprint.pdf) | Compiled preprint. |
@@ -67,3 +67,28 @@ sources. M2 adds only source-closed scheduled enactments; pending identities rem
 
 The corpus and reference JSON filenames retain their M2 names because M2b extends
 the same structural layer. There is no separate parallel formal corpus.
+
+## M3 tranche 1: Criminal Code, Part I
+
+| Module or file | Contents |
+|---|---|
+| [CriminalCode](CanadianLaw/CriminalCode.lean) | Generated umbrella importing every M3 module. |
+| [CriminalCode/Support](CanadianLaw/CriminalCode/Support.lean) | Hand-written census, tranche, citation-edge and forward-edge vocabulary and checks. |
+| [CriminalCode/DefinitionGraph](CanadianLaw/CriminalCode/DefinitionGraph.lean) | Hand-written term-node, scope and use-site vocabulary, and the resolution rule the kernel recomputes. |
+| [CriminalCode/Data](CanadianLaw/CriminalCode/Data.lean) | 708 English and 681 French tranche-1 `Provision` nodes. |
+| [CriminalCode/Corpus](CanadianLaw/CriminalCode/Corpus.lean) | Corpus, sizes, tranche-1 scope, key qualification, source records and statuses. |
+| [CriminalCode/Uniqueness](CanadianLaw/CriminalCode/Uniqueness.lean) | Fingerprint/permutation certificate: no language/key collision. |
+| [CriminalCode/Parents](CanadianLaw/CriminalCode/Parents.lean) | Every parent resolves to an earlier node of the same language. |
+| [CriminalCode/Bilingual](CanadianLaw/CriminalCode/Bilingual.lean) | Pair completeness with the exact English-only and French-only keys. |
+| [CriminalCode/Census](CanadianLaw/CriminalCode/Census.lean) | Whole-Code section census in both languages, tranche map and tranche-1 coverage. |
+| [CriminalCode/References](CanadianLaw/CriminalCode/References.lean) | 446 internal `ResolvedReference`s, 440 census-checked forward edges and 127 external citations. |
+| [CriminalCode/Definitions](CanadianLaw/CriminalCode/Definitions.lean) | 311 term nodes with checked sites, 831 checked use sites and exact finding lists. |
+| [PIN-MANIFEST-M3.md](PIN-MANIFEST-M3.md) | Snapshot, provision counts by Part and status, bilingual position and the whole-Code tranche map. |
+| [sources/m3/criminal-code/MANIFEST.json](sources/m3/criminal-code/MANIFEST.json) | URLs, retrieval times and SHA-256 of the six pinned source files. |
+| [data/m3/](data/m3/) | Census, tranche plan, nodes, references (`references.json`) and definition graph (`definitions.json`). |
+| [paper/m3-statistics.tex](paper/m3-statistics.tex) | Generated counts printed by the preprint's M3 section. |
+
+The M3 generators are `tools/m3_*.py` (snapshot, extraction, manifest, citations,
+references, definitions, Lean rendering, faults and report), sharing
+`tools/lean_render.py` with the M2 generator.
+

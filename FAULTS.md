@@ -690,14 +690,14 @@ See `M2C-SOURCE-REVIEW.md` and `data/m2c/provincial-1927-search.md`.
 
 ## M3 tranche-1 findings (Criminal Code)
 
-M3 tranche 1 adds **5 findings** (M3-F001–M3-F005), generated from `data/m3/`. They are catalogue observations about the pinned consolidation and its encoding, not conclusions about the validity or meaning of any provision.
+M3 tranche 1 adds **34 findings** (M3-F001–M3-F034), generated from `data/m3/`. They are catalogue observations about the pinned consolidation and its encoding, not conclusions about the validity or meaning of any provision.
 
 ## M3-F001 — Currency metadata differs between the XML and HTML renderings
 
 **Kind:** source metadata inconsistency (not resolved).
 **Provision:** `CriminalCode/act`.
 
-Both XML files carry `lims:pit-date` and `lims:lastAmendedDate` 2026-07-18, `lims:current-date` 2026-07-21 and a consolidation stage date of 2026-07-22; `C-46-eng-fulltext.html` prints current to 2026-11-12, last amended 2026-07-18. The last-amended dates agree, so the formats appear to carry the same text version with different currency statements. M3 records the XML point-in-time date as the consolidation date and the retrieval date separately; neither makes the text current to the retrieval date.
+Both XML files carry `lims:pit-date` and `lims:lastAmendedDate` 2026-07-18, `lims:current-date` 2026-07-21 and a consolidation stage date of 2026-07-22; `C-46-eng-fulltext.html` prints currency date 2026-11-12 and last-amended date 2026-07-18; `C-46-fra-textecomplet.html` prints currency date 2026-11-12 and last-amended date 2026-07-18; `C-46-eng-index.html` prints currency date 2026-11-12 and last-amended date 2026-07-18; `C-46-fra-index.html` prints currency date 2026-11-12 and last-amended date 2026-07-18. The last-amended dates agree, so the formats appear to carry the same text version with different currency statements. M3 records the XML point-in-time date as the consolidation date and the retrieval date separately; neither makes the text current to the retrieval date.
 
 ## M3-F002 — Section 52.1: encoding asymmetry at `52.1/2`
 
@@ -726,5 +726,385 @@ The text “[Repealed before coming into force, 2008, c. 20, s. 3]” is a repea
 **Provision:** `CriminalCode/part/I`.
 
 Every other Part heading has a `PART n` label and a descriptive title; Part I has no label and the title text “Part I”, with its descriptive heading “General” encoded one level down. M3 keeps the printed encoding: the Part node carries the title “Part I” and “General” is a level-2 heading node.
+
+## M3-F006 — Citation of repealed text from `3.01/2/d`
+
+**Kind:** reference to repealed text.
+**Provision:** `CriminalCode/3.01/2/d`.
+
+EN “subsection 718.3(8)”; FR “paragraphe 718.3(8)”. The census records the target `718.3/8` (division XXIII, tranche 10) as repealed in the pinned consolidation, while the citing provision is in force and still lists it. The edge is kept as a typed forward reference with the target status recorded, not dropped.
+
+## M3-F007 — Section 2: a citation in one language version only
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/2/def/criminal-organization-offence/b`.
+
+The English text of `2/def/criminal-organization-offence/b` cites `2/def/criminal-organization-offence/a` (“an offence referred to in paragraph (a)”); the other version says “une telle infraction”, which cites nothing. The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F008 — Section 3.01: a citation in one language version only
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/3.01/2`.
+
+The English text of `3.01/2` cites `3.01/1` (“Subsection (1) applies with respect to”); the other version says “Les dispositions sont les suivantes”, which cites nothing. The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F009 — Citations placed in different units in the two versions
+
+**Kind:** bilingual citation placement.
+**Provision:** `CriminalCode/2`.
+
+Per section, both versions cite the same targets, but these citations sit in different units because the versions divide the text differently (see the unit-structure findings):
+
+| Node | English only | French only |
+|---|---|---|
+| `2/def/weapon` | — | `267`, `272`, `88` |
+| `7/2.2` | — | `7/2.1/b`, `7/2.1/c`, `7/2.1/d`, `7/2.1/e`, `7/2.1/f`, `7/2.1/g` |
+| `7/2.2/a` | `7/2.1/b`, `7/2.1/c`, `7/2.1/d`, `7/2.1/e`, `7/2.1/f`, `7/2.1/g` | — |
+
+## M3-F010 — Unit structure differs between the versions at `2/def (French-only repealed definitions)`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/2/def`.
+
+French only: `2/def/fr-acte-de-gangsterisme`, `2/def/fr-gang`. The French version keeps repealed definitions that the English version no longer prints; they are kept as marked repealed nodes.
+
+## M3-F011 — Unit structure differs between the versions at `2/def/associated-personnel`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/2/def/associated-personnel`.
+
+English only: `2/def/associated-personnel/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
+
+## M3-F012 — Unit structure differs between the versions at `2/def/justice-system-participant`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/2/def/justice-system-participant`.
+
+English only: `2/def/justice-system-participant/c/i`, `2/def/justice-system-participant/c/ii`, `2/def/justice-system-participant/c/iii`, `2/def/justice-system-participant/c/iv`, `2/def/justice-system-participant/c/v`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
+
+## M3-F013 — Unit structure differs between the versions at `2/def/offence-related-property`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/2/def/offence-related-property`.
+
+English only: `2/def/offence-related-property/a`, `2/def/offence-related-property/b`, `2/def/offence-related-property/c`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
+
+## M3-F014 — Unit structure differs between the versions at `2/def/railway-equipment`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/2/def/railway-equipment`.
+
+English only: `2/def/railway-equipment/a`, `2/def/railway-equipment/b`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
+
+## M3-F015 — Unit structure differs between the versions at `2/def/weapon`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/2/def/weapon`.
+
+English only: `2/def/weapon/a`, `2/def/weapon/b`, `2/def/weapon/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
+
+## M3-F016 — Unit structure differs between the versions at `22.1/a`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/22.1/a`.
+
+English only: `22.1/a/i`, `22.1/a/ii`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
+
+## M3-F017 — Unit structure differs between the versions at `6/3`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/6/3`.
+
+English only: `6/3/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
+
+## M3-F018 — Unit structure differs between the versions at `7/11`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/7/11`.
+
+English only: `7/11/a`, `7/11/b`, `7/11/c`, `7/11/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
+
+## M3-F019 — Unit structure differs between the versions at `7/2.2`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/7/2.2`.
+
+English only: `7/2.2/b/i`, `7/2.2/b/ii`. The two versions divide subsection 7(2.2) differently. In English, paragraph (a) is the condition “if it is committed as described in any of paragraphs (2.1)(b) to (g)”, and (b) is the condition that the offender is found in a state party to (i) the Convention or (ii) the Protocol. In French, the lead-in states both conditions, and paragraphs (a) and (b) are the Convention and the Protocol. Pairing by key therefore pairs English 7(2.2)(a) with French 7(2.2)(a) although they are not parallel texts, and English (b)(i)–(ii) have no French units. The node pairs are recorded as the source keys them; the misalignment is not resolved.
+
+## M3-F020 — Unit structure differs between the versions at `7/2.3`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/7/2.3`.
+
+English only: `7/2.3/a`, `7/2.3/b`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
+
+## M3-F021 — Unit structure differs between the versions at `7/2.35`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/7/2.35`.
+
+English only: `7/2.35/a`, `7/2.35/b`, `7/2.35/c`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
+
+## M3-F022 — Unit structure differs between the versions at `7/9`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/7/9`.
+
+English only: `7/9/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
+
+## M3-F023 — Part I definitions used nowhere in Part I
+
+**Kind:** defined-but-unused (catalogue).
+**Provision:** `CriminalCode/2`.
+
+42 tranche-1 English term nodes govern no use in Part I text. Most serve other Parts (their Act-wide scope reaches them); the last columns count occurrences of their surface forms in the whole Code and within the stated scope.
+
+| Term | Definition | Status | Code occurrences | In scope |
+|---|---|---|---|---|
+| audioconference | `2/def/audioconference` | inForce | 35 | 35 |
+| bank-note | `2/def/bank-note` | inForce | 11 | 11 |
+| court of appeal | `2/def/court-of-appeal` | inForce | 20 | 20 |
+| court of criminal jurisdiction | `2/def/court-of-criminal-jurisdiction` | inForce | 23 | 23 |
+| document of title to goods | `2/def/document-of-title-to-goods` | inForce | 3 | 3 |
+| feeble-minded person | `2/def/feeble-minded-person` | repealed | 0 | 0 |
+| Her Majesty’s Forces | `2/def/her-majestys-forces` | inForce | 0 | 0 |
+| highway | `2/def/highway` | inForce | 5 | 5 |
+| intimate partner | `2/def/intimate-partner` | inForce | 40 | 40 |
+| justice system participant | `2/def/justice-system-participant` | inForce | 24 | 24 |
+| magistrate | `2/def/magistrate` | repealed | 0 | 0 |
+| motor vehicle | `2/def/motor-vehicle` | inForce | 61 | 61 |
+| newly-born child | `2/def/newly-born-child` | inForce | 3 | 3 |
+| night | `2/def/night` | inForce | 5 | 5 |
+| nuclear facility | `2/def/nuclear-facility` | inForce | 3 | 3 |
+| offence-related property | `2/def/offence-related-property` | inForce | 19 | 19 |
+| offensive weapon | `2/def/offensive-weapon` | inForce | 3 | 3 |
+| public stores | `2/def/public-stores` | inForce | 4 | 4 |
+| steal | `2/def/steal` | inForce | 41 | 41 |
+| street racing | `2/def/street-racing` | repealed | 0 | 0 |
+| superior court of criminal jurisdiction | `2/def/superior-court-of-criminal-jurisdiction` | inForce | 75 | 75 |
+| testamentary instrument | `2/def/testamentary-instrument` | inForce | 12 | 12 |
+| valuable mineral | `2/def/valuable-mineral` | inForce | 16 | 16 |
+| videoconference | `2/def/videoconference` | inForce | 45 | 45 |
+| wreck | `2/def/wreck` | inForce | 17 | 17 |
+| ammunition | `2.1` | inForce | 63 | 63 |
+| antique firearm | `2.1` | inForce | 5 | 5 |
+| automatic firearm | `2.1` | inForce | 8 | 8 |
+| cartridge magazine | `2.1` | inForce | 5 | 5 |
+| cross-bow | `2.1` | inForce | 27 | 27 |
+| firearm part | `2.1` | inForce | 52 | 52 |
+| handgun | `2.1` | inForce | 10 | 10 |
+| imitation firearm | `2.1` | inForce | 7 | 7 |
+| prohibited ammunition | `2.1` | inForce | 87 | 87 |
+| prohibited device | `2.1` | inForce | 94 | 94 |
+| prohibited firearm | `2.1` | inForce | 54 | 54 |
+| prohibited weapon | `2.1` | inForce | 72 | 72 |
+| replica firearm | `2.1` | inForce | 6 | 6 |
+| restricted firearm | `2.1` | inForce | 51 | 51 |
+| restricted weapon | `2.1` | inForce | 70 | 70 |
+| licence | `2.1` | inForce | 94 | 94 |
+| registration certificate | `2.1` | inForce | 45 | 45 |
+
+## M3-F024 — “Her Majesty’s Forces” is defined but used nowhere in the Code
+
+**Kind:** defined-but-unused (whole Code).
+**Provision:** `CriminalCode/2/def/her-majestys-forces`.
+
+The in-force definition at `2/def/her-majestys-forces` (scope: the Act) defines a term whose surface forms occur nowhere else in the English text of the pinned Code. The definition is kept as a node; nothing is inferred about its purpose.
+
+## M3-F025 — “Convention” used in Part I outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/7/2.02`.
+
+1 occurrence at `7/2.02`. The Code defines “Convention” at `7/2.02` (scope: `7/2.01`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. One occurrence lies in the defining provision itself, outside the scope that provision states for its own definition. Contexts: “…ne at The Hague on May 14, 1954. Article 1 of the Convention is set out in the schedule to the Cultural Proper…”
+
+## M3-F026 — “competent authority” used in Part I outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/2.3/2/e`.
+
+1 occurrence at `2.3/2/e`. The Code defines “competent authority” at `25.1/1/def/competent-authority` (scope: `25.1`, `25.2`, `25.3`, `25.4`); `113/5` (scope: `113`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…e release of a person by a peace officer or other competent authority — including a condition to appear at a specified …”
+
+## M3-F027 — “flight” used in Part I outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/25/4/c`.
+
+2 occurrences at `25/4/c`, `25/4/e`. The Code defines “flight” at `7/8` (scope: `7`, `2/def/peace-officer`, `27.1`, `76`, `77`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…the person to be arrested takes flight to avoid arrest;…” / “…the flight cannot be prevented by reasonable means in a less…”
+
+## M3-F028 — “judge” used in Part I outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/2/def/audioconference`.
+
+12 occurrences at `2/def/audioconference`, `2/def/court-of-criminal-jurisdiction/a`, `2/def/court-of-criminal-jurisdiction/b`, `2/def/justice-system-participant/b/iii`, `2/def/recognizance`, `2/def/summons`, `2/def/videoconference`, `3.1/1`, `3.1/2`, `9/continued`, `10/1`, `10/2`. The Code defines “judge” at `83.039/4` (scope: `83.039`); `83.05/11` (scope: `83.05`); `83.222/8/def/judge` (scope: `83.222`); `83.223/11/def/judge` (scope: `83.223`); `164/8/def/judge` (scope: `164`); `320/8/def/judge` (scope: `320`); `462.3/1/def/judge` (scope: Part XII.2); `487.011/def/judge` (scope: `487.011`, `487.012`, `487.013`, `487.0131`, `487.014`, `487.0141`, `487.015`, `487.016`, `487.017`, `487.018`, `487.019`, `487.0191`, `487.0192`, `487.01921`, `487.0193`, `487.0194`, `487.0195`, `487.0196`, `487.0197`, `487.0198`, `487.0199`); `488.1/1/def/judge` (scope: `488.1`); `490.2/5` (scope: `490.2`, `490.5`, `490.8`); `492.1/8/def/judge` (scope: `492.1`); `492.2/6/def/judge` (scope: `492.2`); `493/def/judge` (scope: Part XVI); `552/def/judge` (scope: Part XIX); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…ns any means of telecommunication that allows the judge or justice and any individual to communicate oral…” / “…the peace, when presided over by a superior court judge,…” / “…a provincial court judge or judge acting under Part XIX, and…” / “…a judge and a justice,…” / …
+
+## M3-F029 — Terms the Code defines only for other Parts, used in Part I
+
+**Kind:** used-but-undefined (catalogue).
+**Provision:** `CriminalCode/part/I`.
+
+72 surface forms occur in Part I text (637 occurrences) that the Code defines only in provisions whose stated scope does not reach Part I. In Part I they bear their ordinary meaning; the list is a catalogue of shared vocabulary, not a claim of error. Occurrence sites are in `data/m3/definitions.json`.
+
+| Surface | Part I occurrences | Defined at (division) |
+|---|---|---|
+| Canadian | 30 | `83.01/1/def/canadian` (II.1) |
+| Minister | 7 | `672.68/1` (XX.1), `696.7/def/minister` (XXI.2) |
+| Proceedings | 1 | `785/def/proceedings` (XXVII) |
+| accused | 7 | `493/def/accused` (XVI), `672.1/1/def/accused` (XX.1), `716/def/accused` (XXIII) |
+| agent | 5 | `426/4` (X) |
+| aircraft | 41 | `214/def/aircraft` (VIII) |
+| association | 5 | `204/11` (VII) |
+| chairperson | 2 | `672.1/1/def/chairperson` (XX.1) |
+| child | 1 | `172/3` (V), `214/def/child` (VIII) |
+| company | 2 | `400/2` (X) |
+| consent | 9 | `153.1/2` (V), `273.1/1` (VIII) |
+| conveyance | 2 | `320.11/def/conveyance` (VIII.1) |
+| court | 22 | `164/8/def/court` (V), `320/8/def/court` (VIII), `492.21/def/court` (XV.1), `601/10` (XX), `672.1/1/def/court` (XX.1), `715.3/1/def/court` (XXII.1), `716/def/court` (XXIII), `752/def/court` (XXIV), `83.222/8/def/court` (II.1), `83.223/11/def/court` (II.1) |
+| courts | 1 | `164/8/def/court` (V), `320/8/def/court` (VIII), `492.21/def/court` (XV.1), `601/10` (XX), `672.1/1/def/court` (XX.1), `715.3/1/def/court` (XXII.1), `716/def/court` (XXIII), `752/def/court` (XXIV), `83.222/8/def/court` (II.1), `83.223/11/def/court` (II.1) |
+| current | 1 | `448/def/current` (XII) |
+| device | 2 | `327/4` (IX), `342.2/4` (IX), `52.2/3` (II), `82.2` (II) |
+| disposition | 1 | `672.1/1/def/disposition` (XX.1) |
+| document | 6 | `321/def/document` (IX), `487.011/def/document` (XV), `488.01/1/def/document` (XV), `488.1/1/def/document` (XV) |
+| documents | 1 | `321/def/document` (IX), `487.011/def/document` (XV), `488.01/1/def/document` (XV), `488.1/1/def/document` (XV) |
+| duties | 13 | `219/2` (VIII) |
+| duty | 7 | `219/2` (VIII) |
+| entity | 1 | `83.01/1/def/entity` (II.1) |
+| escape | 2 | `149/2` (IV) |
+| evidence | 9 | `118/def/evidence` (IV), `136/2` (IV) |
+| evidences | 3 | `118/def/evidence` (IV), `136/2` (IV) |
+| fixed platform | 4 | `78.1/5/def/fixed-platform` (II) |
+| functions | 7 | `342.1/2/def/function` (IX) |
+| goods | 6 | `379` (X) |
+| government | 7 | `118/def/government` (IV) |
+| guardian | 1 | `150/def/guardian` (V), `214/def/guardian` (VIII), `280/2` (VIII) |
+| informant | 4 | `785/def/informant` (XXVII) |
+| information | 11 | `785/def/information` (XXVII) |
+| interest | 9 | `347.1/1/def/interest` (IX), `347/2/def/interest` (IX) |
+| keeper | 2 | `197/1/def/keeper` (VII) |
+| lawyer | 1 | `488.1/1/def/lawyer` (XV) |
+| offence | 196 | `183/def/offence` (VI), `715.3/1/def/offence` (XXII.1) |
+| offences | 4 | `183/def/offence` (VI), `715.3/1/def/offence` (XXII.1) |
+| office | 3 | `118/def/office` (IV) |
+| officer | 19 | `488.01/1/def/officer` (XV), `488.1/1/def/officer` (XV) |
+| officers | 2 | `488.01/1/def/officer` (XV), `488.1/1/def/officer` (XV) |
+| official | 7 | `118/def/official` (IV), `269.1/2/def/official` (VIII) |
+| officials | 3 | `118/def/official` (IV), `269.1/2/def/official` (VIII) |
+| order | 12 | `462.371/1` (XII.2), `785/def/order` (XXVII) |
+| orders | 1 | `462.371/1` (XII.2), `785/def/order` (XXVII) |
+| pardon | 1 | `490.011/1/def/pardon` (XV) |
+| parties | 4 | `672.1/1/def/party` (XX.1) |
+| party | 25 | `672.1/1/def/party` (XX.1) |
+| place | 18 | `197/1/def/place` (VII), `244.2/2` (VIII), `286.1/5` (VIII), `348/3` (IX), `98/2` (III) |
+| police officer | 2 | `183/def/police-officer` (VI), `462.48/17` (XII.2) |
+| prescribed | 2 | `672.1/1/def/prescribed` (XX.1), `84/1/def/prescribed` (III) |
+| proceedings | 32 | `785/def/proceedings` (XXVII) |
+| record | 1 | `278.1/def/record` (VIII) |
+| registrar | 1 | `673/def/registrar` (XXI) |
+| report | 5 | `107/3` (III) |
+| schedule | 1 | `762/2/def/schedule` (XXV) |
+| sentence | 4 | `673/def/sentence` (XXI), `785/def/sentence` (XXVII) |
+| ship | 11 | `477/1` (XIV), `78.1/5/def/ship` (II) |
+| solicitor | 1 | `183/def/solicitor` (VI) |
+| solicitors | 1 | `183/def/solicitor` (VI) |
+| stamp | 4 | `376/3/def/stamp` (IX) |
+| statement | 4 | `107/3` (III), `118/def/evidence` (IV) |
+| superior court | 1 | `84/1/def/superior-court` (III) |
+| supervisor | 1 | `742/def/supervisor` (XXIII) |
+| the court of appeal | 1 | `696.3/1` (XXI.1) |
+| third party | 1 | `278.11/2` (VIII) |
+| transfer | 2 | `84/1/def/transfer` (III) |
+| vehicle | 5 | `269.01/2/def/vehicle` (VIII) |
+| vessel | 6 | `214/def/vessel` (VIII), `320.11/def/vessel` (VIII.1) |
+| warrant | 17 | `493/def/warrant` (XVI) |
+| witness | 3 | `118/def/witness` (IV) |
+| witnesses | 2 | `118/def/witness` (IV) |
+| young persons | 1 | `153/2` (V), `169.1/5` (V), `487.04/def/young-person` (XV) |
+
+## M3-F030 — Homonym definitions: “counsel” (noun, s. 2) and “counsel” (verb, s. 22(3))
+
+**Kind:** ambiguous use (reported, not decided).
+**Provision:** `CriminalCode/22/3`.
+
+Both definitions at `2/def/counsel` and `22/3` apply to the whole Act. The verb forms (counsels, counselled, counselling) belong to s. 22(3) alone, but the bare form “counsel” is both, so 3 uses resolve to two term nodes of different meaning: `2/def/prosecutor` “…to which this Act applies, and includes counsel acting on behalf of either of them; (po…”; `2/def/unfit-to-stand-trial` “…re a verdict is rendered or to instruct counsel to do so, and, in particular, unable on…”; `2/def/unfit-to-stand-trial/c` “…communicate with counsel; (inaptitude à subir son procès)…”. Grammar suggests the noun in each, but choosing is interpretation and is left to the reader.
+
+## M3-F031 — Conditional definition: s. 2.1 “authorization”, “licence”, “registration certificate”
+
+**Kind:** conditional definition (condition not evaluated).
+**Provision:** `CriminalCode/2.1`.
+
+Section 2.1 gives these words the meaning in subsection 84(1) only “when used in relation to those words and expressions” (the firearm terms). 5 Part I uses are governed only by this conditional definition: `25.1/9/b` “…ounds that the grounds for obtaining an authorization under paragraph (a) exist but it is not…”; `25.1/9/b` “…ible in the circumstances to obtain the authorization and that the act or omission is necessa…”; `25.3/1/b` “…the number of authorizations made under paragraph 25.1(9)(a) by the …”; `25.3/1/d` “…ons referred to in paragraph (a) or the authorizations referred to in paragraph (b) were made …”; `25.3/1/e` “…referred to in paragraph (a), under the authorizations referred to in paragraph (b) and in the…”. They occur in the law-enforcement justification provisions, where the condition appears unmet; the kernel records the conditional link and does not evaluate the condition.
+
+## M3-F032 — Terms defined for the whole Act twice, consistently by incorporation
+
+**Kind:** duplicated definition (consistent).
+**Provision:** `CriminalCode/2/def/criminal-organization`.
+
+“criminal organization” at `2/def/criminal-organization` and `467.1/1/def/criminal-organization`; “serious offence” at `2/def/serious-offence` and `467.1/1/def/serious-offence`. Subsection 467.1(1) applies its definitions “in this Act”, and section 2 also defines each term as having “the same meaning as in subsection 467.1(1)”. Uses resolve to both term nodes, which the incorporation link proves carry one meaning; the redundancy is recorded.
+
+## M3-F033 — Definitions whose own text uses the defined term
+
+**Kind:** self-use (catalogue).
+**Provision:** `CriminalCode/2`.
+
+36 uses lie inside a definition of the term that governs them, e.g. “day … of the same day”. The mechanical resolution is circular there; the word in the definiens bears its ordinary sense, which is interpretation.
+
+| Definition text | Surface | Context |
+|---|---|---|
+| `2/def/act/a` | Act | …an Act of Parliament,… |
+| `2/def/act/b` | Act | …an Act of the legislature of the for… |
+| `2/def/act/c` | Act | …an Act of the legislature of a provi… |
+| `2/def/act/d` | Act | …an Act or ordinance of the legislatu… |
+| `2/def/attorney-general/a` | Attorney General | …h this Act applies, means the Attorney General or Solicitor General of the p… |
+| `2/def/attorney-general/a` | Attorney General | … to in subsection 2.3(1), the Attorney General of Canada or the Attorney Gen… |
+| `2/def/attorney-general/a` | Attorney General | …rney General of Canada or the Attorney General or Solicitor General of the p… |
+| `2/def/attorney-general/b` | Attorney General | …means the Attorney General of Canada and includes his or… |
+| `2/def/cattle` | cattle | …cattle means neat cattle or an animal of the bovine sp… |
+| `2/def/clerk-of-the-court` | clerk of the court | …time performs the duties of a clerk of the court; (greffier du tribunal)… |
+| `2/def/day` | day | … in the afternoon of the same day; (jour)… |
+| `2/def/dwelling-house/a` | dwelling-house | …ing within the curtilage of a dwelling-house that is connected to it by a … |
+| `2/def/explosive-substance/a` | explosive substance | …ntended to be used to make an explosive substance,… |
+| `2/def/explosive-substance/b` | explosive substance | …ng an explosion in or with an explosive substance, and… |
+| `2/def/firearm` | firearm | …t can be adapted for use as a firearm; (arme à feu)… |
+| `2/def/justice` | justice | …justice means a justice of the peace or a provincial … |
+| `2/def/justice` | justices | …dge, and includes two or more justices where two or more justices ar… |
+| `2/def/justice` | justices | …re justices where two or more justices are, by law, required to act … |
+| `2/def/peace-officer/b` | peace officer | …Canada who is designated as a peace officer pursuant to Part I of the Cor… |
+| `2/def/peace-officer/g/ii` | peace officers | …rming them have the powers of peace officers; (agent de la paix)… |
+| `2/def/prison` | prison | …n jail, public or reformatory prison, lock-up, guard-room or other… |
+| `2/def/property/a` | property | …real and personal property of every description and deed… |
+| `2/def/property/a` | property | …dencing the title or right to property, or giving a right to recover… |
+| `2/def/property/b` | property | …property originally in the possession … |
+| `2/def/property/b` | property | …ontrol of any person, and any property into or for which it has been… |
+| `2/def/recognizance` | recognizance | …recognizance means a recognizance in Form 32 entered into befor… |
+| `2/def/summons` | summons | …contrary intention appears, a summons in Form 6 issued by a judge o… |
+| `2/def/trustee` | trustee | …s declared by any Act to be a trustee or is, by the law of a provin… |
+| `2/def/trustee` | trustee | …, by the law of a province, a trustee, and, without restricting the… |
+| `2/def/trustee` | trustee | … of the foregoing, includes a trustee on an express trust created b… |
+| `2/def/undertaking` | undertaking | …ontrary intention appears, an undertaking in Form 10 given to a peace o… |
+| `7/2.34/def/space-station` | Space Station | …means the civil international Space Station that is a multi-use facility … |
+| `7/2.38/def/lunar-gateway` | Lunar Gateway | …Lunar Gateway means the civil Lunar Gateway that is a multi-use facility … |
+| `7/8` | flight | …n aircraft is deemed to be in flight from the time when all extern… |
+| `25.1/1/def/public-officer` | public officer | …r means a peace officer, or a public officer who has the powers of a peace… |
+| `25.1/1/def/senior-official` | senior official | …senior official means a senior official who is responsible for law en… |
+
+## M3-F034 — Definitions naming a different number of terms in the two versions
+
+**Kind:** bilingual definition asymmetry (catalogue).
+**Provision:** `CriminalCode/2`.
+
+At these tranche-1 definition sites the versions name different numbers of terms (the French often gives two equivalents for one English term). Term nodes are kept per language; pairing is by site.
+
+| Site | English terms | French terms |
+|---|---|---|
+| `2/def/every-one` | every one, person, owner | quiconque, individu, personne, propriétaire |
+| `2/def/fr-acte-de-gangsterisme` | — | acte de gangstérisme |
+| `2/def/fr-gang` | — | gang |
+| `2/def/highway` | highway | voie publique, grande route |
+| `2/def/newly-born-child` | newly-born child | enfant nouveau-né, nouveau-né |
+| `2/def/property` | property | biens, propriété |
+| `2/def/valuable-security` | valuable security | valeur, effet appréciable |
+| `22/3` | counsel | conseiller, conseil |
+| `7/8` | flight | vol, voler |
 
 <!-- end of generated M3 findings -->

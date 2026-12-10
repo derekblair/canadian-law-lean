@@ -30,19 +30,6 @@ theorem bilingual_bijection :
     (∀ i, toEnglish (toFrench i) = i) ∧ (∀ i, toFrench (toEnglish i) = i) :=
   ⟨fun _ => rfl, fun _ => rfl⟩
 
-structure ProvisionShape where
-  key : String
-  act : Act
-  path : List String
-  part : String
-  kind : String
-  status : Status
-  parent : Option String
-  deriving DecidableEq, BEq
-
-def Provision.shape (p : Provision) : ProvisionShape :=
-  ⟨p.key, p.act, p.path, p.part, p.kind, p.status, p.parent⟩
-
 /-- All provisions, not merely sections, preserve identity, numbering, hierarchy
 and status. Different words and marginal notes are not asserted equal. -/
 theorem bilingual_numbering_parts_status :

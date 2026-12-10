@@ -1,0 +1,17 @@
+{
+  "file": "C-46-fra-index.html",
+  "url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/index.html",
+  "final_url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/index.html",
+  "requested_urls": [
+    "https://laws-lois.justice.gc.ca/fra/lois/C-46/index.html",
+    "https://lois.justice.gc.ca/fra/lois/C-46/index.html"
+  ],
+  "retrieved_utc": "2026-12-10T07:51:55.769164+00:00",
+  "retrieval_date": "2026-12-10",
+  "status": 200,
+  "content_type": "text/html",
+  "bytes": 122044,
+  "sha256": "008d0361473c0cef118e4317d6703eac61df59b9abc40495c1073d564b64c399",
+  "role": "French Act index page: currency and last-amended dates",
+  "publisher": "Department of Justice Canada, Justice Laws Website"
+}

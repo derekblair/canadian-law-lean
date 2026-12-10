@@ -6,6 +6,7 @@ data/m3/census.json and data/m3/tranches.json. Every count in the manifest is
 computed here from those files; nothing is typed by hand.
 """
 from collections import Counter
+import html
 import json
 import re
 import sys
@@ -33,10 +34,10 @@ def html_currency(name):
     path = ROOT / SOURCE_DIR / name
     if not path.exists():
         return None
-    text = re.sub(r'<[^>]+>', ' ', path.read_text(encoding='utf-8'))
-    text = re.sub(r'&nbsp;|&#x00A0;|\s+', ' ', text)
+    text = html.unescape(re.sub(r'<[^>]+>', ' ', path.read_text(encoding='utf-8')))
+    text = re.sub(r'\s+', ' ', text)
     m = (re.search(r'Act current to (\d{4}-\d{2}-\d{2}) and last amended on (\d{4}-\d{2}-\d{2})', text) or
-         re.search(r'Loi à jour au (\d{4}-\d{2}-\d{2}) et dernière modification le (\d{4}-\d{2}-\d{2})', text))
+         re.search(r'Loi à jour (\d{4}-\d{2}-\d{2}) ?; dernière modification (\d{4}-\d{2}-\d{2})', text))
     return m.groups() if m else ('not found', 'not found')
 
 
@@ -109,7 +110,7 @@ def render(census, plan, records):
                            ('C-46-eng-index.html', 'English index'), ('C-46-fra-index.html', 'French index')):
         currency = html_currency(name)
         if currency:
-            lines.append(f'- {language} HTML page (`{name}`) prints “current to {currency[0]}”, last amended {currency[1]}.')
+            lines.append(f'- {language} HTML page (`{name}`) prints currency date {currency[0]} and last-amended date {currency[1]}.')
         else:
             lines.append(f'- {language} HTML page (`{name}`): not pinned; see `data/m3/acquisition.json`.')
     lines += [

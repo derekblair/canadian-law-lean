@@ -41,8 +41,11 @@ def main():
                   ROOT/'PIN-MANIFEST-M2.md',ROOT/'M2-REFERENCE-REVIEW.md',ROOT/'M2-FAULT-DETAILS.md']
     generated += [p for p in [ROOT/'paper/m2b-statistics.tex', ROOT/'M2B-COVERAGE.md', ROOT/'M2B-MENTION-REVIEW.md'] if p.exists()]
     generated += [p for p in [ROOT/'M2C-PROVISION-INVENTORY.md', ROOT/'M2C-MENTION-REVIEW.md'] if p.exists()]
+    generated += [ROOT/'PIN-MANIFEST-M3.md',ROOT/'FAULTS.md',ROOT/'paper/m3-statistics.tex',
+                  ROOT/'sources/m3/criminal-code/MANIFEST.md',ROOT/'sources/m3/criminal-code/MANIFEST.json']
     before={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in generated}
     run(['python3','tools/snapshot_m2.py','--verify'])
+    run(['python3','tools/m3_snapshot.py','--verify'])
     scripts=['source_manifest.py','source_audit.py','extract_corpus.py','update_counts.py','extract_references.py',
              'generate_lean.py','generate_references_lean.py']
     if (ROOT/'tools/generate_uniqueness.py').exists():scripts.append('generate_uniqueness.py')
@@ -55,10 +58,14 @@ def main():
                 'extract_m2_new_references.py','assemble_m2_references.py','m2_fault_report.py']
     if (ROOT/'data/m2b/retained-mentions-baseline.json').exists():scripts.append('m2b_mention_audit.py')
     if (ROOT/'data/m2c/retained-mentions-baseline.json').exists():scripts.append('m2c_mention_audit.py')
+    # M3 (Criminal Code): census and nodes, pin manifest, citations, definition graph, Lean, faults
+    scripts += ['m3_extract.py','m3_manifest.py','m3_references.py','m3_definitions.py','m3_generate_lean.py',
+                'm3_faults.py']
     for script in scripts:run(['python3','tools/'+script])
     run(['python3','tools/generate_references_lean.py','--joined'])
     run(['python3','tools/generate_audit.py'])
     if (ROOT/'tools/m2b_report.py').exists():run(['python3','tools/m2b_report.py'])
+    run(['python3','tools/m3_report.py'])
     run(['python3','tools/pdf_inventory.py','--html-inventory','data/section-inventory.json'])
     changed=[p for p,digest in before.items() if hashlib.sha256((ROOT/p).read_bytes()).hexdigest()!=digest]
     if changed:raise SystemExit('Generated files were stale: '+', '.join(changed))
@@ -92,7 +99,11 @@ def main():
     run(['pdfinfo',str(pdf)],'pdfinfo.log')
     corpus=json.loads((ROOT/'data/corpus.json').read_text())
     refs=json.loads((ROOT/'data/references.json').read_text())
-    faults=len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+|M2B-[\w-]+|M2C-[\w-]+)',(ROOT/'FAULTS.md').read_text(),re.M))
+    faults=len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+|M2B-[\w-]+|M2C-[\w-]+|M3-F\d{3})',(ROOT/'FAULTS.md').read_text(),re.M))
+    m3_faults=len(re.findall(r'^## M3-F\d{3}',(ROOT/'FAULTS.md').read_text(),re.M))
+    m3_nodes=json.loads((ROOT/'data/m3/nodes.json').read_text())
+    m3_refs=json.loads((ROOT/'data/m3/references.json').read_text())['counts']
+    m3_graph=json.loads((ROOT/'data/m3/definitions.json').read_text())
     scheduled=json.loads((ROOT/'data/m2-corpus.json').read_text())
     inventory=json.loads((ROOT/'data/m2-inventory.json').read_text())
     joined_refs=json.loads((ROOT/'data/m2-references.json').read_text())
@@ -109,6 +120,9 @@ def main():
             if inventory['counts']['pending_documents'] == 0 else 'section52_ab_exact_closed_subset_coverage'),
         coverage_scope=f"M1 plus {inventory['counts']['additional_closed_documents']} source-closed additions; "
             f"{inventory['counts']['pending_documents']} pending documents explicitly excluded",
+        m3_tranche1=dict(nodes={l:sum(n['language']==l for n in m3_nodes) for l in ('en','fr')},
+            references=m3_refs,definition_graph=m3_graph['counts'],
+            definition_findings={k:len(v) for k,v in m3_graph['findings'].items()},fault_catalogue_entries=m3_faults),
         pdf_sha256=hashlib.sha256(pdf.read_bytes()).hexdigest(),reproducibility='PASS')
     (OUT/'result.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({k:v for k,v in result.items() if k!='axiom_dependencies'},indent=2))
