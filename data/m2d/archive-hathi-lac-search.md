@@ -47,7 +47,9 @@ exhausted. The narrower`"revised statutes"` query returned50results. All five
 10-result pages were pinned and inspected:1985revision volumes and related
 modern/index publications, no1927main volume. The requested100-page-size
 parameter was ignored; following all five actual pages avoided a false census.
-Exact catalogue term`YX43` returned0; exact phrase`"Manitoba supplementary"`
+The form's control-number field (labelled with catalogue number and ISBN as
+examples), queried with`YX43`, returned0. This does not establish absence of
+all catalogue-number variants. Exact phrase`"Manitoba supplementary"`
 returned one unrelated seniors'-housing publication. These are finite query
 outcomes, not a claim that the government's collections lack the volume.
 

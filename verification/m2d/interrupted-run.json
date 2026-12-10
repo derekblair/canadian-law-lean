@@ -1,0 +1,10 @@
+{
+  "build_command": "lake clean && lake build",
+  "exit_code": 143,
+  "result": "interrupted; not a successful build",
+  "build_log": "interrupted-build.log",
+  "premature_axiom_command_exit_code": 1,
+  "axiom_log": "premature-axioms.log",
+  "note": "Audit attempted before interruption status was incorporated; failed on missing build output. Superseded only if persistent runner records exit0.",
+  "background_launch_note": "Initial nohup shell launch returned0 but no verifier process, build log or result survived; not evidence of verification. Replaced with tmux session canadian-law-m2d-verify, observed live Python and Lean processes."
+}

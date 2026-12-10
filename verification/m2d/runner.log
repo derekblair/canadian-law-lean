@@ -1,0 +1,48 @@
+{
+  "verified_utc": "2026-12-10T03:07:42.522809+00:00",
+  "source_verdict": "BLOCKED: actual RSC1927 c124 ss19-20 wording not acquired",
+  "manitoba_nodes": 0,
+  "baseline_commit": "4194530665f620d696bc3fabe71c40a94b4cb6ff",
+  "preserved_baseline_files": 167,
+  "clean_build_exit_code": 0,
+  "forbidden_proof_count": 0,
+  "sorry_count": 0,
+  "named_theorems": 680,
+  "headline_theorem": "CanadianLaw.ScheduledCoverage.section52_ab_exact_closed_subset_coverage",
+  "headline_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "coverage_scope": "M1 section52(2)(a) roots plus schedule rows1 and3-30; row2 pending",
+  "nodes": 2513,
+  "joined_references": {
+    "m1_edges": 485,
+    "promoted_m1_occurrences": 184,
+    "new_occurrences": 562,
+    "new_edges": 982,
+    "joined_occurrences": 1104,
+    "joined_edges": 1651,
+    "external_occurrences": 367,
+    "pending_document_mentions": 13,
+    "target_statuses": {
+      "inForce": 1564,
+      "spent": 35,
+      "repealed": 52
+    }
+  },
+  "inventory": {
+    "schedule_rows": 30,
+    "m1_schedule_documents": 1,
+    "additional_closed_documents": 28,
+    "pending_documents": 1,
+    "included_document_identities": 31,
+    "m2_nodes": 1624,
+    "joined_nodes": 2513
+  },
+  "fault_catalogue_entries": 55,
+  "new_raw_responses_verified": 93,
+  "all_raw_sources_verified": 340,
+  "pdf_status": "Inherited PDF and TeX unchanged; no full-coverage paper update or recompilation",
+  "pdf_sha256": "4ede7fad2c9e97ff10b9577493827296d6f638eb89beaedaaa2fc03fd591990b"
+}

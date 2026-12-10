@@ -6,7 +6,7 @@ has been introduced. The actual pre-repeal words were not reconstructed from
 the 1906 predecessor, concordance, index, or repeal marker.
 
 The new primary index witness narrows retrieval to **Volume III, chapter 124
-starting at printed page 2731**. Volume V printed p.4782 (Index p.230) names
+starting at printed page 2731**. Volume V Google page PA4782 (printed Index p.230) names
 *Manitoba Supplementary Provisions*, c.124, and lists confirmation of grant
 under s.19 and claim to grant under s.20. The retained page image was visually
 checked. It supplies navigation, not either clause or the requested main-volume
@@ -21,7 +21,7 @@ constitutional Manitoba Act, 1870.
 | Canadiana | Corrected the ignored legacy query parameter, inspected complete finite English/French title censuses on legacy and beta catalogues, reconciled a Unicode-normalization false zero, and visually checked all five exact-phrase Héritage image hits. No 1927 chapter witness. | `data/m2d/canadiana-search.md`, catalogue census JSON, 43 raw responses |
 | Internet Archive | Expanded beyond the old creator-filtered search: bilingual titles without creator restrictions, 1927/1928 publication years, successor title, and all-metadata search. No 1927 federal main volume returned; other revisions, Ontario volumes and a criminal-code-only item were distinguished. | `data/m2d/archive-hathi-lac-search.md`, four raw JSON responses |
 | HathiTrust | English/French title queries and the newly discovered OCLC1295507321 lookup returned HTTP403; no holdings or text inferred. Earlier empty identifier results remain bounded historical evidence. | Same report, three raw error responses |
-| Library and Archives Canada | Collection Search returned403; Aurora returned a JavaScript shell, and browser tooling reported its access host unavailable. Supplementary Government Publications searches inspected all50 revised-statutes results and exact catalogue/chapter terms. Actual1929 commission report recovered through LAC's advertised continuation, but no missing clause candidate. | Same report plus `data/m2d/court-search.md` |
+| Library and Archives Canada | Collection Search returned403; Aurora returned a JavaScript shell, and browser tooling reported its access host unavailable. Supplementary Government Publications searches inspected all50 revised-statutes results and exact control-number/chapter terms. Actual1929 commission report recovered through LAC's advertised continuation, but no missing clause candidate. | Same report plus `data/m2d/court-search.md` |
 | Google Books | New interface/edition identifiers, bilingual catalogue searches and public API probes failed to locate volumeIII. The known volumeV provided the newly pinned index locator. | `data/m2d/google-search.md`, 14 raw responses |
 
 After those routes, the official Supreme Court case33880 public document list

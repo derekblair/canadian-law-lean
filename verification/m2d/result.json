@@ -1,0 +1,2054 @@
+{
+  "verified_utc": "2026-12-10T03:07:42.522809+00:00",
+  "source_verdict": "BLOCKED: actual RSC1927 c124 ss19-20 wording not acquired",
+  "manitoba_nodes": 0,
+  "baseline_commit": "4194530665f620d696bc3fabe71c40a94b4cb6ff",
+  "preserved_baseline_files": 167,
+  "clean_build_exit_code": 0,
+  "forbidden_proof_count": 0,
+  "sorry_count": 0,
+  "named_theorems": 680,
+  "axiom_dependencies": {
+    "CanadianLaw.Generated.canadaAct1982EN_size": [],
+    "CanadianLaw.Generated.canadaAct1982FR_size": [],
+    "CanadianLaw.charter_has_35_sections": [],
+    "CanadianLaw.Generated.ca1867EN_size": [],
+    "CanadianLaw.Generated.ca1982EN_size": [],
+    "CanadianLaw.Generated.ca1982FR_size": [],
+    "CanadianLaw.corpus_size": [],
+    "CanadianLaw.bilingual_sizes": [],
+    "CanadianLaw.bilingual_bijection": [],
+    "CanadianLaw.bilingual_numbering_parts_status": [],
+    "CanadianLaw.scheduled_corpus_size": [],
+    "CanadianLaw.joined_corpus_size": [],
+    "CanadianLaw.scheduled_source_records_present": [],
+    "CanadianLaw.joined_external_reference_count": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree000": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree001": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree002": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree003": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree004": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree005": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree006": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree007": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree008": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree009": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree010": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree011": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree012": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree013": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree014": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree015": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree016": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree017": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree018": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree019": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree020": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree021": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree022": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree023": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree024": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree025": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree026": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree027": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree028": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree029": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree030": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree031": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree032": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree033": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree034": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree035": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree036": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree037": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree038": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree039": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree040": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree041": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree042": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree043": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree044": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree045": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree046": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree047": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree048": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree049": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree050": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree051": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree052": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree053": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree054": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree055": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree056": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree057": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree058": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree059": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree060": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree061": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree062": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree063": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree064": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree065": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree066": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree067": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree068": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree069": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree070": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree071": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree072": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree073": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree074": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree075": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree076": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree077": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree078": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree079": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree080": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree081": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree082": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree083": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree084": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree085": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree086": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree087": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree088": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree089": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree090": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree091": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree092": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree093": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree094": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree095": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree096": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree097": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree098": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree099": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree100": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree101": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree102": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree103": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree104": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree000": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree001": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree002": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree003": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree004": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree005": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree006": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree007": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree008": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree009": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree010": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree011": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree012": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree013": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree014": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree015": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree016": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree017": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree018": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree019": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree020": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree021": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree022": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree023": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree024": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree025": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree026": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree027": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree028": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree029": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree030": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree031": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree032": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree033": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree034": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree035": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree036": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree037": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree038": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree039": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree040": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree041": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree042": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree043": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree044": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree045": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree046": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree047": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree048": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree049": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree050": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree051": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree052": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree053": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree054": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree055": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree056": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree057": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree058": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree059": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree060": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree061": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree062": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree063": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree064": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree065": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree066": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree067": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree068": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree069": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree070": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree071": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree072": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree073": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree074": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree075": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree076": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree077": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree078": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree079": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree080": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree081": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree082": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree083": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree084": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree085": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree086": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree087": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree088": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree089": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree090": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree091": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree092": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree093": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree094": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree095": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree096": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree097": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree098": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree099": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree100": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree101": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree102": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree103": [],
+    "CanadianLaw.JoinedUniquenessCertificate.sorted_increasing": [],
+    "CanadianLaw.JoinedUniquenessCertificate.coordinates_agree": [],
+    "CanadianLaw.external_reference_count": [],
+    "CanadianLaw.scheduled_parent_certificate_length": [],
+    "CanadianLaw.ScheduledSemantics.retirement_sources_checked": [],
+    "CanadianLaw.ScheduledSemantics.historical_senate_sources_checked": [],
+    "CanadianLaw.ScheduledSemantics.source_linked_retirement_threshold": [],
+    "CanadianLaw.ScheduledSemantics.source_linked_historical_senate_arithmetic": [],
+    "CanadianLaw.SemanticBridge.s92A_source_enumerations_match": [],
+    "CanadianLaw.SemanticBridge.s41_source_subjects_match": [],
+    "CanadianLaw.SemanticBridge.s42_source_subjects_match": [],
+    "CanadianLaw.SemanticBridge.semantic_rules_have_live_sources": [],
+    "CanadianLaw.Semantics.s91_class_counts": [],
+    "CanadianLaw.Semantics.s91_classes_distinct": [],
+    "CanadianLaw.Semantics.s92_class_counts": [],
+    "CanadianLaw.Semantics.s92_classes_distinct": [],
+    "CanadianLaw.Semantics.s92A_subjects_complete": [],
+    "CanadianLaw.Semantics.s92A_export_nondiscrimination": [],
+    "CanadianLaw.Semantics.s92A_tax_nondiscrimination": [],
+    "CanadianLaw.Semantics.s92A_federal_priority": [],
+    "CanadianLaw.Semantics.charter_section_enumeration": [],
+    "CanadianLaw.Semantics.charter_section_partition": [],
+    "CanadianLaw.Semantics.s41_subjects_complete": [],
+    "CanadianLaw.Semantics.s42_subjects_complete": [],
+    "CanadianLaw.Semantics.provinces_ten_distinct": [],
+    "CanadianLaw.Semantics.s33_express_declaration_required": [],
+    "CanadianLaw.Semantics.s33_target_restriction": [],
+    "CanadianLaw.Semantics.s4_ordinary_five_year_maximum": [],
+    "CanadianLaw.Semantics.s4_exception_retained": [],
+    "CanadianLaw.Semantics.s22_senate_distribution_total": [],
+    "CanadianLaw.Semantics.s22_divisions_equal": [],
+    "CanadianLaw.Semantics.s37_consolidation_arithmetic_discrepancy": [],
+    "CanadianLaw.UniquenessCertificate.agree000": [],
+    "CanadianLaw.UniquenessCertificate.agree001": [],
+    "CanadianLaw.UniquenessCertificate.agree002": [],
+    "CanadianLaw.UniquenessCertificate.agree003": [],
+    "CanadianLaw.UniquenessCertificate.agree004": [],
+    "CanadianLaw.UniquenessCertificate.agree005": [],
+    "CanadianLaw.UniquenessCertificate.agree006": [],
+    "CanadianLaw.UniquenessCertificate.agree007": [],
+    "CanadianLaw.UniquenessCertificate.agree008": [],
+    "CanadianLaw.UniquenessCertificate.agree009": [],
+    "CanadianLaw.UniquenessCertificate.agree010": [],
+    "CanadianLaw.UniquenessCertificate.agree011": [],
+    "CanadianLaw.UniquenessCertificate.agree012": [],
+    "CanadianLaw.UniquenessCertificate.agree013": [],
+    "CanadianLaw.UniquenessCertificate.agree014": [],
+    "CanadianLaw.UniquenessCertificate.agree015": [],
+    "CanadianLaw.UniquenessCertificate.agree016": [],
+    "CanadianLaw.UniquenessCertificate.agree017": [],
+    "CanadianLaw.UniquenessCertificate.agree018": [],
+    "CanadianLaw.UniquenessCertificate.agree019": [],
+    "CanadianLaw.UniquenessCertificate.agree020": [],
+    "CanadianLaw.UniquenessCertificate.agree021": [],
+    "CanadianLaw.UniquenessCertificate.agree022": [],
+    "CanadianLaw.UniquenessCertificate.agree023": [],
+    "CanadianLaw.UniquenessCertificate.agree024": [],
+    "CanadianLaw.UniquenessCertificate.agree025": [],
+    "CanadianLaw.UniquenessCertificate.agree026": [],
+    "CanadianLaw.UniquenessCertificate.agree027": [],
+    "CanadianLaw.UniquenessCertificate.agree028": [],
+    "CanadianLaw.UniquenessCertificate.agree029": [],
+    "CanadianLaw.UniquenessCertificate.agree030": [],
+    "CanadianLaw.UniquenessCertificate.agree031": [],
+    "CanadianLaw.UniquenessCertificate.agree032": [],
+    "CanadianLaw.UniquenessCertificate.agree033": [],
+    "CanadianLaw.UniquenessCertificate.agree034": [],
+    "CanadianLaw.UniquenessCertificate.agree035": [],
+    "CanadianLaw.UniquenessCertificate.agree036": [],
+    "CanadianLaw.UniquenessCertificate.agree037": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree000": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree001": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree002": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree003": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree004": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree005": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree006": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree007": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree008": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree009": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree010": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree011": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree012": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree013": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree014": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree015": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree016": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree017": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree018": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree019": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree020": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree021": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree022": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree023": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree024": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree025": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree026": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree027": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree028": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree029": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree030": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree031": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree032": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree033": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree034": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree035": [],
+    "CanadianLaw.UniquenessCertificate.merge_agree036": [],
+    "CanadianLaw.UniquenessCertificate.sorted_increasing": [],
+    "CanadianLaw.UniquenessCertificate.coordinates_agree": [],
+    "CanadianLaw.quebec_commencement_is_qualified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.all_keys_qualified": [
+      "propext"
+    ],
+    "CanadianLaw.coordinate_count": [
+      "propext"
+    ],
+    "CanadianLaw.bilingual_reference_comparison": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.literal_graphs_are_not_identical": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.joined_m1_prefix": [
+      "propext"
+    ],
+    "CanadianLaw.scheduled_all_keys_qualified": [
+      "propext"
+    ],
+    "CanadianLaw.joined_all_keys_qualified": [
+      "propext"
+    ],
+    "CanadianLaw.joined_resolved_edge_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.joined_every_internal_reference_resolves": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.joined_references_preserve_territorial_qualification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm000": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm001": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm002": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm003": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm004": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm005": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm006": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm007": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm008": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm009": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm010": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm011": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm012": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm013": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm014": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm015": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm016": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm017": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm018": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm019": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm020": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm021": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm022": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm023": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm024": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm025": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm026": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm027": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm028": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm029": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm030": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm031": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm032": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm033": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm034": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm035": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm036": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm037": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm038": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm039": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm040": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm041": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm042": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm043": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm044": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm045": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm046": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm047": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm048": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm049": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm050": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm051": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm052": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm053": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm054": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm055": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm056": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm057": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm058": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm059": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm060": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm061": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm062": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm063": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm064": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm065": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm066": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm067": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm068": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm069": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm070": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm071": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm072": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm073": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm074": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm075": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm076": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm077": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm078": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm079": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm080": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm081": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm082": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm083": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm084": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm085": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm086": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm087": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm088": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm089": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm090": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm091": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm092": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm093": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm094": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm095": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm096": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm097": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm098": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm099": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm100": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm101": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm102": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm103": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm104": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm000": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm001": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm002": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm003": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm004": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm005": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm006": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm007": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm008": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm009": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm010": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm011": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm012": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm013": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm014": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm015": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm016": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm017": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm018": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm019": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm020": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm021": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm022": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm023": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm024": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm025": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm026": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm027": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm028": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm029": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm030": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm031": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm032": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm033": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm034": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm035": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm036": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm037": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm038": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm039": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm040": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm041": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm042": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm043": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm044": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm045": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm046": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm047": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm048": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm049": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm050": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm051": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm052": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm053": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm054": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm055": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm056": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm057": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm058": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm059": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm060": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm061": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm062": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm063": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm064": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm065": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm066": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm067": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm068": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm069": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm070": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm071": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm072": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm073": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm074": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm075": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm076": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm077": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm078": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm079": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm080": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm081": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm082": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm083": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm084": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm085": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm086": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm087": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm088": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm089": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm090": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm091": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm092": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm093": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm094": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm095": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm096": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm097": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm098": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm099": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm100": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm101": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm102": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm103": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.codes_agree": [
+      "propext"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.codes_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.compact_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.joined_no_coordinate_collisions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ResolvedReference.resolves": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ResolvedReference.resolvesQualified": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.resolved_edge_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.every_internal_reference_resolves": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ScheduledCoverage.schedule_inventory_exactly_thirty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ScheduledCoverage.schedule_document_identities_distinct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ScheduledCoverage.closure_partition_exhaustive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ScheduledCoverage.only_row_one_is_m1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ScheduledCoverage.closed_schedule_documents_present": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ScheduledCoverage.section52_2_a_documents_present": [
+      "propext"
+    ],
+    "CanadianLaw.ScheduledCoverage.every_joined_node_traces_to_included_document": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ScheduledCoverage.pending_documents_have_no_joined_nodes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ScheduledCoverage.section52_ab_closed_subset_coverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ScheduledCoverage.closure_counts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ScheduledCoverage.exact_closed_schedule_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ScheduledCoverage.exact_pending_schedule_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ScheduledCoverage.section52_ab_exact_closed_subset_coverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.ScheduledCoverage.full_schedule_document_coverage_not_claimed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.scheduled_parents_resolve": [
+      "propext"
+    ],
+    "CanadianLaw.SemanticBridge.s91_source_classes_match": [
+      "propext"
+    ],
+    "CanadianLaw.SemanticBridge.s92_source_classes_match": [
+      "propext"
+    ],
+    "CanadianLaw.SemanticBridge.charter_source_partition_matches": [
+      "propext"
+    ],
+    "CanadianLaw.Semantics.s91_classes_complete": [
+      "propext"
+    ],
+    "CanadianLaw.Semantics.s91_heads_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.Semantics.s91_residual_included": [
+      "propext"
+    ],
+    "CanadianLaw.Semantics.s91_live_heads_include_residual": [
+      "propext"
+    ],
+    "CanadianLaw.Semantics.s92_classes_complete": [
+      "propext"
+    ],
+    "CanadianLaw.Semantics.charter_heading_enumeration": [
+      "propext"
+    ],
+    "CanadianLaw.Semantics.provinces_complete": [
+      "propext"
+    ],
+    "CanadianLaw.Semantics.s38_seven_province_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.Semantics.s38_assent_count_bounded": [
+      "propext"
+    ],
+    "CanadianLaw.Semantics.s38_resolution_requirements": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.Semantics.s38_unrevoked_dissent": [
+      "propext"
+    ],
+    "CanadianLaw.Semantics.five_year_anniversary_is_later": [
+      "propext"
+    ],
+    "CanadianLaw.Semantics.s33_expiry_at_most_five_years": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.Semantics.s33_expired_at_fifth_anniversary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.Semantics.s33_reenactment_same_limit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.Semantics.s33_reenactment_must_be_express": [
+      "propext"
+    ],
+    "CanadianLaw.Semantics.s33_earlier_expiry_honoured": [
+      "propext"
+    ],
+    "CanadianLaw.Semantics.s4_more_than_one_third_blocks_extension": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.Semantics.s51A_floor_satisfied": [
+      "propext"
+    ],
+    "CanadianLaw.Semantics.s51A_floor_minimal": [
+      "propext"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm000": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm001": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm002": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm003": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm004": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm005": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm006": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm007": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm008": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm009": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm010": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm011": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm012": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm013": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm014": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm015": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm016": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm017": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm018": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm019": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm020": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm021": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm022": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm023": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm024": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm025": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm026": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm027": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm028": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm029": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm030": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm031": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm032": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm033": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm034": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm035": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm036": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.perm037": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm000": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm001": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm002": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm003": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm004": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm005": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm006": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm007": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm008": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm009": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm010": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm011": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm012": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm013": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm014": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm015": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm016": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm017": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm018": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm019": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm020": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm021": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm022": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm023": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm024": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm025": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm026": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm027": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm028": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm029": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm030": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm031": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm032": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm033": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm034": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm035": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.merge_perm036": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.codes_agree": [
+      "propext"
+    ],
+    "CanadianLaw.UniquenessCertificate.codes_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.compact_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.no_coordinate_collisions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.mergeFuel_perm": [
+      "propext"
+    ],
+    "CanadianLaw.UniquenessCertificate.increasing_pairwise": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.UniquenessCertificate.increasing_nodup": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "headline_theorem": "CanadianLaw.ScheduledCoverage.section52_ab_exact_closed_subset_coverage",
+  "headline_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "coverage_scope": "M1 section52(2)(a) roots plus schedule rows1 and3-30; row2 pending",
+  "nodes": 2513,
+  "joined_references": {
+    "m1_edges": 485,
+    "promoted_m1_occurrences": 184,
+    "new_occurrences": 562,
+    "new_edges": 982,
+    "joined_occurrences": 1104,
+    "joined_edges": 1651,
+    "external_occurrences": 367,
+    "pending_document_mentions": 13,
+    "target_statuses": {
+      "inForce": 1564,
+      "spent": 35,
+      "repealed": 52
+    }
+  },
+  "inventory": {
+    "schedule_rows": 30,
+    "m1_schedule_documents": 1,
+    "additional_closed_documents": 28,
+    "pending_documents": 1,
+    "included_document_identities": 31,
+    "m2_nodes": 1624,
+    "joined_nodes": 2513
+  },
+  "fault_catalogue_entries": 55,
+  "new_raw_responses_verified": 93,
+  "all_raw_sources_verified": 340,
+  "pdf_status": "Inherited PDF and TeX unchanged; no full-coverage paper update or recompilation",
+  "pdf_sha256": "4ede7fad2c9e97ff10b9577493827296d6f638eb89beaedaaa2fc03fd591990b"
+}

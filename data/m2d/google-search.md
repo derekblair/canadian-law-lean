@@ -10,8 +10,8 @@ general-search/PDF paths were not counted as new statutory witnesses.
 
 ## New primary navigation evidence
 
-The public Google Books page wrapper and image for **volumeV, printed p.4782
-(Index p.230)** are pinned in `sources/m2d/google/v5-index-PA4782.html` and
+The public Google Books page wrapper and image for **volumeV, Google page PA4782
+(printed Index p.230)** are pinned in `sources/m2d/google/v5-index-PA4782.html` and
 `v5-index-PA4782.png`. The image was visually inspected. It expressly identifies:
 
 > MANITOBA SUPPLEMENTARY PROVISIONS, c.124
