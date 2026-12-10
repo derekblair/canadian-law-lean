@@ -43,9 +43,7 @@
       "act": "ManitobaAct1870",
       "closure_state": "pending",
       "missing_links": [
-        "Pin and compare Manitoba-specific1886/1906 revision disposition entries and transferred texts:1886 c12 s1, c47 s3, c48 s2;1906 c99 ss21–22;1927 c124 ss19–20. Official general revision authorities and bilingual current successor repeal are now pinned, but qualified1886 repeal, savings and CA1871 s6 require section-specific constitutional reconciliation, especially original31–32.",
-        "Pin and integrate direct1877 c6 s1 and1875 c49 s76 modifying clauses. Justice Table M supplies their identities but not exact clauses or complete application to the constitutional host.",
-        "Authenticate provincial1876 Manitoba39 Vict c28 in the required languages and reconcile ssI–III with original9–13 and later provincial constitutional legislation. A labelled secondary English scan, official current bilingual Legislative Assembly Act s2 and official institutional history are now pinned; they do not yet establish the complete exact constitutional transformation."
+        "Obtain and compare the actual pre-repeal text of RSC1927 c124 ss19–20 against RSC1906 c99 ss21–22 and the terminal1992 repeal. The1927 disposal table and exact concordance now establish the transfer mapping, but neither reproduces these clauses; current bilingual repeal-marker XML and the1978 extract of ss5–17 do not fill that wording gap. No constitutional deletion or unchanged successor wording is inferred."
       ],
       "source_files": [
         "sources/m2/rsc-appendices-1985.pdf",
@@ -58,7 +56,134 @@
         "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
         "sources/m2b/manitoba-followup/manitoba-assembly-official-history.pdf",
         "sources/m2b/manitoba-followup/manitoba1876-secondary.pdf",
-        "sources/m2b/manitoba-followup/mb-metis-trial-judgment-regulator-record.pdf"
+        "sources/m2b/manitoba-followup/mb-metis-trial-judgment-regulator-record.pdf",
+        "sources/m2c/base/canada-elections-eng.xml",
+        "sources/m2c/base/canada-elections-fra.xml",
+        "sources/m2c/base/scc2013-docket.html",
+        "sources/m2c/base/scc2013-judgment-en.html",
+        "sources/m2c/base/scc2013-judgment-regulator-record.pdf",
+        "sources/m2c/base/scc2013-reasons-bilingual.pdf",
+        "sources/m2c/base/scc2013-reasons-en.html",
+        "sources/m2c/base/scc2013-reasons-fr.html",
+        "sources/m2c/federal/1875-c49-en-p261.jpg",
+        "sources/m2c/federal/1875-c49-en-p281.jpg",
+        "sources/m2c/federal/1875-c49-en-p282.jpg",
+        "sources/m2c/federal/1875-c49-fr-p273.jpg",
+        "sources/m2c/federal/1875-c49-fr-p294.jpg",
+        "sources/m2c/federal/1875-c49-fr-p295.jpg",
+        "sources/m2c/federal/1875-en-title.jpg",
+        "sources/m2c/federal/1875-fr-title.jpg",
+        "sources/m2c/federal/1877-c6-en-p31.jpg",
+        "sources/m2c/federal/1877-c6-en-p32.jpg",
+        "sources/m2c/federal/1877-c6-en-p33.jpg",
+        "sources/m2c/federal/1877-c6-fr-p32.jpg",
+        "sources/m2c/federal/1877-c6-fr-p33.jpg",
+        "sources/m2c/federal/1877-c6-fr-p34.jpg",
+        "sources/m2c/federal/1877-c6-fr-p35.jpg",
+        "sources/m2c/federal/1877-en-title.jpg",
+        "sources/m2c/federal/1877-fr-title.jpg",
+        "sources/m2c/federal/1877-proclamation-candidate-liv.jpg",
+        "sources/m2c/federal/1877-proclamation-fr-plvi.jpg",
+        "sources/m2c/federal/1881-c14-en-p96.jpg",
+        "sources/m2c/federal/1881-c14-en-p97.jpg",
+        "sources/m2c/federal/1881-c14-en-p98.jpg",
+        "sources/m2c/federal/9_01840_4_1-catalogue.html",
+        "sources/m2c/federal/9_01840_6_1-catalogue.html",
+        "sources/m2c/federal/9_08051_10_1-catalogue.html",
+        "sources/m2c/federal/9_08051_4_1-catalogue.html",
+        "sources/m2c/federal/9_08051_6_1-catalogue.html",
+        "sources/m2c/federal/assnat-statutory-sources-guide.html",
+        "sources/m2c/provincial-1927/archive-revised-canada-search.json",
+        "sources/m2c/provincial-1927/google-oclc4353651.js",
+        "sources/m2c/provincial-1927/hathi-lccn28007224.json",
+        "sources/m2c/provincial-1927/hathi-oclc213273464.json",
+        "sources/m2c/provincial-1927/hathi-oclc4353651.json",
+        "sources/m2c/provincial-1927/openlibrary-oclc4353651.json",
+        "sources/m2c/provincial/manitoba-elections-current.pdf",
+        "sources/m2c/provincial/manitoba-electoral-divisions-current.pdf",
+        "sources/m2c/provincial/manitoba-library-access.html",
+        "sources/m2c/provincial/manitoba1876-fr-PA1.html",
+        "sources/m2c/provincial/manitoba1876-fr-PA1.png",
+        "sources/m2c/provincial/manitoba1876-fr-PA130.html",
+        "sources/m2c/provincial/manitoba1876-fr-PA130.png",
+        "sources/m2c/provincial/manitoba1876-fr-PA131.html",
+        "sources/m2c/provincial/manitoba1876-fr-PA131.png",
+        "sources/m2c/provincial/manitoba1876-fr-PA132.html",
+        "sources/m2c/provincial/manitoba1876-fr-PA132.png",
+        "sources/m2c/provincial/manitoba1876-fr-PA133.html",
+        "sources/m2c/provincial/manitoba1876-fr-PA133.png",
+        "sources/m2c/provincial/manitoba1876-fr-PP1.html",
+        "sources/m2c/provincial/manitoba1876-fr-PP1.png",
+        "sources/m2c/revisions/rsc1886-canadiana-fr-v1.html",
+        "sources/m2c/revisions/rsc1886-canadiana-fr-v2.html",
+        "sources/m2c/revisions/rsc1886-canadiana-v1.html",
+        "sources/m2c/revisions/rsc1886-canadiana-v2.html",
+        "sources/m2c/revisions/rsc1886-en-p189.jpg",
+        "sources/m2c/revisions/rsc1886-en-p707.jpg",
+        "sources/m2c/revisions/rsc1886-en-p708.jpg",
+        "sources/m2c/revisions/rsc1886-en-p709.jpg",
+        "sources/m2c/revisions/rsc1886-en-p710.jpg",
+        "sources/m2c/revisions/rsc1886-en-p711.jpg",
+        "sources/m2c/revisions/rsc1886-en-title-page.jpg",
+        "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+        "sources/m2c/revisions/rsc1886-fr-p197.jpg",
+        "sources/m2c/revisions/rsc1886-fr-p743.jpg",
+        "sources/m2c/revisions/rsc1886-fr-p744.jpg",
+        "sources/m2c/revisions/rsc1886-fr-p745.jpg",
+        "sources/m2c/revisions/rsc1886-fr-p746.jpg",
+        "sources/m2c/revisions/rsc1886-fr-title-page.jpg",
+        "sources/m2c/revisions/rsc1886-fr-toc-3.jpg",
+        "sources/m2c/revisions/rsc1886-fr-toc-4.jpg",
+        "sources/m2c/revisions/rsc1886-fr-toc-5.jpg",
+        "sources/m2c/revisions/rsc1886-fr-toc-6.jpg",
+        "sources/m2c/revisions/rsc1886-fr-v2-p2360.jpg",
+        "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+        "sources/m2c/revisions/rsc1886-fr-v2-p2400.jpg",
+        "sources/m2c/revisions/rsc1886-fr-v2-p2410.jpg",
+        "sources/m2c/revisions/rsc1886-fr-v2-p2440.jpg",
+        "sources/m2c/revisions/rsc1886-fr-v2-table-of-contents-(piii).jpg",
+        "sources/m2c/revisions/rsc1886-fr-v2-table-of-contents-(piv).jpg",
+        "sources/m2c/revisions/rsc1886-v1-catalogue.html",
+        "sources/m2c/revisions/rsc1906-c99-start.jpg",
+        "sources/m2c/revisions/rsc1906-p1765.jpg",
+        "sources/m2c/revisions/rsc1906-p1766.jpg",
+        "sources/m2c/revisions/rsc1906-p1767.jpg",
+        "sources/m2c/revisions/rsc1906-p2967.jpg",
+        "sources/m2c/revisions/rsc1906-table-c12.jpg",
+        "sources/m2c/revisions/rsc1906-table-c47.jpg",
+        "sources/m2c/revisions/rsc1906-v2-catalogue.json",
+        "sources/m2c/revisions/rsc1906-v4-catalogue.json",
+        "sources/m2c/revisions/rsc1927-v5-PA4303-large.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4308-large.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4310-large.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4354.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4355.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4356.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4357.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4358.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4361-large.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4363-large.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4365-large.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4367-large.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4368-large.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4370-large.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4371-large.png",
+        "sources/m2c/revisions/rsc1927-v5-PA4372-large.png",
+        "sources/m2c/revisions/rsc1927-v5-catalogue.html",
+        "sources/m2c/revisions/rsc1927-v5-page4303.json",
+        "sources/m2c/revisions/rsc1927-v5-page4308.json",
+        "sources/m2c/revisions/rsc1927-v5-page4310.json",
+        "sources/m2c/revisions/rsc1927-v5-page4355.html",
+        "sources/m2c/revisions/rsc1927-v5-page4361.json",
+        "sources/m2c/revisions/rsc1927-v5-page4363.json",
+        "sources/m2c/revisions/rsc1927-v5-page4365.json",
+        "sources/m2c/revisions/rsc1927-v5-page4367.json",
+        "sources/m2c/revisions/rsc1927-v5-page4368.json",
+        "sources/m2c/revisions/rsc1927-v5-page4370.json",
+        "sources/m2c/revisions/rsc1927-v5-page4371.json",
+        "sources/m2c/revisions/rsc1927-v5-page4372.json",
+        "sources/m2c/revisions/rsc1927-v5-search-manitoba.html",
+        "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf"
       ],
       "schedule_name_en": "An Act to amend and continue the Act 32-33 Victoria chapter 3; and to establish and provide for the Government of the Province of Manitoba, 1870, 33 Vict., c. 3 (Can.)",
       "base_census": {
@@ -75,7 +200,13 @@
           211,
           212
         ],
-        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+        "historical_sections_per_language": 36,
+        "explicit_numbered_subclauses_per_language": 21,
+        "research_coordinates": 59,
+        "scope": "Title, preamble,36sections and21numbered clauses. Historical research census, NOT formal node count or certified current constituent census.",
+        "review": "data/m2c/manitoba-transcription-review.md",
+        "reviewed_witnesses": "data/m2c/manitoba-reviewed-base.json",
+        "provision_dispositions": "data/m2c/manitoba-dispositions.json"
       },
       "amendment_chain": [
         {
@@ -103,7 +234,7 @@
           "source": "sources/m2b/manitoba-followup/manitoba-supplementary-eng.xml",
           "parallel_source": "sources/m2b/manitoba-followup/manitoba-supplementary-fra.xml",
           "provision": "Manitoba Supplementary Provisions Act,RSC1927c124,ss19–34 current repeal marker",
-          "effect": "Official bilingual repository independently confirms ordinary successor repeal1992c1s146ScheduleIXitem35. Pre-repealss19–20 and resulting constitutional-host effect remain unresolved."
+          "effect": "Official bilingual repository independently confirms ordinary successor repeal1992c1s146ScheduleIXitem35. Actual pre-repealss19–20 wording remains unpinned. M2c records the qualified constitutional-retention rationale; ordinary successor repeal is not inferred to delete original32."
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
@@ -114,22 +245,78 @@
           "source": "sources/m2b/manitoba-followup/manitoba1876-secondary.pdf",
           "corroborating_source": "sources/m2b/manitoba-followup/manitoba-assembly-official-history.pdf",
           "provision": "Manitoba39Victc28,ssI–IV;official history printedp23",
-          "effect": "Secondary-host originalEnglishscan supplies1876abolition clauses;official institutional history corroborates event. Official enacted source and authenticFrench counterpart not obtained; no substantive nodes derived."
+          "effect": "M2b English1876scan retained as provenance; M2c authenticFrench Queen printer counterpart now pinned, with exact operations reviewed in provincial-chain.md."
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "provision": "1886ScheduleA,33Victc3 row",
+          "effect": "Exact repeal listing, read with1886enablingActs5(2),ss6–7 andCA1871ss5–6; not an unrestricted constitutional repeal."
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-table-c12.jpg",
+          "provision": "1906history/disposal tablep2962,c12",
+          "effect": "Senate chapter dropped as Imperial Act; ordinary revision omission distinguished from constitutional deletion."
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-table-c47.jpg",
+          "provision": "1906history/disposal tablep2966,c47/c48",
+          "effect": "Explicit competence explanation for c47ss1–3,6; c48consolidated."
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-p1766.jpg",
+          "provision": "1906c99ss21–22",
+          "effect": "Actual revised statutory successor clauses, with1886deadlines and differing scope from original32."
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1927-v5-PA4370-large.png",
+          "provision": "1927concordancep4370",
+          "effect": "Maps1906c99ss21–22 to1927c124ss19–20; does not reproduce successor words."
+        },
+        {
+          "source": "sources/m2c/federal/1875-c49-en-p281.jpg",
+          "provision": "1875c49s76,ScheduleA onp282,s78",
+          "effect": "Express repeal of Manitoba35 if not expired, with savings; bilingual counterparts separately pinned."
+        },
+        {
+          "source": "sources/m2c/federal/1877-proclamation-candidate-liv.jpg",
+          "provision": "1877annual official Orders in Council notice,liv",
+          "effect": "Names1876-10-07 commencement of1875c49 andGazettevol10p457; French notice at lvi."
+        },
+        {
+          "source": "sources/m2c/federal/1877-c6-en-p32.jpg",
+          "provision": "1877c6s1,continuesp33;title/preamblep31",
+          "effect": "Only boundary-description portion of1870s1 expressly replaced; French full text separately pinned with its printed anomaly preserved."
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba1876-fr-PA132.png",
+          "provision": "1876Manitoba39Victc28ssI–III,continuesp133",
+          "effect": "Authentic French witness found. Distinct prorogation/passage events, Council abolition and continuation of Assembly laws; no invented numbered repeal."
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba-elections-current.pdf",
+          "provision": "E30s5,Parts4–5",
+          "effect": "Named current provincial successor qualifications; original male21/first-election rules not asserted current."
+        },
+        {
+          "source": "sources/m2c/base/scc2013-reasons-bilingual.pdf",
+          "provision": "2013SCC14paras9–12,91–94,154–155",
+          "effect": "Constitutional-promise context; no general decision that revision repeal extinguished original31/32."
         }
       ],
-      "language_position": "Authentic Canadian bilingual RSC base required and available.",
+      "language_position": "Authentic Canadian English and French RSC base visually reviewed. Direct1875/1877 changes and provincial1876 Act have authenticated parallel witnesses. Judicial and statutory successor sources are provenance only; no assistant translation or Committee redraft substitutes for enacted text.",
       "counts": null,
+      "representation": "PENDING; no formal provision nodes",
+      "source_stage": "M2c source audit; historical transcription reviewed, no current consolidation admitted",
+      "source_chain_verdict": "pending: exact1927 successor wording not pinned; earlier broad revision/1875/1877/provincial source gaps narrowed by the M2c primary evidence",
+      "source_followup": "M2C-SOURCE-REVIEW.md",
+      "closure_basis": "Partial source-chain closure only.1886/1906 primary dispositions support qualified constitutional retention; direct1875/1877 modifiers and authentic1876 provincial chain are pinned. The requested1927 successor-wording comparison is still unclosed. Later independent boundary instruments are bounded provenance, not a current-geometry model.",
       "language_position_evidence": {
         "included": [
           "en",
           "fr"
         ],
-        "basis": "Authentic Canadian bilingual RSC base required and available."
-      },
-      "representation": "PENDING; no formal provision nodes",
-      "source_stage": "M2b source milestone; transcription and emission follow separately",
-      "source_chain_verdict": "pending; general revision authorities and current successor/provincial texts pinned, but exact transfer clauses, qualified constitutional repeal effect and provincial1876 transformation remain unresolved",
-      "source_followup": "data/m2b/manitoba-followup.md"
+        "basis": "Authentic Canadian English and French RSC base visually reviewed. Direct1875/1877 changes and provincial1876 Act have authenticated parallel witnesses. Judicial and statutory successor sources are provenance only; no assistant translation or Committee redraft substitutes for enacted text."
+      }
     },
     {
       "schedule_item": 3,

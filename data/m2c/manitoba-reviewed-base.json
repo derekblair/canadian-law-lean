@@ -1,0 +1,701 @@
+{
+  "scope": "Visually reviewed HISTORICAL bilingual base; NOT a current consolidation or admitted formal corpus",
+  "source": "sources/m2/rsc-appendices-1985.pdf",
+  "source_sha256": "989ce6d8079f5f2b588bd91d76065e00e0c01c253cc01d2f4e9d40ecfbf5f22f",
+  "review": "data/m2c/manitoba-transcription-review.md",
+  "corrections": [
+    {
+      "coordinate": "ManitobaAct1870/17/1",
+      "language": "fr",
+      "old": "I. S'il est âgé",
+      "new": "1. S'il est âgé",
+      "page": 206,
+      "reason": "Arabic numeral 1, not uppercase I. The JSON source uses straight apostrophes."
+    },
+    {
+      "coordinate": "ManitobaAct1870/17/3",
+      "language": "fr",
+      "old": "botta fide",
+      "new": "bona fide",
+      "page": 206,
+      "reason": "Printed italic bona fide; OCR letter segmentation error."
+    },
+    {
+      "coordinate": "ManitobaAct1870/18",
+      "language": "fr",
+      "old": "officiersrapporteurs",
+      "new": "officiers-rapporteurs",
+      "page": 207,
+      "reason": "Retain lexical hyphen at the printed line break."
+    },
+    {
+      "coordinate": "ManitobaAct1870/20",
+      "language": "fr",
+      "old": "// y aura",
+      "new": "Il y aura",
+      "page": 207,
+      "reason": "Printed italic Il, not two slashes."
+    },
+    {
+      "coordinate": "ManitobaAct1870/22/1",
+      "language": "en",
+      "old": "(I ) Nothing",
+      "new": "(1) Nothing",
+      "page": 208,
+      "reason": "Arabic subsection numeral 1 and normal closing-parenthesis spacing."
+    },
+    {
+      "coordinate": "ManitobaAct1870/22/1",
+      "language": "en",
+      "old": "pérsons",
+      "new": "persons",
+      "page": 208,
+      "reason": "Printed persons; apparent OCR accent is not a letter accent in the witness."
+    },
+    {
+      "coordinate": "ManitobaAct1870/22/1",
+      "language": "fr",
+      "old": "(I) Rien",
+      "new": "(1) Rien",
+      "page": 208,
+      "reason": "Arabic subsection numeral 1."
+    },
+    {
+      "coordinate": "ManitobaAct1870/26/1",
+      "language": "en",
+      "old": "I. Salary",
+      "new": "1. Salary",
+      "page": 209,
+      "reason": "Arabic clause numeral 1."
+    },
+    {
+      "coordinate": "ManitobaAct1870/26/1",
+      "language": "fr",
+      "old": "I. Salaire",
+      "new": "1. Salaire",
+      "page": 209,
+      "reason": "Arabic clause numeral 1."
+    },
+    {
+      "coordinate": "ManitobaAct1870/32/5",
+      "language": "fr",
+      "old": "gouverneurgénéral",
+      "new": "gouverneur-général",
+      "page": 211,
+      "reason": "Retain lexical hyphen at the printed line break."
+    }
+  ],
+  "witnesses": {
+    "en": {
+      "preamble": {
+        "sha256": "8d121defe8e6c29404fdcc5aef85b9cda48b6f70b73b3d8f3294b0925f820af9",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          203
+        ],
+        "text": "Whereas it is probable that Her Majesty The Queen may, pursuant to the Constitution Act, 1867, be pleased to admit Rupert's Land and the North-Western Territory into the Union or Dominion of Canada, before the next Session of the Parliament of Canada: And Whereas it is expedient to prepare for the transfer of the said Territories to the Government of Canada at the time appointed by the Queen for such admission: And Whereas it is expedient also to provide for the organization of part of the said Territories as a Province, and for the establishment of a Government therefor, and to make provision for the Civil Government of the remaining part of the said Territories, not included within the limits of the Province: Therefore Her Majesty, by and with the advice and consent of the Senate and House of Commons of Canada, enacts as follows:"
+      },
+      "1": {
+        "sha256": "62b1a986b0edec29e7039f6bd1401e3932905aaa088c5c781d84f197dba5cf2a",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          203,
+          204
+        ],
+        "text": "On, from and after the day upon which the Queen, by and with the advice and consent of Her Majesty's Most Honorable Privy Council, under the authority of the 146th Section of the Constitution Act, 1867, shall, by Order in Council in that behalf, admit Rupert's Land and the North-Western Territory into the Union or Dominion of Canada, there shall be formed out of the same a Province, which shall be one of the Provinces of the Dominion of Canada, and which shall be called the Province of Manitoba, and be bounded as follows: that is to say, commencing at the point where the meridian of ninety-six degrees west longitude from Greenwich intersects the parallel of forty-nine degrees north latitude,—thence due west along the said parallel of forty-nine degrees north latitude (which forms a portion of the boundary line between the United States of America and the said North-Western Territory) to the meridian of ninety-nine degrees of west longitude,—thence due north along the said meridian of ninety-nine degrees west longitude, to the intersection of the same with the parallel of fifty degrees and thirty minutes north latitude,—thence due east along the said parallel of fifty degrees and thirty minutes north latitude to its intersection with the before-mentioned meridian of ninety-six degrees west longitude,—thence due south along the said meridian of ninety-six degrees west longitude to the place of beginning."
+      },
+      "2": {
+        "sha256": "269f4a297f97493ccbf9214956c3d46493c4fafcfcc688aca48211c6d532dd05",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          204
+        ],
+        "text": "On, from and after the said day on which the Order of the Queen in Council shall take effect as aforesaid, the provisions of the Constitution Act, 1867, shall, except those parts thereof which are in terms made, or, by reasonable intendment, may be held to be specially applicable to, or only to affect one or more, but not the whole of the Provinces now composing the Dominion, and except so far as the same may be varied by this Act, be applicable to the Province of Manitoba, in the same way, and to the like extent as they apply to the several Provinces of Canada, and as if the Province of Manitoba had been one of the Provinces originally united by the said Act."
+      },
+      "3": {
+        "sha256": "965a70dcdbedca6b644d452f92a9fc98ea311142efa27077938d446848b67e4c",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          204,
+          205
+        ],
+        "text": "The said Province shall be represented in the Senate of Canada by two Members, until it shall have, according to decennial census, a population of fifty thousand souls, and from thenceforth it shall be represented therein by three Members, until it shall have, according to decennial census, a population of seventy-five thousand souls, and from thenceforth it shall be represented therein by four Members."
+      },
+      "4": {
+        "sha256": "bfe1621dacb9b50689a7a81577697e94cb72d5f6092dd658180e133f6990b3c0",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205
+        ],
+        "text": "The said Province shall be represented, in the first instance, in the House of Commons of Canada, by four Members, and for that purpose shall be divided by proclamation of the Governor General, into four Electoral Districts, each of which shall be represented by one Member: Provided that on the completion of the census in the year 1881, and of each decennial census afterwards, the representation of the said Province shall be re-adjusted according to the provisions of the fifty-first section of the Constitution Act, 1867."
+      },
+      "5": {
+        "sha256": "89e845f18091232b5774a7a586dd6631410275602feb2306c0de5c65c5bef82b",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205
+        ],
+        "text": "Until the Parliament of Canada otherwise provides, the qualification of voters at Elections of Members of the House of Commons shall be the same as for the Legislative Assembly hereinafter mentioned: And no person shall be qualified to be elected, or to sit and vote as a Member for any Electoral District, unless he is a duly qualified voter within the said Province."
+      },
+      "6": {
+        "sha256": "6c2037e4eacded410638661f0caf0803a6c9647896eca775624d9bdfa14b95cb",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205
+        ],
+        "text": "For the said Province there shall be an officer styled the Lieutenant-Governor, appointed by the Governor General in Council, by instrument under the Great Seal of Canada."
+      },
+      "7": {
+        "sha256": "3b4c344ab1b3ffc16ce1411590d7236450a3e05a4ad6b6356247975c7fa0b410",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205
+        ],
+        "text": "The Executive Council of the Province shall be composed of such persons, and under such designations, as the Lieutenant-Governor shall, from time to time, think fit; and, in the first instance, of not more than five persons."
+      },
+      "8": {
+        "sha256": "e1ee19ee476e212f634411eeff1817e0ba45094e639b846a0406cbd033b2ce2f",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205
+        ],
+        "text": "Unless and until the Executive Government of the Province otherwise directs, the seat of Government of the same shall be at Fort Garry, or within one mile thereof."
+      },
+      "9": {
+        "sha256": "47fa47dbf14701a7b008df7b5ccf39cfcab78c712c82345d46d06aa6acfad565",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205
+        ],
+        "text": "There shall be a Legislature for the Province, consisting of the Lieutenant-Governor, and of two Houses, styled respectively, the Legislative Council of Manitoba, and the Legislative Assembly of Manitoba."
+      },
+      "10": {
+        "sha256": "7716c361a6f9ded687c7c6475feddbca40998d7bc1d8004041eca5e86e9b3f19",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205,
+          206
+        ],
+        "text": "The Legislative Council shall, in the first instance, be composed of seven Members, and after the expiration of four years from the time of the first appointment of such seven Members, may be increased to not more than twelve Members. Every Member of the Legislative Council shall be appointed by the Lieutenant-Governor in the Queen's name, by Instrument under the Great Seal of Manitoba, and shall hold office for the term of his life, unless and until the Legislature of Manitoba otherwise provides under the Constitution Act, 1867."
+      },
+      "11": {
+        "sha256": "1b942320dc44d204dce2a7f9f1439f68ef596531b1e82ced35d52f66c7a3e45b",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206
+        ],
+        "text": "The Lieutenant-Governor may, from time to time, by Instrument under the Great Seal, appoint a Member of the Legislative Council to be Speaker thereof, and may remove him and appoint another in his stead."
+      },
+      "12": {
+        "sha256": "d0d727b45a48aa34e275dfba6d459a18b431e24e9bb7fbde4598556bde06a79f",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206
+        ],
+        "text": "Until the Legislature of the Province otherwise provides, the presence of a majority of the whole number of the Legislative Council, including the Speaker, shall be necessary to constitute a meeting for the exercise of its powers."
+      },
+      "13": {
+        "sha256": "9254586fdb74305179ee085fc17e85a799c62c46b15e9a6a085f06b7df9eb845",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206
+        ],
+        "text": "Questions arising in the Legislative Council shall be decided by a majority of voices, and the Speaker shall, in all cases, have a vote, and when the voices are equal the decision shall be deemed to be in the negative."
+      },
+      "14": {
+        "sha256": "fa41525a47db1ba2b90fb6b8596f437fdc2bc07ff1435b7e568ca0f5faea6072",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206
+        ],
+        "text": "The Legislative Assembly shall be composed of twenty-four Members, to be elected to represent the Electoral Divisions into which the said Province may be divided by the Lieutenant-Governor, as hereinafter mentioned."
+      },
+      "15": {
+        "sha256": "4fe187659949347d4fb38a3d7c5bbafe747bac191f58b8f23fadeb1a12478cde",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206
+        ],
+        "text": "The presence of a majority of the Members of the Legislative Assembly shall be necessary to constitute a meeting of the House for the exercise of its powers; and for that purpose the Speaker shall be reckoned as a Member."
+      },
+      "16": {
+        "sha256": "8f03d774e6b39d0369c4d011dbc34f00ac6db1c31a3f4998d1c6c2b0320fb6a5",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206
+        ],
+        "text": "The Lieutenant-Governor shall (within six months of the date of the Rupert's Land and North-Western Territory Order), by Proclamation under the Great Seal, divide the said Province into twenty-four Electoral Divisions, due regard being had to existing Local Divisions and population."
+      },
+      "17": {
+        "sha256": "e5e4909859f7338e651ffbfe89267a5e4ee8e5c1e55fd618af884e5188d28f86",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206,
+          207
+        ],
+        "text": "Every male person shall be entitled to vote for a Member to serve in the Legislative Assembly for any Electoral Division, who is qualified as follows, that is to say, if he is:— 1. Of the full age of twenty-one years, and not subject to any legal incapacity: 2. A subject of Her Majesty by birth or naturalization: 3. And a bona fide householder within the Electoral Division, at the date of the Writ of Election for the same, and has been a bona fide householder for one year next before the said date; or, 4. If, being of the full age of twenty-one years, and not subject to any legal incapacity, and a subject of Her Majesty by birth or naturalization, he was, at any time within twelve months prior to the passing of this Act, and (though in the interim temporarily absent) is at the time of such election a bona fide householder, and was resident within the Electoral Division at the date of the Writ of Election for the same: But this fourth sub-section shall apply only to the first election to be held under this Act for Members to serve in the Legislative Assembly aforesaid."
+      },
+      "18": {
+        "sha256": "19e1d28c5cf62eaf77a3fedd0343b43bd80593b4b648c34ac1adce6881e13d14",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          207
+        ],
+        "text": "For the first election of Members to serve in the Legislative Assembly, and until the Legislature of the Province otherwise provides, the Lieutenant-Governor shall cause writs to be issued, by such person, in such form, and addressed to such Returning Officers as he thinks fit; and for such first election, and until the Legislature of the Province otherwise provides, the Lieutenant-Governor shall, by Proclamation, prescribe and declare the oaths to be taken by voters, the powers and duties of Returning and Deputy Returning Officers, the proceedings to be observed at such election, and the period during which such election may be continued, and such other provisions in respect to such first election as he may think fit."
+      },
+      "19": {
+        "sha256": "becfd33bcdd7d7d0a149abb318e2e2cdb7b4285e9035005471e5ad5723970a3d",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          207
+        ],
+        "text": "Every Legislative Assembly shall continue for four years from the date of the return of the writs for returning the same (subject nevertheless to being sooner dissolved by the Lieutenant-Governor), and no longer; and the first Session thereof shall be called at such time as the Lieutenant-Governor shall appoint."
+      },
+      "20": {
+        "sha256": "431639099f49f6618ebf6cdcb4d86528c4ff94fc47b34de76e5203c3090e03ba",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          207
+        ],
+        "text": "There shall be a Session of the Legislature once at least in every year, so that twelve months shall not intervene between the last sitting of the Legislature in one Session and its first sitting in the next Session."
+      },
+      "21": {
+        "sha256": "9cab017fc751fbab650e990fefe21f4ec66b27da3f342a8300125d0787a0d68d",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          207,
+          208
+        ],
+        "text": "The following provisions of the Constitution Act, 1867, respecting the House of Commons of Canada, shall extend and apply to the Legislative Assembly, that is to say: —Provisions relating to the election of a Speaker, originally, and on vacancies,—the duties of the Speaker,—the absence of the Speaker and the mode of voting, as if those provisions were here re-enacted and made applicable in terms to the Legislative Assembly."
+      },
+      "22": {
+        "sha256": "3a34c723dbde50c82d0af543978f882d6e1dace5f9c582b4d86a80121a0be5b4",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          208
+        ],
+        "text": "In and for the Province, the said Legislature may exclusively make Laws in relation to Education, subject and according to the following provisions:— (1) Nothing in any such Law shall prejudicially affect any right or privilege with respect to Denominational Schools which any class of persons have by Law or practice in the Province at the Union:— (2) An appeal shall lie to the Governor General in Council from any Act or decision of the Legislature of the Province, or of any Provincial Authority, affecting any right or privilege of the Protestant or Roman Catholic minority of the Queen's subjects in relation to Education: (3) In case any such Provincial Law, as from time to time seems to the Governor General in Council requisite for the due execution of the provisions of this section, is not made, or in case any decision of the Governor General in Council on any appeal under this section is not duly executed by the proper Provincial Authority in that behalf, then, and in every such case, and as far only as the circumstances of each case require, the Parliament of Canada may make remedial Laws for the due execution of the provisions of this section, and of any decision of the Governor General in Council under this section."
+      },
+      "23": {
+        "sha256": "edf4223681f8a1b0c5fae3ad6aed5cc6781d9c0a6564b45b8370a571bb7c585c",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          208
+        ],
+        "text": "Either the English or the French language may be used by any person in the debates of the Houses of the Legislature, and both those languages shall be used in the respective Records and Journals of those Houses; and either of those languages may be used by any person, or in any Pleading or Process, in or issuing from any Court of Canada established under the Constitution Act, 1867, or in or from all or any of the Courts of the Province. The Acts of the Legislature shall be printed and published in both those languages."
+      },
+      "24": {
+        "sha256": "53a5afe3e148b1441f7156c4388be46a460a518adc3318450c909699203ee49e",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          209
+        ],
+        "text": "Inasmuch as the Province is not in debt, the said Province shall be entitled to be paid, and to receive from the Government of Canada, by half-yearly payments in advance, interest at the rate of five per centum per annum on the sum of four hundred and seventy-two thousand and ninety dollars."
+      },
+      "25": {
+        "sha256": "20de4f085105e5ad633d0d2792df726dfc5cf4a66e1bd73e29387e38aae17ff8",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          209
+        ],
+        "text": "The sum of thirty thousand dollars shall be paid yearly by Canada to the Province, for the support of its Government and Legislature, and an annual grant, in aid of the said Province, shall be made, equal to eighty cents per head of the population, estimated at seventeen thousand souls; and such grant of eighty cents per head shall be augmented in proportion to the increase of population, as may be shown by the census that shall be taken thereof in the year one thousand eight hundred and eighty-one, and by each subsequent decennial census, until its population amounts to four hundred thousand souls, at which amount such grant shall remain thereafter, and such sum shall be in full settlement of all future demands on Canada, and shall be paid half-yearly, in advance, to the said Province."
+      },
+      "26": {
+        "sha256": "1f3e29f87e02fb3f2051d651304722212faa225c1fe83b7b180c540957a01b7c",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          209
+        ],
+        "text": "Canada will assume and defray the charges for the following services:— 1. Salary of the Lieutenant-Governor. 2. Salaries and allowances of the Judges of the Superior and District or County Courts. 3. Charges in respect of the Department of the Customs. 4. Postal Department. 5. Protection of Fisheries. 6. Militia. 7. Geological Survey. 8. The Penitentiary. 9. And such further charges as may be incident to, and connected with the services which, by the Constitution Act, 1867, appertain to the General Government, and as are or may be allowed to the other Provinces."
+      },
+      "27": {
+        "sha256": "fd7e6a3ed30e9c5a04ef36c2b72daf9e73ea4c946e93a4d6f92c9251bcef4a18",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          209,
+          210
+        ],
+        "text": "The Customs duties now by Law chargeable in Rupert's Land, shall be continued without increase for the period of three years from and after the passing of this Act, and the proceeds of such duties shall form part of the Consolidated Revenue Fund of Canada."
+      },
+      "28": {
+        "sha256": "23faa996802f8c3bf764de717771b1973e9f56b1fab3ab5cb39bd0600847a20c",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          210
+        ],
+        "text": "Such provisions of the Customs Laws of Canada (other than such as prescribe the rate of duties payable) as may be from time to time declared by the Governor General in Council to apply to the Province of Manitoba, shall be applicable thereto, and in force therein accordingly."
+      },
+      "29": {
+        "sha256": "9bba42cf6d76d206b86052ff4c307155f5000ff2e0dab56e5881777384412db7",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          210
+        ],
+        "text": "Such provisions of the Laws of Canada respecting the Inland Revenue, including those fixing the amount of duties, as may be from time to time declared by the Governor General in Council applicable to the said Province, shall apply thereto, and be in force therein accordingly."
+      },
+      "30": {
+        "sha256": "3d3052b8c73105eb77bceec31851566da16190d3d009bfd97dff3996b3559ee5",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          210
+        ],
+        "text": "All ungranted or waste lands in the Province shall be, from and after the date of the said transfer, vested in the Crown, and administered by the Government of Canada for the purposes of the Dominion, subject to, and except and so far as the same may be affected by, the conditions and stipulations contained in the agreement for the surrender of Rupert's Land by the Hudson's Bay Company to Her Majesty."
+      },
+      "31": {
+        "sha256": "489f3c1805da5ac67fb307010a478d7a299f17bd4a980e743e054fe08584da92",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          210
+        ],
+        "text": "And whereas, it is expedient, towards the extinguishment of the Indian Title to the lands in the Province, to appropriate a portion of such ungranted lands, to the extent of one million four hundred thousand acres thereof, for the benefit of the families of the half-breed residents, it is hereby enacted, that, under regulations to be from time to time made by the Governor General in Council, the Lieutenant-Governor shall select such lots or tracts in such parts of the Province as he may deem expedient, to the extent aforesaid, and divide the same among the children of the half-breed heads of families residing in the Province at the time of the said transfer to Canada, and the same shall be granted to the said children respectively, in such mode and on such conditions as to settlement and otherwise, as the Governor General in Council may from time to time determine."
+      },
+      "32": {
+        "sha256": "d096e39a2ba4a1ca9b29dfb48395d1b7493052b4432e152a68ae5e552a52b2d6",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          210,
+          211
+        ],
+        "text": "For the quieting of titles, and assuring to the settlers in the Province the peaceable possession of the lands now held by them, it is enacted as follows:— (1) All grants of land in freehold made by the Hudson's Bay Company up to the eighth day of March, in the year 1869, shall, if required by the owner, be confirmed by grant from the Crown. (2) All grants of estates less than freehold in land made by the Hudson's Bay Company up to the eighth day of March aforesaid, shall, if required by the owner, be converted into an estate in freehold by grant from the Crown. (3) All titles by occupancy with the sanction and under the license and authority of the Hudson's Bay Company up to the eighth day of March aforesaid, of land in that part of the Province in which the Indian Title has been extinguished, shall, if required by the owner, be converted into an estate in freehold by grant from the Crown. (4) All persons in peaceable possession of tracts of land at the time of the transfer to Canada, in those parts of the Province in which the Indian Title has not been extinguished, shall have the right of pre-emption of the same, on such terms and conditions as may be determined by the Governor in Council. (5) The Lieutenant-Governor is hereby authorized, under regulations to be made from time to time by the Governor General in Council, to make all such provisions for ascertaining and adjusting, on fair and equitable terms, the rights of Common, and rights of cutting Hay held and enjoyed by the settlers in the Province, and for the commutation of the same by grants of land from the Crown."
+      },
+      "33": {
+        "sha256": "494efbb84510f98d6edc52a876acefcfd8c4b13bab2d5cecf7c4cdbc8883f674",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          211
+        ],
+        "text": "The Governor General in Council shall from time to time settle and appoint the mode and form of Grants of Land from the Crown, and any Order in Council for that purpose when published in the Canada Gazette, shall have the same force and effect as if it were a portion of this Act."
+      },
+      "34": {
+        "sha256": "e9f0369c23f42924983a1bdbb728043557543d4c6075f669f27e34730ce8ff00",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          211
+        ],
+        "text": "Nothing in this Act shall in any way prejudice or affect the rights or properties of the Hudson's Bay Company, as contained in the conditions under which that Company surrendered Rupert's Land to Her Majesty."
+      },
+      "35": {
+        "sha256": "0a79ee5cb663be3634732b9f7e7d3adc212393c5464b7d789cc17c630876f3b4",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          212
+        ],
+        "text": "And with respect to such portion of Rupert's Land and the North-Western Territory, as is not included in the Province of Manitoba, it is hereby enacted, that the Lieutenant-Governor of the said Province shall be appointed, by Commission under the Great Seal of Canada, to be the Lieutenant-Governor of the same, under the name of the North-West Territories, and subject to the provisions of the Act in the next section mentioned."
+      },
+      "36": {
+        "sha256": "7b24fa9c8fe898762f606fe847f373080c052e13945ef717d60f4b2cc6055de4",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          212
+        ],
+        "text": "Except as hereinbefore is enacted and provided, the Act of the Parliament of Canada, passed in the now last Session thereof, and entitled, \"An Act for the Temporary Government of Rupert's Land, and the North-Western Territory when united with Canada,\" is hereby re-enacted, extended and continued in force until the first day of January, 1871, and until the end of the Session of Parliament then next succeeding."
+      }
+    },
+    "fr": {
+      "preamble": {
+        "sha256": "b8aeddd10e21ef0f1af63a56c4c21b8ddce109d33622e24ebf3ca9c0e22a061e",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          203
+        ],
+        "text": "Considérant qu'il est probable qu'il plaira à Sa Majesté la Reine, conformément à la Loi constitutionnelle de 1867, d'admettre la Terre de Rupert et le Territoire du Nord-Ouest dans l'Union ou la Puissance du Canada, avant la prochaine session du parlement canadien; Et considérant qu'il importe, en vue du transfert, de ces territoires au gouvernement du Canada, d'adopter certaines mesures pour l'époque qui sera fixée par la Reine pour leur admission dans l'Union; Et considérant qu'il est également expédient d'organiser en province une partie de ces territoires, et d'y fonder un gouvernement, et d'établir des dispositions pour le gouvernement civil de la partie restante de ces territoires qui ne sera pas comprise dans les limites de la province: A ces causes, Sa Majesté par et de l'avis et du consentement du Sénat et de la Chambre des Communes du Canada, décrète ce qui suit:"
+      },
+      "1": {
+        "sha256": "b94036d30463b6d1552f17a308c9de36e31295b7ac38350d4ad0621a3fdd1c41",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          203,
+          204
+        ],
+        "text": "Le, depuis et après le jour auquel la Reine, par et de l'avis et du consentement du très-honorable conseil privé de Sa Majesté sous l'autorité du 146e article de la Loi constitutionnelle de 1867, admettra, par ordre en conseil rendu à cet effet, la Terre de Rupert et le Territoire du Nord-Ouest dans l'Union ou la Puissance du Canada, il sera constitué dans ces territoires une province qui sera l'une des provinces de la Puissance du Canada, et qui sera dénommée la province de Manitoba, et bornée comme suit, savoir: Partant du point où le méridien du quatre-vingt-seizième degré de longitude à l'ouest de Greenwich traverse le parallèle du quarante-neuvième degré de latitude nord,—courant à l'ouest, dans le sens du dit parallèle du quarante-neuvième degré de latitude nord (lequel fait partie de la ligne frontière qui divise les Etats-Unis d'Amérique et le dit Territoire du Nord-Ouest), jusqu'au méridien du quatre-vingt-dix-neuvième degré de longitude à l'ouest;—de là, courant au nord, dans le sens du dit méridien du quatre-vingt-dix-neuvième degré de longitude ouest, jusqu'au point où il traverse une ligne située au cinquantième degré et trente minutes de latitude nord; de là, courant à l'est dans le sens du dit parallèle du cinquantième degré et trente minutes de latitude nord, jusqu'au point où il traverse le méridien du quatre-vingt-seizième degré de longitude ouest, mentionné ci-haut; puis de là courant au sud, dans le sens du dit méridien du quatre-vingt-seizième degré ouest de longitude, jusqu'au point de départ."
+      },
+      "2": {
+        "sha256": "50e3640186cdc696946bb200801e4ec93928180d8976334d6f472a59ba769c8e",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          204
+        ],
+        "text": "Le, depuis et après le jour ci-dessus énoncé auquel l'ordre de la Reine en conseil prendra effet comme il est dit ci-haut, les dispositions de la Loi constitutionnelle de 1867 seront,—sauf les parties de cette loi qui, sont, en termes formels, ou qui, par une interprétation raisonnable, peuvent être réputées spécialement applicables à une ou plus mais non à la totalité des provinces constituant actuellement la Puissance, et sauf en tant qu'elles peuvent être modifiées par la présente loi—applicables à la province de Manitoba, de la même manière et au même degré qu'elles s'appliquent aux différentes provinces du Canada, et que si la province de Manitoba eût été, dès l'origine, l'une des provinces confédérées sous l'autorité de la loi précitée."
+      },
+      "3": {
+        "sha256": "40c0c1a9733792e35b69431e7efb322e52c787e7e992fb020fb5ae75b73a363a",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          204,
+          205
+        ],
+        "text": "Cette province sera représentée au Sénat du Canada par deux membres, jusqu'à ce que le chiffre de sa population, d'après le recensement décennal, atteigne cinquante mille âmes, alors qu'elle y sera représentée par trois membres jusqu'à ce que le chiffre de la population, d'après le recensement décennal, atteigne soixante-quinze mille âmes, alors qu'elle y sera représentée par quatre membres."
+      },
+      "4": {
+        "sha256": "ee4a0a64436e0edb29e00861a7af843c4bc25a79043aa34fb77dc205e14704b5",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205
+        ],
+        "text": "Cette province sera, en premier lieu, représentée dans la Chambre des Communes du Canada par quatre membres, et à cet effet elle sera, par proclamation du gouverneur-général, partagée en quatre districts électoraux, chacun desquels sera représenté par un membre; mais après la confection du recensement en l'année 1881 et de chaque recensement décennal subséquent, la représentation de cette province sera répartie de nouveau, d'accord avec les dispositions du cinquante et unième article de la Loi constitutionnelle de 1867."
+      },
+      "5": {
+        "sha256": "e89a2d34627d29551d88e7f0a75c7a72b0b84fa27c172128dbb7883422e200d0",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205
+        ],
+        "text": "Jusqu'à ce que le parlement du Canada en ordonne autrement, la qualification des votants aux élections des membres de la Chambre des Communes sera la même que pour l'assemblée législative ci-dessous mentionnée; et nul ne pourra être élu ou siéger et voter comme membre pour un district électoral à moins qu'il ne possède la qualité d'électeur dans les limites de la province."
+      },
+      "6": {
+        "sha256": "44e92c9c18ec15b98c43ee1b8f8e7e4baf720daa0accdc5d8c38e1bac38566f9",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205
+        ],
+        "text": "Il y aura, pour la province, un officier appelé lieutenant-gouverneur, lequel sera nommé par le gouverneur-général en conseil par instrument sous le grand sceau du Canada."
+      },
+      "7": {
+        "sha256": "4eceb6763c1363e38959547d426784c55697cf72cd085ed1dac4590a263a4e8f",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205
+        ],
+        "text": "Le conseil exécutif de la province sera composé des titulaires que le lieutenant-gouverneur jugera, de temps à autre, à propos de nommer, et, en premier lieu, de pas plus de cinq personnes."
+      },
+      "8": {
+        "sha256": "117bbf7243740b4ff66a5fc7fb01a963b38301172bc85557f858024c9c33456b",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205
+        ],
+        "text": "A moins et jusqu'à ce que le gouvernement exécutif de la province en ordonne autrement, le siège du gouvernement sera établi à Fort Garry, ou dans un rayon d'un mille de ce lieu."
+      },
+      "9": {
+        "sha256": "0a68ca9aacd665079b4264b103103f3fa5b163110917d0f35d0bef6bd9c52cba",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205
+        ],
+        "text": "Il y aura, pour la province, une législature composée du lieutenant-gouverneur et de deux Chambres appelées le Conseil Législatif de Manitoba et l'Assemblée Législative de Manitoba."
+      },
+      "10": {
+        "sha256": "c66c103d0a0786931dcbe26a2e6f0f9f6f76b98818c2a63896683abdcbf56aeb",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          205,
+          206
+        ],
+        "text": "Le conseil législatif sera, en premier lieu, composé de sept membres, et à l'expiration de quatre années à compter de l'époque de la première nomination de ces sept membres, le nombre pourra en être porté à pas plus de douze; chaque membre du conseil législatif sera nommé par le lieutenant-gouverneur au nom de la Reine, par instrument sous le grand sceau de Manitoba; il sera nommé à vie, à moins et jusqu'à ce que la législature de Manitoba en ordonne autrement, sous l'autorité de la Loi constitutionnelle de 1867."
+      },
+      "11": {
+        "sha256": "744a0533e3e8d75de5f2ae0b0dd24da6bc8ab753e725a865213c37d0d2e95190",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206
+        ],
+        "text": "Le lieutenant-gouverneur pourra, de temps à autre, par instrument sous le grand sceau, nommer un membre du conseil législatif comme orateur de ce corps, et également le révoquer et en nommer un autre à sa place."
+      },
+      "12": {
+        "sha256": "6a7ee2c45cad163a2b6c9917ebf6865ce36848bc2399fb823a75daf0ed08757b",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206
+        ],
+        "text": "Jusqu'à ce que la législature de la province en ordonne autrement, la présence de la majorité du nombre entier des membres du conseil législatif, y compris l'orateur, sera nécessaire pour constituer une assemblée du conseil dans l'exercice de ses fonctions."
+      },
+      "13": {
+        "sha256": "5f0e09edf3d7bf5f06bb04effb73829a794ab36921f2bc1c0a0768139f9ae1c8",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206
+        ],
+        "text": "Les questions soulevées dans le conseil législatif seront décidées à la majorité des voix, et, dans tous les cas, l'orateur aura voix délibérative; quand les voix seront également partagées, la décision sera considérée comme rendue dans la négative."
+      },
+      "14": {
+        "sha256": "2fce66a940bbba246c73af9b810e466705e1a44e775c5c7ebf6170740d47a65f",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206
+        ],
+        "text": "L'assemblée législative sera composée de vingt-quatre membres qui seront élus pour représenter les divisions électorales en lesquelles la province pourra être partagée par le lieutenant-gouverneur tel que plus bas énoncé."
+      },
+      "15": {
+        "sha256": "a96e0ec59c600b9726175e565316f6d400f92645650c7bb257865918086a7a24",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206
+        ],
+        "text": "La présence de la majorité des membres de l'assemblée législative sera nécessaire pour constituer une assemblée de la chambre dans l'exercice de ses pouvoirs, et, à cette fin, l'orateur sera compté comme un membre."
+      },
+      "16": {
+        "sha256": "cb4f9237e6f91fe0a20e207f58c5b9ab9725db8b91a24584b41b76006c9a0996",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206
+        ],
+        "text": "Le lieutenant-gouverneur devra (dans les six mois de la date du Décret en conseil sur la Terre de Rupert et le Territoire du Nord-Ouest) partager, par proclamation sous le grand sceau, la province en vingt-quatre divisions électorales, en tenant compte, toutefois, des divisions locales actuelles de la population."
+      },
+      "17": {
+        "sha256": "c637b22af360c3db334cef8648e95dac3b3dd3ee913ae47b4b094a25e3b38c00",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          206,
+          207
+        ],
+        "text": "Tout homme aura droit de voter à l'élection d'un député à l'assemblée législative pour toute division électorale, s'il possède les qualités suivantes, savoir:— 1. S'il est âgé de vingt-et-un ans révolus, et n'est atteint d'aucune incapacité légale; 2. S'il est sujet de Sa Majesté, de naissance ou par naturalisation; 3. S'il tient, bona fide, feu et lieu dans les limites de la division électorale à la date du bref d'élection, et s'il a bona fide, tenu feu et lieu pendant l'année précédant immédiatement, cette date, ou,— 4. Si, étant âgé de vingt-et-un ans révolus, et non atteint d'aucune incapacité légale, et sujet de Sa Majesté, de naissance ou par naturalisation, il a tenu feu et lieu en aucun temps dans les douze mois antérieurs à la passation de la présente loi, et si (bien que dans l'interim il ait été temporairement absent) il tient feu et lieu, bona fide, à l'époque de telle élection, et résidait dans la division électorale à la date du bref de l'élection pour telle division; Mais ce quatrième paragraphe ne s'appliquera qu'à la première élection des membres de l'assemblée législative susdite devant avoir lieu sous l'autorité de la présente loi."
+      },
+      "18": {
+        "sha256": "5243cc197845c0b3e22d456fa242d7a10c1d8c40200ac6bfda5615e0aebcb20a",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          207
+        ],
+        "text": "Pour la première élection des membres de l'assemblée législative, et jusqu'à ce que la législature de la province en ordonne autrement, le lieutenant-gouverneur fera émettre les brefs par telle personne et selon telle forme qu'il jugera à propos et les fera adresser aux officiers-rapporteurs qu'il désignera,—et pour cette première élection et jusqu'à ce que la législature de la province en ordonne autrement, le lieutenant-gouverneur, ordonnera et prescrira, par proclamation, les serments des votants,—les pouvoirs et devoirs des officiers-rapporteurs, le mode de procéder à l'élection, —le temps que celle-ci pourra durer, et toutes autres dispositions, relativement à cette première élection, qu'il pourra juger à propos."
+      },
+      "19": {
+        "sha256": "37e4ea9402f1e8f7f7f7aa60882a10dc4722bf38a70a698019b9168c83d2c8aa",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          207
+        ],
+        "text": "La durée de l'assemblée législative ne sera que de quatre ans, à compter du jour du rapport des brefs d'élection, à moins qu'elle ne soit plut tôt dissoute par le lieutenant-gouverneur, et la première session en sera convoquée à l'époque que le lieutenant-gouverneur fixera."
+      },
+      "20": {
+        "sha256": "313f0fa221e5d7ea65301fa3331eb5e7a55176010690226f62f60971b3feb779",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          207
+        ],
+        "text": "Il y aura une session de la législature, une fois au moins chaque année, de manière à ce qu'il ne s'écoule pas un intervalle de douze mois entre la dernière séance d'une session de la législature et sa première séance dans la session suivante."
+      },
+      "21": {
+        "sha256": "556f9c097be2d19732636955362a5be0755b2add9c031cda155223b00d7cd418",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          207,
+          208
+        ],
+        "text": "Les dispositions suivantes de la Loi constitutionnelle de 1867, concernant la Chambre des Communes du Canada, s'étendront et s'appliqueront à l'assemblée législative, savoir: les dispositions relatives à l'élection d'un orateur en première instance et lorsqu'il surviendra des vacances,—aux devoirs de l'orateur,—à l'absence de ce dernier,—et au mode de votation,—tout comme si ces dispositions étaient ici décrétées et expressément rendues applicables à l'assemblée législative."
+      },
+      "22": {
+        "sha256": "ae546177e7795b6537ee409bb28f473abafcf5a17edeffe763d881f92faddbc5",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          208
+        ],
+        "text": "Dans la province, la législature pourra exclusivement décréter des lois relatives à l'éducation, sujettes et conformes aux dispositions suivantes:— (1) Rien dans ces lois ne devra préjudicier à aucun droit ou privilège conféré, lors de l'Union, par la loi ou par la coutume à aucune classe particulière de personnes dans la province, relativement aux écoles séparées (denominational schools). (2) Il pourra être interjeté appel au gouverneur-général en conseil de tout acte ou décision de la législature de la province ou de toute autorité provinciale affectant quelqu'un des droits ou privilèges de la minorité protestante ou catholique romaine des sujets de Sa Majesté relativement à l'éducation. (3) Dans le cas où il ne serait pas décrété telle loi provinciale que, de temps à autre, le gouverneur-général en conseil jugera nécessaire pour donner suite et exécution aux dispositions du présent article,—ou dans le cas où quelque décision du gouverneur-général en conseil, sur appel interjeté en vertu de cet article, ne serait pas dûment mise à exécution par l'autorité provinciale compétente,—alors et en tout tel cas, et en tant seulement que les circonstances de chaque cas l'exigeront, le parlement du Canada pourra décréter des lois propres à y remédier pour donner suite et exécution aux dispositions du présent article, ainsi qu'à toute décision rendue par le gouverneur-général en conseil sous l'autorité du même article."
+      },
+      "23": {
+        "sha256": "bebe7e932635e4ed5644c75709c746498957a82ae4d2ac14b35f6397ebae7eff",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          208,
+          209
+        ],
+        "text": "L'usage de la langue française ou de la langue anglaise sera facultatif dans les débats des Chambres de la législature; mais dans la rédaction des archives, procès-verbaux et journaux respectifs de ces chambres, l'usage de ces deux langues sera obligatoire; et dans toute plaidoirie ou pièce de procédure par devant les tribunaux ou émanant des tribunaux du Canada, qui sont établis sous l'autorité de la Loi constitutionnelle de 1867, et par devant tous les tribunaux ou émanant des tribunaux de la province, il pourra être également fait usage, à faculté, de l'une ou l'autre de ces langues. Les lois de la législature seront imprimées et publiées dans ces deux langues."
+      },
+      "24": {
+        "sha256": "6d3e87b82cf620b4ac18dfe55cb93852560350c5020ed46c62a6a1bc620007a4",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          209
+        ],
+        "text": "Comme la province n'est pas endettée, elle aura droit d'exiger et de recevoir du gouvernement du Canada, par paiements semestriels et d'avance, un intérêt au taux de cinq pour cent par année sur la somme de quatre cent soixante-douze mille quatre-vingt-dix piastres."
+      },
+      "25": {
+        "sha256": "0a69a3c8d1fa26ab43d6e5f1953d283cfd84a5fb80f893872eeae695356963ab",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          209
+        ],
+        "text": "La somme de trente mille piastres sera payée annuellement par le Canada à la province pour le maintien de son gouvernement et de sa législation, et il sera aussi accordé une subvention annuelle, pour aider à la province, égale à quatre-vingts centins par tête de sa population, portée au chiffre de dix-sept mille âmes; et cette subvention de quatre-vingts centins par tête sera augmentée en proportion de l'accroissement de la population qui pourra être constaté par le recensement qui en sera fait en l'année mil huit cent quatre-vingt-un, et par chaque recensement décennal subséquent, jusqu'à ce que la population s'élève à quatre cent mille âmes, chiffre auquel la subvention demeurera dès lors fixée; et cette somme libérera à toujours le Canada de toutes autres réclamations et sera payée semestriellement et d'avance à la province."
+      },
+      "26": {
+        "sha256": "0852d3e2ec586dc3beed40e49372c3a7ac560a82a14bdb91f0c7dd90bd6b01fc",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          209
+        ],
+        "text": "Le Canada assumera et acquittera les dépenses occasionnées par les services suivants: 1. Salaire du lieutenant-gouverneur; 2. Salaires et indemnités des juges des cours supérieures et des cours de district ou de comté; 3. Dépenses du département des douanes; 4. Dépenses du département des postes; 5. Protection des pêcheries; 6. Milice; 7. Exploration géologique; 8. Pénitencier; 9. Et toutes autres dépenses incidemment liées aux services qui, aux termes de la Loi constitutionnelle de 1867, relèvent du gouvernement général et dont les autres provinces sont ou pourront être exonérées."
+      },
+      "27": {
+        "sha256": "ff42a693d8c32d6f1d32084084cf11212d5e8f9d3132070ff96002c17a7737f0",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          209,
+          210
+        ],
+        "text": "Les droits de douane actuellement imposés par la loi dans la Terre de Rupert, continueront d'exister sans être augmentés pendant la période de trois ans, à compter de la passation de la présente loi, et les revenus provenant de ces droits formeront partie du fonds consolidé du revenu du Canada."
+      },
+      "28": {
+        "sha256": "421ead4ae7b68cd36054375c5097bb39baf6b176d7b8e5c8b40818476051ffca",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          210
+        ],
+        "text": "Les dispositions des lois de douane du Canada (autres que celles qui fixent le tarif des droits payables) qui pourront, de temps à autre, être par le gouverneur-général en conseil déclarées applicables à la province de Manitoba, s'y appliqueront et y seront en vigueur en conséquence."
+      },
+      "29": {
+        "sha256": "2e838e7eabca2938e525dfce004950649a5d52d809338c2f11c82f014908a254",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          210
+        ],
+        "text": "Les dispositions des lois du Canada concernant le revenu de l'intérieur, y compris celles fixant le montant des droits, qui pourront, de temps à autre, être par le gouverneur-général en conseil déclarées applicables à la province, s'y appliqueront et y seront en vigueur en conséquence."
+      },
+      "30": {
+        "sha256": "bbe7f8ee6c162ccce0121a27e15a724752a59bd72f2eeff5b5cf075a29329b86",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          210
+        ],
+        "text": "Toutes les terres non concédées ou incultes dans la province seront, à dater du transfert, réunies à la couronne et administrées par le gouvernement du Canada pour l'avantage de la Puissance, mais subordonnées aux conditions et stipulations énoncées dans l'acte de cession de la Terre de Rupert consenti par la compagnie de la Baie d'Hudson à Sa Majesté."
+      },
+      "31": {
+        "sha256": "f49d6ea3d875c22566a887e5e92170d5da4f956b7fe41800c5142943ff7eeab1",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          210
+        ],
+        "text": "Et considérant qu'il importe, dans le but d'éteindre les titres des Indiens aux terres de la province, d'affecter une partie de ces terres non concédées, jusqu'à concurrence de 1,400,000 acres, au bénéfice des familles des Métis résidants, il est par la présente décrété que le lieutenant-gouverneur, en vertu de règlements établis de temps à autre par le gouverneur-général en conseil, choisira des lots ou étendues de terre dans les parties de la province qu'il jugera à propos, jusqu'à concurrence du nombre d'acres ci-dessus exprimé, et en fera le partage entre les enfants des chefs de famille métis domiciliés dans la province à l'époque à laquelle le transfert sera fait au Canada, et ces lots seront concédés aux dits enfants respectivement, d'après le mode et aux conditions d'établissement et autres conditions que le gouverneur-général en conseil pourra de temps à autre fixer."
+      },
+      "32": {
+        "sha256": "893af2ee4c38faaa2828be6299c6a1ff3d1b71de30e03fe1331f40032437a54c",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          210,
+          211
+        ],
+        "text": "Dans le but de confirmer les titres et assurer aux colons de la province la possession paisible des immeubles maintenant possédés par eux, il est décrété ce qui suit: (1) Toute concession de terre en franc-alleu (freehold) faite par la compagnie de la Baie d'Hudson jusqu'au huitième jour de mars de l'année 1869, sera, si le propriétaire le demande, confirmée par une concession de la couronne; (2) Toute concession d'immeubles autrement qu'en franc-alleu, faite par la compagnie de la Baie d'Hudson jusqu'au huitième jour de mars susdit, sera, si le propriétaire le demande, convertie en franc-alleu par une concession de la couronne; (3) Tout titre reposant sur le fait d'occupation, avec la sanction, permission et autorisation de la compagnie de la Baie d'Hudson jusqu'au huitième jour de mars susdit, de terres situées dans cette partie de la province dans laquelle les titres des Indiens ont été éteints, sera, si le propriétaire le demande, converti en franc-alleu par une concession de la couronne; (4) Toute personne étant en possession paisible d'étendues de terre, à l'époque du transfert au Canada, dans les parties de la province dans lesquelles les titres des Indiens n'ont pas été éteints, pourra exercer le droit de préemption à l'égard de ces terres, aux termes et conditions qui pourront être arrêtés par le gouverneur en conseil; (5) Le lieutenant-gouverneur est par la présente autorisé, en vertu de règlements qui seront faits de temps à autre par le gouverneur-général en conseil, à adopter toutes les mesures nécessaires pour constater et régler, à des conditions justes et équitables, les droits de commune et les droits de couper le foin dont jouissent les colons dans la province, et pour opérer la commutation de ces droits au moyen de concessions de terre de la couronne."
+      },
+      "33": {
+        "sha256": "38221b017fa2e71e2f0bc154a7072df72da64b8798b5bb1a06f64c817c95f017",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          211
+        ],
+        "text": "Le gouverneur-général en conseil établira et réglera, de temps à autre, le mode et la formule d'après lesquels se feront les concessions des terres de la couronne; et tout ordre en conseil rendu à cet égard, lorsqu'il sera publié dans la Gazette du Canada, aura la même force et le même effet que s'il faisait partie de la présente loi."
+      },
+      "34": {
+        "sha256": "cc90ad6c05b9740230469cbd532dd7065accb5290e20a290a50511ba02fbcd81",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          211
+        ],
+        "text": "Rien de contenu à la présente loi ne préjudiciera ni ne portera en quoi que ce soit atteinte aux droits ou aux propriétés de la compagnie de la Baie d'Hudson, tels qu'énumérés dans les conditions auxquelles cette compagnie a cédé la Terre de Rupert à Sa Majesté."
+      },
+      "35": {
+        "sha256": "43dce060b452bf25991e7aebbe6a985d26a026b6b7503b93ad85579fe68383ae",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          212
+        ],
+        "text": "Et à l'égard de cette partie de la Terre de Rupert et du Territoire du Nord-Ouest qui n'est pas comprise dans la province de Manitoba, il est par le présent décrété, que le lieutenant-gouverneur de la province sera nommé, par commission sous le grand sceau du Canada, comme lieutenant-gouverneur de cette région qui sera dénommée Territoires du Nord-Ouest, et assujétie aux dispositions de l'acte mentionné dans l'article suivant."
+      },
+      "36": {
+        "sha256": "3e2c0a0e1ba7ba357be3cc307e71a5dcd9daf9397f89650a13b105054c7d433f",
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "source_pages": [
+          212
+        ],
+        "text": "Sauf tel que ci-dessus prescrit, l'acte du parlement du Canada, passé durant la dernière session, et intitulé: «Acte concernant le gouvernement provisoire de la Terre de Rupert et du Territoire du Nord-Ouest, après que ces territoires auront été unis au Canada», est par le présent décrété de nouveau, étendu et maintenu en vigueur jusqu'au premier jour de janvier 1871, et jusqu'à la fin de la session du parlement alors suivante."
+      }
+    }
+  }
+}

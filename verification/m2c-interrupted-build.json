@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-12-10T01:38:58.293163+00:00",
+  "exit_code": 143,
+  "result": "Interrupted by SIGTERM; not a successful release gate.",
+  "last_completed_job": "CanadianLaw.JoinedCorpus (24/58)",
+  "lean_error_logged": false,
+  "reason": "Foreground managed process ended; exact signal origin not established. Detached fresh release check follows.",
+  "log": "verification/m2c-interrupted-build.log"
+}

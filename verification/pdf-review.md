@@ -1,13 +1,21 @@
-# M2b final PDF review
+# M2c final PDF review
 
-The final cached-only Tectonic compilation contains **8 pages**. Every page was
-rendered at 100 DPI and its PNG bytes match the inspected final-source preview.
-The author-team reviewers visually checked pages 1–4 and 5–8 respectively;
-the integrating author also inspected earlier layouts and relevant source pages.
-No clipping, overlapping text/tables, missing glyphs or unreadable wrapping was
-observed. Counts, citations and the exact-subset disclaimer were checked.
+The final cached-only Tectonic compilation contains **9 pages**. All pages were
+rendered at 110 DPI and visually inspected by the author team. The integrating
+author inspected pages 1–3 and 5–7, the federal source reviewer inspected page 4,
+and the provincial source reviewer inspected pages 8–9. The latter reviewers
+also checked earlier versions of pages 5–7 before the final layout adjustment.
 
-Final PDF SHA-256: `9101231f1edfd5c0d048224d1ffb4b044748f3df83b571828dd860818b9f50c9`.
-Verified UTC: 2026-12-10T00:30:51.302130+00:00.
+A shortened PEI translation sentence removed a single-word page continuation
+without changing its meaning. The integrating author re-inspected every changed
+page. No clipping, overlap, missing glyphs or unreadable tables were found.
+Counts and the exact-subset disclaimer were checked. The TeX log contains no
+layout or missing-character warnings; existing system Fontconfig warnings did
+not prevent compilation or correct rendering.
+
+Every final release-page PNG is byte-identical to the corresponding inspected
+preview. This is author-team review, not external legal certification.
+
+Final PDF SHA-256: `4ede7fad2c9e97ff10b9577493827296d6f638eb89beaedaaa2fc03fd591990b`.
+Verified UTC: 2026-12-10T01:55:03.222492+00:00.
 Per-page hashes and review scope: `verification/pdf-review.json`.
-This is author-team review, not external legal certification.

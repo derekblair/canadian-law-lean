@@ -1,10 +1,18 @@
 # Canadian constitutional law in Lean 4
 
+M2c narrows Manitoba's source gap but keeps it **pending**: the actual
+pre-repeal wording of RSC1927 c124 ss19–20 remains unpinned. The primary
+revision entries,1875/1877 modifiers and authentic1876 French witness were
+recovered. [The source verdict](M2C-SOURCE-REVIEW.md) records the exact remaining
+link; [the provision ledger](M2C-PROVISION-INVENTORY.md) and
+[mention audit](M2C-MENTION-REVIEW.md) preserve the findings. No Manitoba nodes
+or full-coverage claim are added. Counts and the exact-subset scope below remain.
+
 M2b closes **eight of the nine previously pending documents**. The current corpus
 contains **2,513 provision/version and structural nodes across 31 document
 identities**: 889 unchanged M1 nodes and 1,624 nodes from 28 additional scheduled
 documents. All 30 schedule rows are inventoried; **Manitoba Act, 1870 remains
-pending**, with its precise source and constitutional-reconciliation gaps recorded.
+pending**, with its remaining successor-text gap recorded.
 
 Texts added after M1 are labelled **DERIVED consolidations**, with pinned sources,
 amendment chains, language authority and editorial status qualifications. They
@@ -92,6 +100,6 @@ external steps, not kernel proofs of natural-language interpretation.
 Interpretation remains human.
 
 CanLII returned HTTP 403. The owner expressly substituted the official PDF
-inventory comparison; [BLOCKED.md](BLOCKED.md) retains the superseded access
+inventory comparison; [the source-gate history](data/m2c/prior-source-gates.md) retains the superseded access
 record. The PDF is marked current to January 1, 2024; inventory agreement does
 not establish complete textual identity with the later-modified HTML page.

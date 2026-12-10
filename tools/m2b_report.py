@@ -24,7 +24,8 @@ def main():
     language = Counter(p['language'] for p in nodes)
     pending = [d for d in inventory['documents'] if d['closure_state'] == 'pending']
     theorem = 'section52_ab_exact_closed_subset_coverage' if pending else 'section52_ab_full_document_coverage'
-    faults = len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+|M2B-[\w-]+)', (ROOT / 'FAULTS.md').read_text(), re.M))
+    fault_text = (ROOT / 'FAULTS.md').read_text()
+    faults = len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+|M2B-[\w-]+|M2C-[\w-]+)', fault_text, re.M))
     macros = dict(
         AddedDocuments=counts['additional_closed_documents'], PendingDocuments=len(pending),
         IncludedDocuments=counts['included_document_identities'], ScheduledNodes=len(nodes),
@@ -39,7 +40,8 @@ def main():
         BaselineFaults=mentions.get('fault-reported', 0),
         SourceFiles=len(json.loads((ROOT / 'sources/MANIFEST.json').read_text())['sources']),
         NamedTheorems=len(json.loads((ROOT / 'verification/theorems.json').read_text())),
-        CatalogueFaults=faults, FollowupFaults=faults - 37,
+        CatalogueFaults=faults, FollowupFaults=len(re.findall(r'^## M2B-[\w-]+', fault_text, re.M)),
+        ManitobaFaults=len(re.findall(r'^## M2C-[\w-]+', fault_text, re.M)),
     )
     lines = ['% Generated offline by tools/m2b_report.py.']
     lines += ['\\newcommand{\\' + name + '}{' + f'{value:,}' + '}' for name, value in macros.items()]

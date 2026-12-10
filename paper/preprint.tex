@@ -24,7 +24,7 @@ spans; neither extraction nor finite resolution proves exhaustive discovery
 of natural-language references.}
 \title{A Structural Formalization of Canada's\allowbreak\ Constitution Acts in Lean 4}
 \author{Canadian Law Lean Project}
-\date{Source snapshot: 9 December 2026}
+\date{Source snapshots: 9--10 December 2026 (UTC)}
 
 \begin{document}
 \maketitle
@@ -38,6 +38,9 @@ milestone (M2) adds 20 scheduled documents through explicitly labelled
 derived consolidations from official bases and recorded amendment chains;
 nine scheduled documents were left pending. Milestone 2b closes
 \FollowupClosed{} of those documents after further source-chain audit.
+Milestone 2c substantially narrows the remaining Manitoba source gap, but
+does not admit that document: the actual pre-repeal wording of the 1927
+statutory successor sections 19--20 remains unpinned.
 The joined corpus now contains \IncludedDocuments{} document identities
 and \JoinedNodes{} nodes. The number of scheduled identities still
 pending is \PendingDocuments{}. \CoverageClaim{} The
@@ -261,7 +264,7 @@ position, counts and exact pending links are recorded in
 
 \begin{table}[ht]
 \centering
-\caption{Scope after M2b. Counts include structural nodes and language
+\caption{Scope retained after the M2c source audit. Counts include structural nodes and language
 witnesses; pending documents contribute no provision nodes.}
 \begin{tabular}{lrr}
 \toprule
@@ -280,6 +283,26 @@ Pending scheduled documents & \PendingDocuments & --- \\
 \PendingNarrative{}
 The complete nine-document verdict table is in \path{M2B-COVERAGE.md};
 all thirty schedule identities remain in \path{data/m2-inventory.json}.
+
+The M2c Manitoba investigation obtains the bilingual 1886 transfer clauses
+and repeal-schedule entry, the actual 1906 successor clauses, the direct
+1875 and 1877 federal modifiers, and the authentic French 1876 provincial
+enactment. The 1906 disposal table expressly identifies the Senate chapter
+as Imperial legislation and certain other provisions as beyond Parliament's
+competence. These primary explanations must qualify the modern table's
+shorthand repeal descriptions. Constitutional originals and ordinary statutory
+successors are distinct; the latter's repeal does not by itself delete the former.
+
+The 1927 concordance establishes the mapping from 1906 chapter 99,
+sections 21--22, to 1927 chapter 124, sections 19--20. It does not reproduce
+the successor words. The checked public catalogues and scan routes did not
+supply those two clauses, so the required wording comparison remains open.
+The 59 historical research coordinates and reviewed bilingual transcription
+are source-work artifacts, not additional formal nodes. All thirteen retained
+Manitoba-related mentions, including the eleven carried from M2, are individually
+re-reported in \path{M2C-MENTION-REVIEW.md}. Exact source and access findings
+are in \path{M2C-SOURCE-REVIEW.md}. Full coverage is therefore not claimed;
+the exact-subset theorem and its interpretation boundary are preserved.
 
 The \ScheduledNodes{} scheduled-document nodes comprise
 \ScheduledEnglish{} English and \ScheduledFrench{} French witnesses.
@@ -310,8 +333,8 @@ operation clause. The current Justice table identifies promulgation as
 SI/94-50. A separately labelled secondary-host Gazette scan corroborates
 both languages, with an explicit terminal-punctuation difference.
 This is a derived chain, not an official-host proclamation retrieval.
-The enacted French uses \emph{c\'edule}~\cite{pei1994}; the government explanatory
-summary's \emph{annexe} is not silently substituted.
+The enacted French \emph{c\'edule}~\cite{pei1994} is retained; the explanatory
+summary uses \emph{annexe}.
 
 The natural-resources investigation checks each of the four agreement
 chains separately. Justice Table S cites a Saskatchewan resource Act as
@@ -417,7 +440,8 @@ provincial constitutional additions, retained spent text and uncertain
 status, the Quebec commencement exception, and source-provenance limits.
 The M1 count of 21 is a count of catalogue findings, not 21 invalid laws.
 M2 added 16 separately identified findings. M2b adds
-\FollowupFaults{} further catalogue findings; the total is
+\FollowupFaults{} further catalogue findings and M2c adds
+\ManitobaFaults{}; the total is
 \CatalogueFaults{}. Findings concern source closure, authentic French,
 printed bilingual differences, historical operation, nested reference
 scope and exact residual obligations. Individual retained-mention faults
@@ -434,7 +458,7 @@ dependency. Generators and snapshot checks are kept under \path{tools/};
 the exact count tables belong in \path{PIN-MANIFEST.md} and
 \path{PIN-MANIFEST-M2.md}. A clean build
 and the named-theorem axiom audit in \path{CanadianLaw/Audit.lean} are
-separate from source acquisition and parsing. The M2b release gate requires
+separate from source acquisition and parsing. The release gate requires
 a fresh clean build with exit code zero and audits all \NamedTheorems{}
 public named theorems. The \texttt{\#print axioms} read-back reports only subsets of
 \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound};
