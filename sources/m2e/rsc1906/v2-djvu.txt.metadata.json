@@ -1,0 +1,13 @@
+{
+  "file": "v2-djvu.txt",
+  "url": "https://archive.org/download/revisedstatuteso02cana/revisedstatuteso02cana_djvu.txt",
+  "final_url": "https://dn790008.ca.archive.org/0/items/revisedstatuteso02cana/revisedstatuteso02cana_djvu.txt",
+  "retrieved_utc": "2026-12-10T07:13:48.664420+00:00",
+  "status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "bytes": 2930909,
+  "sha256": "4cdd1d5f6d6ffa6bff1748bc47f49004e1fa24d47d881be039a33cc761d5f9de",
+  "source_note": "Internet Archive OCR full text for RSC 1906 volume II; finding aid only, not the statutory text",
+  "request_method": "GET",
+  "request_body": null
+}

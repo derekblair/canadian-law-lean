@@ -1,0 +1,96 @@
+{
+  "scope": "Internet Archive full-text searches (finding aids). Raw responses are not retained because they embed client network identifiers; queries are reproducible from the URLs.",
+  "searches": [
+    {
+      "query_url": "https://archive.org/services/search/beta/page_production/?user_query=%22undisturbed%20occupancy%20and%20in%20actual%20peaceable%20possession%22&page_type=search_results&page=1&hits_per_page=100&service_backend=fts",
+      "retrieved_utc": "2026-12-10T07:18:41.066442+00:00",
+      "status": 200,
+      "bytes": 21280,
+      "sha256_of_unretained_response": "b087e94d75f919bdf96a316a0d858d113b014b1f4d0e4c6ce4035a827bcad832",
+      "retention": "Raw response NOT retained: the service echoes the requesting client network identifiers in session_context. Only the hit list below is recorded; it is a finding aid, not statutory evidence.",
+      "total_hits": 10,
+      "hits": [
+        {
+          "identifier": "P011713",
+          "year": 1927,
+          "title": "On appeal from the Supreme Court of Canada between the Governor and Company of Adventurers of England trading into Hudson's Bay and the Attorneys-general for the Dominion of Canada & the provinces of Manitoba, Saskatchewan and Alberta",
+          "highlight": [
+            "tenants or agents, were in {{{undisturbed occupancy and in actual peaceable possession}}} of any lands within the"
+          ]
+        },
+        {
+          "identifier": "N024012",
+          "year": null,
+          "title": "On appeal from the Supreme Court of Canada between the Governor and Company of Adventurers of England trading into Hudson's Bay and the Attorneys-General for the Dominion of Canada & the provinces of Manitoba, Saskatchewan and Alberta",
+          "highlight": [
+            "tenants or agents, were in {{{undisturbed occupancy and in actual peaceable possession}}} of any lands within the"
+          ]
+        },
+        {
+          "identifier": "31761117269662",
+          "year": null,
+          "title": "Constitution act",
+          "highlight": [
+            "tenants or agents, were in {{{undisturbed occupancy and in actual peaceable possession}}} of any lands within the"
+          ]
+        },
+        {
+          "identifier": "bwb_Y0-BXP-397",
+          "year": 1943,
+          "title": "British North America act and amendments (1867-1943)",
+          "highlight": [
+            "tenants or agents, were in {{{undisturbed occupancy and in actual peaceable | possession}}} of any lands within the"
+          ]
+        },
+        {
+          "identifier": "31761117269688",
+          "year": null,
+          "title": "Constitution act",
+          "highlight": [
+            "tenants or agents, were in {{{undisturbed occupancy and in actual peaceable possession}}} of any lands within the"
+          ]
+        },
+        {
+          "identifier": "bp_1332670",
+          "year": 1891,
+          "title": "Indian treaties and surrenders, from 1680 to 1890",
+          "highlight": [
+            "hath been and still is in {{{undisturbed occupancy and in actual peaceable possession}}} of the lands hereinafter"
+          ]
+        },
+        {
+          "identifier": "bp_1332670-1",
+          "year": null,
+          "title": "Indian treaties and surrenders, from 1680 to 1890",
+          "highlight": [
+            "hath been and still is in {{{undisturbed occupancy and in actual peaceable possession}}} of the lands hereinafter"
+          ]
+        },
+        {
+          "identifier": "indiantreaties03cana",
+          "year": 1912,
+          "title": "INDIAN TREATIES AND SURRENDERS FROM 1890-1903",
+          "highlight": [
+            "and  still  is  in {{{undisturbed  occupancy  and  in  actual  peaceable  possession}}}  of  the  lands  hereinafter"
+          ]
+        },
+        {
+          "identifier": "indiantreatiessu03cana",
+          "year": 1912,
+          "title": "INDIAN TREATIES AND SURRENDERS FROM 1680-1902, TREATY NUMBERS 281-483",
+          "highlight": [
+            "hath been and still is in {{{undisturbed occupancy and in actual peaceable possession}}} of the lands hereinafter"
+          ]
+        },
+        {
+          "identifier": "canadianconstitu0000unse",
+          "year": 1994,
+          "title": "Canadian constitutional documents consolidated",
+          "highlight": [
+            " agents,  were in  {{{undisturbed  occupancy  and  in  actual  peaceable  possession}}}  of  any  lands  within"
+          ]
+        }
+      ]
+    }
+  ]
+}

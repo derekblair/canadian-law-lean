@@ -1,0 +1,13 @@
+{
+  "file": "31761117269688-djvu.txt",
+  "url": "https://archive.org/download/31761117269688/31761117269688_djvu.txt",
+  "final_url": "https://dn720200.ca.archive.org/0/items/31761117269688/31761117269688_djvu.txt",
+  "retrieved_utc": "2026-12-10T07:19:50.454685+00:00",
+  "status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "bytes": 1186079,
+  "sha256": "a4ce72712beeb038a8e8a68f8996e9e7f2d816a7a28b6c9c8077fe3f55514d85",
+  "source_note": "Internet Archive OCR text of an open U of Toronto constitutional compilation; finding aid only",
+  "request_method": "GET",
+  "request_body": null
+}

@@ -1,0 +1,13 @@
+{
+  "file": "bligh1919-metadata.json",
+  "url": "https://archive.org/metadata/cu31924018104129",
+  "final_url": "https://archive.org/metadata/cu31924018104129",
+  "retrieved_utc": "2026-12-10T07:17:42.557030+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 6458,
+  "sha256": "0cde4180136a242843e8c72e7d3db86429ce0415ebb4f89282554705c523c61d",
+  "source_note": "Internet Archive item metadata: Bligh, Statutory annotations to the Revised Statutes of Canada 1906 (1919); catalogue evidence",
+  "request_method": "GET",
+  "request_body": null
+}

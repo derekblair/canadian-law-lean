@@ -1,0 +1,13 @@
+{
+  "file": "bna1943-n9.jpg",
+  "url": "https://archive.org/download/31761117269662/page/n9.jpg",
+  "final_url": "https://ia600702.us.archive.org/BookReader/BookReaderImages.php?id=31761117269662&itemPath=%2F7%2Fitems%2F31761117269662&server=ia600702.us.archive.org&page=n9.jpg",
+  "retrieved_utc": "2026-12-10T07:21:24.888654+00:00",
+  "status": 200,
+  "content_type": "image/jpeg",
+  "bytes": 804704,
+  "sha256": "e84043b8409263f17c0ca91aa39e0fc62c7ba08af735956696d68ecb215a6942",
+  "source_note": "Page image (Internet Archive leaf index n9) of the official King's Printer compilation bna1943; printed page identified by visual review",
+  "request_method": "GET",
+  "request_body": null
+}

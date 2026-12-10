@@ -1,0 +1,13 @@
+{
+  "file": "index1942b-inside-search.json",
+  "url": "https://ia600405.us.archive.org/fulltext/inside.php?item_id=31761117110775&doc=31761117110775&path=/9/items/31761117110775&q=%22Manitoba%20Supplementary%22",
+  "final_url": "https://ia600405.us.archive.org/fulltext/inside.php?item_id=31761117110775&doc=31761117110775&path=/9/items/31761117110775&q=%22Manitoba%20Supplementary%22",
+  "retrieved_utc": "2026-12-10T07:16:35.111688+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "bytes": 713,
+  "sha256": "d38df05f50ac8e20af2e8fc51c7bd05c2d0849986310cb95a0289b1cd2a5bc6d",
+  "source_note": "Internet Archive in-book OCR search for the Manitoba Supplementary row; navigation aid",
+  "request_method": "GET",
+  "request_body": null
+}

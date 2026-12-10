@@ -1,0 +1,13 @@
+{
+  "file": "bwb_Y0-BXP-397-metadata.json",
+  "url": "https://archive.org/metadata/bwb_Y0-BXP-397",
+  "final_url": "https://archive.org/metadata/bwb_Y0-BXP-397",
+  "retrieved_utc": "2026-12-10T07:19:38.039501+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 10998,
+  "sha256": "d45f67a5836c164fc50201d72f87ab27eef92162ea1e11b8df7172ee4b109e9f",
+  "source_note": "Internet Archive item metadata for a full-text-search candidate witness; catalogue evidence",
+  "request_method": "GET",
+  "request_body": null
+}

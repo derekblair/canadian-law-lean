@@ -1,0 +1,13 @@
+{
+  "file": "canadianconstitu0000unse-metadata.json",
+  "url": "https://archive.org/metadata/canadianconstitu0000unse",
+  "final_url": "https://archive.org/metadata/canadianconstitu0000unse",
+  "retrieved_utc": "2026-12-10T07:19:40.042672+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 12327,
+  "sha256": "e136094d1e15d1c5ad4f9f4273aa1ebb2526a7804eb331d596bf936711b40d1a",
+  "source_note": "Internet Archive item metadata for a full-text-search candidate witness; catalogue evidence",
+  "request_method": "GET",
+  "request_body": null
+}
