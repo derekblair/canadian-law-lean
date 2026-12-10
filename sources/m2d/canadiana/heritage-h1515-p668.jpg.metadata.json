@@ -1,0 +1,13 @@
+{
+  "file": "heritage-h1515-p668.jpg",
+  "url": "https://heritage-iiif-image.canadiana.ca/iiif/2/69429%2fc00k26b5hs2b/full/max/0/default.jpg",
+  "final_url": "https://heritage-iiif-image.canadiana.ca/iiif/2/69429%2fc00k26b5hs2b/full/max/0/default.jpg",
+  "retrieved_utc": "2026-12-10T02:47:33.640225+00:00",
+  "status": 200,
+  "content_type": "image/jpeg",
+  "bytes": 1145868,
+  "sha256": "a5ee91e75443a92764f12e92c8e8abe58870e0597b648f24cd79304632a03ed5",
+  "source_note": "Archival manuscript search hit for Manitoba Supplementary; not yet statutory text witness",
+  "request_method": "GET",
+  "request_body": null
+}

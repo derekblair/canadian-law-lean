@@ -1,0 +1,13 @@
+{
+  "file": "heritage-c12037-manifest.json",
+  "url": "https://heritage-iiif-pres.canadiana.ca/manifest/69429/m0sj19k46g4w",
+  "final_url": "https://heritage-iiif-pres.canadiana.ca/manifest/69429/m0sj19k46g4w",
+  "retrieved_utc": "2026-12-10T02:47:14.148674+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 2397101,
+  "sha256": "667cc06b9ceeb43dca2ef24e4ebda46858f9303ae5db981920156a45c88c16f8",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

@@ -1,0 +1,13 @@
+{
+  "file": "corrected-en1927.html",
+  "url": "https://www.canadiana.ca/search?q0.0=ti%3A%22revised+statutes%22+1927",
+  "final_url": "https://www.canadiana.ca/search?q0.0=ti%3A%22revised+statutes%22+1927",
+  "retrieved_utc": "2026-12-10T02:45:48.753473+00:00",
+  "status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 109079,
+  "sha256": "17efce5dc78ed5b7d6399394bfc703fe7a65cc0ef5a26e4db8aac19041a2ac5d",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

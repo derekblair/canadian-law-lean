@@ -1,0 +1,13 @@
+{
+  "file": "heritage-title.json",
+  "url": "https://heritage-beta.canadiana.ca/catalogue.json?q=%22revised+statutes%22&search_field=all_fields&per_page=100&lang=en",
+  "final_url": "https://heritage-beta.canadiana.ca/catalogue.json?q=%22revised+statutes%22&search_field=all_fields&per_page=100&lang=en",
+  "retrieved_utc": "2026-12-10T02:46:59.573031+00:00",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 404499,
+  "sha256": "b13adcae3cd6af2618cf77eae6c8634b13346d91a75a8aac7e7129115ab0fc37",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

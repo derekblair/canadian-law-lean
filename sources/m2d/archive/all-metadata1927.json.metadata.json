@@ -1,0 +1,13 @@
+{
+  "file": "all-metadata1927.json",
+  "url": "https://archive.org/advancedsearch.php?q=1927+AND+%28%22revised+statutes%22+OR+%22statuts+revises%22%29+AND+Canada&output=json&rows=500&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year",
+  "final_url": "https://archive.org/advancedsearch.php?q=1927+AND+%28%22revised+statutes%22+OR+%22statuts+revises%22%29+AND+Canada&output=json&rows=500&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year",
+  "retrieved_utc": "2026-12-10T02:48:02.058867+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 1564,
+  "sha256": "4abf644887e06a0c905e99ddc01a7c255300313701280306df1b4e65a28005fc",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

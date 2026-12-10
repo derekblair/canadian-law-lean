@@ -1,0 +1,13 @@
+{
+  "file": "turgeon1929-report-response.html",
+  "url": "https://publications.gc.ca/collections/collection_2016/bcp-pco/Z1-1928-1-eng.pdf",
+  "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2Fcollections%2Fcollection_2016%2Fbcp-pco%2FZ1-1928-1-eng.pdf",
+  "retrieved_utc": "2026-12-10T02:48:11.535707+00:00",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 18509,
+  "sha256": "330b5d32f7bcde4eb2d3d192db6fc9ea9e8d409dbfae8870c9107382400a4bf1",
+  "source_note": "HTTP200 archive-notice HTML returned at a PDF URL; NOT the report PDF or statutory text.",
+  "request_method": "GET",
+  "request_body": null
+}

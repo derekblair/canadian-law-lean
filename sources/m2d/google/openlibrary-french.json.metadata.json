@@ -1,0 +1,13 @@
+{
+  "file": "openlibrary-french.json",
+  "url": "https://openlibrary.org/search.json?title=statuts+revises+canada+1927&limit=100&fields=key%2Ctitle%2Cauthor_name%2Cedition_key%2Coclc%2Cia%2Cebook_access",
+  "final_url": "https://openlibrary.org/search.json?title=statuts+revises+canada+1927&limit=100&fields=key%2Ctitle%2Cauthor_name%2Cedition_key%2Coclc%2Cia%2Cebook_access",
+  "retrieved_utc": "2026-12-10T02:47:35.956933+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 1019,
+  "sha256": "179a19110e5977e0764819ccfe7d3d2f5f7e9626344103137f048278b7bef4d4",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

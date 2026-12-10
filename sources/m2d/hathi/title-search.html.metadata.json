@@ -1,0 +1,13 @@
+{
+  "file": "title-search.html",
+  "url": "https://catalog.hathitrust.org/Search/Home?lookfor=revised+statutes+of+canada+1927&type=all&inst=",
+  "final_url": "https://catalog.hathitrust.org/Search/Home?lookfor=revised+statutes+of+canada+1927&type=all&inst=",
+  "retrieved_utc": "2026-12-10T02:46:24.105670+00:00",
+  "status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 5406,
+  "sha256": "cd5270bf4d3bbef2192d4d71d41835a673f312dc36f7a40764fd17953691b783",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

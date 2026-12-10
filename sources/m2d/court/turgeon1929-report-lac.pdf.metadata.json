@@ -1,0 +1,13 @@
+{
+  "file": "turgeon1929-report-lac.pdf",
+  "url": "https://epe.lac-bac.gc.ca/100/200/301/pco-bcp/commissions-ef/turgeon1929-eng/turgeon1929-eng.pdf?nodisclaimer=1",
+  "final_url": "https://epe.lac-bac.gc.ca/100/200/301/pco-bcp/commissions-ef/turgeon1929-eng/turgeon1929-eng.pdf?nodisclaimer=1",
+  "retrieved_utc": "2026-12-10T02:48:24.625342+00:00",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bytes": 2843950,
+  "sha256": "ed630824572bd54d61ea2e326db922495169676428fc31bf035823b82337b049",
+  "source_note": "Actual 47-page1929 Turgeon report from LAC archived PCO collection. OCR search found no c124 or Supplementary Provisions text; not a chapter124 source.",
+  "request_method": "GET",
+  "request_body": null
+}

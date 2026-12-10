@@ -1,0 +1,13 @@
+{
+  "file": "OL16789015M.json",
+  "url": "https://openlibrary.org/books/OL16789015M.json",
+  "final_url": "https://openlibrary.org/books/OL16789015M.json",
+  "retrieved_utc": "2026-12-10T02:47:42.185657+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 706,
+  "sha256": "42004c56ced858f205a70ee52ce0e621c3baeb50e73df61324e357ccfd97d683",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

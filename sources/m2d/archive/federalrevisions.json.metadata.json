@@ -1,0 +1,13 @@
+{
+  "file": "federalrevisions.json",
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22revised+statutes+of+Canada%22%29+OR+title%3A%28%22statuts+revises+du+Canada%22%29&output=json&rows=500&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator",
+  "final_url": "https://archive.org/advancedsearch.php?q=title%3A%28%22revised+statutes+of+Canada%22%29+OR+title%3A%28%22statuts+revises+du+Canada%22%29&output=json&rows=500&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator",
+  "retrieved_utc": "2026-12-10T02:46:10.699251+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 16615,
+  "sha256": "15b652c80d01bd424c026b37e3f92346d2d98febd7e5423081990cd4f3c7f08e",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

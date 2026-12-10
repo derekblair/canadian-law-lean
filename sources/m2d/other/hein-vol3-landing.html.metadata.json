@@ -1,0 +1,13 @@
+{
+  "file": "hein-vol3-landing.html",
+  "url": "https://access.heinonline.com/HOL/LandingPage?div=1&handle=hein.castatutes%2Frsdadac0003&src=home",
+  "final_url": "https://access.heinonline.com/HOL/LandingPage?div=1&handle=hein.castatutes%2Frsdadac0003&src=home",
+  "retrieved_utc": "2026-12-10T02:49:21.458210+00:00",
+  "status": 200,
+  "content_type": "text/html",
+  "bytes": 103623,
+  "sha256": "811e58edc55babaf3bce63c5e83fc109243d3b3da2e9ec4085a0bdcfb44b4131",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

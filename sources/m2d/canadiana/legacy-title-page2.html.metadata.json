@@ -1,0 +1,13 @@
+{
+  "file": "legacy-title-page2.html",
+  "url": "https://www.canadiana.ca/search/general/2?q0.0=ti%3A%22revised+statutes%22",
+  "final_url": "https://www.canadiana.ca/search/general/2?q0.0=ti%3A%22revised+statutes%22",
+  "retrieved_utc": "2026-12-10T02:46:43.744810+00:00",
+  "status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 108614,
+  "sha256": "c9d47651149aca660ab14789aa9f891d8a6ed9adac4cfe4820bec62d8b7392cc",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

@@ -1,0 +1,13 @@
+{
+  "file": "scc33880-documents.json",
+  "url": "https://www.scc-csc.ca/data/case-documents/33880.json",
+  "final_url": "https://www.scc-csc.ca/data/case-documents/33880.json",
+  "retrieved_utc": "2026-12-10T02:47:06.521436+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 255,
+  "sha256": "38c06e682a0c2e2edcc48e6efe2cfd9a8b6dc1e152b596bf782762bee0251ee5",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

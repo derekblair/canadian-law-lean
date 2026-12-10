@@ -1,0 +1,13 @@
+{
+  "file": "beta-statuts-canada.json",
+  "url": "https://www2-beta.canadiana.ca/catalogue.json?q=statuts+Canada&search_field=full_title_tsim&lang=en&per_page=100&sort=year-desc",
+  "final_url": "https://www2-beta.canadiana.ca/catalogue.json?q=statuts+Canada&search_field=full_title_tsim&lang=en&per_page=100&sort=year-desc",
+  "retrieved_utc": "2026-12-10T02:46:43.743602+00:00",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 230472,
+  "sha256": "5d7e1bfcaf9e5670d1cbdb240513a4a01666c0e27a25488acf37b9a71d80dfba",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

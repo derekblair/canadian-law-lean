@@ -1,0 +1,13 @@
+{
+  "file": "saskatchewan1935-report-response.html",
+  "url": "https://publications.gc.ca/collections/collection_2024/bcp-pco/CP32-142-1935-1-1-eng.pdf",
+  "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2Fcollections%2Fcollection_2024%2Fbcp-pco%2FCP32-142-1935-1-1-eng.pdf",
+  "retrieved_utc": "2026-12-10T02:48:11.532822+00:00",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 18557,
+  "sha256": "653291d198d83948783697c96a991397821a0d292a2f80ec31ff704d8dce44f4",
+  "source_note": "HTTP200 archive-notice HTML returned at a PDF URL; NOT the report PDF or statutory text.",
+  "request_method": "GET",
+  "request_body": null
+}

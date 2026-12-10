@@ -1,0 +1,13 @@
+{
+  "file": "publications-manitoba.html",
+  "url": "https://publications.gc.ca/site/eng/search/search.html?ast=%22Manitoba+supplementary%22&results_per_page=100",
+  "final_url": "https://publications.gc.ca/site/eng/search/search.html?ast=%22Manitoba+supplementary%22&results_per_page=100",
+  "retrieved_utc": "2026-12-10T02:47:28.448261+00:00",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 180743,
+  "sha256": "d358024fde181de15bde65efb956b0935a2a57d4f3905f646afd44a1dc2d4dd8",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

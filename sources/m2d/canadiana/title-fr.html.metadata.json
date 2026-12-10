@@ -1,0 +1,11 @@
+{
+  "file": "title-fr.html",
+  "url": "https://www.canadiana.ca/search?q=%22statuts+revis%C3%A9s%22&field=ti",
+  "final_url": "https://www.canadiana.ca/search?q=%22statuts+revis%C3%A9s%22&field=ti",
+  "retrieved_utc": "2026-12-10T02:45:14.859475+00:00",
+  "status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 120973,
+  "sha256": "6359b54830a24361a148bee1842fa5ca383846b784d7b100716deb9a9579c0ec",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed"
+}

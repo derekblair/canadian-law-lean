@@ -1,0 +1,13 @@
+{
+  "file": "OL21831119M.json",
+  "url": "https://openlibrary.org/books/OL21831119M.json",
+  "final_url": "https://openlibrary.org/books/OL21831119M.json",
+  "retrieved_utc": "2026-12-10T02:47:42.186629+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 667,
+  "sha256": "b611ab5b7db5c0ea8efdf12f10e8626533e07585fe0097d6aee26c713a7d1e67",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}
