@@ -1,0 +1,2312 @@
+{
+  "scope": "Hand review of the M2e witness transcriptions. Each OCR cross-check below is re-run by tools/m2e_transcription_checks.py, which fails unless the disagreement counts still equal the reviewed counts, so a changed transcription cannot keep a stale adjudication. Image readings cite the printed page; the witness files map pages to pinned images.",
+  "ocr_crosschecks": [
+    {
+      "witness_file": "data/m2e/text/rsc1906-c99.json",
+      "ocr": "sources/m2e/rsc1906/v2-djvu.txt",
+      "ocr_lines": [
+        69712,
+        70401
+      ],
+      "adjudication": "Every replace and delete is an OCR misreading: the page image agrees with the transcription. Every insert is OCR text with no counterpart in the transcribed string: marginal notes, running heads, folios and specks. No transcribed word lacks support in the image.",
+      "image_confirmations": [
+        {
+          "section": "6",
+          "page": "1762",
+          "point": "end of text and source note",
+          "reading": "Parliament of Canada. | 51 V., c. 33, s. 1."
+        },
+        {
+          "section": "12",
+          "page": "1764",
+          "point": "source note",
+          "reading": "58-59 V. c. 30, s. 3. (no comma after V.)"
+        },
+        {
+          "section": "22",
+          "page": "1766",
+          "point": "commas",
+          "reading": "was, or, that those ... eighty-six, or, if the claim"
+        },
+        {
+          "section": "28",
+          "page": "1768",
+          "point": "end of subsection (3) and source note",
+          "reading": "before the commissioners. | R.S., c. 48, ss. 7 and 8."
+        }
+      ],
+      "transcription_tokens": 4544,
+      "counts": {
+        "replace": 77,
+        "delete": 1,
+        "insert": 98
+      },
+      "disagreements": [
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "An Act respecting the Province of Manitoba . SIIOKT TITLE .",
+          "context": " [...] 1 . This Act may"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "]",
+          "context": "may be cited as the [...] Manitoba Supplementary Provisions Act ."
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Short title .",
+          "context": "cited as the Manitoba Supplementary [...] Provisions Act . 2 ."
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ". INTERPRETATION",
+          "context": "the Manitoba Supplementary Provisions Act [...] . 2 . In this"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Definitions .",
+          "context": "context otherwise requires , — [...] ( a ) ' Province"
+        },
+        {
+          "op": "replace",
+          "transcription": "b",
+          "ocr": "h",
+          "context": "province of Manitoba ; ( [...] ) ' Minister ' means"
+        },
+        {
+          "op": "replace",
+          "transcription": "R",
+          "ocr": "U",
+          "context": "to one person only . [...] . S . , c"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "PAET I . GENERAL .",
+          "context": ", s . 1 . [...] 3 . All Crown lands"
+        },
+        {
+          "op": "replace",
+          "transcription": "which",
+          "ocr": "Avhich",
+          "context": "All Crown lands in Manitoba [...] are shown to the satisfaction"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Swamp lands",
+          "context": "which are shown to the [...] satisfaction of the Dominion Government"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "ProVince",
+          "context": "to be swamp lands , [...] shall be transferred to the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "-",
+          "context": "be swamp lands , shall [...] be transferred to the Province"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Allotment",
+          "context": "not exceeding one hundred and [...] fifty thousand acres , of"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "° ^ i50 , ooo",
+          "context": "quality , shall be selected [...] by the Dominion Government and"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "university . ^",
+          "context": "and granted as an endowment [...] to the University of Manitoba"
+        },
+        {
+          "op": "replace",
+          "transcription": "thousand",
+          "ocr": "thou - Kate of sand",
+          "context": "day of July , one [...] eight hundred and seventy ,"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ", interest",
+          "context": "the first day of March [...] , one thousand eight hundred"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ". Ill 1761 6 . RS . , 1006 . Chap . 99 . Manitoba Supplementary Provisions . Part II . Laws in force in Manitoba",
+          "context": "33 , s . 2 [...] . 6 . Subject to"
+        },
+        {
+          "op": "replace",
+          "transcription": ".",
+          "ocr": ",",
+          "context": "of the Parliament of Canada [...] 51 V . , c"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ". PAET II . Certain road allowances the property of the province . ROADS AND ROAD ALLOWANCES",
+          "context": "33 , s . 1 [...] . 7 . All road"
+        },
+        {
+          "op": "replace",
+          "transcription": "58-59",
+          "ocr": "58-5 ^ 9",
+          "context": "confirmation of the survey . [...] V . , c ."
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Section road",
+          "context": ", s . 1 . [...] 8 . On the survey"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "townsTipr ' \"",
+          "context": "subdivision of any township within [...] the Province , and the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "belonK to the",
+          "context": "of such survey and subdivision [...] of any township , the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Province .",
+          "context": "be notified to the Lieutenant [...] Governor by the Minister ,"
+        },
+        {
+          "op": "replace",
+          "transcription": "township",
+          "ocr": "to - \\ vnship",
+          "context": "section road allowances in such [...] shall become the property of"
+        },
+        {
+          "op": "replace",
+          "transcription": "R",
+          "ocr": "K",
+          "context": "property of the Province . [...] . S . , c"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Roads existing on 15th July . 1870 , may be transferred to the Province .",
+          "context": ", s . 2 . [...] 9 . On the Government"
+        },
+        {
+          "op": "replace",
+          "transcription": "Government",
+          "ocr": "Govermuent",
+          "context": "Canada receiving notice from the [...] of the Province of the"
+        },
+        {
+          "op": "replace",
+          "transcription": "those",
+          "ocr": "thaso",
+          "context": "notice : Provided that except [...] public thoroughfares in the Province"
+        },
+        {
+          "op": "replace",
+          "transcription": "Manitoba",
+          "ocr": "] \\ Ianitoba",
+          "context": "Act of the legislature of [...] , passed in the thirty-fourth"
+        },
+        {
+          "op": "replace",
+          "transcription": "thirty-fourth",
+          "ocr": "thirtyfourth",
+          "context": "Manitoba , passed in the [...] year of Her late Majesty's"
+        },
+        {
+          "op": "replace",
+          "transcription": "public",
+          "ocr": "pul ) lic",
+          "context": ", no such thoroughfare , [...] travelled road or trail as"
+        },
+        {
+          "op": "replace",
+          "transcription": "transferred",
+          "ocr": "trans1702 f erred P . S . , 1006 . Part IT . Manitoba Supplementary Provisions . Chap . 99 . 3 ferred",
+          "context": "trail as hereinbefore mentioned , [...] to the Province , shall"
+        },
+        {
+          "op": "replace",
+          "transcription": "be",
+          "ocr": "l ) e",
+          "context": "to the Province , shall [...] held to have a greater"
+        },
+        {
+          "op": "replace",
+          "transcription": "R",
+          "ocr": "U",
+          "context": ", or ninety-nine feet . [...] . S . , c"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "' >",
+          "context": ", s . 3 . [...] 10 . The Minister shall"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Rf ) ads in the",
+          "context": "laid out , in the [...] survey of the outer two"
+        },
+        {
+          "op": "replace",
+          "transcription": "privilege",
+          "ocr": "] ) rivilege",
+          "context": ", known as the hay [...] , granted or proposed to"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "| ^ \" | | g . ^ ^ ^ °",
+          "context": "as the hay privilege , [...] granted or proposed to be"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "In rear and",
+          "context": "wide in rear of the [...] farms fronting on the Red"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "tain farms ^ ' ^ '",
+          "context": "and Assiniboine rivers , and [...] between the said farms and"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Between the",
+          "context": "in rear of the lots [...] contained in the outer two"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "^ \" j ^ g ^ ^ ^",
+          "context": "miles or hay privilege before [...] mentioned , and between them"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "sections",
+          "context": "the sections , or legal [...] subdivisions thereof , bounding the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "thereVn . * ^",
+          "context": "same , except in cases [...] where the said rear boundary"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Between lots",
+          "context": ", at convenient distances , [...] say every two miles or"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "i ^ iie \" ' ^ ' ^ * ^ ^ ^ ^",
+          "context": "between lots in the said [...] outer two miles , and"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Where to be",
+          "context": "in the last foregoing paragraph [...] shall be laid out between"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "^ '",
+          "context": "lots as the Minister indicates [...] with that view , and"
+        },
+        {
+          "op": "replace",
+          "transcription": "whom",
+          "ocr": "Compensawhom",
+          "context": "been granted , or to [...] it is proposed to grant"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "lands",
+          "context": ", may be compensated by [...] the Minister for the quantity"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Transfer by",
+          "context": "on the report of the [...] Minister , transfer to the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Council ? ' ^ ^ ^",
+          "context": "of the Province , — [...] ( a ) the several"
+        },
+        {
+          "op": "replace",
+          "transcription": "preceding section",
+          "ocr": "precedingsection",
+          "context": "provided for by the last [...] ; ( b ) all"
+        },
+        {
+          "op": "replace",
+          "transcription": "transferred",
+          "ocr": "trans - Land vested ferred",
+          "context": "forming part of any road [...] to the Crown in the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "^ ^ Province . 111 ^ 1763 \" this RS . , 1906 . Chap . 99 . Manitoba Supplementary Provisions . Part II . Road not to be closed or altered without consent of Governor in Council . Opening of colonization roads .",
+          "context": "the Province by or under [...] this Part , or declared"
+        },
+        {
+          "op": "replace",
+          "transcription": "Crown",
+          "ocr": "Cro ^ ^ Ti",
+          "context": "be the property of the [...] in the right of the"
+        },
+        {
+          "op": "replace",
+          "transcription": ".",
+          "ocr": ",",
+          "context": "30 , s . 3 [...] 13 . The Lieutenant Governor"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Keeping open roads heretofore opened .",
+          "context": ", s . 7 . [...] 14 . Until the survey"
+        },
+        {
+          "op": "replace",
+          "transcription": "Until",
+          "ocr": "Lentil",
+          "context": ". 7 . 14 . [...] the survey and transfer to"
+        },
+        {
+          "op": "replace",
+          "transcription": "highway",
+          "ocr": "highw ^ ay",
+          "context": "trail , road allowance , [...] or great highway heretofore used"
+        },
+        {
+          "op": "replace",
+          "transcription": "V",
+          "ocr": "T",
+          "context": "used or opened . 58-59 [...] . , c . 30"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ". Boundaries of roads transferred",
+          "context": "30 , s . 8 [...] . 15 . Except as"
+        },
+        {
+          "op": "replace",
+          "transcription": "Government",
+          "ocr": "Govermnent",
+          "context": "the plan of the Dominion [...] survey thereof , shall thereafter"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ". Certain roads in Winnipeg transferred to the Province . IJoiindariea of such roads",
+          "context": "30 , s . 9 [...] . 16 . All roads"
+        },
+        {
+          "op": "replace",
+          "transcription": "forty-two",
+          "ocr": "fortytwo",
+          "context": "under chapter one hundred and [...] of the Revised Statutes of"
+        },
+        {
+          "op": "replace",
+          "transcription": ".",
+          "ocr": ",",
+          "context": "of the Province . 2 [...] The boundaries and lines of"
+        },
+        {
+          "op": "replace",
+          "transcription": "declared",
+          "ocr": "dechired",
+          "context": "sectional plan , are hereby [...] to be the true boundaries"
+        },
+        {
+          "op": "replace",
+          "transcription": "be",
+          "ocr": "1 ) C",
+          "context": ", are hereby declared to [...] the true boundaries thereof ,"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ";",
+          "context": "hereby declared to be the [...] true boundaries thereof , whether"
+        },
+        {
+          "op": "replace",
+          "transcription": "boundaries",
+          "ocr": "boun ( biries",
+          "context": "declared to be the true [...] thereof , whether or not"
+        },
+        {
+          "op": "replace",
+          "transcription": "are",
+          "ocr": "arc",
+          "context": ", whether or not they [...] the true boundaries and lines"
+        },
+        {
+          "op": "replace",
+          "transcription": "true boundaries",
+          "ocr": "trne l ) Oundaries",
+          "context": "or not they are the [...] and lines according to any"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "1764 17 . U . S . , 1900 . Part III . Manitoba Supplementary Provisions . Chap . 99 .",
+          "context": ", s . 4 . [...] 17 . The Governor in"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Certain other roads pep",
+          "context": "on the report of the [...] Minister transfer to the Crown"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "; „ winnl",
+          "context": "the right of the Province [...] all such roads , trails"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "\" ^ av be",
+          "context": "allowances , highways and great [...] highways as are referred to"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "to ' ^ the ^ ^ ' ^ ^",
+          "context": "last preceding section , and [...] which are shown on any"
+        },
+        {
+          "op": "replace",
+          "transcription": "Winnipeg",
+          "ocr": "AVinnipeg Province ,",
+          "context": "plan of the city of [...] hereafter prepared and confirmed by"
+        },
+        {
+          "op": "replace",
+          "transcription": "forty-two",
+          "ocr": "fortytwo",
+          "context": "under chapter one hundred and [...] of the Revised Statutes of"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Declaration",
+          "context": "may declare the boundaries and [...] lines of any such roads"
+        },
+        {
+          "op": "replace",
+          "transcription": "great",
+          "ocr": "^ ^ . * ° boundgreat",
+          "context": "road allowances , highways and [...] highways , as such boundaries"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Certain",
+          "context": "in the right of the [...] Province taking place under either"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Std . * ° ^ ^",
+          "context": "of the last two preceding [...] sections , all roads ,"
+        },
+        {
+          "op": "replace",
+          "transcription": ",",
+          "ocr": "^",
+          "context": "The sectional plan numbered 7a [...] filed in the Land Titles"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Plan marked",
+          "context": "filed in the Land Titles [...] Office of the district of"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "£ \" ^ ^ ^ ^ f",
+          "context": ", on the twenty-seventh day [...] of June , one thousand"
+        },
+        {
+          "op": "replace",
+          "transcription": "number",
+          "ocr": "num - Office apber",
+          "context": "hundred and ninety-nine , as [...] five hundred and fifty-nine ,"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "p ^ o \" ^ ^ ^ '",
+          "context": "approved , and the boundaries [...] and lines of all roads"
+        },
+        {
+          "op": "replace",
+          "transcription": "highways",
+          "ocr": "highw-ays",
+          "context": "allowances , highways and great [...] , as such boundaries and"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Boundaries",
+          "context": "lines are shown on the [...] said plan , are hereby"
+        },
+        {
+          "op": "replace",
+          "transcription": "Nothing",
+          "ocr": "iN'othing",
+          "context": ". 1 . 20 . [...] in this Part shall affect"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Saving .",
+          "context": "Part shall affect , — [...] ( a ) any right"
+        },
+        {
+          "op": "replace",
+          "transcription": "b",
+          "ocr": "h",
+          "context": "court ; or , ( [...] ) sectional plan number seven"
+        },
+        {
+          "op": "replace",
+          "transcription": "highway",
+          "ocr": "highw ^ ay",
+          "context": "trail , road allowance , [...] or great highway within the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "\"",
+          "context": "the area shown thereon . [...] 58-59 V . , c"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "\"",
+          "context": ". 58-59 V . , [...] c . 30 , s"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "^",
+          "context": ". 30 , s . [...] 10 . 21 . If"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ". \" PAET IIL THE QUIETING OF TITLES",
+          "context": "30 , s . 10 [...] . 21 . If required"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Grants",
+          "context": "of an estate in land [...] in the Province by the"
+        },
+        {
+          "op": "replace",
+          "transcription": "Bay",
+          "ocr": "Bav",
+          "context": "the Province by the Hudson's [...] Company , up to the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "confirmed . 1765 \" ^ eightli R . S . , 1906 . Chap . 99 . Manitoba Supplementary Provisions . Part IIT . Persons in possession . Entitled to grant . Time for claims limited .",
+          "context": "Company , up to the [...] eighth day of March ,"
+        },
+        {
+          "op": "replace",
+          "transcription": "sixty-nine",
+          "ocr": "sixtynine",
+          "context": "one thousand eight hundred and [...] , shall , if such"
+        },
+        {
+          "op": "replace",
+          "transcription": "R",
+          "ocr": "U",
+          "context": "in like manner confirmed . [...] . S . , c"
+        },
+        {
+          "op": "replace",
+          "transcription": "November",
+          "ocr": "J ^ ovember",
+          "context": "before the first day of [...] , one thousand eight hundred"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Commission",
+          "context": ", s . 2 . [...] 23 . The Governor in"
+        },
+        {
+          "op": "replace",
+          "transcription": "a",
+          "ocr": "' Tinted \\ o \" ^",
+          "context": "time to time , issue [...] commission under the Great Seal"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "consider cer -",
+          "context": "to such person or persons [...] as he sees fit ,"
+        },
+        {
+          "op": "replace",
+          "transcription": "to",
+          "ocr": ". tain cases . ^ ^",
+          "context": "a majority of them , [...] investigate such cases as are"
+        },
+        {
+          "op": "replace",
+          "transcription": "—",
+          "ocr": "^",
+          "context": "Minister in respect of , [...] ( a ) all such"
+        },
+        {
+          "op": "replace",
+          "transcription": "24 . The",
+          "ocr": "Rules and ^ ^ ' ' ^ ^ ' ^ ^",
+          "context": ", s . 3 . [...] commissioners may , from time"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "forms may be",
+          "context": "to time , make and [...] establish such rules and forms"
+        },
+        {
+          "op": "replace",
+          "transcription": "rules",
+          "ocr": "rulcs",
+          "context": ", make and establish such [...] and forms , with regard"
+        },
+        {
+          "op": "replace",
+          "transcription": "to be had",
+          "ocr": "prescn w . ^ ^ ^ ^ ^ ^ j ^ ^ ^ j",
+          "context": "with regard to any proceedings [...] before them , and to"
+        },
+        {
+          "op": "replace",
+          "transcription": "R",
+          "ocr": "K",
+          "context": "the purposes of justice . [...] . S . , c"
+        },
+        {
+          "op": "replace",
+          "transcription": ".",
+          "ocr": ", Sittings of",
+          "context": "48 , s . 16 [...] 25 . The sittings of"
+        },
+        {
+          "op": "replace",
+          "transcription": "The",
+          "ocr": "Tlie",
+          "context": ". 16 . 25 . [...] sittings of the commissioners shall"
+        },
+        {
+          "op": "delete",
+          "transcription": "place of",
+          "ocr": "",
+          "context": "shall be held at the [...] the sittings of the county"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "commis - pl ^ ^ . ^ , ^ ^ f \\ \\ ^ ^ ,",
+          "context": "at the place of the [...] sittings of the county court"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "17G6 division R . S . , Hi 06 . Part III . Manitoba Supplementary Provisions . Chap . 99 . 7",
+          "context": "court in each county court [...] division of the Province ,"
+        },
+        {
+          "op": "replace",
+          "transcription": "place",
+          "ocr": "phice",
+          "context": ", and the time and [...] of such sittings , together"
+        },
+        {
+          "op": "replace",
+          "transcription": "such",
+          "ocr": "sucli",
+          "context": "the time and place of [...] sittings , together with a"
+        },
+        {
+          "op": "replace",
+          "transcription": "such",
+          "ocr": "snch",
+          "context": "the time and place of [...] sitting as will best tend"
+        },
+        {
+          "op": "replace",
+          "transcription": "believed",
+          "ocr": "be - List to be lieved",
+          "context": "Part applies , or is [...] to apply , shall ,"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "P ^ ^ P ' ^ red .",
+          "context": "as is necessary , be [...] prepared by the Surveyor General"
+        },
+        {
+          "op": "replace",
+          "transcription": "of",
+          "ocr": "pf",
+          "context": "specify the name or names [...] the person or persons in"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "What it shall",
+          "context": "names of the person or [...] persons in possession , together"
+        },
+        {
+          "op": "replace",
+          "transcription": "part",
+          "ocr": "sp ^ ' ^ ' ^ ypart",
+          "context": "number of the section , [...] of section , range and"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "To be posted",
+          "context": "put up in some conspicuous [...] place in the office of"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "in the office of each [...] of the county courts of"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "^ ^ '",
+          "context": "courts of the Province , [...] and in the office of"
+        },
+        {
+          "op": "replace",
+          "transcription": "No",
+          "ocr": "ISTo",
+          "context": "the commissioners . 3 . [...] claims shall be heard by"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Certificate of",
+          "context": "heard by the commissioners unless [...] a certificate of compliance with"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "' ^ omphance .",
+          "context": "provisions of this section , [...] from the clerk of such"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Fee .",
+          "context": "of the county court and [...] such registrar may each demand"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Preliminary .",
+          "context": "not receive or proceed upon [...] any claim until the person"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Proceedings .",
+          "context": "of the persons , by [...] whom or on whose behalf"
+        },
+        {
+          "op": "replace",
+          "transcription": "best",
+          "ocr": "l ) est",
+          "context": "him , that to the [...] of his knowledge and belief"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Xotice",
+          "context": "of his intention to bring [...] the claim before the commissioners"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Copy ,",
+          "context": "affixed to the affidavit or [...] affirmation . R . S"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "How claim",
+          "context": "devisee or assignee of any [...] claimant , may bring any"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "f ^ rred . ^ ^ ' ^",
+          "context": "adverse or conflicting claim before [...] the commissioners , either personally"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "17G7 \" and E . S . , 1906 . Chap . 99 . Manitoba Supplementary Provisions . Part III . Evidence may be viva voce or written . Certain documents to be evidence .",
+          "context": "by agent or attorney , [...] and produce before the commissioners"
+        },
+        {
+          "op": "replace",
+          "transcription": "them",
+          "ocr": "tliem",
+          "context": ", or copies certified by [...] respectively of documents in their"
+        },
+        {
+          "op": "replace",
+          "transcription": ".",
+          "ocr": ",",
+          "context": "in evidence before the commissioners [...] R . S . ,"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ". Adjournment of proceedings",
+          "context": "ss . 7 and 8 [...] . 29 . The commissioners"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ". Decision , how arrived at . Effect of decision",
+          "context": "48 , s . 12 [...] . 30 . The commissioners"
+        },
+        {
+          "op": "replace",
+          "transcription": "R",
+          "ocr": "E",
+          "context": "the Governor in Council . [...] . S . , c"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Witnesses may be summoned",
+          "context": ", s . 13 . [...] 31 . The commissioners may"
+        },
+        {
+          "op": "replace",
+          "transcription": "attained",
+          "ocr": "And required iittained",
+          "context": "of justice may be better [...] ; and may require such"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "to give",
+          "context": "claimant or person or such [...] witness , to submit to"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "InterroRatories .",
+          "context": ", s . 9 . [...] 32 . The commissioners may"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "17G8 and Pt . S . , 100G . Part III . Maniioha Supplementary Provisions . C | iap . 99 . 9",
+          "context": "in evidence before them ; [...] and may cause commissions to"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Commissions",
+          "context": "be issued for the examination [...] of any witness not resident"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "witnesses",
+          "context": ", and for requiring such [...] witness to produce such books"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "abroad ,",
+          "context": "or other documents as he [...] has in his possession ;"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "in his possession ; and [...] may , in their discretion"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Attendance",
+          "context": "the same power to enforce [...] the attendance of witnesses ,"
+        },
+        {
+          "op": "replace",
+          "transcription": "evidence",
+          "ocr": "evi - ^ % j . ced dence",
+          "context": "to compel them to give [...] , as is vested in"
+        },
+        {
+          "op": "replace",
+          "transcription": "No",
+          "ocr": "ISTo",
+          "context": ". 11 . 34 . [...] letters patent shall issue on"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "When letters",
+          "context": "on any decision and report [...] of the commissioners until after"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "issue \" ™ ^ \" ^",
+          "context": "the expiration of three months [...] from the time when such"
+        },
+        {
+          "op": "replace",
+          "transcription": "was",
+          "ocr": "M ^ as",
+          "context": "the time when such report [...] transmitted to and marked as"
+        },
+        {
+          "op": "replace",
+          "transcription": "marked",
+          "ocr": "mai'ked",
+          "context": "report was transmitted to and [...] as received by the Minister"
+        },
+        {
+          "op": "replace",
+          "transcription": ",",
+          "ocr": "^",
+          "context": ". , c . 48 [...] s . 14 . 35"
+        },
+        {
+          "op": "replace",
+          "transcription": "commissioners",
+          "ocr": "com - Re-hearing , missioners",
+          "context": "such three months , the [...] , or a quorum or"
+        },
+        {
+          "op": "replace",
+          "transcription": "quorum",
+          "ocr": "quormn",
+          "context": "the commissioners , or a [...] or majority of them ,"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "-",
+          "context": ", as to them appears [...] expedient to enable them to"
+        },
+        {
+          "op": "replace",
+          "transcription": "R",
+          "ocr": "U",
+          "context": "and with like effect . [...] . S . , c"
+        },
+        {
+          "op": "replace",
+          "transcription": "c",
+          "ocr": "0",
+          "context": "R . S . , [...] . 48 , s ."
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Right to any",
+          "context": "shall limit the right of [...] the Minister to investigate ,"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "^ ^ ^ ^ ^ i ^ ™ :",
+          "context": "cause to be otherwise investigated [...] than as hereinbefore mentioned ,"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "affected ,",
+          "context": ", such adverse or conflicting [...] claims as aforesaid , and"
+        },
+        {
+          "op": "replace",
+          "transcription": "17",
+          "ocr": "n",
+          "context": ". 48 , s . [...] ."
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "OTTAWA : Printed by Samuel Edward DA \\ ysoN , Law Printer to the King's",
+          "context": ", s . 17 . [...] "
+        }
+      ]
+    },
+    {
+      "witness_file": "data/m2e/text/rsc1927-c124-bna1943.json",
+      "ocr": "sources/m2e/candidates/31761117269662-djvu.txt",
+      "ocr_lines": [
+        18012,
+        18887
+      ],
+      "adjudication": "Every replace and delete is an OCR misreading or a stray speck read as a character; the page image agrees with the transcription. Every insert is a marginal note, running head, folio, the editor's footnote or noise.",
+      "image_confirmations": [
+        {
+          "section": "24",
+          "page": "229",
+          "point": "subsection (3)",
+          "reading": "this section from the clerk (no comma after section)"
+        },
+        {
+          "section": "15",
+          "page": "227",
+          "point": "comma",
+          "reading": "on the report of the Minister, transfer (comma printed; the 1927 print has none)"
+        },
+        {
+          "section": "7",
+          "page": "225",
+          "point": "spelling",
+          "reading": "to have transferred to the Province (the 1927 print has transfered)"
+        },
+        {
+          "section": "9",
+          "page": "226",
+          "point": "end of paragraph (b)",
+          "reading": "such outer two miles;"
+        },
+        {
+          "section": "20",
+          "page": "228",
+          "point": "whole section",
+          "reading": "As transcribed, ending 'provisions of this Part.' with a single full stop."
+        }
+      ],
+      "transcription_tokens": 4416,
+      "counts": {
+        "replace": 49,
+        "delete": 5,
+        "insert": 52
+      },
+      "disagreements": [
+        {
+          "op": "replace",
+          "transcription": "1",
+          "ocr": "THE MANITOBA SUPPLEMENTARY PROVISIONS ACT . R . S . , 1927 , CHAPTER 124 . An Act respecting the Province of Manitoba . ( * * ' ) SHORT TITLE . I",
+          "context": " [...] . This Act may be"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "5",
+          "context": "Provisions Act . R . [...] . , c . 99"
+        },
+        {
+          "op": "replace",
+          "transcription": "1",
+          "ocr": "I . INTERPRETATION",
+          "context": ". 99 , s . [...] . 2 . In this"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "'",
+          "context": "requires , ( a ) [...] \" commissioners \" includes the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "'",
+          "context": ", ( a ) \" [...] commissioners \" includes the commissioner"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "'",
+          "context": "a ) \" commissioners \" [...] includes the commissioner in cases"
+        },
+        {
+          "op": "replace",
+          "transcription": "\"",
+          "ocr": "'",
+          "context": "Interior ; ( c ) [...] Province \" means the provinec"
+        },
+        {
+          "op": "replace",
+          "transcription": "\"",
+          "ocr": "' ?",
+          "context": "( c ) \" Province [...] means the provinec of Manitoba"
+        },
+        {
+          "op": "replace",
+          "transcription": "c . 99 , s . 2",
+          "ocr": "( Cet LY hoe Pate GENERAL",
+          "context": "R . S . , [...] . 3 . An allotment"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "S8",
+          "context": "Dominion Government . R . [...] . , c . 99"
+        },
+        {
+          "op": "replace",
+          "transcription": "5",
+          "ocr": "( 137 ) This Act is a consolidation of the following Acts : — 38 V . , c . 53 ( Land Claims in Manitoba ) , 1875 . 39 V . , c . 20 ( Roads and Road Allowances in Manitoba ) , 1876 . 44 V . , c . 14 ( Boundaries of Manitoba , extension ) , 1881 . 51 V . , c . 33 ( Application of certain laws to Manitoba ) , 1888 . 55-59 V . , c . 30 ( Roads and Road Allowances in Manitoba ) , 1895 . 224 Mamtoba Supplementary Provisions . Pare Ee ROADS AND ROAD ALLOWANCES . ©",
+          "context": ", s . 6 . [...] . All road allowances in"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "_",
+          "context": "allowances in townships surveyed and [...] subdivided , and all road"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "¢",
+          "context": "be vested in the Crown [...] in the right of the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "_",
+          "context": "in townships heretofore surveyed and [...] subdivided , and all road"
+        },
+        {
+          "op": "replace",
+          "transcription": "6",
+          "ocr": "G",
+          "context": ", s . 7 . [...] . On the survey and"
+        },
+        {
+          "op": "replace",
+          "transcription": "Lieutenant-Governor",
+          "ocr": "LieutenantGovernor",
+          "context": "shall be notified to the [...] by the Minister , and"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "%",
+          "context": "s . 8 . 7 [...] . On the Government of"
+        },
+        {
+          "op": "replace",
+          "transcription": "8",
+          "ocr": "$",
+          "context": ", s . 9 . [...] . The Minister shall cause"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "86501 — 15 225 Certain road allowances the property e Province . Section road allowances in townships belong to the Province . Roads existing on 15th July , 1870 , may be transferred to the Province . Roads in the outer two miles . In rear and between certain farms . Between the outer two miles and sections bounding thereon . 226 Between lots in outer two miles . Where to be laid out . Compensation for lands . Transfer by Governor in Council . Land vested j in Province . Road not to be closed or altered without consent of Governor in Council . Opening of colonization roads . Manitoba Supplementary Provisions .",
+          "context": "bounding the same , except [...] in cases where the said"
+        },
+        {
+          "op": "replace",
+          "transcription": "c . 99 , s . 11 . 10",
+          "ocr": "CaO oe las 210",
+          "context": "R . S . , [...] . The unpatented land forming"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "closed up or its direction [...] varied , or any part"
+        },
+        {
+          "op": "replace",
+          "transcription": "R . S . , c . 99 , s . 12 . 11",
+          "ocr": "Ep cm 00 rat 2 : Ei",
+          "context": "shall alone be necessary . [...] . The Lieutenant-Governor of Manitoba"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "'",
+          "context": "Lieutenant-Governor of Manitoba in Council [...] may at any time ,"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "use of any person ; [...] and the Governor in Council"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Manitoba Supplementary Provisions .",
+          "context": "and the Governor in Council [...] may thereafter , on the"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "S8",
+          "context": "the Province . R . [...] . , c . 99"
+        },
+        {
+          "op": "replace",
+          "transcription": ".",
+          "ocr": ":",
+          "context": "c . 99 , s [...] 13 . 12 . Until"
+        },
+        {
+          "op": "replace",
+          "transcription": ".",
+          "ocr": ":",
+          "context": "99 , s . 13 [...] 12 . Until the survey"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ";",
+          "context": ", s . 14 . [...] 13 . Except as hereinafter"
+        },
+        {
+          "op": "replace",
+          "transcription": "this Part",
+          "ocr": "MMiisaParte = t1",
+          "context": "varied under the provisions of [...] . R . S ."
+        },
+        {
+          "op": "delete",
+          "transcription": "R",
+          "ocr": "",
+          "context": "provisions of this Part . [...] . S . , c"
+        },
+        {
+          "op": "delete",
+          "transcription": "S",
+          "ocr": "",
+          "context": "this Part . R . [...] . , c . 99"
+        },
+        {
+          "op": "replace",
+          "transcription": "c .",
+          "ocr": "16 ,",
+          "context": "R . S . , [...] 99 , s . 15"
+        },
+        {
+          "op": "replace",
+          "transcription": "s",
+          "ocr": "8",
+          "context": ", c . 99 , [...] . 15 . 14 ."
+        },
+        {
+          "op": "replace",
+          "transcription": "15",
+          "ocr": "Lo",
+          "context": ". 99 , s . [...] . 14 . All roads"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "and confirmed by the Lieutenant-Governor [...] of Manitoba in Council under"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "the Lieutenant-Governor of Manitoba in [...] Council under chapter one hundred"
+        },
+        {
+          "op": "replace",
+          "transcription": "forty-two",
+          "ocr": "fortytwo",
+          "context": "under chapter one hundred and [...] of the Revised Statutes of"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ":",
+          "context": "boundaries and lines according to [...] any Dominion Government survey thereof"
+        },
+        {
+          "op": "replace",
+          "transcription": "c",
+          "ocr": "¢",
+          "context": "R . S . , [...] . 99 , s ."
+        },
+        {
+          "op": "replace",
+          "transcription": "15",
+          "ocr": "414",
+          "context": ", s . 16 . [...] . The Governor in Council"
+        },
+        {
+          "op": "replace",
+          "transcription": "report of",
+          "ocr": "report-of",
+          "context": "Council may , on the [...] the Minister , transfer to"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "road allowances , highways and [...] great highways as are referred"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "hundred and forty-two of the [...] Revised Statutes of Manitoba 1891"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "in Council may declare the [...] boundaries and lines of any"
+        },
+        {
+          "op": "replace",
+          "transcription": "c",
+          "ocr": "¢",
+          "context": "R . S . , [...] . 99 , s ."
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "58",
+          "context": "remain closed . R . [...] . , c . 99"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "R . S . , [...] c . 99 , s"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "¢",
+          "context": ". S . , c [...] . 99 , s ."
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ",",
+          "context": "S . , c . [...] 99 , s . 18"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": ". 99 , s . [...] 18 . 17 . The"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ". \" 86501 — 154 227 Keeping open roads heretofore opened . Boundaries _ of roads transferred . Certain roads in Winnipeg transferred to the Province . Boundaries of such roads . Certain other roads in Winnipeg may be transferred to the Province . Declaration as to boundaries . Certain roads to be closed . 228 Plan marked 7a in the Land Titles Office approved . Boundaries confirmed . Saving . Grants confirmed . Persons in possession . Entitled to grant . Time for claims limited . Manitoba Supplementary Provisions",
+          "context": "99 , s . 18 [...] . 17 . The sectional"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "5",
+          "context": "survey thereof . R . [...] . , c . 99"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ". ee Wael WAT THE @ UIETING OF TITLES",
+          "context": "99 , s . 20 [...] . 19 . If required"
+        },
+        {
+          "op": "replace",
+          "transcription": "R",
+          "ocr": "RS",
+          "context": "provisions of this Part . [...] . S . , c"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "0199 ) 6",
+          "context": "this Part . R . [...] . , c . 99"
+        },
+        {
+          "op": "delete",
+          "transcription": ", c . 99 , s",
+          "ocr": "",
+          "context": ". R . S . [...] . 22 . 21 ."
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ", Manitoba Supplementary Provisions",
+          "context": "99 , s . 22 [...] . 21 . The Governor"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "229",
+          "context": ", s . 22 . [...] 21 . The Governor in"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Commission",
+          "context": "from time to time , [...] issue a commission under the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "P2 ¥ . Pe4",
+          "context": ", to such person or [...] persons as he sees fit"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "to consider",
+          "context": "them , or a majority [...] of them , to investigate"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Ce ™ @ ! \"",
+          "context": "are referred to them by [...] the Minister in respect of"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "poe",
+          "context": "the Minister in respect of [...] ( a ) all such"
+        },
+        {
+          "op": "replace",
+          "transcription": "R . S .",
+          "ocr": "Hae",
+          "context": "the claims respectively relate . [...] , c . 99 ,"
+        },
+        {
+          "op": "replace",
+          "transcription": "c . 99 , s . 23",
+          "ocr": "2 Ce U9 ) seo",
+          "context": "R . S . , [...] . 22 . The commissioners"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Rules'and",
+          "context": "time to time , make [...] and establish such rules and"
+        },
+        {
+          "op": "replace",
+          "transcription": "proceedings",
+          "ocr": "pro - forms may ceedings",
+          "context": ", with regard to any [...] to be had before them"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Rupa by",
+          "context": "to such notices , papers [...] and other documents as are"
+        },
+        {
+          "op": "replace",
+          "transcription": "such",
+          "ocr": "suc",
+          "context": "required in the conduct of [...] proceedings , as to them"
+        },
+        {
+          "op": "replace",
+          "transcription": "23",
+          "ocr": "238",
+          "context": ", s . 24 . [...] . The sittings of the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Sittings of",
+          "context": "commissioners shall be held at [...] the place of the sittings"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "ed a |",
+          "context": "county court in each county [...] court division of the Province"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "5",
+          "context": "the same . R . [...] . , c . 99"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "List to be",
+          "context": "Part applies , or is [...] believed to apply , shall"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Prepared .",
+          "context": ", as is necessary , [...] be prepared by the Surveyor"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "What it _",
+          "context": "of the person or persons [...] in possession , together with"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "* # ! ! specify .",
+          "context": "the section , part of [...] section , range and number"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "To be",
+          "context": "put up in some conspicuous [...] place in the office of"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Posted up .",
+          "context": "courts of the Province , [...] and in the office of"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Certificate",
+          "context": "heard by the commissioners unless [...] a certificate of compliance with"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "° i",
+          "context": "the provisions of this section [...] from the clerk of such"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "\" Pe",
+          "context": "such registrar , is produced [...] to the commissioners . 4"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Fee .",
+          "context": "clerk of the county court [...] and such registrar may each"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ". 230 Preliminary proceedings . Affidavit . Notice . Copy . How claim may be , preferred . Evidence may be viva voce or written . Certain documents to be ! gi su evidence . Adjournment of proceedings . Decision , how arrived at . Effect of decision . Witnesses may be summoned . Manitoba Supplementary Provisions",
+          "context": "99 , s . 26 [...] . 25 . The commissioners"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "5S",
+          "context": "the commissioners . R . [...] . , c . 99"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "'",
+          "context": "legal rules of evidence . [...] 2 . The commissioners shall"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "S8",
+          "context": "in Council . R . [...] . , c . 99"
+        },
+        {
+          "op": "replace",
+          "transcription": "c",
+          "ocr": "ec",
+          "context": "R . S . , [...] . 99 , s ."
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "'",
+          "context": "before them , by summons [...] under the hand of any"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Manitoba Supplementary Provisions .",
+          "context": "the case , or any [...] other person whom they deem"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "S8",
+          "context": "the commission . R . [...] . , c . 99"
+        },
+        {
+          "op": "replace",
+          "transcription": "31",
+          "ocr": "21",
+          "context": ", s . 32 . [...] . The commissioners shall have"
+        },
+        {
+          "op": "replace",
+          "transcription": "s",
+          "ocr": "8",
+          "context": ", c . 99 . [...] . 33 . 32 ."
+        },
+        {
+          "op": "replace",
+          "transcription": "like effect",
+          "ocr": "likeetiect",
+          "context": "been made , and with [...] . R . S ."
+        },
+        {
+          "op": "replace",
+          "transcription": "R",
+          "ocr": "Ris",
+          "context": "and with like effect . [...] . S . , c"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "Cauu",
+          "context": "like effect . R . [...] . , c . 99"
+        },
+        {
+          "op": "delete",
+          "transcription": ", c . 99 ,",
+          "ocr": "",
+          "context": ". R . S . [...] s . 35 . 34"
+        },
+        {
+          "op": "replace",
+          "transcription": "35 .",
+          "ocr": "o03",
+          "context": ". 99 , s . [...] 34 . Nothing in this"
+        },
+        {
+          "op": "replace",
+          "transcription": "R",
+          "ocr": "Rip",
+          "context": "to be entitled thereto . [...] . S . , c"
+        },
+        {
+          "op": "replace",
+          "transcription": "S .",
+          "ocr": "¢",
+          "context": "entitled thereto . R . [...] , c . 99 ,"
+        },
+        {
+          "op": "delete",
+          "transcription": "c",
+          "ocr": "",
+          "context": "R . S . , [...] . 99 , s ."
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "; . 8",
+          "context": ". , c . 99 [...] , s . 36 ."
+        },
+        {
+          "op": "replace",
+          "transcription": "s",
+          "ocr": "36 , 231 And required to give evidence",
+          "context": ", c . 99 , [...] . 36 ."
+        },
+        {
+          "op": "replace",
+          "transcription": "36",
+          "ocr": "Interrogatories",
+          "context": ". 99 , s . [...] ."
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Commissions to examine witnesses abroad . Attendance may be enforced . When letters patent may issue . Re-hearing . Right to any other procedure not affected . Preamble . Short title . Agreements with the provinces . Annual amount of compensation . THE DOMINION-PROVINCIAL TAXATION",
+          "context": ", s . 36 . [...] "
+        }
+      ]
+    },
+    {
+      "witness_file": "data/m2e/text/rsc1927-c124-bna1943.json",
+      "ocr": "sources/m2e/candidates/31761117269688-djvu.txt",
+      "ocr_lines": [
+        15171,
+        17421
+      ],
+      "role": "OCR of the 1948 edition (IA 31761117269688, pp. 186-193) against the 1943 transcription",
+      "adjudication": "Every disagreement is an OCR misreading, a layout intrusion (headings, running heads, marginal notes, folios, the 1948 editor's footnotes and commentary at the end of the chapter) or a speck, except the two text readings checked on the 1948 images below, both of which agree with the 1943 transcription.",
+      "image_confirmations": [
+        {
+          "section": "2",
+          "page": "186",
+          "point": "paragraph (c)",
+          "reading": "the provinec of Manitoba (OCR: provinee)"
+        },
+        {
+          "section": "12",
+          "page": "189",
+          "point": "last word",
+          "reading": "heretofore used or opened. (lower case; OCR: Opened)"
+        },
+        {
+          "section": "20",
+          "page": "190",
+          "point": "final full stop",
+          "reading": "this Part. (the OCR's second dot is one of the specks this page shows at many line ends; the 1943 print has one full stop)"
+        },
+        {
+          "section": "21",
+          "page": "191",
+          "point": "source note",
+          "reading": "R.S., c. 99, s. 23. (OCR dropped it)"
+        },
+        {
+          "section": "34",
+          "page": "193",
+          "point": "source note",
+          "reading": "R.S., c. 99, s. 36. (OCR aligned it with the editor's commentary)"
+        }
+      ],
+      "transcription_tokens": 4416,
+      "counts": {
+        "replace": 57,
+        "delete": 3,
+        "insert": 16
+      },
+      "disagreements": [
+        {
+          "op": "replace",
+          "transcription": "1",
+          "ocr": "THE MANITOBA SUPPLEMENTARY PROVISIONS ACT . R . S . , 1927 , CHAPTER 124 . An Act respecting the Province of Manitoba . ( ! * ) SHORT TITLE . I",
+          "context": " [...] . This Act may be"
+        },
+        {
+          "op": "replace",
+          "transcription": "c",
+          "ocr": "¢",
+          "context": "R . S . , [...] . 99 , s ."
+        },
+        {
+          "op": "replace",
+          "transcription": "2",
+          "ocr": "INTERPRETATION . ~",
+          "context": ", s . 1 . [...] . In this Act ,"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "?",
+          "context": "c ) \" Province \" [...] means the provinec of Manitoba"
+        },
+        {
+          "op": "replace",
+          "transcription": "provinec",
+          "ocr": "provinee",
+          "context": "\" Province \" means the [...] of Manitoba . R ."
+        },
+        {
+          "op": "replace",
+          "transcription": "R",
+          "ocr": "RSs c ; 99 ; si2 : CAR et GENERAL",
+          "context": "the provinec of Manitoba . [...] . S . , c"
+        },
+        {
+          "op": "replace",
+          "transcription": "S . , c . 99 , s . 2 . 3",
+          "ocr": "%",
+          "context": "of Manitoba . R . [...] . An allotment of land"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "5",
+          "context": "of Canada . R . [...] . , c . 99"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ". ne ( 145 ) This Act is a consolidation of the following Acts : — 38 V . , c . 53 ( Land Claims in Manitoba ) , 1875 . 39 V . , c . 20 ( Roads and Road Allowances in Manitoba ) , 1876 . 44 V . , ec . 14 ( Boundaries of Manitoba , extension ) , 1881 . 51 V . , c . 33 ( Application of certain laws to Manitoba ) , 1888 . 58-59 V . , ec . 30 ( Roads and Road Allowances in Manitoba ) , 1895 . The Manitoba Legislature had introduced English law as of July 15th , 1870 in respect of matters within the jurisdiction of the Legislature ' ' so far as the same can be made applicable ' ' to such matters in the Province . A decision of the Manitoba Court in December , 1887 left some uncertainty whether English law as of 1670 or 1864 was the law applicable in the area of that province before the Union and therefore uncertainty as to the English law applicable in Manitoba , in respect of matters within the jurisdiction of the Parliament of Canada . Parliament responded in 1888 by passing sec . 4 above . ( See Walker v . Walker , 1918 , 2 W . W . R . 233 , 28 M . R . 495 ( Court of Appeal ) ; 1919 , 2 W . W . R . 935 , A . C . 947 , 88 L . J . P . C . 156 ) . See also : Memorandum on page 184 . 186 Manitoba Supplementary Provisions . PART Ll : ROADS AND ROAD ALLOWANCES",
+          "context": "99 , s . 6 [...] . 5 . All road"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "_",
+          "context": "in townships heretofore surveyed and [...] subdivided , and all road"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "5",
+          "context": "the survey . R . [...] . , c . 99"
+        },
+        {
+          "op": "replace",
+          "transcription": "6",
+          "ocr": "G",
+          "context": ", s . 7 . [...] . On the survey and"
+        },
+        {
+          "op": "replace",
+          "transcription": "Lieutenant-Governor",
+          "ocr": "LieutenantGovernor",
+          "context": "shall be notified to the [...] by the Minister , and"
+        },
+        {
+          "op": "delete",
+          "transcription": "7",
+          "ocr": "",
+          "context": ", s . 8 . [...] . On the Government of"
+        },
+        {
+          "op": "replace",
+          "transcription": "8",
+          "ocr": "® &",
+          "context": ", s . 9 . [...] . The Minister shall cause"
+        },
+        {
+          "op": "replace",
+          "transcription": "granted",
+          "ocr": "eranted",
+          "context": "as the hay privilege , [...] or proposed to be granted"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "187 Certain road allowances the property of the Province . Section road allowances in townships belong to the Province . Roads existing on 15th July , 1870 , may be transferred to the Province . Roads in the outer two miles . In rear and between certain farms . Between the outer two miles and sections bounding thereon . 188 Between lots in outer two miles . Where to be laid out . Compensation for lands . Transfer by Governor in Council . Land vested in Province . Road not to be closed or altered without consent of Governor in Council . Opening of colonization roads . Manitoba Supplementary Provisions .",
+          "context": "bounding the same , except [...] in cases where the said"
+        },
+        {
+          "op": "replace",
+          "transcription": "whom",
+          "ocr": "whem",
+          "context": "been granted , or to [...] it is proposed to grant"
+        },
+        {
+          "op": "replace",
+          "transcription": "c",
+          "ocr": "¢",
+          "context": "R . S . , [...] . 99 , s ."
+        },
+        {
+          "op": "replace",
+          "transcription": "9",
+          "ocr": "%",
+          "context": ", s . 10 . [...] . The Governor in Council"
+        },
+        {
+          "op": "replace",
+          "transcription": "c . 99 , s . 11 . 10",
+          "ocr": "CG ese Lie i @",
+          "context": "R . S . , [...] . The unpatented land forming"
+        },
+        {
+          "op": "replace",
+          "transcription": "road",
+          "ocr": "read",
+          "context": "the case of any such [...] situate within the limits of"
+        },
+        {
+          "op": "replace",
+          "transcription": "be",
+          "ocr": "he",
+          "context": "Lieutenant-Governor in Council shall alone [...] necessary . R . S"
+        },
+        {
+          "op": "replace",
+          "transcription": "R . S . , c",
+          "ocr": "B83",
+          "context": "shall alone be necessary . [...] . 99 , s ."
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "°",
+          "context": ", c . 99 , [...] s . 12 . 11"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ":",
+          "context": ". 99 , s . [...] 12 . 11 . The"
+        },
+        {
+          "op": "replace",
+          "transcription": ". 11",
+          "ocr": ": HH",
+          "context": "99 , s . 12 [...] . The Lieutenant-Governor of Manitoba"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "the Governor in Council , [...] where it is deemed advisable"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Manitoba Supplementary Provisions .",
+          "context": "and the Governor in Council [...] may thereafter , on the"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "5",
+          "context": "the Province . R . [...] . , c . 99"
+        },
+        {
+          "op": "replace",
+          "transcription": "opened",
+          "ocr": "Opened",
+          "context": "great highway heretofore used or [...] . R . S ."
+        },
+        {
+          "op": "replace",
+          "transcription": "R . S",
+          "ocr": "ahi5",
+          "context": "heretofore used or opened . [...] . , c . 99"
+        },
+        {
+          "op": "replace",
+          "transcription": "c .",
+          "ocr": "¢ :",
+          "context": "R . S . , [...] 99 , s . 14"
+        },
+        {
+          "op": "replace",
+          "transcription": "s",
+          "ocr": "8 .",
+          "context": ", c . 99 , [...] . 14 . 13 ."
+        },
+        {
+          "op": "replace",
+          "transcription": ". 13",
+          "ocr": ", 138",
+          "context": "99 , s . 14 [...] . Except as hereinafter provided"
+        },
+        {
+          "op": "replace",
+          "transcription": "this Part . R . S .",
+          "ocr": "eee Avie Mas",
+          "context": "varied under the provisions of [...] , c . 99 ,"
+        },
+        {
+          "op": "replace",
+          "transcription": "c . 99 , s . 15 . 14",
+          "ocr": "Cao pee LO 24",
+          "context": "R . S . , [...] . All roads , trails"
+        },
+        {
+          "op": "replace",
+          "transcription": "roads",
+          "ocr": "reads",
+          "context": "15 . 14 . All [...] , trails , road allowances"
+        },
+        {
+          "op": "replace",
+          "transcription": "forty-two",
+          "ocr": "fortytwo",
+          "context": "under chapter one hundred and [...] of the Revised Statutes of"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "_",
+          "context": "are the true boundaries and [...] lines according to any Dominion"
+        },
+        {
+          "op": "replace",
+          "transcription": "R . S .",
+          "ocr": "Ha G5",
+          "context": "Dominion Government survey thereof . [...] , c . 99 ,"
+        },
+        {
+          "op": "replace",
+          "transcription": "c . 99 , s . 17",
+          "ocr": "90sss2 4 (",
+          "context": "R . S . , [...] . 16 . Upon the"
+        },
+        {
+          "op": "replace",
+          "transcription": "17",
+          "ocr": "189 Keeping open roads heretofore opened . Boundaries of roads transferred . Certain roads in Winnipeg transferred to the Province . Boundaries of such roads . Certain other roads in Winnipeg may be transferred to the Province . Declaration as to boundaries . Certain roads to be closed . 190 Plan marked 7a in the Land Titles Office approved . Boundaries confirmed . Saving . Grants confirmed . Persons in possession . Entitled to grant . Time for claims limited . Manitoba Supplementary Provisions . i",
+          "context": ", s . 18 . [...] . The sectional plan numbered"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "8",
+          "context": "survey thereof . R . [...] . , c . 99"
+        },
+        {
+          "op": "delete",
+          "transcription": "( b )",
+          "ocr": "",
+          "context": "any such court ; or [...] sectional plan number seven of"
+        },
+        {
+          "op": "replace",
+          "transcription": "19",
+          "ocr": "( b ) PART III . THE QUIETING OF TITLES . 49 %",
+          "context": ", s . 20 . [...] . If required by the"
+        },
+        {
+          "op": "replace",
+          "transcription": "20",
+          "ocr": "2 @",
+          "context": ", s . 21 . [...] . Every person who satisfactorily"
+        },
+        {
+          "op": "replace",
+          "transcription": "who",
+          "ocr": "wha .",
+          "context": "hundred and seventy , and [...] made application for letters patent"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "provisions of this Part . [...] R . S . ,"
+        },
+        {
+          "op": "replace",
+          "transcription": "21",
+          "ocr": "Manitoba Supplementary Provisions . 24",
+          "context": ", s . 22 . [...] . The Governor in Council"
+        },
+        {
+          "op": "replace",
+          "transcription": "a",
+          "ocr": "@",
+          "context": "time to time , issue [...] commission under the Great Seal"
+        },
+        {
+          "op": "replace",
+          "transcription": "to",
+          "ocr": "tu",
+          "context": "opinion , the patent ought [...] issue for the lands to"
+        },
+        {
+          "op": "replace",
+          "transcription": "R",
+          "ocr": "Has : 7 O09",
+          "context": "the claims respectively relate . [...] . S . , c"
+        },
+        {
+          "op": "replace",
+          "transcription": "S .",
+          "ocr": "S212",
+          "context": "respectively relate . R . [...] , c . 99 ,"
+        },
+        {
+          "op": "delete",
+          "transcription": "c . 99 , s . 23 .",
+          "ocr": "",
+          "context": "R . S . , [...] 22 . The commissioners may"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "had before them , and [...] to such notices , papers"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "8",
+          "context": "of justice . R . [...] . , c . 99"
+        },
+        {
+          "op": "replace",
+          "transcription": "s",
+          "ocr": "8",
+          "context": ", c . 99 , [...] . 25 . 24 ."
+        },
+        {
+          "op": "replace",
+          "transcription": "25",
+          "ocr": "191 Commission may be appointed to consider certain eases . Rules and forms may be prescribed . Sittings of the commissioners . List to be prepared , What it shall specify . To be posted up . Certificate of compliance . Fee 192 Preliminary proceedings . Affidavit . Notice . Copy . How claim may be preferred . Evidence may be viva voce or written . Certain documents to be evidence . Adjournment of proceedings . Decision , how arrived at . Effect of decision . Witnesses may be summoned . Manitoba Supplementary Provisions . %",
+          "context": ", s . 26 . [...] . The commissioners shall not"
+        },
+        {
+          "op": "replace",
+          "transcription": "is",
+          "ocr": "js",
+          "context": "on whose behalf the claim [...] made , has made and"
+        },
+        {
+          "op": "replace",
+          "transcription": "of",
+          "ocr": "cf",
+          "context": "that he is not aware [...] any adverse claims , and"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "~",
+          "context": "his claim and of his [...] intention to bring the claim"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "5S",
+          "context": "or affirmation . R . [...] . , c . 99"
+        },
+        {
+          "op": "replace",
+          "transcription": "26",
+          "ocr": "< 6",
+          "context": ", s . 27 . [...] . The claimant or the"
+        },
+        {
+          "op": "replace",
+          "transcription": "S",
+          "ocr": "8",
+          "context": "the commissioners . R . [...] . , c . 99"
+        },
+        {
+          "op": "replace",
+          "transcription": "c",
+          "ocr": "¢",
+          "context": "R . S . , [...] . 99 , s ."
+        },
+        {
+          "op": "replace",
+          "transcription": "27",
+          "ocr": "2",
+          "context": ", s . 28 . [...] . The commissioners may defer"
+        },
+        {
+          "op": "replace",
+          "transcription": "c",
+          "ocr": "¢",
+          "context": "R . S . , [...] . 99 , s ."
+        },
+        {
+          "op": "replace",
+          "transcription": "c",
+          "ocr": "¢",
+          "context": "R . S . , [...] . 99 , s ."
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Mamitoba Supplementary Provisions .",
+          "context": "the case , or any [...] other person whom they deem"
+        },
+        {
+          "op": "replace",
+          "transcription": "31",
+          "ocr": "3",
+          "context": ", s . 32 . [...] . The commissioners shall have"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "R'S . , 6 . 99 ; 8 : 30 . 18955 — 13 193 And required to give evidence . Interrogatories . Commissions to examine witnesses abroad . Attendance may be enforced . When letters patent may issue . Re-hearing . Right to any other procedure not affected . Preamble . Short title . Province of Alberta formed ; its boundaries . THE ALBERTA ACT . ( \" ) 4-5 EDWARD VII , CHAPTER 3 . An Act to establish and provide for the Government of the Province of Alberta . [ Assented to 20th July , 1905 . ] WHEREAS in and by the British North America Act , 1871 , being chapter 28 of the Acts of the Parliament of the United Kingdom passed in the session thereof held in the 34th and 35th years of the reign of Her late Majesty Queen Victoria , it is enacted that the Parliament of Canada may from time to time establish new provinces in any territories forming for the time being part of the Dominion of Canada , but not included in any province thereof , and may , at the time of such establishment , make provision for the constitution and administration of any such province , and for the passing of laws for the peace , order and good government of such province , and for its representation in the said Parliament of Canada ; And whereas it is expedient to establish as a province the territory hereinafter described , and to make provision for the government thereof and the representation thereof in the Parliament of Canada : Therefore ' His Majesty , by and with the advice and consent of the Senate and House of Commons of Canada , enacts as follows : — EZ . This Act may be cited as the Alberta Act . ( 147 ) 2 . The territory comprised within the following boundaries , that is to say , — commencing at the intersection of the international boundary dividing Canada from the United States of America by the fourth meridian in the system of Dominion | land surveys ; thence westerly along the said international boundary to the eastern boundary of the province of British Columbia ; thence northerly along the said eastern boundary of the province of British Columbia to the northeast corner of the said province ; thence easterly along the parallel of the sixtieth degree of north latitude to the fourth meridian in the system of Dominion lands surveys as the same may be hereafter defined in accordance with the said system ; thence southerly along the said fourth meridian to the point of commencement , — is hereby established as a province of the Dominion of Canada , to be called and known as the province of Alberta . ( 148 ) ( 446 ) This is the Constitutional Act of Alberta . Alberta like Manitoba and Saskatchewan was carved out of Rupert's Land and the Northwest Territories . The provisions in this Act are similar to those in the Orders in Council . Alberta , through this Act is made subject to the provisions of the B . N . A . Act , 1867 , which applies to it as if it had been one of the original provinces . For ' ' The North-West Territories Act , ' ' chapter 50 of the Revised Statutes of Canada , 1886 , as amended up to the first day of September , 1905 , the date of the coming into force of the Alberta Act , see Revised Statutes of Alberta , 1922 , Vol . IV , p . 2849 . ( 147 ) gals Act has not been consolidated or repealed by the Statute Revisions of 1906 or 1927 . ( 148 ) See Alberta-British Columbia Boundary Act , 1932 , c . 5 ( Canada ) and also The Alberta British Columbia Boundary Act , chapter 6 of the statutes of 1931 , of Alberta , and The Alberta-Saskatchewan Boundary Act , chapter 96 of the statutes of 1939 of Alberta . 194 Alberta Act . 3 . The provisions of the British North America Acts , 1867 to 1886 , shall apply to the province of Alberta in the same way and to the like extent as they apply to the provinces heretofore comprised in the Dominion , as if the said province of Alberta had been one of the provinces originally united , except in so far as varied by this Act and except such provisions as are in terms made , or by reasonable intendment , may be held to be specially applicable to or only to affect one or more and not the whole of the said provinces . 4 . The said province shall be represented in the Senate of Canada by four members : Provided that such representation may , after the completion of the next decennial census , be from time to time increased to six by the Parliament of Canada . ( 14 ° ) ® . The said province and the province of Saskatchewan shall , until the termination of the Parliament of Canada existing at the time of the first readjustment hereinafter provided for , continue to be represented in the House of Commons as provided by chapter 60 of the statutes of 1903 , each of the electoral districts defined in that part of the schedule to the said Act which relates to the Northwest Territories , whether such district is wholly in one of the said provinces , or partly in one and partly in the other of them , being represented by one member . ( 5 ° ) 6 . Upon the completion of the next quinquennial census for the said province , the representation thereof shall forthwith be readjusted by the Parliament of Canada in such manner that there shall be assigned to the said province such a number of members as will bear the same proportion to the number of its population ascertained at such quinquennial census as the number sixty-five bears to the number of the population of Quebec as ascertained at the then last decennial census : and in the computation of the number of members for the said province a fractional part not exceeding one-half of the whole number requisite for entitling the province to a member shall be disregarded , and a fractional part exceeding one-half of that number shall be deemed equivalent to the whole number , and such readjustment shall take effect upon the termination of the Parliament then existing . 2 . The representation of the said province shall thereafter be readjusted from . time to time according to the provisions of section 51 of the British North America Act , 1867 . ( 154 ) ' ¢ . Until the Parliament of Canada otherwise provides , the qualifications of voters for the election of members of the House of Commons and the proceedings at and in connection with elections of such members shall , mutatis mutandis , be those prescribed by law at the time this Act comes into force with respect of such elections in the Northwest Territories . ( 149 ) Alberta , like the three other western provinces , has now six senators . See ante , s . 1 of The British North America Act , 1915 . [ 5-6 George V , chapter 45 . ] ( 150 ) According to The Representation Act , 1933 ( which is unchanged so far as Alberta is concerned by the census of 1941 ) the representation of Alberta is fixed at seventeen . _ ( 51 ) Representation in the House of Commons is governed by section 51 of the British North America Act , 1867 . See also section 51A as amended by the British North America Act , 1915 . 18955 — 134 195 B . N . A . Acts , 1867 to 1886 , to apply . Representation in the Senate . Representation in the House of Commons . Readjustment after next quinquennial census . Subsequent readjustments . Election of members House of Commons . 196 Executive Council . Seat of Government . Powers of LieutenantGovernor and Council . Great Seal . Legislature . Legislative Assembly . Election of members of Assembly . Alberta Act . ® . The Executive Council of the said province shall be composed of such persons , under such designations , as the Lieutenant-Governor from time to time thinks fit . 9 . Unless and until the Lieutenant-Governor in Council of the said province otherwise directs , by proclamation under the Great Seal , the seat of government of the said province shall be at Edmonton . 10 . All powers , authorities and functions which under any law were before the coming into force of this Act vested in or exercisable by the Lieutenant-Governor of the Northwest Territories , with the advice , or with the advice and consent , of the Executive Council thereof , or in conjunction with that Council or with any member or members thereof , or by the said Lieutenant-Governor individually , shall , so far as they are capable of being exercised after the coming into force of this Act in relation to the government of the said province , be vested in and shall or may be exercised by the LieutenantGovernor of the said province , with the advice or with the advice and consent of , or in conjunction with , the Executive Council of the said province or any member or members thereof , or by the Lieutenant-Governor individually , as the case requires , subject nevertheless to be abolished or altered by the Legislature of the said province . UL . The Lieutenant-Governor in Council shall , as soon as may be after this Act comes into force , adopt and provide a Great Seal of the said province , and may , from time to time , change such seal . 412 . There shall be a Legislature for the said province consisting of the Lieutenant-Governor and one House to be styled the Legislative Assembly of Alberta . 18 . Until the said Legislature otherwise provides , the Legislative Assembly shall be composed of twenty-five members , to be elected to represent the electoral divisions defined in the schedule to this Act . ( 2 ? ) WA . Until the said Legislature otherwise determines , all the provisions of the law with regard to the constitution of the Legislative Assembly of the Northwest Territories and the election of members thereof shall apply , mutatis mutandis , to the Legislative Assembly of the said province and the elections of members thereof respectively . ( 1 ° ? ) ( 482 ) By section 2 of The Legislative Assembly Act , chapter 3 of the Revised Statutes of Alberta , 1922 , the Legislative Assembly was declared to be composed of 61 members . This section was amended by 1924 , c . 35 ; 1930 , c . 14 and 1939 , c . 94 . The Alberta Legislative Assembly now consists of 49 Constituencies and 57 members . Each electoral division returned one member except cities of Edmonton and Calgary which return 5 members each . ( 158 ) The qualifications of voters are now fixed by The Alberta Election Act ( c . 34 of the statutes of Alberta , 1924 , as amended in 1925 ; 1934 and 1939 ) . Alberta Act . 15 . The writs for the election of the members of the first Legislative Assembly of the said province shall be issued by the Lieutenant-Governor and made returnable within six months after this Act comes into force . 16 . All laws and all orders and regulations made thereunder , so far as they are not inconsistent with anything contained in this Act , or as to which this Act contains no provision intended as a substitute therefor , and all courts of civil and criminal jurisdiction , and all commissions , powers , authorities and functions , and all officers and functionaries , judicial , administrative and ministerial , existing immediately before the coming into force of this Act in the territory hereby established as the province of Alberta , shall continue in the said province as if this Act and The Saskatchewan Act had not been passed ; subject , nevertheless , except with respect to such as are enacted by or existing under Acts of the Parliament of Great Britain or of the Parliament of the United Kingdom of Great Britain and Ireland , to be repealed , abolished or altered by the Parliament of Canada , or by the Legislature of the said province , according to the authority of the Parliament , or of the said Legislature : Provided that all powers , authorities and functions which , under any law , order or regulation were , before the coming into force of this Act , vested in or exercisable by any public officer or functionary of the Northwest Territories shall be vested in and exercisable in and for the said province by like public officers and functionaries of the said province when appointed by competent authority . 2 . The Legislature of the province may , for all purposes affecting or extending to the said province , abolish the Supreme Court of the Northwest Territories , and the offices , both judicial and ministerial , thereof , and the jurisdiction , powers and authority belonging or incident to the said court : Provided that , if , upon such abolition , the Legislature constitutes a superior court of criminal jurisdiction , the procedure in criminal matters then obtaining in respect of the Supreme Court of the Northwest Territories shall , until otherwise provided by competent authority , continue to apply to such superior court , and that the Governor in Council may at any time and from time to time declare all or any part of such procedure to be inapplicable to such superior court . 3 . All societies or associations incorporated by or under the authority of the Legislature of the Northwest Territories existing at the time of the coming into force of this Act which include within their objects the regulation of the practice of or the right to practise any profession or trade in the Northwest Territories , such as the legal or the medical profession , dentistry , pharmaceutical chemistry and the like , shall continue , subject , however , to be dissolved and abolished by order of the Governor in Council , and each of such societies shall have power to arrange for and effect the payment of its debts and liabilities , and the division , disposition or transfer of its property . 4 , Every joint-stock company lawfully incorporated by or under the authority of any ordinance of the Northwest Territories shall be subject to the legislative authority of the province of Alberta if — 197 Writs for first election . Laws , courts and officers continued . Proviso . Province may abolish Supreme Court of N . W . T . Proviso . As to certain — corporations in N . W . T . As to jointstock companies . 198 Education . Subsidy to province . For government . In proportion to population . Alberta Act . ( a ) the head office or the registered office of such company is at the time of the coming into force of this Act situate in the province of Alberta ; and ( b ) by the powers and objects of such company are such as might be conferred by the Legislature of the said province and not expressly authorized to be executed in any part of the Northwest Territories beyond the limits of the said province . ( 14 ) i ' @ . Section 93 of The British North America Act , 1867 , shall apply to the said province , with the substitution for paragraph ( 1 ) of the said section 98 , of the following paragraph : — \" 1 . Nothing in any such law shall prejudically affect any right or privilege with respect to separate schools which any class of persons have at the date of the passing of this Act , under the terms of chapters 29 and 30 of the Ordinances of the Northwest Territories , passed in the year 1901 , or with respect to religious instruction in any public or separate school as provided for in the said ordinances . \" ' 2 . In the appropriation by the Legislature or distribution by the Government of the province of any moneys for the support of schools organized and carried on in accordance with the said chapter 29 or any Act passed in amendment thereof , or in substitution therefor , there shall be no discrimination against schools of any class described in the said chapter 29 . 3 . Where the expression ' ' by law ' is employed in paragraph 3 of the said section 93 , it shall be held to mean the law as set out in the said chapters 29 and 30 , and where the expression \" at the Union \" is employed , in the said paragraph 3 , it shall be held to mean the date at which this Act comes into force . £ 8 . The following amounts shall be allowed as an annual subsidy to the province of Alberta and shall be paid by the Government of Canada , by half-yearly instalments in advance , to the said province , that is to say : — ( a ) for the support of the Government and Legislature , fifty thousand dollars ; ( b ) on an estimated population of two hundred and fifty thousand , at eighty cents per head two hundred thousand dollars , subject to be increased as hereinafter mentioned , that is to say : — a census of the said province shall be taken in every fifth year , reckoning from the general census of one thousand nine hundred and one , and an approximate estimate of the population shall be made at equal intervals of time between each quinquennial and decennial census ; and whenever the population , by any such census or estimate , exceeds ( 154 ) The Dominion statute , 1886 , 49 V . , c . 25 , s . 3 , amending the North West Territories Act and reproduced in the above Act ,",
+          "context": "to be entitled thereto . [...] R . S . ,"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "C . 1886",
+          "context": ". R . S . [...] , c . 99 ,"
+        },
+        {
+          "op": "replace",
+          "transcription": "99",
+          "ocr": "50",
+          "context": "S . , c . [...] , s . 36 ."
+        },
+        {
+          "op": "replace",
+          "transcription": "36",
+          "ocr": "11 , put in force in the Territories the laws of England , civil and criminal , as of July 15th , 1870 ' \" ' so far as the same are applicable to the Territories , ' ' and not repealed , altered or affected by subsequent appropriate legislation and The Alberta Act continued the laws in effect at the time of its establishment",
+          "context": ". 99 , s . [...] ."
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "( Board v . Board , 1918 , 2 W . W . R . 633 , 138 Alt . L . R . 362 ; 1919 , 2 W . W . R . 940 , A . C . 95 , 88 L . J . P . C . 165 ) . Alberta Act . two hundred and fifty thousand , which shall be the minimum on which the said allowance shall be calculated , the amount of the said allowance shall be increased accordingly , and so on until the population has reached eight hundred thousand souls . ( 1 ° ) £ 9 . Inasmuch as the said province is not in debt , it shall be entitled to be paid and to receive from the Government of Canada , by half-yearly payments in advance , an annual sum of four hundred and five thousand three hundred and seventyfive dollars , being the equivalent of interest at the rate of five per cent per annum on the sum of eight million one hundred - and seven thousand five hundred dollars . 20 . Inasmuch as the said province will not have the public land as a source of revenue , there shall be paid by Canada to the province by half-yearly payments , in advance , an annual sum based upon the population of the province as from time to time ascertained by the quinquennial census thereof , as follows : — The population of the said province being assumed to be at present two hundred and fifty thousand , the sum payable until such population reaches four hundred thousand , shall be three hundred and seventy-five thousand dollars ; Thereafter , until such population reaches eight hundred thousand , the sum payable shall be five hundred and sixtytwo thousand five hundred dollars ; Thereafter , until such population reaches one million two hundred thousand , the sum payable shall be seven hundred and fifty thousand dollars ; And thereafter the sum payable shall be one million one hundred and twenty-five thousand dollars . 2 . As an additional allowance in lieu of public lands , there shall be paid by Canada to the province annually by halfyearly payments , in advance , for five years from the time this Act comes into force , to provide for the construction of necessary public buildings , the sum of ninety-three thousand seven hundred and fifty dollars . 2H . All Crown lands , mines and minerals and royalties incident thereto , and the interest of the Crown in the waters within the province under The Northwest Irrigation Act , 1898 , shall continue to be vested in the Crown and administered by the Government of Canada for the purposes of Canada , subject to the provisions of any Act of the Parliament of Canada with respect to road allowances and roads or trails in force immediately before the coming into force of this Act , which shall apply to the said province with the substitution therein of the said province for the Northwest Territories . ( 455 ) See B . N . A . Act ( 1907 ) , c . 11 , s . 1 and notes to s . 118 of the B . N . A . Act , 867 . fU9 Annual payment to province . Compensation to province for public lands . Further compensation . Property in lands , etc . 200 Division of assets and liabilities between Saskatchewan and Alberta . Arbitration . Rights of HuB . . Co , Provision as to C . P : R . Co . Commencement of Act . Alberta Act . 22 . All properties and assets of the Northwest Territories shall be divided equally between the said province and the province of Saskatchewan , and the two provinces shall be jointly and equally responsible for all debts and liabilities of the Northwest Territories : Provided that , if any difference arises as to the division and adjustment of such properties , assets , debts and liabilities , such difference shall be referred to the arbitrament _ of three arbitrators , one of whom shall be chosen by the Lieutenant-Governor in Council of each province , and the third by the Governor in Council . The selection of such arbitrators shall not be made until the Legislatures of the provinces have met , and the arbitrator chosen by Canada shall not be resident of either province . 2 . Nothing in this Act shall in any way prejudice or affect the rights or properties of the Hudson's Bay Company as contained in the conditions under which that company surrendered Rupert's Land to the Crown . 24 . The powers hereby granted to the said province shall be exercised subject to the provisions of section 16 of the contract set forth in the schedule to chapter 1 of the statutes of 1881 , being an Act respecting the Canadian Pacific Railway Company . 2 . This Act shall come into force on the first day of September , one thousand nine hundred and five . SCHEDULE . ( Section 13 . ) The province of Alberta shall be divided into twenty-five electoral divisions which shall respectively comprise and consist of the parts and portions of the province hereinafter described . In the following descriptions where ' meridians between 22 ( 73 : s ) ( 73 % ranges ' and ' boundaries of townships \" or ' boundaries of sections \" are referred to as the boundaries of electoral divisions , these expressions mean the meridians , boundaries of townships or boundaries of sections , as the case may be , in accordance with the Dominion Lands system of surveys , and include the extension thereof in accordance with the said system . Names and Descriptions of Divisions . ( 1 ) The electoral division of Medicine Hat , bounded as follows : — Commencing at the intersection of the eastern boundary of the said province of Alberta by the north boundary of the 38th township ; thence westerly along the north boundary of the 38th township to the meridian between the 10th and 11th ranges , west of the 4th meridian ; thence southerly along the meridian between the 10th and 11th ranges to the southern boundary of the said province of Alberta ; thence easterly along Alberta Act . the said southern boundary of the province of Alberta to the south-east corner thereof ; thence northerly along the eastern boundary of the said province of Alberta to the point of commencement . ( 2 ) The electoral division of Cardston , bounded as follows : — Commencing at the southern boundary of the said province of Alberta where it is intersected by the meridian between the 10th and 11th ranges , west of the 4th meridian ; thence northerly along the said meridian between the 10th and 11th ranges to the north boundary of the 5th township ; thence westerly along the north boundary of the 5th township to the St . Mary river ; thence along the St . Mary river up stream to the south boundary of the Blood Indian Reserve ; thence westerly along the said south boundary of the Blood Indian Reserve to the meridian between the 27th and 28th ranges west of the 4th meridian ; thence southerly along the said meridian between the 27th and 28th ranges to the north boundary of the 2nd township ; thence westerly along the north boundary of the 2nd townships to the meridian between the 29th and 30th ranges west of the 4th meridian ; thence southerly along the said meridian between the 29th and 30th ranges to the southern shore of the Waterton Lakes ; thence in a westerly and southerly direction and following the southerly and eastern shores of the said Waterton Lakes to the southern boundary of the said province of Alberta ; thence easterly along the said southern boundary of the province of Alberta to the point of commencement . ( 3 ) The electoral division of Lethbridge , bounded as follows : — Commencing at the meridian between the 10th and 11th ranges , west of the 4th meridian , where it is intersected by the north boundary of the 5th township ; thence northerly along the said meridian between the 10th and 11th ranges to the north boundary of the 14th township ; thence westerly along the north boundary of the 14th townships to the Bow river ; thence along the Bow river up stream to the north boundary of the 19th township ; thence westerly along the north boundary of the 19th townships to the meridian between the 22nd and 23rd ranges , west of the 4th meridian ; thence southerly along the said meridian between the 22nd and 23rd ranges to the Belly river ; thence along the Belly river down stream to the St . Mary river ; thence along the St . Mary river up stream to the north boundary of the 5th township ; thence easterly along the north boundary of the 5th townships to the point of commencement . ( 4 ) The electoral division of Macleod , bounded as follows : — Commencing at the south boundary of the Blood Indian Reserve where it is intersected by the St . Mary river ; thence along the St . Mary river down stream to the Belly river ; thence along the said Belly river up stream to its most northerly intersection with the meridian between the 22nd and 23rd ranges , west of the 4th meridian ; thence northerly along the said meridian between the 22nd and 23rd ranges to the north boundary 18955 — 14 201 Alberia Act . of the 14th township ; thence westerly along the north boundary of the 14th townships to the westerly boundary of the province of Alberta ; thence in a southerly direction and along the said western boundary of the province of Alberta to the north boundary of the 11th township ; thence easterly along the said north boundary of the 11th township to the 5th meridian ; thence southerly along the said 5th meridian to the north boundary of the 10th township ; thence easterly along the said north boundary of the 10th township to the meridian between the 29th and 30th ranges , west of the 4th meridian ; thence southerly along the said meridian between the 29th and 30th ranges to the north boundary of the 8th township ; thence easterly along thr said north boundary of the 8th township to the west boundary of the Peigan Indian Reserve ; thence southerly along the said west boundary of the Peigan Indian Reserve to the south-west corner of the said Peigan Indian Reserve ; thence easterly along the south boundary of the said Peigan Indian Reserve to the south-east corner of the said Reserve ; thence in a straight line south-easterly to the northeast corner of section 14 in the 6th township in the 27th range , west of the 4th meridian ; thence along the north boundary of section 13 in the said 6th township and in the 27th range to the meridian between the 26th and 27th ranges west of the 4th meridian ; thence southerly along the said meridian between the 26th and 27th ranges to the Belly river ; thence along the Belly river up stream to the southern boundary of the said Blood Indian Reserve ; thence easterly along the said south boundary of the Blood Indian Reserve to the point of commencement . ( 5 ) The electoral division of Pincher Creek , bounded as follows : — Commencing at the southern boundary of the said province of Alberta , where it is . intersected by the eastern shore of the Waterton lakes , thence northerly and easterly and along the said eastern shores and the southern shores of the Waterton lakes to the meridian between the 29th and 30th ranges west of the 4th meridian ; thence northerly along the said meridian between the 29th and 30th ranges to the north boundary of the 2nd township ; thence easterly along the said north boundary of the 2nd townships to the meridian between the 27th and 28th ranges west of the 4th meridian ; thence northerly along the said meridian between the 27th and 28th ranges to the south boundary of the Blood Indian Reserve ; thence westerly along the said south boundary of the Blood Indian Reserve to the Belly river ; thence along the said Belly River down stream to the meridian between the 26th and 27th ranges west of the 4th meridian ; thence northerly along the said meridian between the 26th and 27th ranges to the northeast corner of section 13 in the 6th township in the said 27th range ; thence westerly along the north boundary of the said section 13 to the northeast corner of section 14 in the said 6th township in the 27th range ; thence in a straight line northwesterly to the southeast corner of the Peigan Indian Reserve ; thence westerly along the south boundary of the said Peigan Indian Reserve to the southwest corner of the said Indian Reserve ; to the north boundary of the 8th township ; thence westerly Alberta Act . along the said north boundary of the 8th townships to the meridian between the 29th and 30th ranges west of the 4th meridian ; thence northerly along the said meridian between the 29th and 30th ranges to the north boundary of the 10th township ; thence westerly along the said north boundary of the 10th township to the 5th meridian ; thence northerly along the said 5th meridian to the north boundary of the 1lith township ; thence westerly along the said north boundary of the 11th townships to the western boundary of the said province of Alberta ; thence in a southerly direction and along the said western boundary of the province of Alberta to the southern boundary of the said province of Alberta ; thence easterly along the said southern boundary of the province of Alberta to the point of commencement . ( 6 ) The electoral district of Gleichen , bounded as follows : - — Commencing at the meridian between the 10th and 11th ranges , west of the 4th meridian , where it is intersected by the northern boundary of the 14th township ; thence northerly along the said meridian between the 10th and 11th ranges to the north boundary of the 28th township ; thence westerly along the said north boundary of the 28th townships to the meridian between the 2nd and 3rd ranges , west of the 5th meridian ; thence southerly along the said meridian between the 2nd and 3rd ranges , to north boundary of the 22nd township ; thence easterly along the said north boundary of the 22nd townships to the Bow river ; thence along the said Bow river down stream to the north boundary of the 14th township ; thence easterly along the said north boundary of the 14th townships to the point of commencement ; — excepting and reserving out of the said electoral division the city of Calgary , as incorporated by ordinances of the Northwest Territories . ( 7 ) The electoral division of Calgary City , comprising the city of Calgary as incorporated by ordinance of the Northwest Territories . ( 8 ) The electoral division of Rosebud , bounded as follows : — Commencing at the meridian between the 10th and 11th ranges , west of the 4th meridian , where it is intersected by the north boundary of the 28th township ; thence northerly along the said meridian between the 10th and 11th ranges to the north boundary of the 33rd township ; thence westerly along the said north boundary of the 33rd townships to the western boundary of the province of Alberta ; thence in a southerly direction and along the said western boundary of the province of Alberta to the north boundary of the 28th township ; thence easterly along the said north boundary of the 28th townships to the point of commencement . ( 9 ) The electoral division of High River , bounded as follows : — Commencing at the meridian between the 22nd and 23rd ranges , west of the 4th meridian , where it is intersected by the north boundary of the 14th township ; thence northerly along the said meridian between the 22nd and 28rd ranges to the 18955 — 145 203 204 Alberta Act . north boundary of the 19th township ; thence easterly along the said north boundary of the 19th townships to the Bow river ; thence along the said Bow river up stream to the north boundary of the 22nd township ; thence westerly along the said north boundary of the 22nd townships to the western boundary of the province of Alberta ; thence in a southerly direction and along the said western boundary of the province of Alberta to the north boundary of the 14th township ; thence easterly along the said north boundary of the 14th townships to the point of commencement . ( 10 ) The electoral division of Banff , bounded as follows : - — Commencing at the meridian between the 24th and 25th ranges , west of the 5th meridian , where it is intersected by the north boundary of the 22nd township ; thence northerly along the said meridian between the 2nd and 3rd ranges to the north boundary of the 28th township ; thence westerly along the said north boundary of the 28th township to the western boundary of the province of Alberta ; thence in a southerly direction and along the said western boundary of the province of Alberta to the north boundary of the 22nd township ; thence easterly along the said north boundary of the 22nd township to the point of commencement . ( 11 ) The electoral division of Innisfail , bounded as follows : — Commencing at the meridian between the 10th and 11th ranges , west of the 4th meridian , where it is intersected by the north boundary of the 33rd township ; thence northerly along the said meridian between the 10th and 11th ranges to the north boundary of section twenty-four in the 36th township : thence westerly along the section line which bounds on the north the section comprising the most southerly two-thirds of the 36th townships to the Red Deer river , in the 28th range , west of the 4th meridian ; thence along the said Red Deer river down stream to the north boundary of section twenty-two , in the 37th township ; thence westerly along the section line which bounds on the north the sections comprising the most southerly two-thirds of the 37th township to the western boundary of the province of Alberta ; thence in a southerly direction and along the said western boundary of the province of Alberta to the north boundary of the 33rd township ; thence easterly along the north boundary of the 33rd township to the point of commencement . ( 12 ) The electoral division of Red Deer , bounded as follows : — Commencing at the meridian between the 10th and 11th ranges , west of the 4th meridian , where it is intersected by the north boundary of section 24 , in the 36th township ; thence northerly along the said meridian between the 10th and 11th ranges to the said north boundary of the 38th township ; thence westerly along the said north boundary of the 38th township to where the said north boundary of the 38th townships is intersected by the Red Deer river in the 26th range , west of the 4th meridian ; thence along the said Red Deer river up stream to the Blindman river ; thence along the said Blindman river up stream to the north boundary of the 39th township ; Alberta Act . thence westerly along the said north boundary of the 39th townships to the North Saskatchewan river ; thence along the North Saskatchewan river up stream to the section line which bounds on the north the sections comprising the most southerly two-thirds of the 37th township ; thence easterly along the said section line which bounds on the north the sections comprising the most southerly two-thirds of the 37th township to the Red Deer river ; thence along the Red Deer river up stream to the north boundary of section twenty , in the 36th township ; thence easterly along the section line which bounds on the north the sections comprising the most southerly two-thirds of the said 36th townships to the point of commencement . ( 13 ) The electoral division of Vermilion , bounded as follows : - — Commencing at the eastern boundary of the province of Alberta where it is intersected by the north boundary of the 38th township ; thence northerly along the said eastern boundary of the province of Alberta to the North Saskatchewan river ; thence along the North Saskatchewan river up stream to the meridian between the 10th and 11th ranges , west of the 4th meridian ; thence southerly along the said meridian between the 10th and 11th ranges to the north boundary of the 54th township ; thence westerly along the said north boundary of the 54th township to the meridian between the 19th and 20th ranges , west of the 4th meridian ; thence southerly along the said meridian between the 19th and 20th ranges to the north boundary of section twenty-four , in the 47th township ; thence easterly along the section line which bounds on the north the sections comprising the most southerly two-thirds of the 47th township to the meridian between the 10th and 11th ranges , west of the 4th meridian ; thence southerly along the said meridian between the 10th and 11th ranges to the north boundary of the 38th township ; thence easterly along the said north boundary of the 38th township to the point of commencement . ( 14 ) The electoral division of Lacombe , bounded as follows : — Commencing at the meridian between the 10th and 11th ranges , west of the 4th meridian , where it is intersected by the north boundary of the 38th township ; thence northerly along the said meridian between the 10th and 11th ranges to the north boundary of the 41st township ; thence westerly along the said north boundary of the 41st townships to the North Saskatchewan river ; thence along the said North Saskatchewan river up stream to the north boundary of the 39th township ; thence easterly along the said north boundary of the 39th townships to the Blindman river ; thence along the said Blindman river down stream to the Red Deer river ; thence along the said Red Deer river down stream to the north boundary of the 38th township ; thence easterly along the said north boundary of the 38th township to the point of commencement . ( 15 ) The electoral division of Ponoka , bounded as follows : — Commencing at the meridian between the 10th and 11th ranges , west of the 4th meridian , where it is intersected by the north boundary of the 41st township ; thence northerly along 205 206 Alberta Act . the said meridian between the 10th and 11th ranges to the north boundary of the 44th township ; thence westerly along the north boundary of the 44th townships to the North Saskatchewan river ; thence along the said North Saskatchewan river up stream to the north boundary of the 41st township ; thence easterly along the said north boundary of the 41st townships to the point of commencement . ( 16 ) The electoral division of Wetaskiwin , bounded as follows : - — Commencing at the meridian between the 10th and 11th ranges , west of the 4th meridian , where it is intersected by the north boundary of the 44th township ; thence northerly along the said meridian between the 10th and 11th ranges to the section line which bounds on the north the sections comprising the most southerly two-thirds of the 47th township ; thence westerly along the said section line which bounds on the north the sections comprising the most southerly two-thirds of the 47th townships to the North Saskatchewan river ; thence along the said North Saskatchewan river up stream to the north boundary of the 44th township ; thence easterly along the said north boundary of the 44th townships to the point of commencement . ( 17 ) The electoral division of Leduc , bounded as follows : — Commencing at the meridian between the 19th and 20th ranges , west of the 4th meridian , where it is intersected by the section line which bounds on the north the sections comprising the most southerly two-thirds of the 47th townships ; thence northerly along the said meridian between the 19th and 20th ranges to the north boundary of the 50th township ; thence westerly along the said north boundary of the 50th townships to where the said north boundary of the 50th townships first intersects the North Saskatchewan river ; thence along the North Saskatchewan river up stream to the section line which bounds on the north the sections comprising the most southerly two-thirds of the 47th township ; thence easterly along the said section line which bounds on the north the sections comprising the most southerly two-thirds of the 47th townships to the point of commencement . ( 18 ) The electoral division of Strathcona , bounded as follows : — Commencing at the meridian between the 19th and 20th ranges , west of the 4th meridian , where it is intersected by the north boundary of the 50th township ; thence northerly along the said meridian between the 19th and 20th ranges to the north boundary of the 53rd township ; thence westerly along the said north boundary of the 58rd townships to the North Saskatchewan river ; thence along the said North Saskatchewan river up stream to the north boundary of the 50th township ; thence easterly along the said north boundary of the 50th townships to the point of commencement . ( 19 ) The electoral division of Stonyplain , bounded as follows : - — Commencing at the meridian between the 24th and 25th ranges , west of the 4th meridian , where it is intersected by the Alberta wich north boundary of the 53rd township ; thence westerly along the said north boundary of the 53rd township to the rear line of lots fronting on the east side of the Sturgeon river in the Saint Albert settlement ; thence in a southerly and westerly direction and along the said rear line to Big lake ; thence in a westerly direction and along the southerly , westerly and northerly shores of Big lake to the southwest corner of lot D in the Saint Albert settlement , thence westerly and along the southerly limits of lots E , F , G , H and Jin the said Saint Albert settlement to the southeast corner on the Indian Reserve Chief Michel Calahoo ; thence westerly along the south boundary of the said Indian Reserve to the south-west corner thereof ; thence northerly along the west boundary of the said Indian Reserve to the north boundary of the 54th township ; thence westerly along the said north boundary of the 54th townships to the 5th meridian ; thence northerly along the said 5th meridian to the south boundary of the Indian Reserve Chief Alexander ; thence westerly along the south boundary of the Indian Reserve Chief Alexander to the south-west corner of the said reserve ; thence northerly along the west boundary of the said Reserve Chief Alexander to the north boundary of the 55th township ; thence westerly along the north boundary of the 55th townships to the western boundary of the province of Alberta ; thence in a southerly direction and along the said western boundary of the province of Alberta to the section line which forms the north boundary of the sections comprising the most southerly twothirds of the 37th township ; thence easterly along the said section line which forms the north boundary of the sections comprising the most southerly two-thirds of the 37th townships to the North Saskatchewan river ; thence along the said North Saskatchewan river down stream to its most northerly intersection with the meridian between the 24th and 25th ranges west of the 4th meridian ; thence northerly along the said meridian between the 24th and 25th ranges to the point of commencement . ( 20 ) The electoral division of Edmonton City , comprising the city of Edmonton as incorporated by ordinance of the Northwest Territories . ( 21 ) The electoral division of Victoria , bounded as follows : — Commencing at the 4th meridian where it is intersected by the North Saskatchewan river ; thence northerly along the said 4th meridian to the north boundary of the 70th township ; thence westerly along the said north boundary of the 70th townships to the meridian between the 10th and 11th ranges west of the 4th meridian ; thence southerly along the said meridian between the 10th and 11th ranges to the north boundary of the 58th township ; thence westerly along the said north boundary of the 58th townships to the North Saskatchewan river ; thence along the said North Saskatchewan river up stream to the north boundary of the 53rd township ; thence easterly along the said north boundary of the 53rd township to the meridian between the 19th and 20th ranges west of the 4th meridian ; thence northerly along the said meridian between the 19th and 20th ranges to the north boundary of the 54th 207 208 Alberta Act . township ; thence easterly along the said north boundary of the 54th townships to the meridian between the 10th and 11th ranges , west of the 4th meridian ; thence northerly along the said meridian between the 10th and 11th ranges to the North Saskatchewan river ; thence along the said North Saskatchewan river down stream to the point of commencement . ( 22 ) The electoral division of Sturgeon , bounded as follows : — Commencing at the meridian between the 10th and 11th ranges , west of the 4th meridian , where it is intersected by the north boundary of the 58th township ; thence northerly along the said meridian between the 10th and 11th ranges to the north boundary of the 70th township ; thence westerly along the said north boundary of the 70th townships to the meridian between the 24th and 25th ranges , west of the 4th meridian ; thence southerly along the said meridian between the 24th and 25th ranges to the North Saskatchewan river ; thence along the said North Saskatchewan river down stream to the north boundary of the 58th township ; thence easterly along the said north boundary of the 58th townships to the point of commencement . Excepting and reserving out of the said electoral division the city of Edmonton as incorporated by ordinance of the Northwest Territories . ( 23 ) The electoral division of Saint Albert , bounded as follows : - — Commencing at the meridian between the 24th and 25th ranges , west of the 4th meridian , where it is intersected by the north boundary of the 53rd township ; thence northerly along the said meridian between the 24th and 25th ranges west of the 4th meridian to the north boundary of the 70th township ; thence westerly along the said north boundary of the 70th townships to the western boundary of the province of Alberta ; thence in a southerly direction and along the said western boundary of the province of Alberta to the north boundary of the 55th township ; thence easterly along the said north boundary of the 55th township to the Indian Reserve Chief Alexander ; thence southerly along the western boundary of the said Indian Reserve Chief Alexander to the south-west corner of the said reserve ; thence easterly along the south boundary of the said Indian Reserve Chief Alexander to the 5th meridian ; thence southerly along the said 5th meridian to the north boundary of the 54th township ; thence easterly along the said north boundary of the 54th township to the west boundary of the Indian Reserve Chief Michel Calahoo ; thence southerly along the west boundary of the said Indian Reserve Chief Michel Calahoo to the south-west corner thereof ; thence easterly along the south boundary of the said Indian Reserve Chief Michel Calahoo to the south-east corner thereof ; thence in an easterly direction and along the southern limit of lots I , H , G . F , and Ki , in the Saint Albert settlement to the south-west corner of lot D in the said settlement ; thence along the westerly and southerly shores of Big Lake in a westerly , southerly and easterly direction to the rear line of lot 55 in the said Saint Albert settlement ; thence in an easterly direction and along the rear line of lots fronting on the east side of the Sturgeon Alberta Act . River in the said Saint Albert settlement to the north boundary of the 53rd township ; thence easterly along the north boundary of the 53rd township to the point of commencement . ( 24 ) The electoral division of Peace River , bounded as follows : — Commencing at the meridian between the 19th and 20th ranges , west of the 5th meridian , where it is intersected by the north boundary of the 70th township ; thence northerly along the said meridian between the 19th and 20th ranges to the north boundary of the 80th township ; thence easterly along the said north boundary of the 80th townships to the meridian between the 13th and 14th ranges , west of the 5th meridian ; thence northerly along the said meridian between the 13th and 14th ranges to the north boundary of the 92nd township ; thence easterly along the said north boundary of the 92nd townships to the meridian between the 20th and 21st ranges , west of the Ath meridian ; thence northerly along the said meridian between the 20th and 21st ranges to the northern boundary of the province of Alberta ; thence westerly along the said northern boundary of the province of Alberta to the north-west corner of the said province ; thence in a southerly direction and along the western boundary of the said province of Alberta to the north boundary of the 70th township ; thence easterly along the said north boundary of the 70th townships to the point of commencement . ( 25 ) The electoral division of Athabaska , bounded as follows : — Commencing at the eastern boundary of the province of Alberta where it is intersected by the north boundary of the 70th township ; thence northerly along the said eastern boundary of the province of Alberta to the northern boundary of the said province ; thence westerly along the said northern boundary of the province of Alberta to the meridian between the 20th and 21st ranges , west of the 4th meridian ; thence southerly along the said meridian between the 20th and 21st ranges to the north boundary of the 92nd township ; thence westerly along the said north boundary of the 92nd townships to the meridian between the 13th and 14th ranges , west of the 5th meridian ; thence southerly along the said meridian between the 13th and 14th ranges , west of the 5th meridian to the north boundary of the 80th township ; thence westerly along the said north boundary of the 80th township to the meridian between the 19th and 20th ranges , west of the 5th meridian ; thence southerly along the said meridian between the 19th and 20th ranges to the north boundary of the 70th township ; thence easterly along the said north boundary of the 70th township to the point of commencement . 209 Preamble . Short title . Province of Saskatchewan formed ; its boundaries .",
+          "context": ", s . 36 . [...] "
+        }
+      ]
+    }
+  ],
+  "edition_1948": {
+    "item": "Internet Archive 31761117269688, British North America Act and Amendments, 1948 edition, pp. 186-193 (pinned leaves sources/m2e/compilations/bna1948-n191.jpg ... bna1948-n198.jpg)",
+    "passages_read_on_the_images": [
+      "p. 186: s. 2 including 'provinec'; ss. 3-4 ('Parliament of Great Britain applicable to'); editor's footnote (145) '58-59 V., c. 30 (Roads and Road Allowances in Manitoba), 1895.'",
+      "p. 187: s. 6 end and s. 7 ('to have transferred to the Province')",
+      "p. 189: ss. 11 end - 15 ('Minister, transfer'; 'opened.' lower case; s. 13 note 's. 15' with its final stop broken)",
+      "p. 190: s. 18(b), the Part III heading, s. 19 and s. 20 in full",
+      "p. 191: s. 21",
+      "p. 193: s. 31 source note 'R.S., c. 99. s. 33.', s. 33 'suprise', s. 34"
+    ],
+    "finding": "Every passage read agrees with the 1943 transcription word for word and mark for mark, including its two departures from the 1927 print (s. 7 'transferred', s. 15 'Minister, transfer') and its three misprints ('provinec', 'c. 99. s. 33.', 'suprise'). Line breaks are identical in every passage compared (s. 7, ss. 12-15, ss. 18(b)-20); only page breaks, running heads and the editor's footnotes differ, and the 1948 footnote corrects the 1943 '55-59' to '58-59'. The 1948 statute text is therefore printed from the 1943 setting: it confirms the 1943 reading of ss. 19-20 but is not independent evidence of the 1927 print."
+  },
+  "facsimile_1978": {
+    "witness_file": "data/m2e/text/rsc1927-c124-facsimile1978.json",
+    "renders": "pdftoppm at 220 dpi (reading) and 300 dpi (the resolution of the page's 1-bit text mask) of PDF pages 353-356",
+    "finding": "Read line by line against the 1943 transcription of ss. 5-17: same words, marginal notes and section structure, except the 1927 print's 'transfered' (s. 7) and 'Minister transfer' without a comma (s. 15), each confirmed at 300 dpi. The reproduction prints comma tails as bare dots throughout (calibrated on s. 5 'subdivided. and', s. 6 'township. the fact', s. 7 'Province. the Governor'), so its comma/full-stop and semicolon/colon distinctions are not evidence; see the witness file's punctuation_ambiguities."
+  }
+}
