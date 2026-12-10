@@ -765,6 +765,888 @@
       "bytes": 19807
     },
     {
+      "file": "sources/m2c/base/canada-elections-eng.xml",
+      "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/855cdfc65207a6906c414e09a77d7f93267c5356/eng/acts/E-2.01.xml",
+      "retrieved_utc": "2026-12-10T01:28:36.503582+00:00",
+      "sha256": "4dfc0f1cbe0a06a0f4cbbe5c86da733e73a4c4c054dca309635fc59601c73846",
+      "bytes": 2461303
+    },
+    {
+      "file": "sources/m2c/base/canada-elections-fra.xml",
+      "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/855cdfc65207a6906c414e09a77d7f93267c5356/fra/lois/E-2.01.xml",
+      "retrieved_utc": "2026-12-10T01:28:48.126256+00:00",
+      "sha256": "70d2723984ca00edce745a9954417cfddb13b26b1ab16594c4c75797991d8322",
+      "bytes": 2512701
+    },
+    {
+      "file": "sources/m2c/base/scc2013-docket.html",
+      "url": "https://scc-csc.ca/cases-dossiers/search-recherche/33880/",
+      "retrieved_utc": "2026-12-10T01:23:42.741953+00:00",
+      "sha256": "25bda97afd1a8274d6e7c90f4a701e019f20065a6c473e145a0a2117c8a6a810",
+      "bytes": 134892
+    },
+    {
+      "file": "sources/m2c/base/scc2013-judgment-en.html",
+      "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/12888/index.do",
+      "retrieved_utc": "2026-12-10T01:23:42.741365+00:00",
+      "sha256": "803867faccc97eb46ac455d508de73d220449c7f7a34b800160269a8d87480ac",
+      "bytes": 35349
+    },
+    {
+      "file": "sources/m2c/base/scc2013-judgment-regulator-record.pdf",
+      "url": "https://docs2.cer-rec.gc.ca/ll-eng/llisapi.dll/960602/D72-94-13_-_Tab_13-Manitoba_Metis_Federation_Inc._v._Canada_%28At_-_A3I1T0.pdf?func=doc.Fetch&nodeid=960602",
+      "retrieved_utc": "2026-12-10T01:23:42.742309+00:00",
+      "sha256": "9234c9a1be651f6aa1148b944d97b22badbf47f0f4661ee34b047a7416dafdef",
+      "bytes": 182008
+    },
+    {
+      "file": "sources/m2c/base/scc2013-reasons-bilingual.pdf",
+      "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/12888/1/document.do",
+      "retrieved_utc": "2026-12-10T01:24:48.876251+00:00",
+      "sha256": "0ca7d7aa5e76728508a99d232dc6d4f9a17a5332cdd89103b90e2380de614167",
+      "bytes": 787961
+    },
+    {
+      "file": "sources/m2c/base/scc2013-reasons-en.html",
+      "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/12888/index.do?iframe=true",
+      "retrieved_utc": "2026-12-10T01:24:19.635350+00:00",
+      "sha256": "ff415030007fa14e61b554e3476c36639c2572100cc7d858acc182e7c96b1dce",
+      "bytes": 371224
+    },
+    {
+      "file": "sources/m2c/base/scc2013-reasons-fr.html",
+      "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/item/12888/index.do?iframe=true",
+      "retrieved_utc": "2026-12-10T01:24:19.635924+00:00",
+      "sha256": "72904be4caf277c03588646834748a76409b4dc1cef88be34d1ee47f77497b9d",
+      "bytes": 429751
+    },
+    {
+      "file": "sources/m2c/federal/1875-c49-en-p261.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0v69881r601/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:30:20.764898+00:00",
+      "sha256": "774ddb89dc48615c24a92d7b13c16416185e6338d4c9e48b11023edae0cea8cc",
+      "bytes": 998748
+    },
+    {
+      "file": "sources/m2c/federal/1875-c49-en-p281.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc08911q7b771/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:44.239722+00:00",
+      "sha256": "efa3e2b44b7db2299a4052d6523641de9660c61e07a5e042d3ae0c5119daf110",
+      "bytes": 857950
+    },
+    {
+      "file": "sources/m2c/federal/1875-c49-en-p282.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc04j09x9pg3g/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:45.754820+00:00",
+      "sha256": "b852036a370e693e37a78af54d1a494245600f1f2d7e302f6bdedfa15810ce00",
+      "bytes": 603710
+    },
+    {
+      "file": "sources/m2c/federal/1875-c49-fr-p273.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc06m3339383k/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:30:54.043399+00:00",
+      "sha256": "3de82ce50d90a385f5d7c8d84ce981480b6137e719d00cda78a45c1ad7ff91a8",
+      "bytes": 964301
+    },
+    {
+      "file": "sources/m2c/federal/1875-c49-fr-p294.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0gx44s7207c/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:27:14.555337+00:00",
+      "sha256": "c1cb77287ae67de5105da2e3e84d1c2bc492411ffcb7e90f8e6f4c25033465ea",
+      "bytes": 1353710
+    },
+    {
+      "file": "sources/m2c/federal/1875-c49-fr-p295.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0c53f09d77w/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:27:17.489029+00:00",
+      "sha256": "322e8a7d7015074d9ea51fa920bdd28fe45d4ae48f8e2c98f8a719465fb64f4a",
+      "bytes": 917785
+    },
+    {
+      "file": "sources/m2c/federal/1875-en-title.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0pv6b473h0z/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:38.505900+00:00",
+      "sha256": "1232ae89c3f37352db5d8a086aa3408fa5e6d0a837a46a5f823781b8092ae81b",
+      "bytes": 415118
+    },
+    {
+      "file": "sources/m2c/federal/1875-fr-title.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0m90213c52r/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:39.540674+00:00",
+      "sha256": "d1d15ccfe61537fe7625a9e7bcd2eea6f5b27a6ad4df5203ed06395082fa5953",
+      "bytes": 250282
+    },
+    {
+      "file": "sources/m2c/federal/1877-c6-en-p31.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0f76658zv32/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:13.857456+00:00",
+      "sha256": "986ad0e2afda27ee4772676c119274a7a8c7316b0d2e4d9e71e457de04485e49",
+      "bytes": 1216750
+    },
+    {
+      "file": "sources/m2c/federal/1877-c6-en-p32.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc09g5gd1b319/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:20.312455+00:00",
+      "sha256": "ffabc26e4e6abb609f223e73e489d1f752c09ab7aa21ed014fe6235571582f70",
+      "bytes": 1330670
+    },
+    {
+      "file": "sources/m2c/federal/1877-c6-en-p33.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc05q4rm3p972/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:24.576091+00:00",
+      "sha256": "c212ee6eb713b714ccd67235fb0f5a718316f1e02b4ed3009dd6c5a1237c16e0",
+      "bytes": 1055311
+    },
+    {
+      "file": "sources/m2c/federal/1877-c6-fr-p32.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc03n20f43p9k/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:28.310997+00:00",
+      "sha256": "25f7b9f0706719fc76b28fbd08957544618fd990246e48ebf1e17e44ec1accd8",
+      "bytes": 1054831
+    },
+    {
+      "file": "sources/m2c/federal/1877-c6-fr-p33.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0zw18n6gc92/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:30.718183+00:00",
+      "sha256": "9ef8e0f8491e2ffc7d70fbca7acc244bb17cf6e24187f33278bbc74e6e24b3ab",
+      "bytes": 1444038
+    },
+    {
+      "file": "sources/m2c/federal/1877-c6-fr-p34.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0v69881ns46/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:19.847278+00:00",
+      "sha256": "6bc01062da1aa42f6c1393fb1ef2bebc6ea928df501a0731c13c8188baebb006",
+      "bytes": 1422302
+    },
+    {
+      "file": "sources/m2c/federal/1877-c6-fr-p35.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0qf8jg41117/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:21.345615+00:00",
+      "sha256": "17611ccf8a6fae3c9fc5aa0b9c704c7561c2792d22083afff9315a77c76bd233",
+      "bytes": 1009313
+    },
+    {
+      "file": "sources/m2c/federal/1877-en-title.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc09p2w570c7q/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:34.630069+00:00",
+      "sha256": "3ef1beca05a63304ee457ca8711e2b2b1016166beb8875272c6b0a1c92b59026",
+      "bytes": 412192
+    },
+    {
+      "file": "sources/m2c/federal/1877-fr-title.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0b27pq87k19/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:35.879137+00:00",
+      "sha256": "94d2a9fb50452c45bf14b749cd73225a2af28a757d45a14be21ff3424039de0c",
+      "bytes": 413435
+    },
+    {
+      "file": "sources/m2c/federal/1877-proclamation-candidate-liv.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0599z22bq00/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:28:05.842865+00:00",
+      "sha256": "ce701a246ad284c98526d783e0a0b964977dcbd94c237838416afbdd0b4f407f",
+      "bytes": 1152124
+    },
+    {
+      "file": "sources/m2c/federal/1877-proclamation-fr-plvi.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0707wp0dv7c/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:28:41.985745+00:00",
+      "sha256": "9906100b3ec47055bb27847843d7858edbcf04717d7bf480a16db1e6e7649c47",
+      "bytes": 1125836
+    },
+    {
+      "file": "sources/m2c/federal/1881-c14-en-p96.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc00c4sm0ps5k/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:28:10.434308+00:00",
+      "sha256": "9890d8161af064bfb956413bcdb967e9bcdd9821dc3faf2d56235c064157371a",
+      "bytes": 783336
+    },
+    {
+      "file": "sources/m2c/federal/1881-c14-en-p97.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0vm42t32g5x/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:28:12.128771+00:00",
+      "sha256": "3319c1b9be5eb4a20e4d9250e917841f3cf3d73da8ed0eaf404bdf9d3a809080",
+      "bytes": 1253951
+    },
+    {
+      "file": "sources/m2c/federal/1881-c14-en-p98.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0qv3c15dq3z/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:28:13.670455+00:00",
+      "sha256": "51336de94bdd7a2abac4f68720b38c513add6ef98acc4bae1aea0549ccde7f10",
+      "bytes": 820056
+    },
+    {
+      "file": "sources/m2c/federal/9_01840_4_1-catalogue.html",
+      "url": "https://www.canadiana.ca/view/oocihm.9_01840_4_1",
+      "retrieved_utc": "2026-12-10T01:25:46.604790+00:00",
+      "sha256": "3fb477b4752b42c7c89e9ad72a73b40a11c195384dce200dfd81d1192e60ad78",
+      "bytes": 106728
+    },
+    {
+      "file": "sources/m2c/federal/9_01840_6_1-catalogue.html",
+      "url": "https://www.canadiana.ca/view/oocihm.9_01840_6_1",
+      "retrieved_utc": "2026-12-10T01:25:25.225735+00:00",
+      "sha256": "cf7fb6d54999ee3564c00424169ae54adcd2f865cf7e071e121c1e0c7008d23e",
+      "bytes": 91847
+    },
+    {
+      "file": "sources/m2c/federal/9_08051_10_1-catalogue.html",
+      "url": "https://www.canadiana.ca/view/oocihm.9_08051_10_1",
+      "retrieved_utc": "2026-12-10T01:27:56.425929+00:00",
+      "sha256": "cbe699184fdb58486b54c0d2d3eabc29ec4ceecf86673ceca675d0084b3a3c69",
+      "bytes": 63815
+    },
+    {
+      "file": "sources/m2c/federal/9_08051_4_1-catalogue.html",
+      "url": "https://www.canadiana.ca/view/oocihm.9_08051_4_1",
+      "retrieved_utc": "2026-12-10T01:25:31.462480+00:00",
+      "sha256": "c4da842e848e46c8a27461381c2a5df8cc86278aae8174c04716bdb2979a6b7d",
+      "bytes": 103378
+    },
+    {
+      "file": "sources/m2c/federal/9_08051_6_1-catalogue.html",
+      "url": "https://www.canadiana.ca/view/oocihm.9_08051_6_1",
+      "retrieved_utc": "2026-12-10T01:25:09.593264+00:00",
+      "sha256": "95739e58b5f4371f66b07da5a873577a9e18651a479a16c3f6c783302dfe0263",
+      "bytes": 89019
+    },
+    {
+      "file": "sources/m2c/federal/assnat-statutory-sources-guide.html",
+      "url": "https://bibliotheque.assnat.qc.ca/guides/fr/documents-politiques-et-parlementaires-du-quebec/160-canada",
+      "retrieved_utc": "2026-12-10T01:27:38.281922+00:00",
+      "sha256": "8de0a7080e0dc6449f82114f658ef9d535bb1a013119c6b7b91a4266e6443b6b",
+      "bytes": 120443
+    },
+    {
+      "file": "sources/m2c/provincial-1927/archive-revised-canada-search.json",
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28revised+statutes%29+AND+creator%3A%28Canada%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=250&output=json",
+      "retrieved_utc": "2026-12-10T01:33:46.834144+00:00",
+      "sha256": "e4a40c3968e268a479dfbc03b077ad48e17e9ff19c1366d7135c64db24485fc3",
+      "bytes": 11011
+    },
+    {
+      "file": "sources/m2c/provincial-1927/google-oclc4353651.js",
+      "url": "https://books.google.com/books?jscmd=viewapi&bibkeys=OCLC4353651",
+      "retrieved_utc": "2026-12-10T01:33:46.643084+00:00",
+      "sha256": "08310bf1a6e3c5dc15b0fba121eaf68bf0a6239e0f863bf2f80629fff2c9f1aa",
+      "bytes": 376
+    },
+    {
+      "file": "sources/m2c/provincial-1927/hathi-lccn28007224.json",
+      "url": "https://catalog.hathitrust.org/api/volumes/full/lccn/28007224.json",
+      "retrieved_utc": "2026-12-10T01:33:46.642313+00:00",
+      "sha256": "b27a6b4fc4013ac9ea8b2dc49379a517f9385f07c096e2ba41a8d54a135362c4",
+      "bytes": 31
+    },
+    {
+      "file": "sources/m2c/provincial-1927/hathi-oclc213273464.json",
+      "url": "https://catalog.hathitrust.org/api/volumes/full/oclc/213273464.json",
+      "retrieved_utc": "2026-12-10T01:33:46.810216+00:00",
+      "sha256": "b27a6b4fc4013ac9ea8b2dc49379a517f9385f07c096e2ba41a8d54a135362c4",
+      "bytes": 31
+    },
+    {
+      "file": "sources/m2c/provincial-1927/hathi-oclc4353651.json",
+      "url": "https://catalog.hathitrust.org/api/volumes/full/oclc/4353651.json",
+      "retrieved_utc": "2026-12-10T01:33:46.642806+00:00",
+      "sha256": "b27a6b4fc4013ac9ea8b2dc49379a517f9385f07c096e2ba41a8d54a135362c4",
+      "bytes": 31
+    },
+    {
+      "file": "sources/m2c/provincial-1927/openlibrary-oclc4353651.json",
+      "url": "https://openlibrary.org/api/books?bibkeys=OCLC:4353651&format=json&jscmd=data",
+      "retrieved_utc": "2026-12-10T01:33:46.643312+00:00",
+      "sha256": "c8325ae7707ad2f8e7fe0d1babc24090808f2a684cd88a49b1c14f57fdfe4661",
+      "bytes": 973
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba-elections-current.pdf",
+      "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/_pdf.php?cap=e030",
+      "retrieved_utc": "2026-12-10T01:25:31.541204+00:00",
+      "sha256": "307134c5502e0ef3f773e9b0845fae9b03338f56aa3b7e0c1c5a2a6c80543a5d",
+      "bytes": 1989168
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba-electoral-divisions-current.pdf",
+      "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/_pdf.php?cap=e040",
+      "retrieved_utc": "2026-12-10T01:26:17.774866+00:00",
+      "sha256": "9c1af813d64201bb140b78626fc3a90135a1a8a9e67a365000e4c64db8a83a78",
+      "bytes": 1355982
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba-library-access.html",
+      "url": "https://www.gov.mb.ca/leg-lib/",
+      "retrieved_utc": "2026-12-10T01:25:32.014988+00:00",
+      "sha256": "b298c93625c6e0604b75d8a9315ca86f9b422e1b81c63dc5e55c13737f5a0ba6",
+      "bytes": 27920
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba1876-fr-PA1.html",
+      "url": "https://books.google.com/books?id=BqJgrZ8g7SoC&pg=PA1",
+      "retrieved_utc": "2026-12-10T01:25:41.078046+00:00",
+      "sha256": "ac363a5e2fc9bfe8074b4eaebc18b740735e7a062901ffe367ea46ebf07e67d7",
+      "bytes": 32634
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba1876-fr-PA1.png",
+      "url": "https://books.google.com/books/content?id=BqJgrZ8g7SoC&pg=PA1&img=1&zoom=3&hl=en&sig=ACfU3U3x1KRKlYD7wFhJqbRe5xfJc-Uysw",
+      "retrieved_utc": "2026-12-10T01:25:41.294044+00:00",
+      "sha256": "cd6d22e9c0c2d0bdbc649ee387cd8784127b4cc085690b6e261278e76d2004fd",
+      "bytes": 58022
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba1876-fr-PA130.html",
+      "url": "https://books.google.com/books?id=BqJgrZ8g7SoC&pg=PA130",
+      "retrieved_utc": "2026-12-10T01:25:28.633480+00:00",
+      "sha256": "3a4508d984b5ae52f387120cefa4213b96ab2c57ba3736d35d24291d35e0f05c",
+      "bytes": 32663
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba1876-fr-PA130.png",
+      "url": "https://books.google.com/books/content?id=BqJgrZ8g7SoC&pg=PA130&img=1&zoom=3&hl=en&sig=ACfU3U3pocjZ6uRgU2rX2tT3CvRE_ys2BQ",
+      "retrieved_utc": "2026-12-10T01:25:28.867362+00:00",
+      "sha256": "ca2b5c296ce46cabfc0e6d8700c8354e88268d08e21a41e9c9a7436ff31fb88e",
+      "bytes": 91989
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba1876-fr-PA131.html",
+      "url": "https://books.google.com/books?id=BqJgrZ8g7SoC&pg=PA131",
+      "retrieved_utc": "2026-12-10T01:25:29.075884+00:00",
+      "sha256": "af2dbc43bf200077986d6839fe3e0808323643c324020b1942410d86c27feb43",
+      "bytes": 32457
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba1876-fr-PA131.png",
+      "url": "https://books.google.com/books/content?id=BqJgrZ8g7SoC&pg=PA131&img=1&zoom=3&hl=en&sig=ACfU3U27ETz9PN0efnCYqLvH6oyLJiuqMw",
+      "retrieved_utc": "2026-12-10T01:25:29.257562+00:00",
+      "sha256": "5330a09613fb52406e91ee232fa1da286f739541782ffa0af765c08d39d43f0f",
+      "bytes": 46359
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba1876-fr-PA132.html",
+      "url": "https://books.google.com/books?id=BqJgrZ8g7SoC&pg=PA132",
+      "retrieved_utc": "2026-12-10T01:25:29.458230+00:00",
+      "sha256": "f9127c725f5e89fad686cfb2bceb310dfbd8c7bf4532c93ef18b071c2daf4756",
+      "bytes": 32663
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba1876-fr-PA132.png",
+      "url": "https://books.google.com/books/content?id=BqJgrZ8g7SoC&pg=PA132&img=1&zoom=3&hl=en&sig=ACfU3U0y-M4tg24lgBlwooThsgtugbQVaQ",
+      "retrieved_utc": "2026-12-10T01:25:29.743114+00:00",
+      "sha256": "182bfde484d0bf59ac5cf31d9b2c875ab50a19f32ff9735a9a9ccf868982e67a",
+      "bytes": 76761
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba1876-fr-PA133.html",
+      "url": "https://books.google.com/books?id=BqJgrZ8g7SoC&pg=PA133",
+      "retrieved_utc": "2026-12-10T01:25:40.663913+00:00",
+      "sha256": "329c30f6e560ffcac5b1ff852a6e0eedcb8a89a327562ebe767cdacefa199c1d",
+      "bytes": 32663
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba1876-fr-PA133.png",
+      "url": "https://books.google.com/books/content?id=BqJgrZ8g7SoC&pg=PA133&img=1&zoom=3&hl=en&sig=ACfU3U2kTpzK67DX9pPOkaD2GESMqMqlNw",
+      "retrieved_utc": "2026-12-10T01:25:40.874177+00:00",
+      "sha256": "81a470b28ea0e49175a529e73ccc927f27989659f87b7fc02d57491f89680aa4",
+      "bytes": 29344
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba1876-fr-PP1.html",
+      "url": "https://books.google.com/books?id=BqJgrZ8g7SoC&pg=PP1",
+      "retrieved_utc": "2026-12-10T01:25:27.299108+00:00",
+      "sha256": "0462579b146c53d05933e263dbd2277ca79ad17ee31dfbdcc704ccdfb2072f19",
+      "bytes": 32633
+    },
+    {
+      "file": "sources/m2c/provincial/manitoba1876-fr-PP1.png",
+      "url": "https://books.google.com/books/content?id=BqJgrZ8g7SoC&pg=PP1&img=1&zoom=3&hl=en&sig=ACfU3U3asWyruPUkdW2GgVInFnpFtNPAoQ",
+      "retrieved_utc": "2026-12-10T01:25:27.956473+00:00",
+      "sha256": "9ef585c3deb2f66d92fb8515c4899dc06e0cefc856d5c7f2d572e0ddbd0d58ce",
+      "bytes": 790716
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-canadiana-fr-v1.html",
+      "url": "https://www.canadiana.ca/view/oocihm.9_08082/2?r=0&s=1",
+      "retrieved_utc": "2026-12-10T01:25:10.781646+00:00",
+      "sha256": "ed9db33667787547fff14db5510379cc40f8269cd2f3353c2a2a0210af8002cf",
+      "bytes": 236545
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-canadiana-fr-v2.html",
+      "url": "https://www.canadiana.ca/view/oocihm.9_08083/2?r=0&s=1",
+      "retrieved_utc": "2026-12-10T01:26:25.852722+00:00",
+      "sha256": "e342a59bfc5328d0b6760acf3baeb6f5cad8c8570d07d212d56a2e71822f061d",
+      "bytes": 234330
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-canadiana-v1.html",
+      "url": "https://www.canadiana.ca/view/oocihm.9_08080/2?r=0&s=1",
+      "retrieved_utc": "2026-12-10T01:24:39.542374+00:00",
+      "sha256": "639feb9e7f09c3f08fc32bc2b5692a67622cb5034bdaa9c49c3c006c5981ba7b",
+      "bytes": 229503
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-canadiana-v2.html",
+      "url": "https://www.canadiana.ca/view/oocihm.9_08081/2?r=0&s=1",
+      "retrieved_utc": "2026-12-10T01:26:25.952438+00:00",
+      "sha256": "c215cc26b1dd92967d2eed4f5451f72974e4d5ecddbba81f074e203a9e56458b",
+      "bytes": 229705
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-en-p189.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0125q81bp88/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:24:55.386529+00:00",
+      "sha256": "b04919be1ffb91ec2b867d52e9f994cecde2238848a1f694365066795e20a8fd",
+      "bytes": 410350
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-en-p707.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc03b5w66h635/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:24:57.900031+00:00",
+      "sha256": "c47bb16eac5c25794d7627f143972954e04de1dcbe5f5edd58cb321bee0fc482",
+      "bytes": 1128794
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-en-p708.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0zk55d8vw3h/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:02.430674+00:00",
+      "sha256": "d4aa9678a80e4dd4a4c82f7f919a47628a33cc3159734f8d639cbf9efc564652",
+      "bytes": 1042311
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-en-p709.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0tt4fn1739w/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:06.068693+00:00",
+      "sha256": "df1aab66e387b6160d0018990c49b180b2a8a5665a8d8688252e3432add07565",
+      "bytes": 1035853
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-en-p710.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0q23qv3kb8d/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:09.520155+00:00",
+      "sha256": "1347afa86f621f10e5665fef5565a15a5cf6543f9493622bbe94d763d921be59",
+      "bytes": 1363277
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-en-p711.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0k93125xk7d/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:11.157398+00:00",
+      "sha256": "3b29d00b3fc50ba21b25c61dc351229804331b6426c265484cee79bc4951c280",
+      "bytes": 1369993
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-en-title-page.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0rn3028wr9v/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:24:54.497689+00:00",
+      "sha256": "2ff337f7559be3df92a6a4cfe82ac179f279cba6929b4148d31d9ea330223c7a",
+      "bytes": 336425
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc06h4cn75908/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:39.296904+00:00",
+      "sha256": "65bc3d24bf9c3cc2bdde6596404249de6c589edd66ad9aada7ad4bc3d2648637",
+      "bytes": 1241823
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-p197.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0x05x63jf91/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:04.161521+00:00",
+      "sha256": "285b4dcf83f5fbb4fbefd5211378a757eeef27cdc4b8831d2f8f8fd776d06cec",
+      "bytes": 417705
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-p743.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0c824b34b8h/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:28.387656+00:00",
+      "sha256": "5dfd2a737bd4cb25b7d6c75597e5531acda55712acacf3c0c29c5db9d58e8beb",
+      "bytes": 1152590
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-p744.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc07m03x89q87/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:28.345209+00:00",
+      "sha256": "bf7c3f22e8de1dda4079f8b2f476bbb32f43f8bcc9e7676c758ef99a658c8690",
+      "bytes": 1105048
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-p745.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc03t9d50nz6b/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:28.483795+00:00",
+      "sha256": "9f752d0c46375f82cb2e3f39fa4b17d86b7c46460275915d97cb1b8a0e538d9f",
+      "bytes": 1106321
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-p746.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0028pc3166f/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:27.931442+00:00",
+      "sha256": "d12032d16570b29218d3c11b990dad56137a5a2272a406c338644a76bfd29e40",
+      "bytes": 1427107
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-title-page.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0f18sb44255/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:20.487012+00:00",
+      "sha256": "24182df5e0d01391c1f349f81c7c3e5717bd3a2fe259dec1adb98dad58ede859",
+      "bytes": 337399
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-toc-3.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc05m6251np8v/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:39.722273+00:00",
+      "sha256": "6abd5a0fe8fbfd2f79d1f65ac994a0a3d6c12c899ba9a3b32e055a487a36b742",
+      "bytes": 790098
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-toc-4.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc01v5bc40x7j/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:41.002777+00:00",
+      "sha256": "ce144aa46120d7007d046cc0b0776db07c807b27d482897f82b6212d6294e849",
+      "bytes": 911246
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-toc-5.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0x34mk6cm7b/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:40.660742+00:00",
+      "sha256": "ea067fca9e2d1eae55347560ba56f8a79d37ff153b6adf02780e41fd52510db8",
+      "bytes": 962353
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-toc-6.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0sb3ws8qv3s/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:25:39.519631+00:00",
+      "sha256": "b5b580cba986f6c3a800587ef68e6092915c5ddf0e0e697d081c773e6fa49530",
+      "bytes": 763954
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-v2-p2360.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0g737083z2j/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:27:43.059890+00:00",
+      "sha256": "12f12004316735382382a7580f0b5a54de05ab9f141a98cc2160612bef1fa184",
+      "bytes": 1069711
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0d79571fx15/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:28:08.065285+00:00",
+      "sha256": "1347f9352660e2bb0ec4c4fe80436c664e58e09e474c5fe2d0faad7d485499be",
+      "bytes": 1222368
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-v2-p2400.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc09c6rx99h4d/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:27:41.271232+00:00",
+      "sha256": "1d43905d63538f759968d175fa8e72d1d4c54f92d348b217116a55e2f0c6c71b",
+      "bytes": 972244
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-v2-p2410.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc00v89g5pg1f/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:27:42.187671+00:00",
+      "sha256": "5daa8ad3080d8ca0be8fc928de286218908f2fe286a5d6cd500a8fdbcfef09aa",
+      "bytes": 1289601
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-v2-p2440.jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc04f1mg7nx40/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:27:41.348736+00:00",
+      "sha256": "051f2c357f0a49872f5c80669eab8477aeae05b32a165158b4c83ef74cc0af26",
+      "bytes": 1198714
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-v2-table-of-contents-(piii).jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0s17sn07f3f/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:39.393597+00:00",
+      "sha256": "c8084ab9204bf6c23e29463f0402dcf5cd86bd7121a88da17323e8a46025e09d",
+      "bytes": 914869
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-fr-v2-table-of-contents-(piv).jpg",
+      "url": "https://image-tor.canadiana.ca/iiif/2/69429%2Fc0n872v2kn9k/full/max/0/default.jpg",
+      "retrieved_utc": "2026-12-10T01:26:39.668578+00:00",
+      "sha256": "ca8e8ff044ec6fdf882e7fbe14204f3608ae44e3c561647233c4adc204ef9b61",
+      "bytes": 1154036
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1886-v1-catalogue.html",
+      "url": "https://books.google.com/books?id=Iy8xAQAAMAAJ",
+      "retrieved_utc": "2026-12-10T01:24:27.268884+00:00",
+      "sha256": "80af4e87d6abd110f0df381d2695d35d440a010e9a69a22db6e122afcad9a1f8",
+      "bytes": 77221
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1906-c99-start.jpg",
+      "url": "https://archive.org/download/revisedstatuteso02cana/page/n878.jpg",
+      "retrieved_utc": "2026-12-10T01:26:40.791249+00:00",
+      "sha256": "af3ae9b836caa14e06d66ec6f1c8eead7856863b611a4b6a902c56911ccf7134",
+      "bytes": 536566
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1906-p1765.jpg",
+      "url": "https://archive.org/download/revisedstatuteso02cana/page/n882.jpg",
+      "retrieved_utc": "2026-12-10T01:26:41.800919+00:00",
+      "sha256": "c1cf332332de3f13991a0af70cb4f5682dc5b724dbb3fdee2766d698cdcb665b",
+      "bytes": 704430
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1906-p1766.jpg",
+      "url": "https://archive.org/download/revisedstatuteso02cana/page/n883.jpg",
+      "retrieved_utc": "2026-12-10T01:24:28.039960+00:00",
+      "sha256": "321b47af6603d4f06098500c9af370caa5328543a821c538308bb4158857b1c4",
+      "bytes": 756244
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1906-p1767.jpg",
+      "url": "https://archive.org/download/revisedstatuteso02cana/page/n884.jpg",
+      "retrieved_utc": "2026-12-10T01:24:28.697073+00:00",
+      "sha256": "799b7e5ce07b2730e7ad3713b61957d2263e274570017b070540a0d74e1ae273",
+      "bytes": 722028
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1906-p2967.jpg",
+      "url": "https://archive.org/download/revisedstatuteso04cana/page/n18.jpg",
+      "retrieved_utc": "2026-12-10T01:24:14.207947+00:00",
+      "sha256": "3d7437dca4d623a230b9a4acfd6b8fa764fcac4b2358044cc05234e5138bd54f",
+      "bytes": 725037
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1906-table-c12.jpg",
+      "url": "https://archive.org/download/revisedstatuteso04cana/page/n13.jpg",
+      "retrieved_utc": "2026-12-10T01:29:59.379206+00:00",
+      "sha256": "a57beb408dc49dd6768c31adf2785040b7f6d7c4c424eba64a4fb2526f18f3ff",
+      "bytes": 715157
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1906-table-c47.jpg",
+      "url": "https://archive.org/download/revisedstatuteso04cana/page/n17.jpg",
+      "retrieved_utc": "2026-12-10T01:26:25.244315+00:00",
+      "sha256": "9408ee11ffc2bd2c176410c79b40265e3884a40c59f186607d8c1fe51bb4210d",
+      "bytes": 729727
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1906-v2-catalogue.json",
+      "url": "https://archive.org/metadata/revisedstatuteso02cana",
+      "retrieved_utc": "2026-12-10T01:24:27.009942+00:00",
+      "sha256": "3700bee38807cd70aa65633e8848924764881ce1a8628ad0d2b895f2153c86af",
+      "bytes": 177009
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1906-v4-catalogue.json",
+      "url": "https://archive.org/metadata/revisedstatuteso04cana",
+      "retrieved_utc": "2026-12-10T01:24:26.952472+00:00",
+      "sha256": "0bf202d31d3f2c4d8c45709f055da6caad6d562442160caf8c7c74e44cca8722",
+      "bytes": 127872
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4303-large.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4303&img=1&zoom=3&hl=en&sig=ACfU3U3OpG8DDuVxLO2N2zTMNKxmMgXD0w&w=2000",
+      "retrieved_utc": "2026-12-10T01:31:07.896779+00:00",
+      "sha256": "ab4ea3038927046c9d554ff0d238bc37e1d7f362a5ebc88cfd2b707cd7ce8e27",
+      "bytes": 177011
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4308-large.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4308&img=1&zoom=3&hl=en&sig=ACfU3U1l5S1esjm2YJMMQi8aHxK1ftj3hw&w=2000",
+      "retrieved_utc": "2026-12-10T01:31:07.849013+00:00",
+      "sha256": "6eb3403e76133ff28fb38087b46373d185aa2912314c619514bcc9e596ced59c",
+      "bytes": 238940
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4310-large.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4310&img=1&zoom=3&hl=en&sig=ACfU3U1_McHp-Q-AHpZFNmAerD_DQSB_Iw&w=2000",
+      "retrieved_utc": "2026-12-10T01:31:07.936952+00:00",
+      "sha256": "56218a3b0999c9794ab0b33879efb415d5706f28104819ceeffff95dfdb3a1d9",
+      "bytes": 235114
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4354.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4354&img=1&zoom=3&hl=en&sig=ACfU3U2JCzZoVZCmOR9yNSsP_8-hhd_LHQ",
+      "retrieved_utc": "2026-12-10T01:30:25.745854+00:00",
+      "sha256": "258cbfb9e92fb0d86e82afd6e3f5684c653ee93e961a68326e67474912ac6e4d",
+      "bytes": 43532
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4355.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4355&img=1&zoom=3&hl=en&sig=ACfU3U2QZw5qJnxxGFPYISUD36-JdgCnRg",
+      "retrieved_utc": "2026-12-10T01:30:25.479180+00:00",
+      "sha256": "6b497a925550bdd06612e9fa143e5a78c7347ca3d30d3ade94499b2672065f13",
+      "bytes": 36303
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4356.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4356&img=1&zoom=3&hl=en&sig=ACfU3U2FpvHIBbAJjY2gO_LKWcDsYwVDiQ",
+      "retrieved_utc": "2026-12-10T01:30:26.000356+00:00",
+      "sha256": "04835f288c4764c6d83fd275ce2368c966f8094858a6e91d30984309ac0917e0",
+      "bytes": 30295
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4357.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4357&img=1&zoom=3&hl=en&sig=ACfU3U32wdp7OTrJ_u8aUFlNoPUvbOwu5w",
+      "retrieved_utc": "2026-12-10T01:30:26.275665+00:00",
+      "sha256": "517db83e24007443a3cd4ec3b36598b3d532e53164d7b5e9397df7bb631f3d3f",
+      "bytes": 33805
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4358.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4358&img=1&zoom=3&hl=en&sig=ACfU3U3VP51nyS33RVlhnB78cR_FLrdwOg",
+      "retrieved_utc": "2026-12-10T01:30:26.534173+00:00",
+      "sha256": "8333d1c64d37bcd0e8b6bca2e03817263a0dfb8d5db3a271572e941f99804b9e",
+      "bytes": 31888
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4361-large.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4361&img=1&zoom=3&hl=en&sig=ACfU3U2g9082LksLb8N83YDoS3EiJ03eMA&w=2000",
+      "retrieved_utc": "2026-12-10T01:31:07.750016+00:00",
+      "sha256": "fb0cb33a79d043571f8097e18b37123f8f8304aaed9abbad9e7f27a58799e3a6",
+      "bytes": 125934
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4363-large.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4363&img=1&zoom=3&hl=en&sig=ACfU3U2U9hqS51mSdHGpKDoeLC5eYNQC-w&w=2000",
+      "retrieved_utc": "2026-12-10T01:31:08.245896+00:00",
+      "sha256": "5eac0d01c3df06277a454d38d840a51fb05e1bb070c47f22188e59bc2670d314",
+      "bytes": 116826
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4365-large.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4365&img=1&zoom=3&hl=en&sig=ACfU3U06exTvmEKJG-HPdZQw04ik7xt3fg&w=2000",
+      "retrieved_utc": "2026-12-10T01:31:08.267980+00:00",
+      "sha256": "1f31b92419c736cf76ef9e36a86465808bd580e10e2edbcf9612955aeacd1707",
+      "bytes": 108983
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4367-large.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4367&img=1&zoom=3&hl=en&sig=ACfU3U3BvI3w0lEXo-4Yu6WCt56Sy8A78Q&w=2000",
+      "retrieved_utc": "2026-12-10T01:32:14.400266+00:00",
+      "sha256": "ae36af8eea2c7eaf3356a186d422450202a931dc8d80359b90998ba87ee213d1",
+      "bytes": 122623
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4368-large.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4368&img=1&zoom=3&hl=en&sig=ACfU3U0_gH7i5W9ZoGgP_rSmS4r4Qa0-Tg&w=2000",
+      "retrieved_utc": "2026-12-10T01:31:08.407003+00:00",
+      "sha256": "fc7553020bb97982088d4a2d5e51a36ec9382d8ace4915f8c43e88c38c03ad94",
+      "bytes": 123812
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4370-large.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4370&img=1&zoom=3&hl=en&sig=ACfU3U1daToh8P2x2-ngc82SJCXRWvBkMg&w=2000",
+      "retrieved_utc": "2026-12-10T01:32:28.472377+00:00",
+      "sha256": "86d016e43113f654e954c875b6324571cac2eacedfd96ab3bc5758af8b8ba947",
+      "bytes": 120305
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4371-large.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4371&img=1&zoom=3&hl=en&sig=ACfU3U34WloV_OHXbda0Dp-LsBzNLy476g&w=2000",
+      "retrieved_utc": "2026-12-10T01:32:28.950944+00:00",
+      "sha256": "7e1854ba8e352929a006148de625a0ef48a999ecd84601a157ffe885103cb0dd",
+      "bytes": 117323
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-PA4372-large.png",
+      "url": "https://books.google.com/books/content?id=XNQuAAAAIAAJ&pg=PA4372&img=1&zoom=3&hl=en&sig=ACfU3U24HmK7kAqN4dcVcumhKO1_SdXruQ&w=2000",
+      "retrieved_utc": "2026-12-10T01:32:29.454892+00:00",
+      "sha256": "3f18e96d9ee47a7acd147a818a3dfc7d19bfb1bccd1406922bfbbe707d96db1b",
+      "bytes": 131943
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-catalogue.html",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ",
+      "retrieved_utc": "2026-12-10T01:30:11.431561+00:00",
+      "sha256": "c5c02ec31a93b02becf1a3294f1f3e8bcad9d32f52ce60611fc0a8acbbd626f1",
+      "bytes": 52586
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-page4303.json",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ&pg=PA4303&jscmd=click3",
+      "retrieved_utc": "2026-12-10T01:30:53.393398+00:00",
+      "sha256": "e0c7a34268e58beddd53ffc6e9ce28ed3cdbcfa54094800574968d8ce6bebeaa",
+      "bytes": 11525
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-page4308.json",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ&pg=PA4308&jscmd=click3",
+      "retrieved_utc": "2026-12-10T01:30:53.407993+00:00",
+      "sha256": "5e6a9438b67f5d79d8e5f73d4bea273ecb4b235e6da07bfd8e0004845d9b8112",
+      "bytes": 11525
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-page4310.json",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ&pg=PA4310&jscmd=click3",
+      "retrieved_utc": "2026-12-10T01:30:53.418768+00:00",
+      "sha256": "9824896ad2f3349f8b17471a18e4fbb56e36a4cb44f9707c962a263b3a4ffc06",
+      "bytes": 11525
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-page4355.html",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ&pg=PA4355&jscmd=click3",
+      "retrieved_utc": "2026-12-10T01:30:11.293123+00:00",
+      "sha256": "e6d28c7910a63280afe48a81198d49cb11dbee941c4ddbc9f542038dbd42d1e8",
+      "bytes": 11525
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-page4361.json",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ&pg=PA4361&jscmd=click3",
+      "retrieved_utc": "2026-12-10T01:30:53.410692+00:00",
+      "sha256": "f28f5089a343da1c491b2f1d74632e76cffac299f0144a20aee80a41639261c0",
+      "bytes": 11525
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-page4363.json",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ&pg=PA4363&jscmd=click3",
+      "retrieved_utc": "2026-12-10T01:30:53.603282+00:00",
+      "sha256": "c0b2557d4bb19f74a06634c265fb9b916b5eff84392eea4ed351056846543361",
+      "bytes": 11525
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-page4365.json",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ&pg=PA4365&jscmd=click3",
+      "retrieved_utc": "2026-12-10T01:30:53.607766+00:00",
+      "sha256": "c5f6c3d57092a4f12ea26d9decf3f8cf52279e00a8baeaa99012217f18f9597d",
+      "bytes": 11525
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-page4367.json",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ&pg=PA4367&jscmd=click3",
+      "retrieved_utc": "2026-12-10T01:32:14.024977+00:00",
+      "sha256": "b57d6ca64d70392f8a78186261d03244d1cb3b46db3addd4d02dad39c28ce840",
+      "bytes": 11525
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-page4368.json",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ&pg=PA4368&jscmd=click3",
+      "retrieved_utc": "2026-12-10T01:30:53.619483+00:00",
+      "sha256": "ae944aeb1eafa5c7ef7b5e805baf30234327c95f64a2bf1b19ec4b54676573e1",
+      "bytes": 11525
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-page4370.json",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ&pg=PA4370&jscmd=click3",
+      "retrieved_utc": "2026-12-10T01:32:28.038237+00:00",
+      "sha256": "6bb7119290bd67f46aea0617a24463fdc3ea7c3dfa413d9ba631fbb1bef4465c",
+      "bytes": 11525
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-page4371.json",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ&pg=PA4371&jscmd=click3",
+      "retrieved_utc": "2026-12-10T01:32:28.617361+00:00",
+      "sha256": "5334074ffadf0a5e7a43cf91d299eec795b60ac7b1066cbe6d7337a6ffe91ad5",
+      "bytes": 11525
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-page4372.json",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ&pg=PA4372&jscmd=click3",
+      "retrieved_utc": "2026-12-10T01:32:29.098604+00:00",
+      "sha256": "22b191709688f40c1dfcf19720c406f39de8120382157de8eaef33580ef373ab",
+      "bytes": 11525
+    },
+    {
+      "file": "sources/m2c/revisions/rsc1927-v5-search-manitoba.html",
+      "url": "https://books.google.com/books?id=XNQuAAAAIAAJ&jscmd=SearchWithinVolume2&q=Manitoba",
+      "retrieved_utc": "2026-12-10T01:30:11.706728+00:00",
+      "sha256": "d0ff58a3c8dd795d0b40a460ef442d955d38e48a9e486bafb6dcf00f067cc47a",
+      "bytes": 66901
+    },
+    {
       "file": "sources/secondary/canlii-blog.html",
       "url": "https://blog.canlii.org/2022/05/05/a-primer-to-legislation-on-canlii/amp/",
       "retrieved_utc": "2026-12-09T19:00:13.390124+00:00",

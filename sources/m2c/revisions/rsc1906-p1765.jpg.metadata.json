@@ -1,0 +1,10 @@
+{
+  "file": "rsc1906-p1765.jpg",
+  "url": "https://archive.org/download/revisedstatuteso02cana/page/n882.jpg",
+  "retrieved_utc": "2026-12-10T01:26:41.800919+00:00",
+  "sha256": "c1cf332332de3f13991a0af70cb4f5682dc5b724dbb3fdee2766d698cdcb665b",
+  "bytes": 704430,
+  "content_type": "image/jpeg",
+  "status": 200,
+  "retrieval_note": "Direct urllib default User-Agent succeeded after custom research User-Agent returned truncated bodies; timestamp from original raw file mtime."
+}

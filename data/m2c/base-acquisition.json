@@ -58,5 +58,40 @@
     "file": "scc2013-reasons-bilingual.pdf",
     "bytes": 787961,
     "sha256": "0ca7d7aa5e76728508a99d232dc6d4f9a17a5332cdd89103b90e2380de614167"
+  },
+  {
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/E-2.01/FullText.html",
+    "retrieved_utc": "2026-12-10T01:28:20.502308+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/855cdfc65207a6906c414e09a77d7f93267c5356/eng/acts/E-2.01.xml",
+    "retrieved_utc": "2026-12-10T01:28:36.503582+00:00",
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/855cdfc65207a6906c414e09a77d7f93267c5356/eng/acts/E-2.01.xml",
+    "content_type": "text/plain",
+    "file": "canada-elections-eng.xml",
+    "bytes": 2461303,
+    "sha256": "4dfc0f1cbe0a06a0f4cbbe5c86da733e73a4c4c054dca309635fc59601c73846"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/855cdfc65207a6906c414e09a77d7f93267c5356/fra/acts/E-2.01.xml",
+    "retrieved_utc": "2026-12-10T01:28:36.504242+00:00",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/855cdfc65207a6906c414e09a77d7f93267c5356/fra/lois/E-2.01.xml",
+    "retrieved_utc": "2026-12-10T01:28:48.126256+00:00",
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/855cdfc65207a6906c414e09a77d7f93267c5356/fra/lois/E-2.01.xml",
+    "content_type": "text/plain",
+    "file": "canada-elections-fra.xml",
+    "bytes": 2512701,
+    "sha256": "70d2723984ca00edce745a9954417cfddb13b26b1ab16594c4c75797991d8322"
+  },
+  {
+    "url": "https://laws.justice.gc.ca/eng/acts/E-2.01/FullText.html",
+    "retrieved_utc": "2026-12-10T01:28:48.126912+00:00",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
   }
 ]

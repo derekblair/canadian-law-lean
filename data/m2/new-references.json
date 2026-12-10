@@ -16261,10 +16261,10 @@
       "start": 11,
       "end": 45,
       "form": "pendingScheduledDocument",
-      "review_reason": "Historical recital quotes ManitobaActs30; target repeal status is retained. Source chain pending.",
+      "review_reason": "Historical recital quotes ManitobaAct s30; target status must come from a source-closed provision, never from the recital alone. Source chain pending.",
       "kind": "pendingScheduledDocument",
       "target_label": "section thirty of the Manitoba Act",
-      "unresolved_reason": "Historical recital quotes ManitobaActs30; target repeal status is retained. Source chain pending.",
+      "unresolved_reason": "Historical recital quotes ManitobaAct s30; target status must come from a source-closed provision, never from the recital alone. Source chain pending.",
       "id": "M2E0051"
     },
     {
@@ -19075,10 +19075,10 @@
       "start": 16,
       "end": 54,
       "form": "pendingScheduledDocument",
-      "review_reason": "Historical recital quotes ManitobaActs30; target repeal status is retained. Source chain pending.",
+      "review_reason": "Historical recital quotes ManitobaAct s30; target status must come from a source-closed provision, never from the recital alone. Source chain pending.",
       "kind": "pendingScheduledDocument",
       "target_label": "l’article trente de la Loi du Manitoba",
-      "unresolved_reason": "Historical recital quotes ManitobaActs30; target repeal status is retained. Source chain pending.",
+      "unresolved_reason": "Historical recital quotes ManitobaAct s30; target status must come from a source-closed provision, never from the recital alone. Source chain pending.",
       "id": "M2E0236"
     },
     {

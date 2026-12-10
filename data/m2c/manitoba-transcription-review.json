@@ -1,0 +1,82 @@
+[
+  {
+    "coordinate": "ManitobaAct1870/17/1",
+    "language": "fr",
+    "old": "I. S'il est âgé",
+    "new": "1. S'il est âgé",
+    "page": 206,
+    "reason": "Arabic numeral 1, not uppercase I. The JSON source uses straight apostrophes."
+  },
+  {
+    "coordinate": "ManitobaAct1870/17/3",
+    "language": "fr",
+    "old": "botta fide",
+    "new": "bona fide",
+    "page": 206,
+    "reason": "Printed italic bona fide; OCR letter segmentation error."
+  },
+  {
+    "coordinate": "ManitobaAct1870/18",
+    "language": "fr",
+    "old": "officiersrapporteurs",
+    "new": "officiers-rapporteurs",
+    "page": 207,
+    "reason": "Retain lexical hyphen at the printed line break."
+  },
+  {
+    "coordinate": "ManitobaAct1870/20",
+    "language": "fr",
+    "old": "// y aura",
+    "new": "Il y aura",
+    "page": 207,
+    "reason": "Printed italic Il, not two slashes."
+  },
+  {
+    "coordinate": "ManitobaAct1870/22/1",
+    "language": "en",
+    "old": "(I ) Nothing",
+    "new": "(1) Nothing",
+    "page": 208,
+    "reason": "Arabic subsection numeral 1 and normal closing-parenthesis spacing."
+  },
+  {
+    "coordinate": "ManitobaAct1870/22/1",
+    "language": "en",
+    "old": "pérsons",
+    "new": "persons",
+    "page": 208,
+    "reason": "Printed persons; apparent OCR accent is not a letter accent in the witness."
+  },
+  {
+    "coordinate": "ManitobaAct1870/22/1",
+    "language": "fr",
+    "old": "(I) Rien",
+    "new": "(1) Rien",
+    "page": 208,
+    "reason": "Arabic subsection numeral 1."
+  },
+  {
+    "coordinate": "ManitobaAct1870/26/1",
+    "language": "en",
+    "old": "I. Salary",
+    "new": "1. Salary",
+    "page": 209,
+    "reason": "Arabic clause numeral 1."
+  },
+  {
+    "coordinate": "ManitobaAct1870/26/1",
+    "language": "fr",
+    "old": "I. Salaire",
+    "new": "1. Salaire",
+    "page": 209,
+    "reason": "Arabic clause numeral 1."
+  },
+  {
+    "coordinate": "ManitobaAct1870/32/5",
+    "language": "fr",
+    "old": "gouverneurgénéral",
+    "new": "gouverneur-général",
+    "page": 211,
+    "reason": "Retain lexical hyphen at the printed line break."
+  }
+]

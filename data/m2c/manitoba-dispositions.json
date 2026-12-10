@@ -1,6 +1,6 @@
 {
   "scope": "Schedule row2; 36 historical sections plus numbered clauses, title and preamble. Research ledger only; not a derived current consolidation.",
-  "verdict": "PENDING while the exact revision, federal and provincial chains are being audited. No Manitoba formal nodes admitted.",
+  "verdict": "PENDING: source-grounded dispositions and qualified retention are recorded, but the exact pre-repeal RSC1927c124ss19–20 successor wording remains unpinned. All admitted Manitoba-node counts remain zero; the research census is separate.",
   "provisions": [
     {
       "coordinate": "title",
@@ -37,7 +37,7 @@
       "kind": "section",
       "subject": "Province and boundaries",
       "legal_status": "pending",
-      "disposition": "Justice Table M reports: 1877, c. 6, s. 1; omitted from and repealed by R.S.C. 1886. Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "disposition": "The boundary-description portion only is expressly replaced by1877c6s1, with provincial consent and survey condition recited. No whole-section repeal follows.1881/1912 enlargement instruments are separate enactments; no claim here that1877geometry is the present boundary.1886ScheduleA entry remains subject to competence limit.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -46,6 +46,18 @@
         {
           "source": "sources/m2b/prairies/public-statutes-m.html",
           "locator": "Manitoba Act,1870: s1"
+        },
+        {
+          "source": "sources/m2c/federal/1877-c6-en-p32.jpg",
+          "locator": "s1 lead-in and replacement,continuesp33"
+        },
+        {
+          "source": "sources/m2c/federal/1877-c6-fr-p33.jpg",
+          "locator": "s1 lead-in and replacement,continuespp34–35"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
         }
       ]
     },
@@ -67,7 +79,7 @@
       "kind": "section",
       "subject": "Senate representation",
       "legal_status": "pending",
-      "disposition": "Justice Table M reports: consolidated R.S.C. 1886, c. 12, s. 1; omitted from and repealed by R.S.C. 1906. See now 5 & 6 Geo. V (U.K.), c. 45, s. 1 (R.S., Appendix II, No. 23). Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "disposition": "1886c12s1 consolidates representation after initial stage;1906disposal table calls chapter an Imperial Act and drops it from revision. This does not establish constitutional repeal. IndependentCA1915/CA1867representation rules qualify historical formula; current two/three/four-member representation is not claimed.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -76,6 +88,18 @@
         {
           "source": "sources/m2b/prairies/public-statutes-m.html",
           "locator": "Manitoba Act,1870: s3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-p189.jpg",
+          "locator": "c12s1"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-p197.jpg",
+          "locator": "c12s1"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-table-c12.jpg",
+          "locator": "printedp2962,c12 row"
         }
       ]
     },
@@ -101,7 +125,7 @@
       "kind": "section",
       "subject": "Federal electors and members",
       "legal_status": "pending",
-      "disposition": "Justice Table M reports: omitted from and repealed by R.S.C. 1886. Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "disposition": "Original until-Parliament-otherwise-provides rule is qualified by CanadaElectionsAct2000c9ss3,65, independently pinned in both languages. Repository witnesses state currency2026-09-21; they establish later legislative provision, not a newly dated December consolidation.1886repeal listing is constitutionally qualified.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -110,6 +134,14 @@
         {
           "source": "sources/m2b/prairies/public-statutes-m.html",
           "locator": "Manitoba Act,1870: s5"
+        },
+        {
+          "source": "sources/m2c/base/canada-elections-eng.xml",
+          "locator": "Actss3,65 (not related-amendment s65)"
+        },
+        {
+          "source": "sources/m2c/base/canada-elections-fra.xml",
+          "locator": "art3,65; current-date2026-09-21"
         }
       ]
     },
@@ -157,7 +189,7 @@
       "kind": "section",
       "subject": "Bicameral Legislature",
       "legal_status": "pending",
-      "disposition": "1876 Manitoba39Victc28 ssI–III replace the bicameral arrangement and terminate Council offices; original wording is not today’s Legislature. Authentic bilingual enactment and precise overlay remain under review.",
+      "disposition": "1876c28I expressly supersedes bicameral composition after prorogation. CurrentL110s2 independently gives unicameral composition. No numbered repeal/substitution into original9 is asserted.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -170,6 +202,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "s2"
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba1876-fr-PA132.png",
+          "locator": "c28ssI–II; authentic French; distinct commencement events"
         }
       ]
     },
@@ -177,8 +213,8 @@
       "coordinate": "10",
       "kind": "section",
       "subject": "Legislative Council members",
-      "legal_status": "pending",
-      "disposition": "1876 Manitoba39Victc28 ssI–III replace the bicameral arrangement and terminate Council offices; original wording is not today’s Legislature. Authentic bilingual enactment and precise overlay remain under review.",
+      "legal_status": "spent",
+      "disposition": "1876c28II expressly abolishes Council and councillor offices on passage. The original Council-specific operation is spent on that named institutional abolition; no numbered textual repeal is invented.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -191,6 +227,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "s2"
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba1876-fr-PA132.png",
+          "locator": "c28ssI–II; authentic French; distinct commencement events"
         }
       ]
     },
@@ -198,8 +238,8 @@
       "coordinate": "11",
       "kind": "section",
       "subject": "Council Speaker",
-      "legal_status": "pending",
-      "disposition": "1876 Manitoba39Victc28 ssI–III replace the bicameral arrangement and terminate Council offices; original wording is not today’s Legislature. Authentic bilingual enactment and precise overlay remain under review.",
+      "legal_status": "spent",
+      "disposition": "1876c28II expressly abolishes Council and councillor offices on passage. The original Council-specific operation is spent on that named institutional abolition; no numbered textual repeal is invented.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -212,6 +252,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "s2"
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba1876-fr-PA132.png",
+          "locator": "c28ssI–II; authentic French; distinct commencement events"
         }
       ]
     },
@@ -219,8 +263,8 @@
       "coordinate": "12",
       "kind": "section",
       "subject": "Council quorum",
-      "legal_status": "pending",
-      "disposition": "1876 Manitoba39Victc28 ssI–III replace the bicameral arrangement and terminate Council offices; original wording is not today’s Legislature. Authentic bilingual enactment and precise overlay remain under review.",
+      "legal_status": "spent",
+      "disposition": "1876c28II expressly abolishes Council and councillor offices on passage. The original Council-specific operation is spent on that named institutional abolition; no numbered textual repeal is invented.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -233,6 +277,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "s2"
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba1876-fr-PA132.png",
+          "locator": "c28ssI–II; authentic French; distinct commencement events"
         }
       ]
     },
@@ -240,8 +288,8 @@
       "coordinate": "13",
       "kind": "section",
       "subject": "Council voting",
-      "legal_status": "pending",
-      "disposition": "1876 Manitoba39Victc28 ssI–III replace the bicameral arrangement and terminate Council offices; original wording is not today’s Legislature. Authentic bilingual enactment and precise overlay remain under review.",
+      "legal_status": "spent",
+      "disposition": "1876c28II expressly abolishes Council and councillor offices on passage. The original Council-specific operation is spent on that named institutional abolition; no numbered textual repeal is invented.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -254,6 +302,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "s2"
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba1876-fr-PA132.png",
+          "locator": "c28ssI–II; authentic French; distinct commencement events"
         }
       ]
     },
@@ -262,7 +314,7 @@
       "kind": "section",
       "subject": "Assembly members",
       "legal_status": "pending",
-      "disposition": "Historical Assembly/election rule; provincial successor provisions and temporal qualifications must be recorded. The original numbers, franchise and first-election directions are not asserted to govern today.",
+      "disposition": "Original24-member composition is qualified by current57-member successor;1876III continues Assembly law and is not a blanket repeal.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -271,6 +323,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
+          "locator": "L110s3(1)–(2)"
         }
       ]
     },
@@ -279,7 +335,7 @@
       "kind": "section",
       "subject": "Assembly quorum",
       "legal_status": "pending",
-      "disposition": "Historical Assembly/election rule; provincial successor provisions and temporal qualifications must be recorded. The original numbers, franchise and first-election directions are not asserted to govern today.",
+      "disposition": "Original majority quorum is qualified by named current quorum10 including Speaker; no numbered repeal located.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -288,6 +344,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
+          "locator": "L110s8"
         }
       ]
     },
@@ -295,8 +355,8 @@
       "coordinate": "16",
       "kind": "section",
       "subject": "First electoral divisions",
-      "legal_status": "pending",
-      "disposition": "Historical Assembly/election rule; provincial successor provisions and temporal qualifications must be recorded. The original numbers, franchise and first-election directions are not asserted to govern today.",
+      "legal_status": "spent",
+      "disposition": "Original first-division task is historically spent relative to named E40s7 division into57districts. This does not establish the exact date the original proclamation duty was performed.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -305,6 +365,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba-electoral-divisions-current.pdf",
+          "locator": "E40s7(1)–(2),printedp3"
         }
       ]
     },
@@ -313,7 +377,7 @@
       "kind": "section",
       "subject": "Elector qualifications",
       "legal_status": "pending",
-      "disposition": "Historical Assembly/election rule; provincial successor provisions and temporal qualifications must be recorded. The original numbers, franchise and first-election directions are not asserted to govern today.",
+      "disposition": "Original franchise is historical constitutional wording subject to named E30s5 elector eligibility; original male21/householder conditions are not present operating rules.17(4)proviso expressly confines that clause to first election.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -322,6 +386,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba-elections-current.pdf",
+          "locator": "E30s5,printedp6"
         }
       ]
     },
@@ -330,7 +398,7 @@
       "kind": "numbered_clause",
       "subject": "Elector qualifications, clause1",
       "legal_status": "pending",
-      "disposition": "Inherits the unresolved section-level chain above; no independent current text/status asserted. ",
+      "disposition": "Original franchise is historical constitutional wording subject to named E30s5 elector eligibility; original male21/householder conditions are not present operating rules.17(4)proviso expressly confines that clause to first election.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -339,6 +407,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba-elections-current.pdf",
+          "locator": "E30s5"
         }
       ]
     },
@@ -347,7 +419,7 @@
       "kind": "numbered_clause",
       "subject": "Elector qualifications, clause2",
       "legal_status": "pending",
-      "disposition": "Inherits the unresolved section-level chain above; no independent current text/status asserted. ",
+      "disposition": "Original franchise is historical constitutional wording subject to named E30s5 elector eligibility; original male21/householder conditions are not present operating rules.17(4)proviso expressly confines that clause to first election.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -356,6 +428,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba-elections-current.pdf",
+          "locator": "E30s5"
         }
       ]
     },
@@ -364,7 +440,7 @@
       "kind": "numbered_clause",
       "subject": "Elector qualifications, clause3",
       "legal_status": "pending",
-      "disposition": "Inherits the unresolved section-level chain above; no independent current text/status asserted. ",
+      "disposition": "Original franchise is historical constitutional wording subject to named E30s5 elector eligibility; original male21/householder conditions are not present operating rules.17(4)proviso expressly confines that clause to first election.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -373,6 +449,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba-elections-current.pdf",
+          "locator": "E30s5"
         }
       ]
     },
@@ -380,8 +460,8 @@
       "coordinate": "17/4",
       "kind": "numbered_clause",
       "subject": "Elector qualifications, clause4",
-      "legal_status": "pending",
-      "disposition": "Inherits the unresolved section-level chain above; no independent current text/status asserted. Clause4 expressly applies only to the first election.",
+      "legal_status": "spent",
+      "disposition": "Original franchise is historical constitutional wording subject to named E30s5 elector eligibility; original male21/householder conditions are not present operating rules.17(4)proviso expressly confines that clause to first election.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -390,6 +470,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba-elections-current.pdf",
+          "locator": "E30s5"
         }
       ]
     },
@@ -397,8 +481,8 @@
       "coordinate": "18",
       "kind": "section",
       "subject": "First-election procedure",
-      "legal_status": "pending",
-      "disposition": "Historical Assembly/election rule; provincial successor provisions and temporal qualifications must be recorded. The original numbers, franchise and first-election directions are not asserted to govern today.",
+      "legal_status": "spent",
+      "disposition": "The Legislature has otherwise provided under E30Parts4–5,especiallyss34–39,49–50. Original first-election machinery is spent under its express until-otherwise-provided condition, not presumed repealed.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -407,6 +491,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+        },
+        {
+          "source": "sources/m2c/provincial/manitoba-elections-current.pdf",
+          "locator": "E30ss34–39,49–50"
         }
       ]
     },
@@ -415,7 +503,7 @@
       "kind": "section",
       "subject": "Assembly duration and first session",
       "legal_status": "pending",
-      "disposition": "Historical Assembly/election rule; provincial successor provisions and temporal qualifications must be recorded. The original numbers, franchise and first-election directions are not asserted to govern today.",
+      "disposition": "Original four-year formula is qualified by named five-year successor and CA1982s4; fixed-date elections are a distinct qualified rule.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -424,6 +512,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
+          "locator": "L110s4"
         }
       ]
     },
@@ -457,7 +549,7 @@
       "kind": "section",
       "subject": "Assembly Speaker and voting",
       "legal_status": "pending",
-      "disposition": "Historical Assembly/election rule; provincial successor provisions and temporal qualifications must be recorded. The original numbers, franchise and first-election directions are not asserted to govern today.",
+      "disposition": "Original incorporation of Commons Speaker/voting provisions is retained subject to named provincial successor procedure; no express repeal located.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -466,6 +558,10 @@
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
           "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
+          "locator": "L110ss9,28–31"
         }
       ]
     },
@@ -539,11 +635,15 @@
       "kind": "section",
       "subject": "Interest on assumed debt",
       "legal_status": "pending",
-      "disposition": "Historical text retained by official bilingual reprint; no direct repeal entry in Justice Table M. Absence from that table alone does not establish complete provincial/constitutional status.",
+      "disposition": "Historical interest clause is retained in the official base.1912c32s4 independently addresses capital-interest terms; it is bounded provenance, not an instruction to rewrite original24. No present financial entitlement calculation or full current-boundary/commencement model is claimed.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
           "locator": "AppendixII No.8, physical pp209"
+        },
+        {
+          "source": "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf",
+          "locator": "1912c32s4,printedpp168–169; physicalPDFpp183–184"
         }
       ]
     },
@@ -552,7 +652,7 @@
       "kind": "section",
       "subject": "Government and population grants",
       "legal_status": "pending",
-      "disposition": "Justice Table M reports: omitted from and repealed by R.S.C. 1886. Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "disposition": "1886ScheduleA listing is qualified by competence limits. CA1907s1(3) expressly substitutes the named annual sums for the founding-Act grants; historical1870grant amounts are not asserted current.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -561,6 +661,10 @@
         {
           "source": "sources/m2b/prairies/public-statutes-m.html",
           "locator": "Manitoba Act,1870: s25"
+        },
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "locator": "AppendixII No.22,CA1907s1(3); see closedCA1907 nodes"
         }
       ]
     },
@@ -699,7 +803,7 @@
       "kind": "section",
       "subject": "Customs duties",
       "legal_status": "pending",
-      "disposition": "Justice Table M reports: omitted from and repealed by R.S.C. 1886. Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "disposition": "Qualified constitutional retention is supported by CA1871ss5–6 and1886revisionActs5(2),ss6–7. ScheduleA listing alone does not establish constitutional repeal. Historical operation/current individual entitlements are not decided by this inventory.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -708,6 +812,14 @@
         {
           "source": "sources/m2b/prairies/public-statutes-m.html",
           "locator": "Manitoba Act,1870: s27"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "TableauA,33Victc3"
         }
       ]
     },
@@ -716,7 +828,7 @@
       "kind": "section",
       "subject": "Customs laws",
       "legal_status": "pending",
-      "disposition": "Justice Table M reports: omitted from and repealed by R.S.C. 1886. Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "disposition": "Qualified constitutional retention is supported by CA1871ss5–6 and1886revisionActs5(2),ss6–7. ScheduleA listing alone does not establish constitutional repeal. Historical operation/current individual entitlements are not decided by this inventory.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -725,6 +837,14 @@
         {
           "source": "sources/m2b/prairies/public-statutes-m.html",
           "locator": "Manitoba Act,1870: s28"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "TableauA,33Victc3"
         }
       ]
     },
@@ -733,7 +853,7 @@
       "kind": "section",
       "subject": "Inland revenue",
       "legal_status": "pending",
-      "disposition": "Justice Table M reports: omitted from and repealed by R.S.C. 1886. Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "disposition": "Qualified constitutional retention is supported by CA1871ss5–6 and1886revisionActs5(2),ss6–7. ScheduleA listing alone does not establish constitutional repeal. Historical operation/current individual entitlements are not decided by this inventory.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -742,6 +862,14 @@
         {
           "source": "sources/m2b/prairies/public-statutes-m.html",
           "locator": "Manitoba Act,1870: s29"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "TableauA,33Victc3"
         }
       ]
     },
@@ -750,7 +878,7 @@
       "kind": "section",
       "subject": "Ungranted lands",
       "legal_status": "pending",
-      "disposition": "Justice Table M reports: consolidated R.S.C. 1886, c. 47, s. 3; omitted from and repealed by R.S.C. 1906. Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "disposition": "Qualified constitutional retention is supported by CA1871ss5–6 and1886revisionActs5(2),ss6–7. ScheduleA listing alone does not establish constitutional repeal. CA1930s1 and ManitobaAgreementparas1–3 govern the independent resource transfer, not a textual replacement.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -763,6 +891,26 @@
         {
           "source": "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
           "locator": "1886 revision Act s5(2), ss6–7; physical pp207–209"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "TableauA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-p708.jpg",
+          "locator": "c47s3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-p744.jpg",
+          "locator": "c47s3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-table-c47.jpg",
+          "locator": "printedp2966:c47ss1–3,6 incompetent/recommended repeal"
         }
       ]
     },
@@ -771,7 +919,7 @@
       "kind": "section",
       "subject": "Métis children land grant",
       "legal_status": "pending",
-      "disposition": "Justice Table M reports: omitted from and repealed by R.S.C. 1886. Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "disposition": "Qualified constitutional retention is supported by CA1871ss5–6 and1886revisionActs5(2),ss6–7. ScheduleA listing alone does not establish constitutional repeal. Historical operation/current individual entitlements are not decided by this inventory.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -788,6 +936,14 @@
         {
           "source": "sources/m2c/base/scc2013-reasons-en.html",
           "locator": "2013SCC14 paras9–12,91–94,154–155; constitutional obligations, not a general current-text consolidation"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "TableauA,33Victc3"
         }
       ]
     },
@@ -796,7 +952,7 @@
       "kind": "section",
       "subject": "Confirmation of settlers titles",
       "legal_status": "pending",
-      "disposition": "Justice Table M reports: consolidated R.S.C. 1886, c. 48, s. 2; R.S.C., 1906, c. 99, ss. 21, 22; R.S.C., 1927, c. 124, ss. 19, 20; repealed, 1992, c. 1, s. 146 (Sch. IX, item 35). Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "disposition": "1886c48s2 and1906c99ss21–22 are composite statutory successors; no verbatim substitution into originalconstitutional32 is asserted.1927concordance maps these to c124ss19–20, but actual pre-repeal1927wording remains unpinned.1992statutory repeal cannot be promoted to repeal of constitutional32.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -813,6 +969,34 @@
         {
           "source": "sources/m2c/base/scc2013-reasons-en.html",
           "locator": "2013SCC14 paras9–12,91–94,154–155; constitutional obligations, not a general current-text consolidation"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "TableauA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-p709.jpg",
+          "locator": "c48s2,continuesp710"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-p745.jpg",
+          "locator": "c48s2,continuesp746"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-p1765.jpg",
+          "locator": "c99s21,continuesp1766"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-p1766.jpg",
+          "locator": "c99ss21–22"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1927-v5-PA4370-large.png",
+          "locator": "Concordance:c99ss21–22→c124ss19–20"
         }
       ]
     },
@@ -821,7 +1005,7 @@
       "kind": "numbered_clause",
       "subject": "Confirmation of settlers titles, clause1",
       "legal_status": "pending",
-      "disposition": "Inherits the unresolved section-level chain above; no independent current text/status asserted. ",
+      "disposition": "1886c48s2 and1906c99ss21–22 are composite statutory successors; no verbatim substitution into originalconstitutional32 is asserted.1927concordance maps these to c124ss19–20, but actual pre-repeal1927wording remains unpinned.1992statutory repeal cannot be promoted to repeal of constitutional32.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -838,6 +1022,46 @@
         {
           "source": "sources/m2c/base/scc2013-reasons-en.html",
           "locator": "2013SCC14 paras9–12,91–94,154–155; constitutional obligations, not a general current-text consolidation"
+        },
+        {
+          "source": "sources/m2b/prairies/public-statutes-m.html",
+          "locator": "Manitoba Act,1870: s32"
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
+          "locator": "1886 revision Act s5(2), ss6–7; physical pp207–209"
+        },
+        {
+          "source": "sources/m2c/base/scc2013-reasons-en.html",
+          "locator": "2013SCC14 paras9–12,91–94,154–155; constitutional obligations, not a general current-text consolidation"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "TableauA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-p709.jpg",
+          "locator": "c48s2,continuesp710"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-p745.jpg",
+          "locator": "c48s2,continuesp746"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-p1765.jpg",
+          "locator": "c99s21,continuesp1766"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-p1766.jpg",
+          "locator": "c99ss21–22"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1927-v5-PA4370-large.png",
+          "locator": "Concordance:c99ss21–22→c124ss19–20"
         }
       ]
     },
@@ -846,7 +1070,7 @@
       "kind": "numbered_clause",
       "subject": "Confirmation of settlers titles, clause2",
       "legal_status": "pending",
-      "disposition": "Inherits the unresolved section-level chain above; no independent current text/status asserted. ",
+      "disposition": "1886c48s2 and1906c99ss21–22 are composite statutory successors; no verbatim substitution into originalconstitutional32 is asserted.1927concordance maps these to c124ss19–20, but actual pre-repeal1927wording remains unpinned.1992statutory repeal cannot be promoted to repeal of constitutional32.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -863,6 +1087,46 @@
         {
           "source": "sources/m2c/base/scc2013-reasons-en.html",
           "locator": "2013SCC14 paras9–12,91–94,154–155; constitutional obligations, not a general current-text consolidation"
+        },
+        {
+          "source": "sources/m2b/prairies/public-statutes-m.html",
+          "locator": "Manitoba Act,1870: s32"
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
+          "locator": "1886 revision Act s5(2), ss6–7; physical pp207–209"
+        },
+        {
+          "source": "sources/m2c/base/scc2013-reasons-en.html",
+          "locator": "2013SCC14 paras9–12,91–94,154–155; constitutional obligations, not a general current-text consolidation"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "TableauA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-p709.jpg",
+          "locator": "c48s2,continuesp710"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-p745.jpg",
+          "locator": "c48s2,continuesp746"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-p1765.jpg",
+          "locator": "c99s21,continuesp1766"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-p1766.jpg",
+          "locator": "c99ss21–22"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1927-v5-PA4370-large.png",
+          "locator": "Concordance:c99ss21–22→c124ss19–20"
         }
       ]
     },
@@ -871,7 +1135,7 @@
       "kind": "numbered_clause",
       "subject": "Confirmation of settlers titles, clause3",
       "legal_status": "pending",
-      "disposition": "Inherits the unresolved section-level chain above; no independent current text/status asserted. ",
+      "disposition": "1886c48s2 and1906c99ss21–22 are composite statutory successors; no verbatim substitution into originalconstitutional32 is asserted.1927concordance maps these to c124ss19–20, but actual pre-repeal1927wording remains unpinned.1992statutory repeal cannot be promoted to repeal of constitutional32.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -888,6 +1152,46 @@
         {
           "source": "sources/m2c/base/scc2013-reasons-en.html",
           "locator": "2013SCC14 paras9–12,91–94,154–155; constitutional obligations, not a general current-text consolidation"
+        },
+        {
+          "source": "sources/m2b/prairies/public-statutes-m.html",
+          "locator": "Manitoba Act,1870: s32"
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
+          "locator": "1886 revision Act s5(2), ss6–7; physical pp207–209"
+        },
+        {
+          "source": "sources/m2c/base/scc2013-reasons-en.html",
+          "locator": "2013SCC14 paras9–12,91–94,154–155; constitutional obligations, not a general current-text consolidation"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "TableauA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-p709.jpg",
+          "locator": "c48s2,continuesp710"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-p745.jpg",
+          "locator": "c48s2,continuesp746"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-p1765.jpg",
+          "locator": "c99s21,continuesp1766"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-p1766.jpg",
+          "locator": "c99ss21–22"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1927-v5-PA4370-large.png",
+          "locator": "Concordance:c99ss21–22→c124ss19–20"
         }
       ]
     },
@@ -896,7 +1200,7 @@
       "kind": "numbered_clause",
       "subject": "Confirmation of settlers titles, clause4",
       "legal_status": "pending",
-      "disposition": "Inherits the unresolved section-level chain above; no independent current text/status asserted. ",
+      "disposition": "1886c48s2 and1906c99ss21–22 are composite statutory successors; no verbatim substitution into originalconstitutional32 is asserted.1927concordance maps these to c124ss19–20, but actual pre-repeal1927wording remains unpinned.1992statutory repeal cannot be promoted to repeal of constitutional32.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -913,6 +1217,46 @@
         {
           "source": "sources/m2c/base/scc2013-reasons-en.html",
           "locator": "2013SCC14 paras9–12,91–94,154–155; constitutional obligations, not a general current-text consolidation"
+        },
+        {
+          "source": "sources/m2b/prairies/public-statutes-m.html",
+          "locator": "Manitoba Act,1870: s32"
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
+          "locator": "1886 revision Act s5(2), ss6–7; physical pp207–209"
+        },
+        {
+          "source": "sources/m2c/base/scc2013-reasons-en.html",
+          "locator": "2013SCC14 paras9–12,91–94,154–155; constitutional obligations, not a general current-text consolidation"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "TableauA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-p709.jpg",
+          "locator": "c48s2,continuesp710"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-p745.jpg",
+          "locator": "c48s2,continuesp746"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-p1765.jpg",
+          "locator": "c99s21,continuesp1766"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-p1766.jpg",
+          "locator": "c99ss21–22"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1927-v5-PA4370-large.png",
+          "locator": "Concordance:c99ss21–22→c124ss19–20"
         }
       ]
     },
@@ -921,7 +1265,7 @@
       "kind": "numbered_clause",
       "subject": "Confirmation of settlers titles, clause5",
       "legal_status": "pending",
-      "disposition": "Inherits the unresolved section-level chain above; no independent current text/status asserted. ",
+      "disposition": "1886c48s2 and1906c99ss21–22 are composite statutory successors; no verbatim substitution into originalconstitutional32 is asserted.1927concordance maps these to c124ss19–20, but actual pre-repeal1927wording remains unpinned.1992statutory repeal cannot be promoted to repeal of constitutional32.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -938,6 +1282,46 @@
         {
           "source": "sources/m2c/base/scc2013-reasons-en.html",
           "locator": "2013SCC14 paras9–12,91–94,154–155; constitutional obligations, not a general current-text consolidation"
+        },
+        {
+          "source": "sources/m2b/prairies/public-statutes-m.html",
+          "locator": "Manitoba Act,1870: s32"
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
+          "locator": "1886 revision Act s5(2), ss6–7; physical pp207–209"
+        },
+        {
+          "source": "sources/m2c/base/scc2013-reasons-en.html",
+          "locator": "2013SCC14 paras9–12,91–94,154–155; constitutional obligations, not a general current-text consolidation"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "TableauA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-p709.jpg",
+          "locator": "c48s2,continuesp710"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-p745.jpg",
+          "locator": "c48s2,continuesp746"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-p1765.jpg",
+          "locator": "c99s21,continuesp1766"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-p1766.jpg",
+          "locator": "c99ss21–22"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1927-v5-PA4370-large.png",
+          "locator": "Concordance:c99ss21–22→c124ss19–20"
         }
       ]
     },
@@ -946,7 +1330,7 @@
       "kind": "section",
       "subject": "Forms of Crown grants",
       "legal_status": "pending",
-      "disposition": "Justice Table M reports: omitted from and repealed by R.S.C. 1886. Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "disposition": "Qualified constitutional retention is supported by CA1871ss5–6 and1886revisionActs5(2),ss6–7. ScheduleA listing alone does not establish constitutional repeal. CA1930s1 and ManitobaAgreementparas1–3 govern the independent resource transfer, not a textual replacement.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -959,6 +1343,14 @@
         {
           "source": "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
           "locator": "1886 revision Act s5(2), ss6–7; physical pp207–209"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "TableauA,33Victc3"
         }
       ]
     },
@@ -967,7 +1359,7 @@
       "kind": "section",
       "subject": "Hudson Bay Company rights",
       "legal_status": "pending",
-      "disposition": "Justice Table M reports: consolidated R.S.C. 1886, c. 47, s. 3; omitted from and repealed by R.S.C. 1906. Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "disposition": "Qualified constitutional retention is supported by CA1871ss5–6 and1886revisionActs5(2),ss6–7. ScheduleA listing alone does not establish constitutional repeal. CA1930s1 and ManitobaAgreementparas1–3 govern the independent resource transfer, not a textual replacement.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -980,6 +1372,26 @@
         {
           "source": "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
           "locator": "1886 revision Act s5(2), ss6–7; physical pp207–209"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "TableauA,33Victc3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-p708.jpg",
+          "locator": "c47s3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-p744.jpg",
+          "locator": "c47s3"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1906-table-c47.jpg",
+          "locator": "printedp2966:c47ss1–3,6 incompetent/recommended repeal"
         }
       ]
     },
@@ -987,8 +1399,8 @@
       "coordinate": "35",
       "kind": "section",
       "subject": "North-West government",
-      "legal_status": "pending",
-      "disposition": "Justice Table M reports: repealed, 1875, c. 49, s. 76. Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "legal_status": "repealed",
+      "disposition": "Express repeal if not already expired, under1875c49s76 and ScheduleA, with accrued-duty/right/penalty/liability/offence savings. Official1877annual ENliv/FRlvi record commencement1876-10-07 under s78. No effect on another Manitoba section inferred.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -997,6 +1409,22 @@
         {
           "source": "sources/m2b/prairies/public-statutes-m.html",
           "locator": "Manitoba Act,1870: s35"
+        },
+        {
+          "source": "sources/m2c/federal/1875-c49-en-p281.jpg",
+          "locator": "s76 ands78;ScheduleA p282"
+        },
+        {
+          "source": "sources/m2c/federal/1875-c49-fr-p294.jpg",
+          "locator": "s76 ands78;annexeA p295"
+        },
+        {
+          "source": "sources/m2c/federal/1877-proclamation-candidate-liv.jpg",
+          "locator": "commencement1876-10-07;Gazettevol10p457"
+        },
+        {
+          "source": "sources/m2c/federal/1877-proclamation-fr-plvi.jpg",
+          "locator": "parallelcommencementnotice"
         }
       ]
     },
@@ -1004,8 +1432,8 @@
       "coordinate": "36",
       "kind": "section",
       "subject": "Temporary-government continuation",
-      "legal_status": "pending",
-      "disposition": "Justice Table M reports: omitted from and repealed by R.S.C. 1886. Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment. The section itself has a temporal endpoint (1871 session); labelling it spent still needs the named session/disposition rather than an assumed date.",
+      "legal_status": "repealed",
+      "disposition": "1886ScheduleA expressly lists36. Its continued temporary-government Act is the territorial instrument cross-referenced by35 for land outsideManitoba; retain revisionActcompetence/savings limits. No lapse date is invented from1January1871, since the clause also continues through the next parliamentary session.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -1014,6 +1442,14 @@
         {
           "source": "sources/m2b/prairies/public-statutes-m.html",
           "locator": "Manitoba Act,1870: s36"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3,s36"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg",
+          "locator": "parallelTableauA"
         }
       ]
     }

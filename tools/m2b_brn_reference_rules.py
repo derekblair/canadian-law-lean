@@ -125,7 +125,7 @@ def rules(node, closed):
         if curr:
             inside(r'this paragraph|présent alinéa',[node['key']],'Self-reference to the present numbered agreement paragraph.')
         if agreement=='1':
-            named(r'section thirty of the Manitoba Act|(?:l[’\'])?article trente de (?:l[’\']Acte|la Loi) du Manitoba','ManitobaAct1870/30','Historical recital quotes ManitobaActs30; target repeal status is retained.')
+            named(r'section thirty of the Manitoba Act|(?:l[’\'])?article trente de (?:l[’\']Acte|la Loi) du Manitoba','ManitobaAct1870/30','Historical recital quotes ManitobaAct s30; target status must come from a source-closed provision, never from the recital alone.')
             outside(r'section five of the statute two George the Fifth chapter thirty-two|(?:l[’\'])?article cinq du statut deux George V,? chapitre trente-deux','Manitoba Boundaries Extension Act1912c32s5, outside scheduled corpus.')
             if curr=='8': inside(r'the schedule hereto|l[’\']annexe (?:ci-jointe|des présentes|aux présentes)',[pref+'/subschedule/1'],'Attached1922Canada-Ontario-Manitoba Winnipeg River agreement.')
             if curr=='15': outside(r'the schedule to the Dominion Forest Reserves and Parks Act|l[’\']annexe de la Loi des réserves forestières et des parcs fédéraux','External forest-reserves/parks enactment schedule.')

@@ -1,0 +1,10 @@
+{
+  "file": "hathi-lccn28007224.json",
+  "url": "https://catalog.hathitrust.org/api/volumes/full/lccn/28007224.json",
+  "final_url": "https://catalog.hathitrust.org/api/volumes/full/lccn/28007224.json",
+  "retrieved_utc": "2026-12-10T01:33:46.642313+00:00",
+  "sha256": "b27a6b4fc4013ac9ea8b2dc49379a517f9385f07c096e2ba41a8d54a135362c4",
+  "bytes": 31,
+  "content_type": "application/json; charset=UTF-8",
+  "source_note": "Catalogue or access finding only; not a statutory text witness."
+}

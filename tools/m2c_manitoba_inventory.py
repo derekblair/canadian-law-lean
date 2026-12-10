@@ -46,6 +46,29 @@ def main():
         sections_per_language=36, witnesses=witnesses)
     (ROOT / 'data/m2c/manitoba-base-census.json').write_text(
         json.dumps(result, ensure_ascii=False, indent=2) + '\n')
+    corrections_path = ROOT / 'data/m2c/manitoba-transcription-review.json'
+    if corrections_path.exists():
+        corrected = json.loads(json.dumps(witnesses))
+        corrections = json.loads(corrections_path.read_text())
+        for change in corrections:
+            section = change['coordinate'].split('/')[1]
+            entry = corrected[change['language']][section]
+            text = entry['text_layer_finding_aid']
+            assert text.count(change['old']) == 1, change
+            assert change['page'] in entry['source_pages'], change
+            text = text.replace(change['old'], change['new'])
+            entry['text_layer_finding_aid'] = text
+            entry['sha256'] = sha256(text.encode()).hexdigest()
+        for language in corrected:
+            for entry in corrected[language].values():
+                entry['text'] = entry.pop('text_layer_finding_aid')
+        reviewed = dict(
+            scope='Visually reviewed HISTORICAL bilingual base; NOT a current consolidation or admitted formal corpus',
+            source=BASE, source_sha256=result['source_sha256'],
+            review='data/m2c/manitoba-transcription-review.md',
+            corrections=corrections, witnesses=corrected)
+        (ROOT / 'data/m2c/manitoba-reviewed-base.json').write_text(
+            json.dumps(reviewed, ensure_ascii=False, indent=2) + '\n')
     decisions_path = ROOT / 'data/m2c/manitoba-dispositions.json'
     if not decisions_path.exists():
         return

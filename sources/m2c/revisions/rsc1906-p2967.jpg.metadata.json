@@ -1,0 +1,10 @@
+{
+  "file": "rsc1906-p2967.jpg",
+  "url": "https://archive.org/download/revisedstatuteso04cana/page/n18.jpg",
+  "retrieved_utc": "2026-12-10T01:24:14.207947+00:00",
+  "sha256": "3d7437dca4d623a230b9a4acfd6b8fa764fcac4b2358044cc05234e5138bd54f",
+  "bytes": 725037,
+  "content_type": "image/jpeg",
+  "status": 200,
+  "retrieval_note": "Retrieved in earlier source-discovery request this turn; timestamp from saved raw file mtime. Later attempts returned incomplete HTTP body, so this complete original response is retained."
+}

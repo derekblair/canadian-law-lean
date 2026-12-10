@@ -1,0 +1,10 @@
+{
+  "file": "archive-revised-canada-search.json",
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28revised+statutes%29+AND+creator%3A%28Canada%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=250&output=json",
+  "final_url": "https://archive.org/advancedsearch.php?q=title%3A%28revised+statutes%29+AND+creator%3A%28Canada%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=250&output=json",
+  "retrieved_utc": "2026-12-10T01:33:46.834144+00:00",
+  "sha256": "e4a40c3968e268a479dfbc03b077ad48e17e9ff19c1366d7135c64db24485fc3",
+  "bytes": 11011,
+  "content_type": "application/json",
+  "source_note": "Catalogue or access finding only; not a statutory text witness."
+}

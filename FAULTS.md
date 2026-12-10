@@ -614,3 +614,67 @@ tokens; own headings and generic legislative descriptions have explicit
 exclusions. Exact spans and reviewed target sets remain in the data. This
 repairs a known extraction gap without claiming exhaustive natural-language
 reference discovery.
+
+## M2C-F001 — Revision deletion is not an unrestricted constitutional repeal
+
+The Manitoba-specific 1886 Schedule A row is now pinned in English and French,
+along with the actual c12s1, c47s3 and c48s2 transfer texts. The 1906 disposal
+table calls the Senate chapter an Imperial Act and says parts of c47 were
+omitted as beyond Parliament's competence and recommended for repeal. These
+statements qualify Justice Table M's shorthand repeal descriptions. The
+1886 enabling Act s5(2), its savings clauses and CA1871 ss5–6 supply a named,
+source-grounded retention rationale for the constitutional originals; a new
+judgment on each entry is not an additional source-closure requirement.
+The ordinary successors and their terminal repeal must remain distinct.
+See `data/m2c/revision-chain.md`. SCC2013SCC14 is now pinned from the Court in
+both languages; its constitutional-promise discussion is not a general ruling
+on the1886 revision. No current individual land entitlement is asserted.
+
+## M2C-F002 — Authentic1876 French closes a witness gap, not by harmonization
+
+The Queen's Printer French annual volume, archived by Harvard/Google Books,
+supplies all of Manitoba39Victc28. Its sI overrides bicameral government after
+prorogation; sII abolishes the Council and offices upon passage; sIII continues
+Assembly law. There is no numbered repeal of originalss9–21. The English sI
+expressly repeats future24-member composition; French states present24-member
+composition without a distinct counterpart of that future phrase. The printed
+asymmetry is preserved. Current bilingual provincial successors provide named
+qualifications for membership, quorum, franchise, procedure and duration.
+Neither a silent translation repair nor treating the original rules as today's
+operating rules is justified. See `data/m2c/provincial-chain.md`.
+
+## M2C-F003 — The1877 boundary substitution has precise scope and a French anomaly
+
+The bilingual original1877c6 replaces the boundary-description portion of
+ManitobaAct1870s1, not all of that section. The later1881 and1912 enlargements
+must be distinguished from that textual instruction. In the1877 French
+description, printedp34 uses "parallèle de longitude nord" where the English
+printedp33 uses north latitude; the French continuation returns to latitude.
+The French marginal citation to32Vict contrasts with33Vict in the body.
+These are source findings, not permission to invent corrected enacted French
+or decide boundary geometry. The separate1875s35 repeal now has exact bilingual
+clauses and a pinned1876 commencement record.
+See `data/m2c/federal-amendments.md`.
+
+## M2C-F004 — Reviewed historical text is not current-law closure
+
+The official RSC1985 Manitoba base has36 sections per language and21 explicit
+numbered subordinate clauses. A ten-page visual review records ten corrections
+to OCR digits, letters and lost lexical hyphens. Printed oddities, including
+Frenchs19's "plut tôt", are preserved. The50 bilingual marginal-note pairs and
+the first-election proviso's attachment to17(4) are recorded separately.
+`data/m2c/manitoba-reviewed-base.json` is a reviewed historical witness, not an
+admitted current consolidation. Its59 research coordinates (including title
+and preamble) must not be advertised as formal-node additions. The review and
+exact corrections are in `data/m2c/manitoba-transcription-review.md` and its JSON.
+
+## M2C-F005 — A concordance cannot substitute for the missing1927 clauses
+
+The primary1927tables establish1906c99ss21–22 →1927c124ss19–20, but their
+actual pre-repeal wording remains unpinned after the documented public-source
+search. Current repeal markers and the1978extract ofss5–17 do not fill that
+gap. No unchanged wording is inferred merely from renumbering. Row2 remains
+pending and contributes no formal nodes; all13retained mentions are individually
+re-reported in `M2C-MENTION-REVIEW.md`. The full-coverage target is unsupported
+at the required source standard, so the exact-subset theorem is preserved.
+See `M2C-SOURCE-REVIEW.md` and `data/m2c/provincial-1927-search.md`.

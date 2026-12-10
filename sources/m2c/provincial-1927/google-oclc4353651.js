@@ -1,0 +1,1 @@
+var _GBSBookInfo = {"OCLC4353651":{"bib_key":"OCLC4353651","info_url":"https://books.google.com/books?id=EwdFAQAACAAJ\u0026source=gbs_ViewAPI","preview_url":"https://books.google.com/books?id=EwdFAQAACAAJ\u0026source=gbs_ViewAPI","preview":"noview","embeddable":false,"can_download_pdf":false,"can_download_epub":false,"is_pdf_drm_enabled":false,"is_epub_drm_enabled":false}};
