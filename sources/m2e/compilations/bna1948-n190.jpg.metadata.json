@@ -1,0 +1,13 @@
+{
+  "file": "bna1948-n190.jpg",
+  "url": "https://archive.org/download/31761117269688/page/n190.jpg",
+  "final_url": "https://ia601605.us.archive.org/BookReader/BookReaderImages.php?id=31761117269688&itemPath=%2F2%2Fitems%2F31761117269688&server=ia601605.us.archive.org&page=n190.jpg",
+  "retrieved_utc": "2026-12-10T07:22:42.438592+00:00",
+  "status": 200,
+  "content_type": "image/jpeg",
+  "bytes": 647458,
+  "sha256": "aead028e311928314a14be6053c65588ad77b011524cda6df99db69eb7c05295",
+  "source_note": "Page image (Internet Archive leaf index n190) of the official King's Printer compilation bna1948; printed page identified by visual review",
+  "request_method": "GET",
+  "request_body": null
+}

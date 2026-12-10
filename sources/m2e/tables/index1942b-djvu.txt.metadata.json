@@ -1,0 +1,13 @@
+{
+  "file": "index1942b-djvu.txt",
+  "url": "https://archive.org/download/31761117110775/31761117110775_djvu.txt",
+  "final_url": "https://ia600405.us.archive.org/9/items/31761117110775/31761117110775_djvu.txt",
+  "retrieved_utc": "2026-12-10T07:16:04.669852+00:00",
+  "status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "bytes": 1034064,
+  "sha256": "f9eaf5a6c0447e94a33b9a3a1156cd01b176e35fbf2d73880c4456149ee2d353",
+  "source_note": "Internet Archive OCR text of the 1942 table of public statutes; finding aid only",
+  "request_method": "GET",
+  "request_body": null
+}

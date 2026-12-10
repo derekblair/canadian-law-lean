@@ -39,12 +39,12 @@ sources. M2 adds only source-closed scheduled enactments; pending identities rem
 
 | Module or file | Contents |
 |---|---|
-| [ScheduledData](CanadianLaw/ScheduledData.lean) | 1,624 derived provision nodes for 28 closed additions. |
-| [JoinedCorpus](CanadianLaw/JoinedCorpus.lean) | 2,513 nodes, M1 prefix preservation, qualified keys and recorded source hashes. |
-| [ScheduleInventory](CanadianLaw/ScheduleInventory.lean) |All 30 frozen rows, 28 closed additions, Manitoba pending; literal closed/pending row lists in the headline coverage theorem. |
+| [ScheduledData](CanadianLaw/ScheduledData.lean) | 1,744 derived provision nodes for 29 closed additions. |
+| [JoinedCorpus](CanadianLaw/JoinedCorpus.lean) | 2,633 nodes, M1 prefix preservation, qualified keys and recorded source hashes. |
+| [ScheduleInventory](CanadianLaw/ScheduleInventory.lean) |All 30 frozen rows, 29 closed additions, none pending; the headline theorem `section52_ab_full_document_coverage` states rows 1–30 and an empty pending list. |
 | [ScheduledParents](CanadianLaw/ScheduledParents.lean) |Proof-carrying parent identities, languages and Acts. |
 | [JoinedUniqueness](CanadianLaw/JoinedUniqueness.lean) |Distinct language/key coordinates over the joined corpus. |
-| [JoinedReferences](CanadianLaw/JoinedReferences.lean) | 1,651 checked edges and 367 typed external/pending mentions; M1 references preserved separately. |
+| [JoinedReferences](CanadianLaw/JoinedReferences.lean) | 1,715 checked edges and 355 typed external mentions; M1 references preserved separately. |
 | [ScheduledSemantics](CanadianLaw/ScheduledSemantics.lean) |Source-linked retirement boundary and historical 1975 Senate arithmetic. |
 | [PIN-MANIFEST-M2.md](PIN-MANIFEST-M2.md) |Full schedule inventory, per-document language/status counts, amendment chains and pending links. |
 | [M2-SOURCE-REVIEW.md](M2-SOURCE-REVIEW.md) |Historical M2 source/subset review and explicit legal trust boundary; M2b review is separate below. |
@@ -57,7 +57,7 @@ sources. M2 adds only source-closed scheduled enactments; pending identities rem
 | File | Contents |
 |---|---|
 | [M2B-COVERAGE](M2B-COVERAGE.md) | All nine follow-up document verdicts, counts and exact coverage claim. |
-| [M2B-MENTION-REVIEW](M2B-MENTION-REVIEW.md) | Every one of the original 53 pending mentions: 42 resolved, 11 individually fault-reported. |
+| [M2B-MENTION-REVIEW](M2B-MENTION-REVIEW.md) | Every one of the original 53 pending mentions, all resolved since the Manitoba closure. |
 | [M2B-INTEGRATION-REVIEW](M2B-INTEGRATION-REVIEW.md) | Author-team source comparisons, code review and release evidence. |
 | [Prairie review](M2B-PRAIRIES-SOURCE-REVIEW.md) | Alberta/Saskatchewan bilingual transcription and Manitoba residual gaps. |
 | [Union-Order review](M2B-UNION-ORDERS-SOURCE-REVIEW.md) | Rupert's Land, British Columbia and PEI source chains. |
@@ -67,3 +67,18 @@ sources. M2 adds only source-closed scheduled enactments; pending identities rem
 
 The corpus and reference JSON filenames retain their M2 names because M2b extends
 the same structural layer. There is no separate parallel formal corpus.
+
+## Manitoba evidence (M2c–M2e)
+
+| File | Contents |
+|---|---|
+| [M2C-SOURCE-REVIEW](M2C-SOURCE-REVIEW.md) | Revision, federal-modifier and provincial chains; the 1927 gap as it stood after M2c. |
+| [M2C-PROVISION-INVENTORY](M2C-PROVISION-INVENTORY.md) | The 59 research coordinates and their M2c dispositions. |
+| [M2C-MENTION-REVIEW](M2C-MENTION-REVIEW.md) | The 13 retained Manitoba-related mentions, all resolved after M2e. |
+| [M2D-SOURCE-REVIEW](M2D-SOURCE-REVIEW.md) | The M2d acquisition search and its recorded blocker. |
+| [M2E-SOURCE-REVIEW](M2E-SOURCE-REVIEW.md) | RSC 1906 c. 99 and the 1927 reprints: sources, transcription checks and the ss. 19–20 verdict. |
+| [Continuity collation](data/m2e/continuity.md) | Section-by-section 1906 → 1927 comparison of c. 99/c. 124, with every difference classified. |
+| [Manitoba decisions](data/m2e/manitoba-decisions.json) | Status principle, per-coordinate statuses and bases, the s. 1 splice and reviewed reference decisions. |
+| [Manitoba package](data/m2e/manitoba.json) | The closed row-2 package emitted by `tools/m2e_manitoba.py`. |
+| [Derived snapshot](sources/derived/m2b/ManitobaAct1870.md) | Every Manitoba node with its source, hash and status basis. |
+| [M2e witnesses](data/m2e/text/) | Visual transcriptions of RSC 1906 c. 99, RSC 1927 c. 124 and 1877 c. 6 s. 1. |

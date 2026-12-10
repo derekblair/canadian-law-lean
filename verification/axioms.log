@@ -233,6 +233,16 @@
 'CanadianLaw.JoinedUniquenessCertificate.perm103' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CanadianLaw.JoinedUniquenessCertificate.agree104' does not depend on any axioms
 'CanadianLaw.JoinedUniquenessCertificate.perm104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree105' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree106' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree107' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree108' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.agree109' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.perm109' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CanadianLaw.JoinedUniquenessCertificate.merge_agree000' does not depend on any axioms
 'CanadianLaw.JoinedUniquenessCertificate.merge_perm000' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CanadianLaw.JoinedUniquenessCertificate.merge_agree001' does not depend on any axioms
@@ -441,6 +451,16 @@
 'CanadianLaw.JoinedUniquenessCertificate.merge_perm102' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CanadianLaw.JoinedUniquenessCertificate.merge_agree103' does not depend on any axioms
 'CanadianLaw.JoinedUniquenessCertificate.merge_perm103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree104' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree105' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree106' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree107' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.JoinedUniquenessCertificate.merge_agree108' does not depend on any axioms
+'CanadianLaw.JoinedUniquenessCertificate.merge_perm108' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CanadianLaw.JoinedUniquenessCertificate.codes_agree' depends on axioms: [propext]
 'CanadianLaw.JoinedUniquenessCertificate.sorted_increasing' does not depend on any axioms
 'CanadianLaw.JoinedUniquenessCertificate.codes_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -474,12 +494,11 @@
  Classical.choice,
  Quot.sound]
 'CanadianLaw.ScheduledCoverage.closure_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
-'CanadianLaw.ScheduledCoverage.exact_closed_schedule_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
-'CanadianLaw.ScheduledCoverage.exact_pending_schedule_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
-'CanadianLaw.ScheduledCoverage.section52_ab_exact_closed_subset_coverage' depends on axioms: [propext,
+'CanadianLaw.ScheduledCoverage.no_pending_schedule_documents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanadianLaw.ScheduledCoverage.all_scheduled_documents_present' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-'CanadianLaw.ScheduledCoverage.full_schedule_document_coverage_not_claimed' depends on axioms: [propext,
+'CanadianLaw.ScheduledCoverage.section52_ab_full_document_coverage' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
 'CanadianLaw.scheduled_parent_certificate_length' does not depend on any axioms

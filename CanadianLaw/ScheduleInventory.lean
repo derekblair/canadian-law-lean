@@ -45,8 +45,8 @@ def document02 : ScheduleDocument := {
   originalTitle := "An Act to amend and continue the Act 32-33 Victoria chapter 3; and to establish and provide for the Government of the Province of Manitoba, 1870, 33 Vict., c. 3 (Can.)",
   amendment := "(1) The long title is repealed and the following substituted therefor:“Manitoba Act, 1870.”(2) Section 20 is repealed.",
   modernTitle := "Manitoba Act, 1870",
-  closure := .pending,
-  missingLinks := ["Obtain and compare the actual pre-repeal text of RSC1927 c124 ss19–20 against RSC1906 c99 ss21–22 and the terminal1992 repeal. The1927 disposal table and exact concordance now establish the transfer mapping, but neither reproduces these clauses; current bilingual repeal-marker XML and the1978 extract of ss5–17 do not fill that wording gap. No constitutional deletion or unchanged successor wording is inferred."],
+  closure := .closed,
+  missingLinks := [],
   sourceRow := ⟨628, by decide⟩,
   source_key_checked := rfl,
   source_language_checked := rfl,
@@ -504,30 +504,26 @@ theorem section52_ab_closed_subset_coverage :
   ⟨section52_2_a_documents_present, closed_schedule_documents_present,
    every_joined_node_traces_to_included_document, pending_documents_have_no_joined_nodes⟩
 
-theorem closure_counts : closedScheduleActs.length = 29 ∧
-    additionalClosedActs.length = 28 ∧ pendingScheduleActs.length = 1 := by decide
+theorem closure_counts : closedScheduleActs.length = 30 ∧
+    additionalClosedActs.length = 29 ∧ pendingScheduleActs.length = 0 := by decide
 
-/-- Exact scheduled subset, independently visible in the theorem statement. -/
-theorem exact_closed_schedule_rows :
-    (scheduleDocuments.filter (fun d => d.closure != .pending)).map ScheduleDocument.item =
-      [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30] := by decide +kernel
+theorem no_pending_schedule_documents : pendingScheduleActs = [] := by decide +kernel
 
-theorem exact_pending_schedule_rows :
-    (scheduleDocuments.filter (fun d => d.closure == .pending)).map ScheduleDocument.item =
-      [2] := by decide +kernel
+theorem all_scheduled_documents_present :
+    allScheduleActs.all joinedEnglishRootActs.contains = true := by decide +kernel
 
-/-- The headline subset theorem names the literal included and excluded rows. -/
-theorem section52_ab_exact_closed_subset_coverage :
-    (scheduleDocuments.filter (fun d => d.closure != .pending)).map ScheduleDocument.item =
-      [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30] ∧
-    (scheduleDocuments.filter (fun d => d.closure == .pending)).map ScheduleDocument.item =
-      [2] ∧
+/-- Full document-identity coverage of s52(2)(a) and (b): the thirty schedule rows, numbered
+1 to 30, and the two s52(2)(a) Acts each have an English root node; every joined node belongs
+to one of them; no row is pending. Source closure and exhaustive legal transcription remain
+external editorial judgments, not kernel conclusions. -/
+theorem section52_ab_full_document_coverage :
+    scheduleDocuments.map ScheduleDocument.item = (List.range 30).map (· + 1) ∧
     ([Act.canadaAct1982, Act.ca1982]).all joinedEnglishRootActs.contains = true ∧
-    closedScheduleActs.all joinedEnglishRootActs.contains = true ∧
-    joinedCorpus.toList.all (fun p => includedActs.contains p.act) = true ∧
-    joinedCorpus.toList.all (fun p => !pendingScheduleActs.contains p.act) = true :=
-  ⟨exact_closed_schedule_rows, exact_pending_schedule_rows, section52_ab_closed_subset_coverage⟩
-
-theorem full_schedule_document_coverage_not_claimed : pendingScheduleActs ≠ [] := by decide
+    allScheduleActs.all joinedEnglishRootActs.contains = true ∧
+    joinedCorpus.toList.all (fun p => (m1Acts ++ allScheduleActs).contains p.act) = true ∧
+    pendingScheduleActs = [] := by
+  refine ⟨schedule_inventory_exactly_thirty, section52_2_a_documents_present,
+    all_scheduled_documents_present, ?_, no_pending_schedule_documents⟩
+  decide +kernel
 
 end CanadianLaw.ScheduledCoverage

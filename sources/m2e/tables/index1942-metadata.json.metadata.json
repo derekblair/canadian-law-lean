@@ -1,0 +1,13 @@
+{
+  "file": "index1942-metadata.json",
+  "url": "https://archive.org/metadata/31761116305830",
+  "final_url": "https://archive.org/metadata/31761116305830",
+  "retrieved_utc": "2026-12-10T07:15:46.388574+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 14243,
+  "sha256": "9d1071450c9151426feabbf3c70ad9a0a4a9bea7150ab613b389251b9d140e66",
+  "source_note": "Internet Archive item metadata: Index, Local and private acts 1867-1941, with table of public statutes 1907 onward; catalogue evidence",
+  "request_method": "GET",
+  "request_body": null
+}

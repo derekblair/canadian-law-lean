@@ -1,7 +1,9 @@
 """One registry for scheduled-document source packages and reviewed replacements.
 
 Each follow-up stage replaces only its declared pending records. No stage
-creates a parallel corpus or changes the frozen schedule identities.
+creates a parallel corpus or changes the frozen schedule identities. Stages
+apply in order, so a later stage can close a record an earlier stage left
+pending (m2e closes the row-2 record m2c delivered pending).
 """
 from pathlib import Path
 import json
@@ -13,17 +15,26 @@ FOLLOWUP_ITEMS = {2, 3, 4, 6, 10, 12, 13, 16, 21}
 REPLACEMENT_STAGES = [
     ('m2b', FOLLOWUP_PACKAGES, FOLLOWUP_ITEMS),
     ('m2c', ['manitoba'], {2}),
+    ('m2e', ['manitoba'], {2}),
 ]
 
 
-def load_packages():
-    documents = {}
+BASE_STAGE = 'm2'
+
+
+def _resolve_packages():
+    """Apply the base packages, then each replacement stage in order.
+
+    Returns the final record for each schedule item and the stage that
+    supplied it (BASE_STAGE for records no follow-up stage replaced).
+    """
+    documents, owners = {}, {}
     for name in BASE_PACKAGES:
         path = ROOT / f'data/m2/{name}.json'
         for doc in json.loads(path.read_text())['documents']:
             item = doc['schedule_item']
             assert item not in documents, ('Duplicate base owner', item)
-            documents[item] = doc
+            documents[item], owners[item] = doc, BASE_STAGE
     for stage, names, permitted_items in REPLACEMENT_STAGES:
         replaced = set()
         for name in names:
@@ -36,5 +47,14 @@ def load_packages():
                 assert documents[item]['closure_state'] == 'pending', ('Cannot replace a closed document', stage, item)
                 assert documents[item]['act'] == doc['act'], ('Identity drift', stage, item)
                 replaced.add(item)
-                documents[item] = doc
-    return documents
+                documents[item], owners[item] = doc, stage
+    return documents, owners
+
+
+def load_packages():
+    return _resolve_packages()[0]
+
+
+def package_owners():
+    """Schedule item -> the stage whose package supplies its final record."""
+    return _resolve_packages()[1]

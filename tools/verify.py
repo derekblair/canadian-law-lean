@@ -41,6 +41,7 @@ def main():
                   ROOT/'PIN-MANIFEST-M2.md',ROOT/'M2-REFERENCE-REVIEW.md',ROOT/'M2-FAULT-DETAILS.md']
     generated += [p for p in [ROOT/'paper/m2b-statistics.tex', ROOT/'M2B-COVERAGE.md', ROOT/'M2B-MENTION-REVIEW.md'] if p.exists()]
     generated += [p for p in [ROOT/'M2C-PROVISION-INVENTORY.md', ROOT/'M2C-MENTION-REVIEW.md'] if p.exists()]
+    generated += [p for p in [ROOT/'data/m2e/continuity.md'] if p.exists()]
     before={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in generated}
     run(['python3','tools/snapshot_m2.py','--verify'])
     scripts=['source_manifest.py','source_audit.py','extract_corpus.py','update_counts.py','extract_references.py',
@@ -51,6 +52,8 @@ def main():
     scripts += [p.name for p in sorted((ROOT/'tools').glob('m2b_*.py'))
                 if p.name in {'m2b_prairies.py', 'm2b_union_orders.py', 'm2b_boundary_resources_newfoundland.py'}]
     if (ROOT/'data/m2c/manitoba-dispositions.json').exists():scripts.append('m2c_manitoba_inventory.py')
+    if (ROOT/'data/m2e/continuity.json').exists():
+        scripts += ['m2e_transcription_checks.py','m2e_continuity.py','m2e_manitoba.py']
     scripts += ['assemble_m2.py','generate_m2_lean.py',
                 'extract_m2_new_references.py','assemble_m2_references.py','m2_fault_report.py']
     if (ROOT/'data/m2b/retained-mentions-baseline.json').exists():scripts.append('m2b_mention_audit.py')
@@ -92,7 +95,7 @@ def main():
     run(['pdfinfo',str(pdf)],'pdfinfo.log')
     corpus=json.loads((ROOT/'data/corpus.json').read_text())
     refs=json.loads((ROOT/'data/references.json').read_text())
-    faults=len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+|M2B-[\w-]+|M2C-[\w-]+)',(ROOT/'FAULTS.md').read_text(),re.M))
+    faults=len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+|M2B-[\w-]+|M2C-[\w-]+|M2E-[\w-]+)',(ROOT/'FAULTS.md').read_text(),re.M))
     scheduled=json.loads((ROOT/'data/m2-corpus.json').read_text())
     inventory=json.loads((ROOT/'data/m2-inventory.json').read_text())
     joined_refs=json.loads((ROOT/'data/m2-references.json').read_text())

@@ -1,0 +1,13 @@
+{
+  "file": "bligh1919-inside-wages.json",
+  "url": "https://ia903205.us.archive.org/fulltext/inside.php?item_id=cu31924018104129&doc=cu31924018104129&path=/27/items/cu31924018104129&q=Wages",
+  "final_url": "https://ia903205.us.archive.org/fulltext/inside.php?item_id=cu31924018104129&doc=cu31924018104129&path=/27/items/cu31924018104129&q=Wages",
+  "retrieved_utc": "2026-12-10T07:17:58.890367+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "bytes": 772,
+  "sha256": "862b7ce230270f0040072ed94b783cf4ca1473e8e85842ca79a78bc6d0a555cb",
+  "source_note": "Internet Archive in-book OCR search locating the chapter 98-104 annotations page; navigation aid",
+  "request_method": "GET",
+  "request_body": null
+}

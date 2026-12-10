@@ -1,0 +1,13 @@
+{
+  "file": "v2-page-numbers.json",
+  "url": "https://archive.org/download/revisedstatuteso02cana/revisedstatuteso02cana_page_numbers.json",
+  "final_url": "https://dn790008.ca.archive.org/0/items/revisedstatuteso02cana/revisedstatuteso02cana_page_numbers.json",
+  "retrieved_utc": "2026-12-10T07:13:47.229055+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 167210,
+  "sha256": "cd7167d07d03cc4cb67fc2182ee3c20ee4fea304ff1b2c7ddf00c04e0145ef0b",
+  "source_note": "Internet Archive leaf-to-printed-page map for RSC 1906 volume II; navigation aid",
+  "request_method": "GET",
+  "request_body": null
+}

@@ -1,0 +1,13 @@
+{
+  "file": "P011713-metadata.json",
+  "url": "https://archive.org/metadata/P011713",
+  "final_url": "https://archive.org/metadata/P011713",
+  "retrieved_utc": "2026-12-10T07:19:40.230703+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 59284,
+  "sha256": "110ef8dcfd2a6b3d08bc0ec800671fe56c80d097a89e16f452dc66b967b70ed8",
+  "source_note": "Internet Archive item metadata for a full-text-search candidate witness; catalogue evidence",
+  "request_method": "GET",
+  "request_body": null
+}

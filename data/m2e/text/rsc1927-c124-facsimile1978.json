@@ -1,0 +1,240 @@
+{
+  "witness": "rsc1927-c124-facsimile1978",
+  "description": "Revised Statutes of Canada, 1927, chapter 124, sections 5-17, as photographically reproduced from the 1927 print in Consolidation of Indian Legislation, Volume I: United Kingdom and Canada (Gail Hinge, under contract to the Department of Indian and Northern Affairs, 1978), printed pp. 338-341.",
+  "printer": "The 1927 King's Printer setting, photographed; the 1978 compiler added only the typed running heads (\"Manitoba Supplementary Provisions Act. R.S.C. 1927, c. 124.\", \"R.S.C. 1927, c. 124, cont'd.\") and page numbers. Its line breaks and marginal-note placement differ from the 1943 and 1948 reprints, so it is a different setting from theirs.",
+  "copy": "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf (Publications Canada R5-158-1-1978-eng.pdf, pinned in M2b), PDF pages 353-356.",
+  "status_of_witness": "The only image of the actual 1927 print available without subscription. It covers ss. 5-17 only: Part III (ss. 19-34), s. 18 and ss. 1-4 are not reproduced. It is the reference against which the fidelity of the 1943 reprint is measured.",
+  "pages": {
+    "338": "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf#page=353",
+    "339": "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf#page=354",
+    "340": "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf#page=355",
+    "341": "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf#page=356"
+  },
+  "boundary_evidence": {
+    "start": "p. 338 begins with s. 5 under the compiler's typed running head; the Part II heading is not reproduced.",
+    "end": "p. 341 ends with s. 17; the 1978 extract stops there."
+  },
+  "method": "Rendered with pdftoppm at 220 dpi for reading and at 300 dpi (the resolution of the page's 1-bit text mask) for every doubtful mark, then read line by line against the 1943 transcription. The PDF text layer was used only as a finding aid.",
+  "conventions": [
+    "Wording, spelling, capitalization and punctuation are as printed, including evident misprints, which are listed in print_misprints and never silently corrected.",
+    "A hyphen at a line end that only divides a word is removed (Eng-/land -> England). A line-end hyphen is kept only in compounds this print hyphenates mid-line elsewhere; each such case is listed in line_end_hyphens_kept.",
+    "Reproduction calibration: the facsimile's 1-bit text mask drops the tails of commas, so commas at positions where the syntax and every other witness have a comma print as bare dots (for example s. 5 'subdivided. and', s. 6 'township. the fact', s. 7 'Province. the Governor'). Letters, words and the presence or absence of a mark are reliable; comma against full stop and semicolon against colon are not. Dots at comma positions are read as commas. The two places where the alternative matters are listed in punctuation_ambiguities.",
+    "Section numbers, subsection numbers and paragraph letters are as printed; a new line starts each subsection and paragraph.",
+    "Source notes and marginal notes are recorded separately from the enacted text. Marginal notes are listed in reading order; a leading (2) or (a) is editorial, as in the other witnesses."
+  ],
+  "front_matter": [],
+  "sections": [
+    {
+      "number": "5",
+      "pages": [
+        "338"
+      ],
+      "headings": [],
+      "marginal_notes": [
+        "Certain road allowances the property of the Province."
+      ],
+      "text": "All road allowances in townships surveyed and subdivided, and all road allowances set out on base and meridian lines surveyed, in the Province shall be vested in the Crown in the right of the Province; and it is hereby declared that all road allowances in townships heretofore surveyed and subdivided, and all road allowances set out on base and meridian lines heretofore surveyed in the Province, shall be deemed to have become the property of the Crown in the right of the Province upon the confirmation of the survey.",
+      "source_note": "R.S., c. 99, s. 7."
+    },
+    {
+      "number": "6",
+      "pages": [
+        "338"
+      ],
+      "headings": [],
+      "marginal_notes": [
+        "Section road allowances in townships belong to the Province."
+      ],
+      "text": "On the survey and subdivision of any township within the Province, and the approval of such survey and subdivision of any township, the fact shall be notified to the Lieutenant-Governor by the Minister, and by virtue of such notification all section road allowances in such township shall become the property of the Province.",
+      "source_note": "R.S., c. 99, s. 8."
+    },
+    {
+      "number": "7",
+      "pages": [
+        "338"
+      ],
+      "headings": [],
+      "marginal_notes": [
+        "Roads existing on 15th July, 1870, may be transferred to the Province."
+      ],
+      "text": "On the Government of Canada receiving notice from the Government of the Province of the particular thoroughfares or public travelled roads or trails in the Province which existed as such on the fifteenth day of July, one thousand eight hundred and seventy, and which the Government of the Province desires to have transfered to the Province, the Governor in Council may pass an order directing the same to be forthwith surveyed by a Dominion land surveyor, and thereafter may transfer each such thoroughfare, public travelled road or trail, according to the plan and description thereof, to the Province, subject to any rights acquired under patents for any lands crossed thereby, issued previously to the receipt of such notice: Provided that except those public thoroughfares in the Province which are designated as great highways by the first section of the Act of the legislature of Manitoba, passed in the year one thousand eight hundred and seventy-one, chapter thirteen, the width of which shall be two chains, no such thoroughfare, public travelled road or trail as hereinbefore mentioned, transferred to the Province, shall be held to have a greater width than one and one-half chains, or ninety-nine feet.",
+      "source_note": "R.S., c. 99, s. 9."
+    },
+    {
+      "number": "8",
+      "pages": [
+        "338",
+        "339"
+      ],
+      "headings": [],
+      "marginal_notes": [
+        "Roads in the outer two miles.",
+        "(a) In rear and between certain farms.",
+        "(b) Between the outer two miles and sections bounding thereon.",
+        "(c) Between lots in outer two miles.",
+        "(2) Where to be laid out.",
+        "(3) Compensation for lands."
+      ],
+      "text": "The Minister shall cause roads to be laid out, in the survey of the outer two miles, known as the hay privilege, granted or proposed to be granted to the owners of the front lots in the old parishes, as follows:—\n(a) A road one chain and fifty links wide in rear of the farms fronting on the Red and Assiniboine rivers, and between the said farms and the corresponding lots in the outer two miles or hay privilege before mentioned;\n(b) A road one chain and fifty links wide in rear of the lots contained in the outer two miles or hay privilege before mentioned, and between them and the sections, or legal subdivisions thereof, bounding the same, except in cases where the said rear boundary of the said lots proves to be a regular section line in the township survey;\n(c) Roads, each one chain in width, at convenient distances, say every two miles or thereabouts, between lots in the said outer two miles, and running from the front to the rear thereof.\n2. The roads provided for in the last foregoing paragraph shall be laid out between such lots as the Minister indicates with that view, and shall be taken half off each of such lots, or the whole width off one of such lots, in the discretion of the Minister.\n3. The persons to whom such lots have been granted, or to whom it is proposed to grant such lots, may be compensated by the Minister for the quantity of land respectively contributed by them to any such road, by the issue of land scrip to them at the rate of one dollar and fifty cents for each acre of land so contributed.",
+      "source_note": "R.S., c. 99, s. 10."
+    },
+    {
+      "number": "9",
+      "pages": [
+        "339"
+      ],
+      "headings": [],
+      "marginal_notes": [
+        "Transfer by Governor in Council."
+      ],
+      "text": "The Governor in Council may, on the report of the Minister, transfer to the Crown in the right of the Province\n(a) the several roads provided for by the last preceding section;\n(b) all road allowances around, adjoining, or leading to park lots or portions of sections within the outer two miles of any parish in the Province, as such road allowances are shown on the plan of the Dominion Government survey of such outer two miles;\n(c) all road allowances between lots in the inner two miles of any parish in the Province, as such road allowances are shown on the plan of the Dominion Government survey of such inner two miles.",
+      "source_note": "R.S., c. 99, s. 11."
+    },
+    {
+      "number": "10",
+      "pages": [
+        "339"
+      ],
+      "headings": [],
+      "marginal_notes": [
+        "Land vested in Province.",
+        "(2) Road not to be closed or altered without consent of Governor in Council."
+      ],
+      "text": "The unpatented land forming part of any road transferred to the Crown in the right of the Province by or under this Part, or declared by this Part to be the property of the Crown in the right of the Province shall be vested in the Crown as aforesaid.\n2. No such road shall be closed up or its direction varied, or any part of the land occupied by it sold or otherwise alienated, without the consent of the Governor in Council: Provided that in the case of any such road situate within the limits of an organized municipality within the Province the consent of the Lieutenant-Governor in Council shall alone be necessary.",
+      "source_note": "R.S., c. 99, s. 12."
+    },
+    {
+      "number": "11",
+      "pages": [
+        "339"
+      ],
+      "headings": [],
+      "marginal_notes": [
+        "Opening of colonization roads."
+      ],
+      "text": "The Lieutenant-Governor of Manitoba in Council may at any time, with the consent of the Governor in Council, where it is deemed advisable to do so for the purposes of settlement and colonization, direct roads to be opened through any unpatented lands, whether occupied or not, and whether such lands have been homesteaded, pre-empted, set apart or reserved for the benefit or use of any person; and the Governor in Council may thereafter, on the report of the Minister, transfer such roads to the Crown in the right of the Province.",
+      "source_note": "R.S., c. 99, s. 13."
+    },
+    {
+      "number": "12",
+      "pages": [
+        "340"
+      ],
+      "headings": [],
+      "marginal_notes": [
+        "Keeping open roads heretofore opened."
+      ],
+      "text": "Until the survey and transfer to the Crown in the right of the Province of any road, road allowance, trail, highway or great highway, the Attorney General of Manitoba may take such proceedings as are necessary to keep open any road, trail, road allowance, highway or great highway heretofore used or opened.",
+      "source_note": "R.S., c. 99, s. 14."
+    },
+    {
+      "number": "13",
+      "pages": [
+        "340"
+      ],
+      "headings": [],
+      "marginal_notes": [
+        "Boundaries of roads transferred."
+      ],
+      "text": "Except as hereinafter provided, upon the transfer to the Crown in the right of the Province of any road, trail, road allowance, highway or great highway, under this Part, the boundaries and lines thereof, as shown on the plan of the Dominion Government survey thereof, shall thereafter be the true boundaries and lines, until varied under the provisions of this Part.",
+      "source_note": "R.S., c. 99, s. 15."
+    },
+    {
+      "number": "14",
+      "pages": [
+        "340"
+      ],
+      "headings": [],
+      "marginal_notes": [
+        "Certain roads in Winnipeg transferred to the Province.",
+        "(2) Boundaries of such roads."
+      ],
+      "text": "All roads, trails, road allowances, highways or great highways of any of the classes referred to in this Part, which are shown on any sectional plan of the city of Winnipeg which has been prepared and confirmed by the Lieutenant-Governor of Manitoba in Council under chapter one hundred and forty-two of the Revised Statutes of Manitoba 1891, are hereby transferred to and vested in the Crown in the right of the Province.\n2. The boundaries and lines of all such roads, trails, road allowances, highways and great highways, as such boundaries and lines are shown on any such sectional plan, are hereby declared to be the true boundaries thereof, whether or not they are the true boundaries and lines according to any Dominion Government survey thereof.",
+      "source_note": "R.S., c. 99, s. 16."
+    },
+    {
+      "number": "15",
+      "pages": [
+        "340"
+      ],
+      "headings": [],
+      "marginal_notes": [
+        "Certain other roads in Winnipeg may be transferred to the Province.",
+        "(2) Declaration as to boundaries."
+      ],
+      "text": "The Governor in Council may, on the report of the Minister transfer to the Crown in the right of the Province all such roads, trails, road allowances, highways and great highways as are referred to in the last preceding section, and which are shown on any sectional plan of the city of Winnipeg prepared and confirmed by the Lieutenant-Governor of Manitoba in Council under chapter one hundred and forty-two of the Revised Statutes of Manitoba 1891.\n2. The Governor in Council may declare the boundaries and lines of any such roads, trails, road allowances, highways and great highways, as such boundaries and lines are shown on any such sectional plan, to be the true boundaries and lines, whether or not they are the true boundaries and lines according to any Dominion Government survey thereof.",
+      "source_note": "R.S., c. 99, s. 17."
+    },
+    {
+      "number": "16",
+      "pages": [
+        "340"
+      ],
+      "headings": [],
+      "marginal_notes": [
+        "Certain roads to be closed."
+      ],
+      "text": "Upon the transfer to the Crown in the right of the Province taking place under either of the last two preceding sections, all roads, trails, road allowances, highways and great highways provided for by this Part, within the limits covered by any such sectional plan, except such roads, trails, road allowances, highways and great highways as are shown on such sectional plans, shall be and remain closed.",
+      "source_note": "R.S., c. 99, s. 18."
+    },
+    {
+      "number": "17",
+      "pages": [
+        "341"
+      ],
+      "headings": [],
+      "marginal_notes": [
+        "Plan marked 7a in the Land Titles Office approved.",
+        "Boundaries confirmed."
+      ],
+      "text": "The sectional plan numbered 7a, filed in the Land Titles Office of the district of Winnipeg, on the twenty-seventh day of June, one thousand eight hundred and ninety-nine, as number five hundred and fifty-nine, is approved, and the boundaries and lines of all roads, trails, road allowances, highways and great highways, as such boundaries and lines are shown on the said plan, are hereby declared to be the true boundaries thereof, whether or not they are the true boundaries and lines according to any Dominion Government survey thereof.",
+      "source_note": "R.S., c. 99, s. 19."
+    }
+  ],
+  "line_end_hyphens_kept": [
+    {
+      "section": "17",
+      "page": "341",
+      "word": "twenty-seventh"
+    }
+  ],
+  "legibility_notes": [
+    {
+      "section": "10",
+      "page": "339",
+      "note": "The line 'perty of the Crown in the right of the Province shall be' is faint in the reproduction; every word is legible and no mark is visible after 'Province', but absence of punctuation on that line is not established."
+    }
+  ],
+  "punctuation_ambiguities": [
+    {
+      "section": "9",
+      "page": "339",
+      "position": "end of paragraph (b), 'such outer two miles'",
+      "visible": "two stacked dots (':' glyph)",
+      "readings": [
+        ";",
+        ":"
+      ],
+      "note": "A semicolon whose tail was lost and a colon print alike in this reproduction; the 1906 text and the 1943/1948 reprint have ';'."
+    },
+    {
+      "section": "17",
+      "page": "341",
+      "position": "source note 'R.S., c. 99[.,] s. 19.'",
+      "visible": "a dot after '99'",
+      "readings": [
+        ",",
+        "."
+      ],
+      "note": "Source note only, not enacted text."
+    }
+  ],
+  "print_misprints": [
+    {
+      "section": "7",
+      "printed": "transfered",
+      "reading": "transferred",
+      "basis": "Spelling; the same word is printed 'transferred' later in s. 7 and in 1906 c. 99 s. 9. The 1943/1948 reprint prints 'transferred' here, a silent correction recorded in data/m2e/continuity.json."
+    }
+  ]
+}

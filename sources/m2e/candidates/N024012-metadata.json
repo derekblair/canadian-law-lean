@@ -1,0 +1,2718 @@
+{"alternate_locations":{"servers":[{"server":"dn720702.ca.archive.org","dir":"/0/items/N024012"}],"workable":[{"server":"dn720702.ca.archive.org","dir":"/0/items/N024012"}]},"created":1796887180,"d1":"ia601902.us.archive.org","d2":"ia801902.us.archive.org","dir":"/20/items/N024012","files":[{"name":"N024012-ALTO00001.xml","source":"original","mtime":"1588245640","size":"30997","md5":"8239ef9cf5eaf8a360c651b7d13c6804","crc32":"c8958687","sha1":"5ac045180ce2a86b758175b04e40afd2b7849b10","format":"Metadata"},{"name":"N024012-ALTO00002.xml","source":"original","mtime":"1588246582","size":"1999","md5":"654cd14880b99a63eb417205ba70b578","crc32":"630c8558","sha1":"2a492b98711b48346664654d8242e17659b87fc0","format":"Metadata"},{"name":"N024012-ALTO00003.xml","source":"original","mtime":"1588245470","size":"1997","md5":"b5e1b875c9abeb1391d43923040698d5","crc32":"87302720","sha1":"eb1571fa74dc1969d392d7fa80260f2b77b040b8","format":"Metadata"},{"name":"N024012-ALTO00004.xml","source":"original","mtime":"1588245132","size":"1607","md5":"6ca59dd82ff3807eb752111822dc2922","crc32":"75f307d2","sha1":"5ae9c73277aa3d336873c4969cb3371167009af0","format":"Metadata"},{"name":"N024012-ALTO00005.xml","source":"original","mtime":"1588245489","size":"1607","md5":"09b8acf4edd5a8fa4418b396f6b94bc7","crc32":"d6c56664","sha1":"5373033227a6569529d3711a8ba1c7555aa8101d","format":"Metadata"},{"name":"N024012-ALTO00006.xml","source":"original","mtime":"1588245682","size":"1607","md5":"2da7fd45315b117376c850db8a2ea7f0","crc32":"34123099","sha1":"b7bc836a575e1924e9f1ad5fd78c5ed7ee2b4dc2","format":"Metadata"},{"name":"N024012-ALTO00007.xml","source":"original","mtime":"1588245887","size":"1607","md5":"cb4a6d782c064f2f1426b16ec8aed8e4","crc32":"85ddac10","sha1":"c03ea2d90dadb3d7cced4b46cf91d9d4b2a61079","format":"Metadata"},{"name":"N024012-ALTO00008.xml","source":"original","mtime":"1588245512","size":"1607","md5":"cc978f173301fb6e4758b96462be8a36","crc32":"3f9a54a2","sha1":"ea26645c86d19a4b5017809098a34a2c60b3011b","format":"Metadata"},{"name":"N024012-ALTO00009.xml","source":"original","mtime":"1588245929","size":"1607","md5":"b708dce761f3730767784eab8b1fb8e4","crc32":"a4de09fc","sha1":"36a8dc7cff999ba8469db9cf6bd43845a9bcbf90","format":"Metadata"},{"name":"N024012-ALTO00010.xml","source":"original","mtime":"1588246454","size":"1614","md5":"2d2801d4e10df1ac31c759caeae57d15","crc32":"996cee0c","sha1":"bece8900166719665b5afca69904605afa67e812","format":"Metadata"},{"name":"N024012-ALTO00011.xml","source":"original","mtime":"1588245258","size":"1614","md5":"377d158da308b840362e245e205f00ac","crc32":"43d3af53","sha1":"576fd5824bebd4dc7321814984fab45bcbac5d3f","format":"Metadata"},{"name":"N024012-ALTO00012.xml","source":"original","mtime":"1588245254","size":"1614","md5":"832115f2e54468c37fe8742372d2c650","crc32":"c9eb1702","sha1":"c1fd8db15b4e06a4ddc0e3ae2c40f2820d123c14","format":"Metadata"},{"name":"N024012-ALTO00013.xml","source":"original","mtime":"1588245882","size":"60337","md5":"0577007958edae97474026b9c8ab660d","crc32":"0dcd4548","sha1":"88a20e2d5ed16b525428775aea0ccbc78eefb8a9","format":"Metadata"},{"name":"N024012-ALTO00014.xml","source":"original","mtime":"1588246585","size":"103360","md5":"9fd1a79e86491ad8bc01532e3d3b06c4","crc32":"10a6ecaa","sha1":"cbbdde9f189bbde9605f6cc5eb01d01e0e5bdd7c","format":"Metadata"},{"name":"N024012-ALTO00015.xml","source":"original","mtime":"1588245633","size":"112480","md5":"3ee07d77ee99b85e7c1b2de9a74823fb","crc32":"ea0cdf76","sha1":"1eb301188b042355d7237cd4d6136852552c03f9","format":"Metadata"},{"name":"N024012-ALTO00016.xml","source":"original","mtime":"1588245589","size":"106725","md5":"0fba834eabc68ef00fbb6cb29d48fa9d","crc32":"b48d1a66","sha1":"d6b64aa579479d25cbea22ebfd17cd99b9bec1b5","format":"Metadata"},{"name":"N024012-ALTO00017.xml","source":"original","mtime":"1588246567","size":"98886","md5":"795a8ea35ef1eaf5b50e7f4b8e947f9a","crc32":"8fb16d38","sha1":"d2f48da6b82b103671e7033dd5e3c1185ab15a99","format":"Metadata"},{"name":"N024012-ALTO00018.xml","source":"original","mtime":"1588245269","size":"103616","md5":"a0e30845e1da7d44da7dc10fd78bfbed","crc32":"769cb6fe","sha1":"30c13f3e94e726b6e03b8261bc2d8ddba16cf4c4","format":"Metadata"},{"name":"N024012-ALTO00019.xml","source":"original","mtime":"1588246065","size":"107761","md5":"08935ca61abeb1a9be72d90d83c72909","crc32":"acc967a1","sha1":"997b2b5c8067f0b8957a2b1c19051f7d120430bb","format":"Metadata"},{"name":"N024012-ALTO00020.xml","source":"original","mtime":"1588246071","size":"106233","md5":"b39011790a1024c37e4d8371e5bb9745","crc32":"bf7ecd8b","sha1":"7c94378b2570326decf2133b819e7b2a1c49b968","format":"Metadata"},{"name":"N024012-ALTO00021.xml","source":"original","mtime":"1588245910","size":"101680","md5":"8773757b2abca2988fff7932d67edfab","crc32":"212e3d65","sha1":"f0322b1fe2f730741747ef5fc37e9e92ed87bfe3","format":"Metadata"},{"name":"N024012-ALTO00022.xml","source":"original","mtime":"1588246040","size":"104437","md5":"31004952d4f0415fb12281494a5e6c94","crc32":"5f2eebd9","sha1":"79e32721579a917a857e4bb532b1f394dddd7e94","format":"Metadata"},{"name":"N024012-ALTO00023.xml","source":"original","mtime":"1588246112","size":"114823","md5":"a44cb89f5e7512866a97bae10344b0d0","crc32":"7687b389","sha1":"e45991573314d8f1b327bf7244876f8c393984e6","format":"Metadata"},{"name":"N024012-ALTO00024.xml","source":"original","mtime":"1588245730","size":"96534","md5":"80e6c0321153915d49c858b2ddcdb098","crc32":"13576860","sha1":"14ba736074c3ed3aa0aa6b5c7b6046c6faaac29f","format":"Metadata"},{"name":"N024012-ALTO00025.xml","source":"original","mtime":"1588245160","size":"90680","md5":"315f5b25d4a3d6950647f680ed45fb42","crc32":"abc9267b","sha1":"b2e0bddd050de8b987e75e69fce2cbda09d7777a","format":"Metadata"},{"name":"N024012-ALTO00026.xml","source":"original","mtime":"1588245419","size":"104650","md5":"0a3a60d81b079643881c7456a9d6ec2a","crc32":"46f5f679","sha1":"0d7f7a40eb62915b291080e02f7b80a91ccd4832","format":"Metadata"},{"name":"N024012-ALTO00027.xml","source":"original","mtime":"1588246507","size":"97451","md5":"2a215de735e67043db3e2bb69a3abfd3","crc32":"61f3704c","sha1":"6f42f498839dfc849f9449fc848183f871020d8e","format":"Metadata"},{"name":"N024012-ALTO00028.xml","source":"original","mtime":"1588245018","size":"96031","md5":"d830d5f3534a2f919ab9431bd837189b","crc32":"d1ee45de","sha1":"fd257e47b4ca8b774c1edfa398bbb9336c13d59b","format":"Metadata"},{"name":"N024012-ALTO00029.xml","source":"original","mtime":"1588246165","size":"97924","md5":"2a2d9758d8abf0527c1cfbe2d4acd627","crc32":"c9d2b6d4","sha1":"d4906e5dbc30505691dfd837d5991529f682fd99","format":"Metadata"},{"name":"N024012-ALTO00030.xml","source":"original","mtime":"1588245097","size":"74821","md5":"1108c35f1f3761f4e2f8b34fd0125610","crc32":"5fb3e557","sha1":"769d2a830f918531d4ec758525a12ef38f2cd2cc","format":"Metadata"},{"name":"N024012-ALTO00031.xml","source":"original","mtime":"1588246120","size":"40541","md5":"5fb441ccd74747f6b17dd0c6c46c7851","crc32":"cd9e99bb","sha1":"9305e9f744a2395c18de9fa53e771da8c3cc5514","format":"Metadata"},{"name":"N024012-ALTO00032.xml","source":"original","mtime":"1588246428","size":"22093","md5":"b080d0e4ddc1cf38d8d1dbe416f00ebb","crc32":"a92eda24","sha1":"18d8c8f8d89c69131409190773554f56f31b5dd1","format":"Metadata"},{"name":"N024012-ALTO00033.xml","source":"original","mtime":"1588246338","size":"53741","md5":"ee686d6607944a737b0d13ac0e19dca6","crc32":"33fb55fb","sha1":"92d7e75c77261c57ee1b9fa43d5e55bc767577d1","format":"Metadata"},{"name":"N024012-ALTO00034.xml","source":"original","mtime":"1588245501","size":"91825","md5":"6b03a41aff95ea78ff42b989b211cb68","crc32":"f6856689","sha1":"72398df4f677608cabee1e24914f50b662e2ad81","format":"Metadata"},{"name":"N024012-ALTO00035.xml","source":"original","mtime":"1588245760","size":"100965","md5":"5750dbcc76fa746d4a2eb26f485491db","crc32":"250775ad","sha1":"608dc6eb37b62ca4024431300da3b1231d9b22af","format":"Metadata"},{"name":"N024012-ALTO00036.xml","source":"original","mtime":"1588246468","size":"98391","md5":"1278d9d8e83f5a5cd0e6be4c6deb8e1b","crc32":"518a2b27","sha1":"c9c9c58b7bda2821aaa2c47863c48178709e1e4e","format":"Metadata"},{"name":"N024012-ALTO00037.xml","source":"original","mtime":"1588245191","size":"99858","md5":"859a26ebd9dd0999f65d359afad81706","crc32":"4d15a00f","sha1":"aea771f4a33dcddf646550f95b65748057386604","format":"Metadata"},{"name":"N024012-ALTO00038.xml","source":"original","mtime":"1588245811","size":"99719","md5":"a0d22edfebcc9b68dbf9510a7a4563d1","crc32":"a164f2e0","sha1":"a2850de9c4c88fef30ce68c95cb44449304ccb6c","format":"Metadata"},{"name":"N024012-ALTO00039.xml","source":"original","mtime":"1588246147","size":"83060","md5":"a5f505fb68c3b35d2e28869dad00b08e","crc32":"2f43009c","sha1":"6719fd86fdbf8b2b0ba87a6634c530599e2e2f75","format":"Metadata"},{"name":"N024012-ALTO00040.xml","source":"original","mtime":"1588246374","size":"99108","md5":"20379e63efed481050783f6c665204aa","crc32":"677d5341","sha1":"22da1fe3b42cbadbd732581151abf74f9911055e","format":"Metadata"},{"name":"N024012-ALTO00041.xml","source":"original","mtime":"1588245156","size":"82896","md5":"41f58e02053be921d7213b6b3b66cd6e","crc32":"e9552b07","sha1":"d7a56be0e88efb1349884fd88ed40ea45c057288","format":"Metadata"},{"name":"N024012-ALTO00042.xml","source":"original","mtime":"1588245535","size":"87753","md5":"c5e58f572d20e9de7c9eb7aa69701f4a","crc32":"d5e98c94","sha1":"75108ddd76121a27e07b010806e32f0f09ffb5bd","format":"Metadata"},{"name":"N024012-ALTO00043.xml","source":"original","mtime":"1588245402","size":"94040","md5":"ce2cb624d16eed9fdfbb1796c0816bb2","crc32":"40036fe6","sha1":"3f36be9653cd5750bd0c3498053d30add01e933e","format":"Metadata"},{"name":"N024012-ALTO00044.xml","source":"original","mtime":"1588245855","size":"90333","md5":"180bac18322c3962d3eb8704a5bda9cb","crc32":"ae41bc18","sha1":"03b8b57a40e40c255e41a43e31322622e7ec300b","format":"Metadata"},{"name":"N024012-ALTO00045.xml","source":"original","mtime":"1588245092","size":"35320","md5":"373605245390b21eb3a9673f7998e8ef","crc32":"627fc995","sha1":"2ff79ee8bc5250ce4043b0e1f97535f0b87a6970","format":"Metadata"},{"name":"N024012-ALTO00046.xml","source":"original","mtime":"1588245816","size":"21626","md5":"b2887f5d39eae1aa645882dc7170b013","crc32":"84ebd802","sha1":"258ab89605dcc73c203d3e6fdb568f2584f43ef4","format":"Metadata"},{"name":"N024012-ALTO00047.xml","source":"original","mtime":"1588245616","size":"55181","md5":"1ae4531dabe39ae450f52555449a3488","crc32":"06778513","sha1":"4ee71361d65afdef13e64f515e52cf5efbab01d6","format":"Metadata"},{"name":"N024012-ALTO00048.xml","source":"original","mtime":"1588245104","size":"110959","md5":"4dbc3ae198927332227a2d41756ffe91","crc32":"76546065","sha1":"6cad84c4ff42262f85217f9851383b80f12d7939","format":"Metadata"},{"name":"N024012-ALTO00049.xml","source":"original","mtime":"1588246436","size":"109242","md5":"62a9504f51dc1e12fbe9d65ef97c86f4","crc32":"9755b6a8","sha1":"1ccbf106512202e8514eb173a52e51833793fcee","format":"Metadata"},{"name":"N024012-ALTO00050.xml","source":"original","mtime":"1588245768","size":"110088","md5":"f9f6d063c796a823dbcbae6d17646ba0","crc32":"e626039e","sha1":"f5f111f5d904aeac02200e23c9d77d7671f37bde","format":"Metadata"},{"name":"N024012-ALTO00051.xml","source":"original","mtime":"1588246205","size":"118707","md5":"d0ad75db7517e793c8e134ab316e4345","crc32":"b66f48f4","sha1":"d9f85c5096f7653554e5993b58d740b43893fa73","format":"Metadata"},{"name":"N024012-ALTO00052.xml","source":"original","mtime":"1588245951","size":"82512","md5":"79a009041887eb44e8820f636cf13ed2","crc32":"cc0e8eda","sha1":"a3ddf838999450bbe9afdedc29641c031b5b12a8","format":"Metadata"},{"name":"N024012-ALTO00053.xml","source":"original","mtime":"1588245261","size":"102506","md5":"c19a404f4a81e1113ef0c9d4d594c10e","crc32":"b92b91c4","sha1":"fcc637725ddada800652a32f15f321d6056d0fbd","format":"Metadata"},{"name":"N024012-ALTO00054.xml","source":"original","mtime":"1588246263","size":"97350","md5":"9d0ceade4b0ecc1bc32605691b0fca7c","crc32":"4faafe93","sha1":"d0798a3ace31a5d7b1c7f36e30c0e4b8404a4e80","format":"Metadata"},{"name":"N024012-ALTO00055.xml","source":"original","mtime":"1588245611","size":"37416","md5":"e9bba66a27b079190f61558a8dd61f31","crc32":"1b7bcfa8","sha1":"235a53ef0e348d8b3e576c953ad1f11b07cf5ead","format":"Metadata"},{"name":"N024012-ALTO00056.xml","source":"original","mtime":"1588246036","size":"25424","md5":"7fd671abf87c606cb015e660231efae2","crc32":"10f09919","sha1":"4b1218fc6eef35ce2914c59617ff3197e27781a3","format":"Metadata"},{"name":"N024012-ALTO00057.xml","source":"original","mtime":"1588245128","size":"47136","md5":"dcd60a04182628a94ca0e0fed341d9aa","crc32":"c10108d3","sha1":"ecd4c97564d5379c85cafc466692b123c4946eda","format":"Metadata"},{"name":"N024012-ALTO00058.xml","source":"original","mtime":"1588246187","size":"62261","md5":"80595a6f93d86f66bc8c5c0ca3debae1","crc32":"754eea17","sha1":"27f4d1753308be5738432c82ac4ea06750bc8f57","format":"Metadata"},{"name":"N024012-ALTO00059.xml","source":"original","mtime":"1588245412","size":"55461","md5":"3340499c42d1607d7fe76e626670df90","crc32":"d1c77d98","sha1":"e9c104ed2e25fb62f47ea5fbe70140e1b98a0b8e","format":"Metadata"},{"name":"N024012-ALTO00060.xml","source":"original","mtime":"1588246160","size":"1906","md5":"fd4b27ef311107a7ef59e96dd6cc1a1c","crc32":"96a8503c","sha1":"ea33c70125066ed050cfa88152dcfca8d138f876","format":"Metadata"},{"name":"N024012-ALTO00061.xml","source":"original","mtime":"1588245148","size":"52998","md5":"3f53f03001f61757520d4a065fd1a345","crc32":"3d47c769","sha1":"f7649de421be63646db6c468e49b8a37be6b247e","format":"Metadata"},{"name":"N024012-ALTO00062.xml","source":"original","mtime":"1588246591","size":"88461","md5":"10179c9ad6c1b3439f214e55cc1b3124","crc32":"9d19d435","sha1":"53c413b1f6d8bebb196dd10744d1ba5a98d5ab0a","format":"Metadata"},{"name":"N024012-ALTO00063.xml","source":"original","mtime":"1588246099","size":"111572","md5":"1d7196062c82fdcf058c34fd5443a6a8","crc32":"8ed59e1b","sha1":"84dfb2e10e7c8dfcca7ed525f52849b248be485a","format":"Metadata"},{"name":"N024012-ALTO00064.xml","source":"original","mtime":"1588245702","size":"108126","md5":"e3237a59cf388dd29e0f6a753968bedb","crc32":"73273fb7","sha1":"47d25941ed2a770d7dd77be29caa1dcc990f6b85","format":"Metadata"},{"name":"N024012-ALTO00065.xml","source":"original","mtime":"1588245563","size":"99203","md5":"ba894dee72e6292bb6a73397236128bd","crc32":"87d2bff0","sha1":"6a7851a4349d65851347455a85e7f5c0ec9028c9","format":"Metadata"},{"name":"N024012-ALTO00066.xml","source":"original","mtime":"1588245165","size":"84614","md5":"a00b3e7280d58564660122c4514b943b","crc32":"737439bd","sha1":"e746a8e36e6fc74cf87a8cffc14e7ed24ee9df1b","format":"Metadata"},{"name":"N024012-ALTO00067.xml","source":"original","mtime":"1588245357","size":"96722","md5":"ddea33e8da389a90c6766a366f8b72b3","crc32":"7da908c3","sha1":"337f7f5de028dce1bbec819602245679a0ffe474","format":"Metadata"},{"name":"N024012-ALTO00068.xml","source":"original","mtime":"1588245434","size":"91867","md5":"a721296ba15e888282490f0773a62541","crc32":"e115187d","sha1":"0968adcaffafc1ea8d30f1fa88ec1fbfab56120c","format":"Metadata"},{"name":"N024012-ALTO00069.xml","source":"original","mtime":"1588246500","size":"80180","md5":"b1abc7f70def3cbc5655945f589bbe1d","crc32":"743d9b1a","sha1":"cefd30f8f27237db683b14c289e95adb4bf01d7a","format":"Metadata"},{"name":"N024012-ALTO00070.xml","source":"original","mtime":"1588245544","size":"73832","md5":"6774f4b633f95b1a75a2213a089a7aec","crc32":"3fd7b01c","sha1":"f07188c44db15a0b60c8ab0d82ccb8672a2591c3","format":"Metadata"},{"name":"N024012-ALTO00071.xml","source":"original","mtime":"1588246117","size":"84815","md5":"b35d299fa95c826352df7043b7c7b9e6","crc32":"d115b483","sha1":"daa92ccd616574900dd0b9f810d4fae4b3d85179","format":"Metadata"},{"name":"N024012-ALTO00072.xml","source":"original","mtime":"1588245671","size":"71096","md5":"a69f78f130730f745a20c68790abf6f8","crc32":"fe6506b0","sha1":"5ab7637fba220165a0a3820932395ae7f1faa307","format":"Metadata"},{"name":"N024012-ALTO00073.xml","source":"original","mtime":"1588245011","size":"78309","md5":"e2cdde16254ee0d176e54af32f4f4e77","crc32":"964ce660","sha1":"4067ac1f06d8363a7ae0d105f6ef70bd2b6b7b0a","format":"Metadata"},{"name":"N024012-ALTO00074.xml","source":"original","mtime":"1588245343","size":"111718","md5":"afa28eb4db9d7db3cc18abd2a62bc475","crc32":"30cf0ae7","sha1":"c863302212fe5a67c08e8bb3e1e29d85463d0389","format":"Metadata"},{"name":"N024012-ALTO00075.xml","source":"original","mtime":"1588245497","size":"109441","md5":"48bd09a4ecf53424cfd9ef62c16848ea","crc32":"eb325dbb","sha1":"b8f4f3b5dc17338cdd94f29d06aac02638734427","format":"Metadata"},{"name":"N024012-ALTO00076.xml","source":"original","mtime":"1588245523","size":"103013","md5":"2337eb6c17fd338201c3d49324562b97","crc32":"59fd71ee","sha1":"cb514913aa587603a3747c6a90f44d70b12e6c5b","format":"Metadata"},{"name":"N024012-ALTO00077.xml","source":"original","mtime":"1588245336","size":"107704","md5":"6c4a638fd85fd8c19b0467cd2ee23bc5","crc32":"83aeebc1","sha1":"34e714ab9ff76c66052dfcd3bd302e02667d7c05","format":"Metadata"},{"name":"N024012-ALTO00078.xml","source":"original","mtime":"1588246107","size":"109119","md5":"719f4429055aee7c71f9832321f0eec7","crc32":"326a90a3","sha1":"ea6eab437e12bdf5a38fb94fbe9cb61cf23f1248","format":"Metadata"},{"name":"N024012-ALTO00079.xml","source":"original","mtime":"1588246391","size":"116437","md5":"f055beca4e16ffb52baa0ee0cc801cea","crc32":"460aff47","sha1":"92a1d70efa6dab7f793a2de05556db636bb17699","format":"Metadata"},{"name":"N024012-ALTO00080.xml","source":"original","mtime":"1588245718","size":"111225","md5":"b572635f9ef7f6802c0a29f218318bb7","crc32":"890c27b6","sha1":"cb3f5016f37380be39168d6b49ab512d68a7ed20","format":"Metadata"},{"name":"N024012-ALTO00081.xml","source":"original","mtime":"1588245347","size":"83052","md5":"aa6b0a499d90a7b8b9a9f98c7de2efbf","crc32":"d7743a4b","sha1":"3c51386dd516b6600e8ce22686d5a2ca6701de87","format":"Metadata"},{"name":"N024012-ALTO00082.xml","source":"original","mtime":"1588245747","size":"103007","md5":"accb709fb0f8a0bfc6262afc8e6e9dde","crc32":"e7f8cdeb","sha1":"9f76aa0c56357c1d88661ff1609dc8fb38d06484","format":"Metadata"},{"name":"N024012-ALTO00083.xml","source":"original","mtime":"1588246411","size":"98535","md5":"f17f2e59ad3aec98cb7f56f9c37f476d","crc32":"9eedb985","sha1":"d11d17159ff427133f2f603fc33b85c7d4a7d738","format":"Metadata"},{"name":"N024012-ALTO00084.xml","source":"original","mtime":"1588246283","size":"97812","md5":"9dc192b0400ed5b4b507f7fb642d7a7c","crc32":"edf7887c","sha1":"4c9e832a4ca8eecac87c3cf559c14a58d6e2fac6","format":"Metadata"},{"name":"N024012-ALTO00085.xml","source":"original","mtime":"1588245555","size":"91040","md5":"60a0825a20f7ed6353cd7888e75ae8cc","crc32":"751b5e25","sha1":"cc91c031cf9e7b283ab2f7d9232df06599047ced","format":"Metadata"},{"name":"N024012-ALTO00086.xml","source":"original","mtime":"1588246559","size":"99179","md5":"f73b452e29f3a4add3ec6da0b3ad0551","crc32":"d5f06c6c","sha1":"0f437b9208ea905e88eb467eb20b49df21f801ac","format":"Metadata"},{"name":"N024012-ALTO00087.xml","source":"original","mtime":"1588245005","size":"93338","md5":"82d4d9590acfdad38a3e643ef0db1c5b","crc32":"89858dcf","sha1":"1212f76cf48cb2451e7fb505ea1500ea393f11bf","format":"Metadata"},{"name":"N024012-ALTO00088.xml","source":"original","mtime":"1588245486","size":"98459","md5":"2391cadd91f358fa82684f4931d66295","crc32":"a848c179","sha1":"56386b45302f4dcd7d5c3e86f7ea06333b66b5fd","format":"Metadata"},{"name":"N024012-ALTO00089.xml","source":"original","mtime":"1588245049","size":"79898","md5":"6fa9f7adaf19009506ea8996ca59b7a4","crc32":"4b062177","sha1":"67ca5473713747e2edae9d7a4b50dbd36dc4e9b8","format":"Metadata"},{"name":"N024012-ALTO00090.xml","source":"original","mtime":"1588246332","size":"89965","md5":"ed6a3c84deb6a272ffd06c6620de7cba","crc32":"1e76b79f","sha1":"fb0a6110ce3145b26581ba369283a67fd50c3b03","format":"Metadata"},{"name":"N024012-ALTO00091.xml","source":"original","mtime":"1588245306","size":"91175","md5":"01af8862db2f230a20872e629d668283","crc32":"66e89df6","sha1":"0665cf10b865fc722c763457a039bbe75a32b228","format":"Metadata"},{"name":"N024012-ALTO00092.xml","source":"original","mtime":"1588245934","size":"95214","md5":"e808d0a2da1a78adbea248ab3615ec2e","crc32":"45d40cb8","sha1":"4cb9f9147daee92b1a117ada9134f7c458ede524","format":"Metadata"},{"name":"N024012-ALTO00093.xml","source":"original","mtime":"1588245900","size":"89224","md5":"f4698dce84cc3d397660e1d1fd053391","crc32":"6ba77a92","sha1":"1438fee51d8d5edfbb0355e24c815767e1fbf1d8","format":"Metadata"},{"name":"N024012-ALTO00094.xml","source":"original","mtime":"1588245246","size":"86543","md5":"fc9fafc6158203eb5047324f9b8e5c27","crc32":"8d76801d","sha1":"062d09c28ed7d3fbef1a947ca2d5bd2a8a254b05","format":"Metadata"},{"name":"N024012-ALTO00095.xml","source":"original","mtime":"1588246011","size":"102437","md5":"56d9ee1c96f3591daf0c261ca0b6835b","crc32":"2f3c3041","sha1":"018cfa1d82c7ebdf8a85c5449241493d9cd9a91a","format":"Metadata"},{"name":"N024012-ALTO00096.xml","source":"original","mtime":"1588246090","size":"87944","md5":"1f5ab5f5c1e830218ca2712946ed2179","crc32":"e34048c3","sha1":"af014dd543e4dfb782c646bd3cb79ebe2080c7b2","format":"Metadata"},{"name":"N024012-ALTO00097.xml","source":"original","mtime":"1588245256","size":"99015","md5":"3a9f562316983c94c3adc5c52519b3ce","crc32":"2bdb4d28","sha1":"3d40c7b82b1b2c2127632c02259b244359e3276c","format":"Metadata"},{"name":"N024012-ALTO00098.xml","source":"original","mtime":"1588246058","size":"94746","md5":"e952ab4c2c01513f54cba35491a2de35","crc32":"c9bf7ed1","sha1":"b3e57ecdbd8d27b1e8ebe3c594834acbcf179198","format":"Metadata"},{"name":"N024012-ALTO00099.xml","source":"original","mtime":"1588246201","size":"93557","md5":"030a88ca51572baecc9d6051d71c5071","crc32":"8e7e2367","sha1":"0adcdf17add7e67df92b033133b5d1f7661b8d01","format":"Metadata"},{"name":"N024012-ALTO00100.xml","source":"original","mtime":"1588245069","size":"96563","md5":"7efbdf498f9b34ab457b53c71256ebe3","crc32":"66996e37","sha1":"e65fd437a59a6d739dcf12cd1d2730964ef34766","format":"Metadata"},{"name":"N024012-ALTO00101.xml","source":"original","mtime":"1588245138","size":"72300","md5":"4dc9e29d863176da2728c1105418898c","crc32":"9e175d47","sha1":"e4507aa20a40df610615c62c54b44553a0c0c6a3","format":"Metadata"},{"name":"N024012-ALTO00102.xml","source":"original","mtime":"1588246248","size":"59672","md5":"91e7abafc8b7f040697728cf18f03e40","crc32":"2832dff1","sha1":"2bd9791ac62eb73ee4bedd46455f4a04a5bab420","format":"Metadata"},{"name":"N024012-ALTO00103.xml","source":"original","mtime":"1588245367","size":"97100","md5":"676ceeba5361af8beff5ef196bc47d68","crc32":"9027d89b","sha1":"13ab2d26b0fb33ca56671aa98b5e421bb89fc398","format":"Metadata"},{"name":"N024012-ALTO00104.xml","source":"original","mtime":"1588245991","size":"114926","md5":"c8269b4c3c27c6f8e0469de7a61ad942","crc32":"4a028e81","sha1":"9a86135f7a2fafa2e169761d6a14a8e05f4bb832","format":"Metadata"},{"name":"N024012-ALTO00105.xml","source":"original","mtime":"1588246051","size":"117156","md5":"ced7b6d96d39c9024a2e0c969e28b420","crc32":"b941818f","sha1":"a9c2ff1412a19d1bab9a926ee3f50341698271cb","format":"Metadata"},{"name":"N024012-ALTO00106.xml","source":"original","mtime":"1588246061","size":"111356","md5":"3257164ba7cb019c8bc52b481de5fb22","crc32":"f2b51262","sha1":"d74f9c1cd5847e41976c290144a17cb608663f1c","format":"Metadata"},{"name":"N024012-ALTO00107.xml","source":"original","mtime":"1588245112","size":"125335","md5":"8b5b2dd5760195e73a9c97fddadd9cc0","crc32":"6dee95d3","sha1":"74602544615d2e999c730dca9222244b0c30a38f","format":"Metadata"},{"name":"N024012-ALTO00108.xml","source":"original","mtime":"1588246572","size":"101379","md5":"1f73ab19486ca4d34108cb1441ce3e3b","crc32":"61e32fe0","sha1":"e56b6c0bc37781784d8b018449b647c85662487d","format":"Metadata"},{"name":"N024012-ALTO00109.xml","source":"original","mtime":"1588245531","size":"105208","md5":"f0de55f741a55dfc9e4f65f015d9d6bd","crc32":"07b51cc6","sha1":"dccc010df4d249610801e23d112a607c445fb65b","format":"Metadata"},{"name":"N024012-ALTO00110.xml","source":"original","mtime":"1588246533","size":"93822","md5":"bfec0d1467433a0605d9f28bbb0b6343","crc32":"3465015e","sha1":"146620ecd44f8a5fb2d22c772641a31ebeef63ab","format":"Metadata"},{"name":"N024012-ALTO00111.xml","source":"original","mtime":"1588245744","size":"69901","md5":"3b2e765d9c5cd3bae68b43f36e1ad996","crc32":"6c4caaf4","sha1":"7a3d672f470fa5c4e1443448f5eb2943b6940a0c","format":"Metadata"},{"name":"N024012-ALTO00112.xml","source":"original","mtime":"1588246364","size":"101996","md5":"77d151151c40a2181454da963dc48f90","crc32":"58d83eee","sha1":"547577ef7006331f53d74a51d1790a26541fcc69","format":"Metadata"},{"name":"N024012-ALTO00113.xml","source":"original","mtime":"1588245842","size":"81046","md5":"81cbdcb9f94eac7280c9e03101a55c62","crc32":"0e90b5dc","sha1":"cca0285a2f5fe3d54acb5a961dbdf63c2f4fcc4d","format":"Metadata"},{"name":"N024012-ALTO00114.xml","source":"original","mtime":"1588245308","size":"82196","md5":"5fa764ffb3e58ebcea0f62265e85ac70","crc32":"6a56789a","sha1":"475f29943e224953c6f734dcccdd2be80c7f9111","format":"Metadata"},{"name":"N024012-ALTO00115.xml","source":"original","mtime":"1588245940","size":"88896","md5":"383ec9e2e15b0bdb5fdd9bb63d8ed733","crc32":"f8c4a0f3","sha1":"3b4d39895d77993dc7146e6f925f034e0fb7ef9a","format":"Metadata"},{"name":"N024012-ALTO00116.xml","source":"original","mtime":"1588245215","size":"93152","md5":"8edab1a126e0d90572f8f4327ef4e7a3","crc32":"e7953a7e","sha1":"5e15e5cc16df10dcaff62dcebf8cd79c8b0e0087","format":"Metadata"},{"name":"N024012-ALTO00117.xml","source":"original","mtime":"1588246608","size":"110405","md5":"9bc829fc54b3e1228ca396828cd33cef","crc32":"07406901","sha1":"f09e19a25f284676d4e7c1c40a6037b98edc2d99","format":"Metadata"},{"name":"N024012-ALTO00118.xml","source":"original","mtime":"1588246144","size":"91522","md5":"98127fa67334aa0a80eac0c21a356c66","crc32":"cba3bd05","sha1":"64e38ebe963823fda1759cd2e82304c1505c6056","format":"Metadata"},{"name":"N024012-ALTO00119.xml","source":"original","mtime":"1588245109","size":"95690","md5":"ca79d88090ddf8a37976b60480e424d1","crc32":"2510f2ec","sha1":"0247e2cf3a71ff5d6d6fba466110ea4c2b322a59","format":"Metadata"},{"name":"N024012-ALTO00120.xml","source":"original","mtime":"1588245801","size":"101759","md5":"665168828e7b0aadcc0cf1cfbf5dcb24","crc32":"2c2db5a6","sha1":"24ab30b17b91b9e138f832c6b6ea118bbc62850f","format":"Metadata"},{"name":"N024012-ALTO00121.xml","source":"original","mtime":"1588245847","size":"102596","md5":"4413ace15a77e86e213b92b3edb33731","crc32":"4a5e2804","sha1":"2ac6abe28f097bca6a0a2b78c5d84f4d089affcc","format":"Metadata"},{"name":"N024012-ALTO00122.xml","source":"original","mtime":"1588245890","size":"113922","md5":"0d551bb2e87dcfc0abfe37221729ef47","crc32":"b7892ef5","sha1":"6d80ba8dd5f73650235cd5642b9eeb340594a5c3","format":"Metadata"},{"name":"N024012-ALTO00123.xml","source":"original","mtime":"1588246378","size":"114893","md5":"3825496e2f38d6a28d4f4037d61f4e9a","crc32":"91554729","sha1":"0dfc4a19066b66500c68e23ea30f510b6decbde2","format":"Metadata"},{"name":"N024012-ALTO00124.xml","source":"original","mtime":"1588245362","size":"121022","md5":"0ac539d5ea2fa75835b55e96a69779de","crc32":"8d64f191","sha1":"722e18079fc4a4d3f67e096f170205ae29461847","format":"Metadata"},{"name":"N024012-ALTO00125.xml","source":"original","mtime":"1588246371","size":"114117","md5":"8e0871a6d8de9524cecbf0f2fa59bafa","crc32":"80f24b1e","sha1":"78bd7f31ad03de8060fab3404118e024e860a8b6","format":"Metadata"},{"name":"N024012-ALTO00126.xml","source":"original","mtime":"1588245678","size":"100506","md5":"cde0b356c6ba2c6d79d47531c8aef825","crc32":"9322c8f2","sha1":"502d2eb43bbc589bb672879b0604e5762977e131","format":"Metadata"},{"name":"N024012-ALTO00127.xml","source":"original","mtime":"1588245398","size":"110644","md5":"5be27dec23c1369b66c8de2f6d990392","crc32":"d05588ee","sha1":"1f0f524864c6a20c0f614d9ee9b32e6ba3cbbd62","format":"Metadata"},{"name":"N024012-ALTO00128.xml","source":"original","mtime":"1588246207","size":"85354","md5":"4b5f37543fb1fa71890115ac112c9252","crc32":"43ff32d5","sha1":"a3e871ed096956a591812dc91c5b37b8c8b533bc","format":"Metadata"},{"name":"N024012-ALTO00129.xml","source":"original","mtime":"1588245385","size":"87702","md5":"0b0b759644fec87d9097b49a7f3a2bc0","crc32":"a4fc7790","sha1":"71e6a3e648376914d512b99a3d8d997459b07eea","format":"Metadata"},{"name":"N024012-ALTO00130.xml","source":"original","mtime":"1588245987","size":"115842","md5":"a94dd77d47a938c0317e6e2e831f69be","crc32":"09f55fd9","sha1":"322dbbcc74a46a71ab23ac8a95ef790fbfbb1439","format":"Metadata"},{"name":"N024012-ALTO00131.xml","source":"original","mtime":"1588245298","size":"94884","md5":"5785faeb70aa60daa26217ca03015b39","crc32":"f4bc8d31","sha1":"3a7a3940d8350cfb66343ec616e2049d04f4bb95","format":"Metadata"},{"name":"N024012-ALTO00132.xml","source":"original","mtime":"1588245063","size":"91989","md5":"77a44504b3dec82f1a361e20517ed083","crc32":"a2c6bf1b","sha1":"ea14b35b836cd9af5a7d66b5e070e44a9de30d37","format":"Metadata"},{"name":"N024012-ALTO00133.xml","source":"original","mtime":"1588245965","size":"113436","md5":"78a78af8269f9c022e4c6501d154af6b","crc32":"2aa39d78","sha1":"5f176880fd6bf8ff947e9acac7eb2bd41308edee","format":"Metadata"},{"name":"N024012-ALTO00134.xml","source":"original","mtime":"1588245756","size":"112225","md5":"350122e1f8edcd5104ab9a535feda9e0","crc32":"3346735e","sha1":"963b4abfae2815316f629a151a68b37829d5cbe6","format":"Metadata"},{"name":"N024012-ALTO00135.xml","source":"original","mtime":"1588246431","size":"122847","md5":"f37e47216b013a6667952e3f217549a9","crc32":"5b902503","sha1":"9380e0b3a6b9745600edf4dc3ccfe182a8085e7c","format":"Metadata"},{"name":"N024012-ALTO00136.xml","source":"original","mtime":"1588245751","size":"119552","md5":"c4f94a069c6ad764de07e8f94156c89a","crc32":"c13c1342","sha1":"83f6d7af4a34fd4b18275d9250c3042bdc94970b","format":"Metadata"},{"name":"N024012-ALTO00137.xml","source":"original","mtime":"1588245480","size":"114356","md5":"5a9916781e65ee0edc388a09671c6ab4","crc32":"cfcdde0c","sha1":"09906b2cb52de9bd545322ee290559ea058da5d0","format":"Metadata"},{"name":"N024012-ALTO00138.xml","source":"original","mtime":"1588246297","size":"116123","md5":"f0db0cd589c11ce711b31298abf4c521","crc32":"3cda7f19","sha1":"50f386cf998cd74aedfcc52237ab44ad1c6b40ad","format":"Metadata"},{"name":"N024012-ALTO00139.xml","source":"original","mtime":"1588246177","size":"115281","md5":"24288c4db850dd26a9c70c394a8a3591","crc32":"acc30eb7","sha1":"dfe657af21d97b7d061b82b189805288a82c5b5d","format":"Metadata"},{"name":"N024012-ALTO00140.xml","source":"original","mtime":"1588245962","size":"117095","md5":"f2381addf16790440af85a2de2c1c0e2","crc32":"3b0eb772","sha1":"1ec349341551fe708d20f8bc65a004d3e34da425","format":"Metadata"},{"name":"N024012-ALTO00141.xml","source":"original","mtime":"1588245776","size":"116710","md5":"d73e3dbe0254d020f9b2a92040a70ea0","crc32":"c7bb1496","sha1":"54ba88049bc116e2dc6a3bcfa39bbc87b98a1e3a","format":"Metadata"},{"name":"N024012-ALTO00142.xml","source":"original","mtime":"1588245865","size":"113981","md5":"a0208a21099e711ea8e0ca9ba765fa73","crc32":"2d5be0f0","sha1":"5f9b66d853ae1dcc490afe309193dab434634e5a","format":"Metadata"},{"name":"N024012-ALTO00143.xml","source":"original","mtime":"1588246003","size":"87076","md5":"19ac4bc7baccd5dfd5ae221a6762042c","crc32":"85f7e5d7","sha1":"bc22623df822a116017d016a415a82a52769dd5e","format":"Metadata"},{"name":"N024012-ALTO00144.xml","source":"original","mtime":"1588245699","size":"90177","md5":"17ef699ab970d01f5abc03fdcd7f0464","crc32":"06b014f1","sha1":"3d2a8aa735c099c5de4b583f09f89000e7b6034f","format":"Metadata"},{"name":"N024012-ALTO00145.xml","source":"original","mtime":"1588245350","size":"79455","md5":"0e8520a7c60636346dd7eec9c971ba16","crc32":"e3d65f42","sha1":"046fe93d7677ece0ad07e84cc6d96cb2568b4b1c","format":"Metadata"},{"name":"N024012-ALTO00146.xml","source":"original","mtime":"1588245548","size":"102914","md5":"9856f1e01e2ed1f747219112306247ca","crc32":"2799f659","sha1":"a6c653df5968c0a5bc86ff81c3014354ff02d09a","format":"Metadata"},{"name":"N024012-ALTO00147.xml","source":"original","mtime":"1588246082","size":"94089","md5":"1881a309a54e6a03ceeeef60c403fafa","crc32":"424bfde6","sha1":"82e2bc6ec83ed1b08b6346c8fe39d23b83d8474d","format":"Metadata"},{"name":"N024012-ALTO00148.xml","source":"original","mtime":"1588245031","size":"99604","md5":"f9cd5faafb20238696c3fed259743057","crc32":"77030751","sha1":"c99a8767570740e50917ba5f27487c3c57b84af6","format":"Metadata"},{"name":"N024012-ALTO00149.xml","source":"original","mtime":"1588245301","size":"106759","md5":"f5f80581b6aaba45d7b2515ccb38f8f8","crc32":"993f53aa","sha1":"57f872e4c2dd778a01936554f330440d826c8f57","format":"Metadata"},{"name":"N024012-ALTO00150.xml","source":"original","mtime":"1588245152","size":"90162","md5":"d32e34df36c5a3210541e93944bd7520","crc32":"77b90281","sha1":"b77af63fb20fcd7aa824ff2d56c73efafa4cecad","format":"Metadata"},{"name":"N024012-ALTO00151.xml","source":"original","mtime":"1588245540","size":"87745","md5":"573e6b501e540f41417eb792166ec955","crc32":"e1c27047","sha1":"22e819baaafb485bc8f45335ca059162d7823732","format":"Metadata"},{"name":"N024012-ALTO00152.xml","source":"original","mtime":"1588245621","size":"103147","md5":"35444fccb38176c16ad5f0de17154ca0","crc32":"58a98012","sha1":"ed5926db94ae90e4974270981a217807321c48b0","format":"Metadata"},{"name":"N024012-ALTO00153.xml","source":"original","mtime":"1588246235","size":"68970","md5":"ba02098a0bf919f0c488f16ad1e2b883","crc32":"a98c0036","sha1":"2fafbf5fe6fe1632ccf115f0f9c46f6af2226e5e","format":"Metadata"},{"name":"N024012-ALTO00154.xml","source":"original","mtime":"1588246387","size":"106223","md5":"65b2e88eccd86d2c4fd256c1450f7aad","crc32":"5b8be793","sha1":"7db3a8109d314e1d2175b0e1da0215cb334c69be","format":"Metadata"},{"name":"N024012-ALTO00155.xml","source":"original","mtime":"1588246243","size":"110270","md5":"ee9dc3d8708b173464cdeb6b3b5d397b","crc32":"ad9ea1b3","sha1":"1d580fca61e9209849ff7e5282a7af8543da3e87","format":"Metadata"},{"name":"N024012-ALTO00156.xml","source":"original","mtime":"1588245395","size":"109144","md5":"b154de433fbceef8288c95d4f2ef3bcf","crc32":"1dc735e5","sha1":"56874c8f4837ab5b21b634b3edc17d05a1418942","format":"Metadata"},{"name":"N024012-ALTO00157.xml","source":"original","mtime":"1588245416","size":"91325","md5":"02ba866c4fcfe379988b678eaec7c6b4","crc32":"428e96fc","sha1":"d60689211f94ee1def77266c0fec222fee4efd2e","format":"Metadata"},{"name":"N024012-ALTO00158.xml","source":"original","mtime":"1588246618","size":"39053","md5":"5e74c74b62f0e421153b6b624717ee36","crc32":"765ee6af","sha1":"8af15750bb259553b617d43c521327ba276734f2","format":"Metadata"},{"name":"N024012-ALTO00159.xml","source":"original","mtime":"1588245713","size":"36188","md5":"225c8cc4224c8e1143c94bffca1f9939","crc32":"b0970472","sha1":"f6cd07cc4cad31085ee78f9ee53f989aedb72b12","format":"Metadata"},{"name":"N024012-ALTO00160.xml","source":"original","mtime":"1588246134","size":"28826","md5":"4d9570905adb4c0046a9d6df8c935938","crc32":"d16938b1","sha1":"fd24ca726822e8d14889f9a15d2c1057f5f10117","format":"Metadata"},{"name":"N024012-ALTO00161.xml","source":"original","mtime":"1588246475","size":"34940","md5":"3fe88d14a0f8817ebf49874d87322ad7","crc32":"cd621c75","sha1":"aec1acb97211de6a24cc4767f297decaf25eeb46","format":"Metadata"},{"name":"N024012-ALTO00162.xml","source":"original","mtime":"1588245978","size":"45646","md5":"55f48b9e010217d21348eff338e50d84","crc32":"c2543cf2","sha1":"a3b87136b0983d00d9388545710c2f6d47d29790","format":"Metadata"},{"name":"N024012-ALTO00163.xml","source":"original","mtime":"1588245527","size":"114017","md5":"5e5e458d50b67a35f02709378b0987f1","crc32":"4bbc92c6","sha1":"b21fb2492556fdbe19e4b4d6e1f3a9444816c3d1","format":"Metadata"},{"name":"N024012-ALTO00164.xml","source":"original","mtime":"1588246488","size":"103202","md5":"1858a83b90b2fd8f4474cd2326ba6536","crc32":"703bf4f6","sha1":"ed77ec9e931d08bd898e4abdc9c7320624bc15bb","format":"Metadata"},{"name":"N024012-ALTO00165.xml","source":"original","mtime":"1588246462","size":"112665","md5":"390be8995c233db9317a03567b556b36","crc32":"9261583e","sha1":"11e8928c013beab0f1425e0f09b67f3d53388938","format":"Metadata"},{"name":"N024012-ALTO00166.xml","source":"original","mtime":"1588245218","size":"103732","md5":"db3b762a107a9349b47b607c94cd672d","crc32":"c8d5c0dd","sha1":"f833379feb99bf71a6f99af2a146f822784f0170","format":"Metadata"},{"name":"N024012-ALTO00167.xml","source":"original","mtime":"1588245657","size":"71096","md5":"ea3d7a2491e985a3a9d855c744368833","crc32":"f4f5e9c1","sha1":"ef173d02bcb530703721e0160d6f6eccd7591f02","format":"Metadata"},{"name":"N024012-ALTO00168.xml","source":"original","mtime":"1588246511","size":"71288","md5":"2d5e70cc4ccf4935f846873f2cda8f9c","crc32":"1e0aa5e7","sha1":"ada7ab6dda764f74b92f0a42d6ba9c1605bd08ce","format":"Metadata"},{"name":"N024012-ALTO00169.xml","source":"original","mtime":"1588245994","size":"48046","md5":"84cc5faa4dc042ad14795f3019e83ab9","crc32":"f7a41c86","sha1":"0f9ad814c160c4a3fd549a000d96be0b092fa2b9","format":"Metadata"},{"name":"N024012-ALTO00170.xml","source":"original","mtime":"1588246599","size":"94441","md5":"562f9f3a8fce9f8c1bd6bc0c67f53d15","crc32":"0a0c267d","sha1":"c76feac53fbd2bc3a2ded76fc3e3c0dcc6df81fd","format":"Metadata"},{"name":"N024012-ALTO00171.xml","source":"original","mtime":"1588245438","size":"93927","md5":"d349ccd3ea95b150e4c553d28c23f93d","crc32":"da96160a","sha1":"89c895a9c5942af40e507d44d5e5168b738eabfb","format":"Metadata"},{"name":"N024012-ALTO00172.xml","source":"original","mtime":"1588245643","size":"77522","md5":"ab6fa9656c5bb8cabdb1b669069b39fe","crc32":"0dc84b71","sha1":"475f8f69858006df6df0069086e9bd5fd47022d1","format":"Metadata"},{"name":"N024012-ALTO00173.xml","source":"original","mtime":"1588245240","size":"99841","md5":"c2d08477a97f63804dcf196907615acf","crc32":"61054c5b","sha1":"d06131cdb41d94d41f8cf36002b0241e3b92f782","format":"Metadata"},{"name":"N024012-ALTO00174.xml","source":"original","mtime":"1588245686","size":"83680","md5":"5071e5eb024085a5a4c5dec718e0f43e","crc32":"84f175a0","sha1":"76e405bb42e998325270a5af14002678782915b3","format":"Metadata"},{"name":"N024012-ALTO00175.xml","source":"original","mtime":"1588245723","size":"109561","md5":"3dc2510f5c37608e5d4a34d415eebfb4","crc32":"728b6758","sha1":"f317002e067fbf45dc813df7a9677cf19006c93d","format":"Metadata"},{"name":"N024012-ALTO00176.xml","source":"original","mtime":"1588245861","size":"79030","md5":"3e0077c1d484c5bf9d05ad3a6419e4a9","crc32":"d0bbffad","sha1":"399b9963b11ebc0cd292a3acbf4df718aeecadb5","format":"Metadata"},{"name":"N024012-ALTO00177.xml","source":"original","mtime":"1588245957","size":"79881","md5":"ce36d18736fe3708279506727871c2a2","crc32":"04b6eee1","sha1":"6125e13c7d793972eb99f2b372f07239ef4a293a","format":"Metadata"},{"name":"N024012-ALTO00178.xml","source":"original","mtime":"1588245134","size":"91723","md5":"e896793066fd9779f5817057b544969f","crc32":"72dd118d","sha1":"86da70014f094b9c778749a7ae0002f6d7b2d28c","format":"Metadata"},{"name":"N024012-ALTO00179.xml","source":"original","mtime":"1588246605","size":"100305","md5":"b247b224d8805a94eaf3d09b3db9a60f","crc32":"bfda727b","sha1":"45d4e117b40cd13f26d37785d6a17943ebabc8f9","format":"Metadata"},{"name":"N024012-ALTO00180.xml","source":"original","mtime":"1588246306","size":"81062","md5":"f8a2e704d11aae758c822f6cf47dc662","crc32":"7b917409","sha1":"7ba7da61e661109791e14c9bc9baf5262faf109a","format":"Metadata"},{"name":"N024012-ALTO00181.xml","source":"original","mtime":"1588245251","size":"90024","md5":"d85d76b37a2eed9e2b6a02dd44b3f867","crc32":"73eba031","sha1":"e489e5094341d39516ceb4deeaffcd22ff71f015","format":"Metadata"},{"name":"N024012-ALTO00182.xml","source":"original","mtime":"1588245982","size":"69300","md5":"17bd529ab1e3296b2d4b73be85c99ab1","crc32":"ceb35d6a","sha1":"a9e005835c9f32276f4cf4e97ed769e3d2670582","format":"Metadata"},{"name":"N024012-ALTO00183.xml","source":"original","mtime":"1588245174","size":"104620","md5":"dc0c37408a258ab276e4a8dd49940dc8","crc32":"b955ac14","sha1":"d731439add49d0b9b7aa6eceb7b291f031f535d2","format":"Metadata"},{"name":"N024012-ALTO00184.xml","source":"original","mtime":"1588246253","size":"100994","md5":"c1ef8164408a7b910c9c3453d6ae4868","crc32":"ab23ab1c","sha1":"abe65b84d08226e9e1e6d5ba8d2087b3f8f40134","format":"Metadata"},{"name":"N024012-ALTO00185.xml","source":"original","mtime":"1588245507","size":"84539","md5":"39994317f4ee57313d25841a105a0c86","crc32":"44ea8f72","sha1":"fce7e1e211b5ac4ddfc09c8772ed737fa914acd9","format":"Metadata"},{"name":"N024012-ALTO00186.xml","source":"original","mtime":"1588245183","size":"95841","md5":"de6becb05ba85a5cbc687a88b4d660f6","crc32":"225d1c01","sha1":"b6bfce0cc36bf01636deb65e2aee87371924794f","format":"Metadata"},{"name":"N024012-ALTO00187.xml","source":"original","mtime":"1588245570","size":"116402","md5":"fc1a986f9e4ed099cb31166d99cc4490","crc32":"27a8c74d","sha1":"eddfb1c89e74fbc680c38d5d8fda5bf42a16cebc","format":"Metadata"},{"name":"N024012-ALTO00188.xml","source":"original","mtime":"1588245772","size":"105341","md5":"69d6930297905453b5f600d4727dd02e","crc32":"bba31a29","sha1":"fc20b335c0484b7d78828ab94226972ac2873857","format":"Metadata"},{"name":"N024012-ALTO00189.xml","source":"original","mtime":"1588245737","size":"109705","md5":"5e15a948cde2ab793b4211bd98c1e022","crc32":"ef13d3be","sha1":"94455b4b9156cc4a396e3cb8d7bc8189fad86a79","format":"Metadata"},{"name":"N024012-ALTO00190.xml","source":"original","mtime":"1588245922","size":"93845","md5":"29a5b5111ad2a8749ed2e14e03a3c574","crc32":"bcd73e8f","sha1":"8c9ee6e4a28f3eea08371e79cc98df018b507bf2","format":"Metadata"},{"name":"N024012-ALTO00191.xml","source":"original","mtime":"1588245651","size":"96359","md5":"66d884ebdad7d60202b26b6b26a770fd","crc32":"e4f59028","sha1":"151a7a5a936d5f045ec11d3a2a9e1f8640253445","format":"Metadata"},{"name":"N024012-ALTO00192.xml","source":"original","mtime":"1588246211","size":"104745","md5":"afe5cadb9cc0f20faa10faa9dec50f73","crc32":"3ae066ef","sha1":"06e4af5092eaf4b2ceb15eeb1bfd555aa5fc972e","format":"Metadata"},{"name":"N024012-ALTO00193.xml","source":"original","mtime":"1588246124","size":"107372","md5":"bcdf3a680efe2c0c90f4ca4c8b94db5b","crc32":"55e95016","sha1":"2ce24f385c1285bcfc9d9c2e2e91c785aa9aa19a","format":"Metadata"},{"name":"N024012-ALTO00194.xml","source":"original","mtime":"1588245317","size":"109357","md5":"660345b58d16d3e794e0b5adef7415ca","crc32":"539206ad","sha1":"959cc39f06efe04a5870f476e2482ae71bfe2e49","format":"Metadata"},{"name":"N024012-ALTO00195.xml","source":"original","mtime":"1588245426","size":"111007","md5":"4f7841efc5a4f498ebac18af806400eb","crc32":"88e53a47","sha1":"947abb606eaa1519693b6f5762a1c32c591f22c1","format":"Metadata"},{"name":"N024012-ALTO00196.xml","source":"original","mtime":"1588246442","size":"97392","md5":"7d06885245ce5317e51531b896f52f7a","crc32":"0eeddbc6","sha1":"71d30237a67b74b416518d3f5d64830751396ff6","format":"Metadata"},{"name":"N024012-ALTO00197.xml","source":"original","mtime":"1588246321","size":"92584","md5":"7f1ba39f0c62875dbae6ccf4c3b5e674","crc32":"d465f81f","sha1":"0e3410f8a3550874d6f88f81aea6c81b84c99fa8","format":"Metadata"},{"name":"N024012-ALTO00198.xml","source":"original","mtime":"1588246257","size":"106340","md5":"ff983e1e8b5fc6958cf996704d6b6e76","crc32":"708d1593","sha1":"d3df1f38c2b1d6530fedbdfcd3e6f9239bebae26","format":"Metadata"},{"name":"N024012-ALTO00199.xml","source":"original","mtime":"1588246271","size":"105305","md5":"f9c2b50e16c1376b4e0035895c7d473c","crc32":"af770e54","sha1":"02a800ccae741bc2788bd13711940156a63d7a98","format":"Metadata"},{"name":"N024012-ALTO00200.xml","source":"original","mtime":"1588244991","size":"106689","md5":"e6f085c3c3ee7697416c3899539c5cf6","crc32":"3e5f9158","sha1":"6d295d4b2d42a80babeedde29f349b6c35bdb070","format":"Metadata"},{"name":"N024012-ALTO00201.xml","source":"original","mtime":"1588245796","size":"102994","md5":"c2ef4a35eb36ed1ad105a952ff70c507","crc32":"9833eea1","sha1":"4e033a944154c5a88f6f1b65a056a9940777df3d","format":"Metadata"},{"name":"N024012-ALTO00202.xml","source":"original","mtime":"1588245196","size":"105445","md5":"375f98f05e3cb98c098cdad6354a5031","crc32":"36cc6e50","sha1":"0f507c8f7a13748560255a53b27aa375d3e6580f","format":"Metadata"},{"name":"N024012-ALTO00203.xml","source":"original","mtime":"1588246471","size":"111853","md5":"9764ba0a6afd60d9f1b47be25281a50d","crc32":"a29f5735","sha1":"c7c6f8f42b5669189e570c893de6ac17ade9071c","format":"Metadata"},{"name":"N024012-ALTO00204.xml","source":"original","mtime":"1588245321","size":"102481","md5":"68950288d658fb4d5aa3836a23659aa7","crc32":"51826348","sha1":"4c7bc5e1163cf4808093df83de42561c5319c734","format":"Metadata"},{"name":"N024012-ALTO00205.xml","source":"original","mtime":"1588246401","size":"106408","md5":"a8cb72f28af2f0e60c26d1cfaa53a5d1","crc32":"747372ed","sha1":"fb4d95143867e20317afaa2bbb15d9dbfeaea466","format":"Metadata"},{"name":"N024012-ALTO00206.xml","source":"original","mtime":"1588245998","size":"111468","md5":"8996bacecf2c077d8f304321e5a1453b","crc32":"25ac95f5","sha1":"13ea0cdc49916de0de5f268bc5272bcb6f5f6444","format":"Metadata"},{"name":"N024012-ALTO00207.xml","source":"original","mtime":"1588245602","size":"87335","md5":"701ff7b423ee334de6bf9b9fc6462eb8","crc32":"eaeef6ab","sha1":"08a1edf4ff746c88c37610b2c8fc7da594c55253","format":"Metadata"},{"name":"N024012-ALTO00208.xml","source":"original","mtime":"1588245236","size":"101357","md5":"4a2c75fdca284174e5eb4c24a388a152","crc32":"bde60309","sha1":"42ff780b89eb7878a45384e0ef648ac12c1cc410","format":"Metadata"},{"name":"N024012-ALTO00209.xml","source":"original","mtime":"1588246224","size":"107648","md5":"b60239a9e386ed942509cf5537049798","crc32":"651dceb3","sha1":"420d7917f5ac282b87a3d56534450863d2712e51","format":"Metadata"},{"name":"N024012-ALTO00210.xml","source":"original","mtime":"1588246029","size":"100626","md5":"2a3d30a46e5be342121f97b6b7d0a1da","crc32":"f0f82742","sha1":"013cdab996e34fbc9fa5dfff29a53bcdcee7958e","format":"Metadata"},{"name":"N024012-ALTO00211.xml","source":"original","mtime":"1588246503","size":"98277","md5":"896bed896dd45c67d65877b322a78d4b","crc32":"0b9eb30f","sha1":"63321fddee1b78a9a0142d45acce1a654a6b0b8d","format":"Metadata"},{"name":"N024012-ALTO00212.xml","source":"original","mtime":"1588245371","size":"100445","md5":"a657cc887bd4076123ab95b78adddb57","crc32":"73141b0e","sha1":"66b1f017bb23de5f7f96ec624c6b94a1bce92e23","format":"Metadata"},{"name":"N024012-ALTO00213.xml","source":"original","mtime":"1588245493","size":"102564","md5":"527d74aa7fc78ce69d3fa4728d36a220","crc32":"2ec21fed","sha1":"453a124410fd155209823fa35b9e4fc8db71b3d4","format":"Metadata"},{"name":"N024012-ALTO00214.xml","source":"original","mtime":"1588245429","size":"96791","md5":"2c594c798c350029e34486cea366b288","crc32":"9db1023c","sha1":"e4533cf202a5357354d68c411d106a5980d09708","format":"Metadata"},{"name":"N024012-ALTO00215.xml","source":"original","mtime":"1588245969","size":"104614","md5":"f80dd0780d77574aadb771a6e2e8cf98","crc32":"13c60a56","sha1":"55e2835e7e99632fcf0cc5b381c71a622ad66efb","format":"Metadata"},{"name":"N024012-ALTO00216.xml","source":"original","mtime":"1588245695","size":"109301","md5":"69ed9d8389b41b0b89237c64ac017d6e","crc32":"b61dcc01","sha1":"7eb7fe2a1d4c10943dd832d91d61a8ee30da6753","format":"Metadata"},{"name":"N024012-ALTO00217.xml","source":"original","mtime":"1588246395","size":"90154","md5":"66c8df5589ef83cbf4c2fc649e5cbd94","crc32":"eb9f7421","sha1":"d10070dbc1fc2213ef7696c90cd8fc930d114e05","format":"Metadata"},{"name":"N024012-ALTO00218.xml","source":"original","mtime":"1588245280","size":"90361","md5":"52b45891deac665e22b1d6ae1769e772","crc32":"a13427b7","sha1":"add1ddaf739996eb7db31abcf1f7f7ac530101c4","format":"Metadata"},{"name":"N024012-ALTO00219.xml","source":"original","mtime":"1588246496","size":"96995","md5":"5a497d91ff8b446992b77e122feab96f","crc32":"ef933780","sha1":"bb8620500d24edf26c56ca75c7bbd85d0e62dd1f","format":"Metadata"},{"name":"N024012-ALTO00220.xml","source":"original","mtime":"1588245924","size":"86196","md5":"ec6723cecd08912c19c124314336b45c","crc32":"594d3fe9","sha1":"209af947cfb89eb307039d7ffb6595d0096950e0","format":"Metadata"},{"name":"N024012-ALTO00221.xml","source":"original","mtime":"1588245326","size":"108007","md5":"b90102c6a86a07c3ea9d0e62762b9563","crc32":"3fa6c57d","sha1":"b15ff85fdf7c89b7b51f7f77fd189ab6f34e08c3","format":"Metadata"},{"name":"N024012-ALTO00222.xml","source":"original","mtime":"1588245273","size":"102275","md5":"714b408ba0be4866202c8cf15c12c761","crc32":"2b125748","sha1":"53dbb5d9302456796aa28d2a4a7b6122ebe56445","format":"Metadata"},{"name":"N024012-ALTO00223.xml","source":"original","mtime":"1588245123","size":"114593","md5":"9c34a5517184f581ea20211d13e76d7e","crc32":"429c0c96","sha1":"ed259d3a1c24a22432b84a566a765ef7cc8d48c9","format":"Metadata"},{"name":"N024012-ALTO00224.xml","source":"original","mtime":"1588245913","size":"96623","md5":"233eb7056846b1ca056e9f0a7d0959ba","crc32":"c4e24f44","sha1":"e47e377c5cb97a2e55ebfc0dbcb0d14236c4bfa1","format":"Metadata"},{"name":"N024012-ALTO00225.xml","source":"original","mtime":"1588245423","size":"87280","md5":"036be3e877ba7753e79ed41e704e2426","crc32":"a354ae82","sha1":"61dcd59675966f44bab78b269f23ea79989ae289","format":"Metadata"},{"name":"N024012-ALTO00226.xml","source":"original","mtime":"1588245117","size":"82915","md5":"6cf8ba08390077762990c406cfe646f1","crc32":"d0da52de","sha1":"6380d4b083032a164076f2ce104cb952401215e5","format":"Metadata"},{"name":"N024012-ALTO00227.xml","source":"original","mtime":"1588245076","size":"90337","md5":"f2a76a699f650ed6d4c80e0a4aa7bd23","crc32":"407c5055","sha1":"44cbc616b17445c06913a4b64360e82dec3143bb","format":"Metadata"},{"name":"N024012-ALTO00228.xml","source":"original","mtime":"1588246547","size":"109212","md5":"afa32f46aa5e1e2799dd452478eb1a7b","crc32":"ea5d5d2d","sha1":"001f1c3914797321641bc207b213017cf2b122f2","format":"Metadata"},{"name":"N024012-ALTO00229.xml","source":"original","mtime":"1588245178","size":"88917","md5":"dbad0493e0d7cb01cef916b5d523cccc","crc32":"ed84ef20","sha1":"bc61c863e7e667dd2fb3ed4db7c2a39c951a2817","format":"Metadata"},{"name":"N024012-ALTO00230.xml","source":"original","mtime":"1588245230","size":"86176","md5":"0b81c7d4ed70a1b91af162218f74c18e","crc32":"0a27a5e6","sha1":"0bef315d224e065071d3ac09e472ff518b4073fe","format":"Metadata"},{"name":"N024012-ALTO00231.xml","source":"original","mtime":"1588245204","size":"82527","md5":"a8c9a8f6f43360cbbedffad563af6e85","crc32":"b1552cbb","sha1":"aca3419acacc1e9102d7d6c7fdd187f654a24a48","format":"Metadata"},{"name":"N024012-ALTO00232.xml","source":"original","mtime":"1588245628","size":"87942","md5":"af6797c3351ee1b31147047857c1a06a","crc32":"7b873d8f","sha1":"0008a3cf923ba1318715c59e4b20f38efd30f27e","format":"Metadata"},{"name":"N024012-ALTO00233.xml","source":"original","mtime":"1588245391","size":"74494","md5":"6f1d6cd82276c7e7914acee146d6ad77","crc32":"11c34006","sha1":"180cc63ab8248c213fb84ae2c0ba10f5cea27c20","format":"Metadata"},{"name":"N024012-ALTO00234.xml","source":"original","mtime":"1588246154","size":"97871","md5":"cf0771bb98d9ee9422dd60a26a42d3a5","crc32":"94e8aacd","sha1":"fd32874cf0a0afe75054305bf5a830ad4ee3d995","format":"Metadata"},{"name":"N024012-ALTO00235.xml","source":"original","mtime":"1588245785","size":"83570","md5":"c3254f9d256bd0af12d88c1e69005397","crc32":"e811664c","sha1":"4c966a6b8592cb0dc847baf426e6fb2f27523795","format":"Metadata"},{"name":"N024012-ALTO00236.xml","source":"original","mtime":"1588246492","size":"81759","md5":"a9a70777ab48a514a7ff74078692459b","crc32":"11d9c446","sha1":"e92c1ca989f4ff0d7453ca5c92e116ef6ea38f1a","format":"Metadata"},{"name":"N024012-ALTO00237.xml","source":"original","mtime":"1588246324","size":"102540","md5":"1bb17bf65a8478c3cfd7420c9622b19e","crc32":"9cbb26c6","sha1":"2393358be1a66f3ec5f8139ccb8a640a8b351c0f","format":"Metadata"},{"name":"N024012-ALTO00238.xml","source":"original","mtime":"1588245825","size":"50009","md5":"b292ff5f4ed44c8ad2d96b0f04996b4e","crc32":"157664e7","sha1":"577439c4e2de5ff08f251151710b6efc9c7e395d","format":"Metadata"},{"name":"N024012-ALTO00239.xml","source":"original","mtime":"1588246555","size":"1913","md5":"bd10c0f0644167579e81f52c30618b16","crc32":"c066b3be","sha1":"9e2ca12bde3917b5e1b89ffa6af335295eb76c0b","format":"Metadata"},{"name":"N024012-ALTO00240.xml","source":"original","mtime":"1588246612","size":"26337","md5":"0abb6caa42dab446708f3fed23f871fe","crc32":"3397206b","sha1":"088088d86d1cabd4850c5e962d115304e543dafa","format":"Metadata"},{"name":"N024012-ALTO00241.xml","source":"original","mtime":"1588245055","size":"22085","md5":"b7c8d6dc9bb83c02f84256f2abf0c06d","crc32":"b395d432","sha1":"7d90b8637b6e6cf807842b58e032a565f7c51651","format":"Metadata"},{"name":"N024012-ALTO00242.xml","source":"original","mtime":"1588246316","size":"1913","md5":"862bdbd1fdb8db4179d1c45901e3e4f1","crc32":"c82df66c","sha1":"0be8fd534b099598435dcbf7b0f7b5ed85cb357c","format":"Metadata"},{"name":"N024012-ALTO00243.xml","source":"original","mtime":"1588245340","size":"54322","md5":"cbcad1ee3f6b77d014356724784ae1ec","crc32":"6e6f5ea8","sha1":"88a002045a228b7cacacd0320f4f3aab140dbbf1","format":"Metadata"},{"name":"N024012-ALTO00244.xml","source":"original","mtime":"1588246302","size":"34088","md5":"05726e210bc2fa14ee739bff3f847b04","crc32":"4b3a0ed1","sha1":"aef879b2bf3ff68e15ad9758f877a285615effdf","format":"Metadata"},{"name":"N024012-ALTO00245.xml","source":"original","mtime":"1588244982","size":"54437","md5":"76b98af02e8d15aa367365ef9116c07c","crc32":"b02806fa","sha1":"7c866249d674916990003645bcce65f6e2e86e46","format":"Metadata"},{"name":"N024012-ALTO00246.xml","source":"original","mtime":"1588246055","size":"88316","md5":"0cd7c798accf4328fc4a121f2b17b0ba","crc32":"18422a8b","sha1":"0eb6f38d060c41ae898a4511b5cc2db68a4ed512","format":"Metadata"},{"name":"N024012-ALTO00247.xml","source":"original","mtime":"1588246226","size":"84928","md5":"60f3b4ed5c0a13fa40fbbfd72ba058a0","crc32":"e651c371","sha1":"504243c12b434f73c37a66f110c9ddac9ddb8ebb","format":"Metadata"},{"name":"N024012-ALTO00248.xml","source":"original","mtime":"1588245740","size":"107682","md5":"b1d5376a2629eedeebc314096b5b0c46","crc32":"73630836","sha1":"3c123329fe994355fe65ff96a8d8f30b1e828697","format":"Metadata"},{"name":"N024012-ALTO00249.xml","source":"original","mtime":"1588245943","size":"79071","md5":"28c337fe9469e2b04b3490ca036e678b","crc32":"d91ebf3d","sha1":"365a31d1167f6a6682b51d394471fa0f86b23ff6","format":"Metadata"},{"name":"N024012-ALTO00250.xml","source":"original","mtime":"1588246094","size":"92266","md5":"e4b89248346311818f98c21a6057d4db","crc32":"888e7ea3","sha1":"bbb1c0e98e3d3f4e3e8eef0248357f2fd97aabf8","format":"Metadata"},{"name":"N024012-ALTO00251.xml","source":"original","mtime":"1588245973","size":"97880","md5":"6e8ff7aefeedf0bd668e9c06b717bf0c","crc32":"225e51f3","sha1":"b3e0f3aca1e03ada43e1214ba6311054691a94cf","format":"Metadata"},{"name":"N024012-ALTO00252.xml","source":"original","mtime":"1588245599","size":"82043","md5":"eeb94188dc590acdc327c24337b8e668","crc32":"69421850","sha1":"48bac7c86e8a0b6e96447d4e15574c8500dad345","format":"Metadata"},{"name":"N024012-ALTO00253.xml","source":"original","mtime":"1588245186","size":"107681","md5":"8606ba0893f073679bff1c15108fdd3c","crc32":"0593d66d","sha1":"5736e48a602e6872fdbe2b79e41c6948baa611c8","format":"Metadata"},{"name":"N024012-ALTO00254.xml","source":"original","mtime":"1588245449","size":"111234","md5":"24ccadcd5796bcba42211e28e9e41498","crc32":"446fff4d","sha1":"a04b7e9b2e9ab24274ece9a27f59091d9929639c","format":"Metadata"},{"name":"N024012-ALTO00255.xml","source":"original","mtime":"1588245276","size":"41259","md5":"f55c434344e83dda767199f3465da39c","crc32":"a163bd25","sha1":"98327e62bccdda942012c83eed74122c7f03c7f5","format":"Metadata"},{"name":"N024012-ALTO00256.xml","source":"original","mtime":"1588246198","size":"99178","md5":"9ff81f48006eec2c596b109a36b8c050","crc32":"0a4e07c9","sha1":"353a0f2b9891c3e1c7b480ce1d8da1575a7dec34","format":"Metadata"},{"name":"N024012-ALTO00257.xml","source":"original","mtime":"1588246115","size":"119395","md5":"a1e18d2b9da6f67edce7b69116752e2a","crc32":"57a976e1","sha1":"923cf1e1a21ee3cf5883abc5e80ad7fb1183c6e4","format":"Metadata"},{"name":"N024012-ALTO00258.xml","source":"original","mtime":"1588246354","size":"34166","md5":"aed9c00e3a4ba314f215fe04b03a786e","crc32":"cbfe2ba2","sha1":"f642ba7014039ed2902670e08b5cb6849adf3e5b","format":"Metadata"},{"name":"N024012-ALTO00259.xml","source":"original","mtime":"1588246141","size":"95962","md5":"b40d019476b6667708bf8c86d06e73b8","crc32":"92eb279b","sha1":"f1356e79164193a842706429fbcf305ac54b5dac","format":"Metadata"},{"name":"N024012-ALTO00260.xml","source":"original","mtime":"1588245025","size":"70551","md5":"b23666790e7f31d564317fc22bfdaadf","crc32":"846d3741","sha1":"49f99d8826282bbaeff93299bfb0fbd0dc34fa02","format":"Metadata"},{"name":"N024012-ALTO00261.xml","source":"original","mtime":"1588244999","size":"84990","md5":"f1ea957270509e4bf593c4a08e4d2ca7","crc32":"200f7ee8","sha1":"06785a6b2e60d2cd0afb4ff5c599d638d1c14c19","format":"Metadata"},{"name":"N024012-ALTO00262.xml","source":"original","mtime":"1588245850","size":"111172","md5":"519335bd7412c417eb3990b421d113d9","crc32":"f2eaca9f","sha1":"2358edd256b3c907ba341144159e9f43c8544683","format":"Metadata"},{"name":"N024012-ALTO00263.xml","source":"original","mtime":"1588246551","size":"106434","md5":"e2ba37001eb89afe3792ead1cf567908","crc32":"f53b32ab","sha1":"026c1fccb649c774082d51d96462d28dcf250714","format":"Metadata"},{"name":"N024012-ALTO00264.xml","source":"original","mtime":"1588246450","size":"98792","md5":"0d1ec69a1476b46a9fb8fa757653b66b","crc32":"24b736bd","sha1":"91b859b0e4e547eb2e7c9f117b0123eb1896552a","format":"Metadata"},{"name":"N024012-ALTO00265.xml","source":"original","mtime":"1588245407","size":"56733","md5":"38f2d971f511bc87dbc012cd93b24205","crc32":"23258b11","sha1":"55e9ac2b8e12d4a3ad73b20cd4cc9492ce33db54","format":"Metadata"},{"name":"N024012-ALTO00266.xml","source":"original","mtime":"1588246480","size":"90115","md5":"29c84a6517cafb1b2a69e0da8e4d7d8d","crc32":"19aeef2d","sha1":"05cbcbfb1baae68cebd2c181969e3ebab3389a47","format":"Metadata"},{"name":"N024012-ALTO00267.xml","source":"original","mtime":"1588245858","size":"84440","md5":"50ed6070e40ce3665082183f09262ea8","crc32":"38b53b60","sha1":"6b10a9712156d2218264e322b42d2876dfa0e5bd","format":"Metadata"},{"name":"N024012-ALTO00268.xml","source":"original","mtime":"1588246446","size":"70831","md5":"c6e3f7aeffd58f6ed769c88f48feae06","crc32":"237974fa","sha1":"a411b32bef0b1abe77402ee623cabf825dea3e64","format":"Metadata"},{"name":"N024012-ALTO00269.xml","source":"original","mtime":"1588245457","size":"103501","md5":"df787c1bc78c590f96f0d530afa005dc","crc32":"c14284a1","sha1":"25b2830dd70a866c428d19bd8be2b85a8226f709","format":"Metadata"},{"name":"N024012-ALTO00270.xml","source":"original","mtime":"1588246292","size":"113649","md5":"616a0c365000a87f6bd4be5e3c812699","crc32":"58df4ea3","sha1":"edce05d076b608110302836085910b7ac50d5822","format":"Metadata"},{"name":"N024012-ALTO00271.xml","source":"original","mtime":"1588246407","size":"126403","md5":"e0d6f4934e31128d12474e3f85e64417","crc32":"21265921","sha1":"949c794b016797a0e8a4541bfd2a5ac1a6c9c337","format":"Metadata"},{"name":"N024012-ALTO00272.xml","source":"original","mtime":"1588246360","size":"114713","md5":"928d9e39958e45096877d2be8e7844df","crc32":"b762c4b3","sha1":"89e235f12a4b4a6c3752a1f4140e09b6d7c85199","format":"Metadata"},{"name":"N024012-ALTO00273.xml","source":"original","mtime":"1588245144","size":"94137","md5":"a8c4c67cd8f22ec7cbb6a87b7c5277c5","crc32":"c3098c4b","sha1":"a1a5ee5ef784730bf518b18f1e0ec1fffef1deaa","format":"Metadata"},{"name":"N024012-ALTO00274.xml","source":"original","mtime":"1588244963","size":"115418","md5":"f3820c8ec5e3facb23d9c1bf30ab7601","crc32":"cf0dc26a","sha1":"ca1017542b2867a1d5559a1163dc7fdb6d9d9a6d","format":"Metadata"},{"name":"N024012-ALTO00275.xml","source":"original","mtime":"1588245476","size":"110990","md5":"f59ed59a8a11e997ce001b1124d5fb0d","crc32":"4d09e58d","sha1":"2d837826c9bba0d6251a9a9edb4ffe20fe196b51","format":"Metadata"},{"name":"N024012-ALTO00276.xml","source":"original","mtime":"1588245820","size":"42016","md5":"881ba4f9dfcc20bb2c39123ff80a6a0e","crc32":"716d834f","sha1":"1c3a4b2d873c13b17cbd380953d858fc85f0999d","format":"Metadata"},{"name":"N024012-ALTO00277.xml","source":"original","mtime":"1588245906","size":"91411","md5":"7fad4fc34400f5535b3a2d1b11b420f2","crc32":"b23dfe07","sha1":"cdb9fd580036037d9176526324f757b4f684c802","format":"Metadata"},{"name":"N024012-ALTO00278.xml","source":"original","mtime":"1588246543","size":"112938","md5":"c3cecd571d48210fc15985b08721e988","crc32":"006ea71c","sha1":"2b747e7847a4bde0c026d1fd876a0421ff7d46cb","format":"Metadata"},{"name":"N024012-ALTO00279.xml","source":"original","mtime":"1588245895","size":"116399","md5":"3247d598ece5870201bfa5bf5383aded","crc32":"72ef325d","sha1":"79edd22ed775d56313741955e86a39d000577860","format":"Metadata"},{"name":"N024012-ALTO00280.xml","source":"original","mtime":"1588246596","size":"112274","md5":"8e736da2597788ed893e15835210f29d","crc32":"b139722e","sha1":"11d7811cc4066b21e2d019c462af142957157a11","format":"Metadata"},{"name":"N024012-ALTO00281.xml","source":"original","mtime":"1588245085","size":"37607","md5":"67f888899fd811ca678ff590e060f0fa","crc32":"95101129","sha1":"dee3a68b8d47fc9fc40fd76910c4087032f6b9dd","format":"Metadata"},{"name":"N024012-ALTO00282.xml","source":"original","mtime":"1588246047","size":"85056","md5":"a92fc070d1e4792a45fea226e0a49d26","crc32":"4de6fe9c","sha1":"45b07293f1adad3f6d0bc1068644423bd8854639","format":"Metadata"},{"name":"N024012-ALTO00283.xml","source":"original","mtime":"1588246561","size":"116592","md5":"f0d9df6f0c0853d90dd8e6bc88c4321c","crc32":"d9e31a2b","sha1":"981da0dddc22ebfc354ea5677419f5e741e71e34","format":"Metadata"},{"name":"N024012-ALTO00284.xml","source":"original","mtime":"1588245835","size":"105935","md5":"0881e7185166ce5faecfe4bb524495fb","crc32":"3c4daa8a","sha1":"25b76363bf5b88fcbf73652c1cc405952dafc47f","format":"Metadata"},{"name":"N024012-ALTO00285.xml","source":"original","mtime":"1588246367","size":"117873","md5":"2c3f24fa766154fba50f1e30c95e4678","crc32":"9a088037","sha1":"6d00a96537214bc8803d21a485705c33fa8aa977","format":"Metadata"},{"name":"N024012-ALTO00286.xml","source":"original","mtime":"1588246192","size":"96776","md5":"aab64ef99d043cc2f58011f2c49e981c","crc32":"2d824f5e","sha1":"d0bfd139f794b9a8e40684707cfe3f0949535344","format":"Metadata"},{"name":"N024012-ALTO00287.xml","source":"original","mtime":"1588245209","size":"109975","md5":"7ce6234b94af777ab72ce3e01eb0480a","crc32":"c87b21d2","sha1":"d0592ca2703f70ab47da10787eabc36f289ac571","format":"Metadata"},{"name":"N024012-ALTO00288.xml","source":"original","mtime":"1588245870","size":"109224","md5":"7fe7ab7883a369b8339827926a492523","crc32":"339a45a0","sha1":"96766ab8701fbf9f8abba8caafae860b28b126a0","format":"Metadata"},{"name":"N024012-ALTO00289.xml","source":"original","mtime":"1588245267","size":"111294","md5":"4efa399224534e9e8cc2ca7ce5918b32","crc32":"df897d04","sha1":"c5fad2f252c1657c64c77db43f76f073be1fc26b","format":"Metadata"},{"name":"N024012-ALTO00290.xml","source":"original","mtime":"1588245553","size":"31714","md5":"4c61853d6554cdbf8f4da78873937d51","crc32":"d2d8b220","sha1":"45411a9e8b2adeadf2f97ef83d9d359c83e4fddb","format":"Metadata"},{"name":"N024012-ALTO00291.xml","source":"original","mtime":"1588246383","size":"85212","md5":"11a867fb71c363ea42a0e2b231ef22a6","crc32":"3cbfa3df","sha1":"b88c6c286d4b346b926e63508cf9c0a05380f955","format":"Metadata"},{"name":"N024012-ALTO00292.xml","source":"original","mtime":"1588246229","size":"88442","md5":"11a6ec72f388827305a32d497f27c295","crc32":"7f3a558a","sha1":"bda455c450aecb1b3676181b327dbe86b10bbc31","format":"Metadata"},{"name":"N024012-ALTO00293.xml","source":"original","mtime":"1588245515","size":"34199","md5":"ebb5decfd1101ce88eaa8542f1fd356a","crc32":"588f0c49","sha1":"a00718fea3173aa958fa222106764868274a58bb","format":"Metadata"},{"name":"N024012-ALTO00294.xml","source":"original","mtime":"1588245877","size":"35006","md5":"a8a9cbc98590766b5c20975371652cb8","crc32":"e02fb28e","sha1":"5f78f9ffcda23126165b4213c72e69e409d843db","format":"Metadata"},{"name":"N024012-ALTO00295.xml","source":"original","mtime":"1588245918","size":"74892","md5":"b0cc2e7facee08f5a4cab2232669fd3e","crc32":"489a2068","sha1":"f37dd1cecb1bb1f8c575a159f643b3b94c14776c","format":"Metadata"},{"name":"N024012-ALTO00296.xml","source":"original","mtime":"1588246170","size":"58881","md5":"495be033d52647a5fd910c6751aa517a","crc32":"b022faee","sha1":"60d64f17eebe40f2f6e873fd36dc467137c0285c","format":"Metadata"},{"name":"N024012-ALTO00297.xml","source":"original","mtime":"1588246216","size":"69488","md5":"b3719589d63e6785ed4f653eb037ffef","crc32":"f98927cd","sha1":"23287750fd5dd03ddde329b837e61be520a1dcb4","format":"Metadata"},{"name":"N024012-ALTO00298.xml","source":"original","mtime":"1588245807","size":"60313","md5":"68fd5c0651eafa30fa9627e336f5480f","crc32":"8ca4ac45","sha1":"5a72484d6a679fa54187051c52941f4ea42dd422","format":"Metadata"},{"name":"N024012-ALTO00299.xml","source":"original","mtime":"1588246267","size":"71617","md5":"8735fee6f1ec974e8192ebecca8d1e6d","crc32":"6c3ac2f3","sha1":"5d1ad6879ca68465a27f7a549ae9681bcf26b7fe","format":"Metadata"},{"name":"N024012-ALTO00300.xml","source":"original","mtime":"1588245595","size":"81549","md5":"a33475811fe400735c2224dbf7ddbf33","crc32":"745b59eb","sha1":"d6476688849bddcb4ef1f34cfc6093b1cc07a127","format":"Metadata"},{"name":"N024012-ALTO00301.xml","source":"original","mtime":"1588245354","size":"60694","md5":"1509cc5b00b385e69493feea95bc0c95","crc32":"7cc5f031","sha1":"461e3c576c356c0231687c8f9270e7f6314c6978","format":"Metadata"},{"name":"N024012-ALTO00302.xml","source":"original","mtime":"1588246422","size":"22790","md5":"123231a10dab8dc44531850b63b8c43d","crc32":"c47bbdf4","sha1":"aca1761446539db7a5d352a0e307504722685f2f","format":"Metadata"},{"name":"N024012-ALTO00303.xml","source":"original","mtime":"1588245292","size":"1913","md5":"6172e459235a33c71374724f2327790f","crc32":"b235a0a4","sha1":"892779846eccbf333c735a991394b8a97421a0a1","format":"Metadata"},{"name":"N024012-ALTO00304.xml","source":"original","mtime":"1588245313","size":"1921","md5":"e4137a996173571756d850508169de43","crc32":"23ffd50e","sha1":"61c8acab038d02cec1b0d86d8a7d2888cdb969d8","format":"Metadata"},{"name":"N024012-ALTO00305.xml","source":"original","mtime":"1588245931","size":"1913","md5":"5ad57e9ec6d448b21237b59756f7251e","crc32":"041cf1a2","sha1":"c893bdebd3680666fe80f9577cf80f9441a7cb73","format":"Metadata"},{"name":"N024012-ALTO00306.xml","source":"original","mtime":"1588246181","size":"2305","md5":"9098f234529c3d7d54c279b9966edb04","crc32":"be41ba65","sha1":"3209c43ebc92571b756ad2b3d1580bb3d4c4660b","format":"Metadata"},{"name":"N024012-METS.xml","source":"original","mtime":"1588246622","size":"1423942","md5":"678767ab61829a07cd13d7a9a1c24590","crc32":"8d3a0645","sha1":"1d64f121c99ecaa012b6706cac45d1f9b08c0f6e","format":"Metadata"},{"name":"N024012.pdf","source":"original","mtime":"1588246858","size":"191210325","md5":"7a21371a78ce14feac643c1b995d8b87","crc32":"8327a1f8","sha1":"1b7823607a539dc41d86a36926114c7906790d10","format":"Text PDF"},{"name":"N024012_abbyy.gz","source":"derivative","format":"Abbyy GZ","original":"N024012_jp2.zip","mtime":"1588249311","size":"11430072","md5":"ab0f48a3fca078c3fe6703e6ca590e31","crc32":"21c28f42","sha1":"9140234e47aff4f6bcc00b0b07504f0ce66b06ee"},{"name":"N024012_archive.torrent","source":"metadata","btih":"c303ed5f9a8fe4dabb48307b0083e5488fa7c07d","mtime":"1660766276","size":"86645","md5":"891fabf6bb6863d31220adb49ef0693b","crc32":"77c31b98","sha1":"62ca32cefb4ddd13d7948ca23bbb6a06e8cdfe9c","format":"Archive BitTorrent"},{"name":"N024012_djvu.txt","source":"derivative","format":"DjVuTXT","original":"N024012_djvu.xml","mtime":"1588249611","size":"776673","md5":"00e07c4b8d1240620b45ada60b300811","crc32":"d05499ac","sha1":"a02bca642881eae63826fb25ace6698c774181fc"},{"name":"N024012_djvu.xml","source":"derivative","format":"Djvu XML","original":"N024012_abbyy.gz","mtime":"1588249606","size":"7873008","md5":"b821ee34f4f12d01f69414425c12c413","crc32":"ecd8bcf8","sha1":"89460efeeffde2819edb36d224026e76e26f9ff4"},{"name":"N024012_files.xml","source":"original","format":"Metadata","md5":"5dccaaf9a102d0c99843b20eeb597579","summation":"md5"},{"name":"N024012_images.zip","source":"original","mtime":"1588246761","size":"270341822","md5":"39b017dc9beb8f65918ea6c13749035e","crc32":"1cdc8641","sha1":"44cc877df5b2c444b00ca2017bc31c04b5d354ff","format":"Generic Raw Book Zip","filecount":"306"},{"name":"N024012_jp2.zip","source":"derivative","format":"Single Page Processed JP2 ZIP","original":"N024012_images.zip","mtime":"1588246996","size":"270327405","md5":"10b92b61809217ff8cedaa5247e780b0","crc32":"4c223941","sha1":"6970b8d7065b797ef53910a5bb8d6e62705bebb3","filecount":"306"},{"name":"N024012_meta.sqlite","source":"original","mtime":"1588246901","size":"3268608","format":"Metadata","md5":"23e599d9bd53d22b4ff078fb39d8e3ca","crc32":"f9f8f5d7","sha1":"2455ac1f68866c675e04cf0e8667cb9a3ea95051"},{"name":"N024012_meta.xml","source":"original","mtime":"1660766268","size":"1934","format":"Metadata","md5":"3b33c4f5c4b3879b37c9fd7ec6d391ad","crc32":"0f148941","sha1":"c2a3e5d26f3c4b5d150eaedd1b6be200a38393b7"},{"name":"N024012_page_numbers.json","source":"derivative","format":"Page Numbers JSON","original":"N024012_djvu.xml","mtime":"1588249795","size":"59242","md5":"853abeda014cb218e04fc08b89606b13","crc32":"08e15f08","sha1":"5d0d64d18e79fa1b19c7fdfc01f374ee3a73a067"},{"name":"N024012_scandata.xml","source":"derivative","format":"Scandata","original":"N024012_djvu.xml","mtime":"1588249795","size":"108354","md5":"ddcdabdeb7f4f8adb2e9cb878bcaac48","crc32":"617d2cb0","sha1":"8cd7683bf19edc30bc30c7bb80a518c3cf831573"},{"name":"__ia_thumb.jpg","source":"original","mtime":"1654807829","size":"12592","md5":"26e2799a20451b36a8de32a612640689","crc32":"101dba2d","sha1":"f612d19377f80133a5ee2b4d750bf3b474f37940","format":"Item Tile","rotation":"0"}],"files_count":320,"item_last_updated":1791787470,"item_size":783069092,"metadata":{"identifier":"N024012","collection":["peel_print","peel","university_of_alberta_libraries","toronto"],"creator":"Great Britain.:","date":"erta","description":"-","extent":"1 v. (various pagings) ; 28 cm.","genre":"Item","issuance":"monographic","language":"English","mediatype":"texts","notes":"[public]: At head of title: In the Privy Council, no. 85 of 1927. Record of proceedings of a Canadian case heard by the Judicial Committee of the Privy Council. The case involves a dispute between the Hudson's Bay Company and the Prairie Provinces over ownership of mineral rights.","publisher":"[Judicial Committee of the Privy Council]","scanner":"Internet Archive Python library 1.9.3","subject":"On appeal from the Supreme Court of Canada between the Governor and Company of Adventurers of England trading into Hudson's Bay and the Attorneys-general for the Dominion of Canada & the provinces of Manitoba, Saskatchewan and Alberta","title":"On appeal from the Supreme Court of Canada between the Governor and Company of Adventurers of England trading into Hudson's Bay and the Attorneys-General for the Dominion of Canada & the provinces of Manitoba, Saskatchewan and Alberta","uploader":"digitization.IAscript@ualberta.ca","publicdate":"2020-04-30 11:11:46","addeddate":"2020-04-30 11:11:46","identifier-access":"http://archive.org/details/N024012","identifier-ark":"ark:/13960/t9s26q01j","imagecount":"307","ocr":"ABBYY FineReader 11.0 (Extended OCR)","page_number_confidence":"83.28","alternate_identifier":"P011713"},"page_numbers":{
+    "identifier": "/var/tmp/autoclean/derive/n024012/n024012",
+    "pages": [
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "",
+            "leafNum": 1
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "",
+            "leafNum": 2
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "",
+            "leafNum": 3
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "",
+            "leafNum": 4
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "",
+            "leafNum": 5
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "",
+            "leafNum": 6
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "",
+            "leafNum": 7
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "",
+            "leafNum": 8
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "",
+            "leafNum": 9
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "",
+            "leafNum": 10
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "",
+            "leafNum": 11
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "1",
+                "20",
+                "11"
+            ],
+            "pageNumber": "1",
+            "leafNum": 12
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "2"
+            ],
+            "pageNumber": "2",
+            "leafNum": 13
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "3",
+                "86",
+                "48"
+            ],
+            "pageNumber": "3",
+            "leafNum": 14
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "4"
+            ],
+            "pageNumber": "4",
+            "leafNum": 15
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "5",
+                "6"
+            ],
+            "pageNumber": "5",
+            "leafNum": 16
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "6"
+            ],
+            "pageNumber": "6",
+            "leafNum": 17
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "7",
+                "1868"
+            ],
+            "pageNumber": "7",
+            "leafNum": 18
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "8",
+                "40"
+            ],
+            "pageNumber": "8",
+            "leafNum": 19
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "9",
+                "1870"
+            ],
+            "pageNumber": "9",
+            "leafNum": 20
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "10",
+                "18",
+                "40",
+                "17"
+            ],
+            "pageNumber": "10",
+            "leafNum": 21
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "11"
+            ],
+            "pageNumber": "11",
+            "leafNum": 22
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "12"
+            ],
+            "pageNumber": "12",
+            "leafNum": 23
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "13",
+                "40",
+                "37"
+            ],
+            "pageNumber": "13",
+            "leafNum": 24
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "14",
+                "6",
+                "40"
+            ],
+            "pageNumber": "14",
+            "leafNum": 25
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "15",
+                "40"
+            ],
+            "pageNumber": "15",
+            "leafNum": 26
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "16",
+                "36"
+            ],
+            "pageNumber": "16",
+            "leafNum": 27
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "17",
+                "40"
+            ],
+            "pageNumber": "17",
+            "leafNum": 28
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "18",
+                "6",
+                "9"
+            ],
+            "pageNumber": "18",
+            "leafNum": 29
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "19",
+                "20"
+            ],
+            "pageNumber": "19",
+            "leafNum": 30
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "4",
+                "20"
+            ],
+            "pageNumber": "20",
+            "leafNum": 31
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "1927",
+                "85",
+                "4"
+            ],
+            "pageNumber": "21",
+            "leafNum": 32
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "2",
+                "40"
+            ],
+            "pageNumber": "22",
+            "leafNum": 33
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "3",
+                "2"
+            ],
+            "pageNumber": "23",
+            "leafNum": 34
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "4",
+                "18"
+            ],
+            "pageNumber": "24",
+            "leafNum": 35
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "5",
+                "40"
+            ],
+            "pageNumber": "25",
+            "leafNum": 36
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "6",
+                "2"
+            ],
+            "pageNumber": "26",
+            "leafNum": 37
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "7",
+                "40"
+            ],
+            "pageNumber": "27",
+            "leafNum": 38
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "6",
+                "2"
+            ],
+            "pageNumber": "6",
+            "leafNum": 39
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "7",
+                "40"
+            ],
+            "pageNumber": "7",
+            "leafNum": 40
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "8",
+                "1872"
+            ],
+            "pageNumber": "8",
+            "leafNum": 41
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "9",
+                "17082"
+            ],
+            "pageNumber": "9",
+            "leafNum": 42
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "10"
+            ],
+            "pageNumber": "10",
+            "leafNum": 43
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "11",
+                "4"
+            ],
+            "pageNumber": "11",
+            "leafNum": 44
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "1927",
+                "85"
+            ],
+            "pageNumber": "12",
+            "leafNum": 45
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "85",
+                "1927",
+                "3"
+            ],
+            "pageNumber": "13",
+            "leafNum": 46
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "2"
+            ],
+            "pageNumber": "2",
+            "leafNum": 47
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "3",
+                "2"
+            ],
+            "pageNumber": "3",
+            "leafNum": 48
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "4",
+                "36"
+            ],
+            "pageNumber": "4",
+            "leafNum": 49
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "5",
+                "3"
+            ],
+            "pageNumber": "5",
+            "leafNum": 50
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "6",
+                "7",
+                "37"
+            ],
+            "pageNumber": "6",
+            "leafNum": 51
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "7",
+                "11"
+            ],
+            "pageNumber": "7",
+            "leafNum": 52
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "8",
+                "1869"
+            ],
+            "pageNumber": "8",
+            "leafNum": 53
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "9",
+                "6"
+            ],
+            "pageNumber": "9",
+            "leafNum": 54
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "1927",
+                "85"
+            ],
+            "pageNumber": "10",
+            "leafNum": 55
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "1927"
+            ],
+            "pageNumber": "11",
+            "leafNum": 56
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "14",
+                "114"
+            ],
+            "pageNumber": "12",
+            "leafNum": 57
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "3",
+                "117",
+                "1867",
+                "20",
+                "176"
+            ],
+            "pageNumber": "13",
+            "leafNum": 58
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "14",
+            "leafNum": 59
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "13837"
+            ],
+            "pageNumber": "15",
+            "leafNum": 60
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "2",
+                "72"
+            ],
+            "pageNumber": "2",
+            "leafNum": 61
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "3",
+                "8",
+                "108"
+            ],
+            "pageNumber": "3",
+            "leafNum": 62
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "4",
+                "40"
+            ],
+            "pageNumber": "4",
+            "leafNum": 63
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "5",
+                "7",
+                "37"
+            ],
+            "pageNumber": "5",
+            "leafNum": 64
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "6",
+                "31",
+                "1926"
+            ],
+            "pageNumber": "6",
+            "leafNum": 65
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "7"
+            ],
+            "pageNumber": "7",
+            "leafNum": 66
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "8",
+                "6"
+            ],
+            "pageNumber": "8",
+            "leafNum": 67
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "9",
+                "13837"
+            ],
+            "pageNumber": "9",
+            "leafNum": 68
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "10",
+                "30",
+                "m"
+            ],
+            "pageNumber": "10",
+            "leafNum": 69
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "11",
+                "1927"
+            ],
+            "pageNumber": "11",
+            "leafNum": 70
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "12"
+            ],
+            "pageNumber": "12",
+            "leafNum": 71
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "13",
+                "30"
+            ],
+            "pageNumber": "13",
+            "leafNum": 72
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "14",
+                "40"
+            ],
+            "pageNumber": "14",
+            "leafNum": 73
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "15",
+                "109"
+            ],
+            "pageNumber": "15",
+            "leafNum": 74
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "16",
+                "40"
+            ],
+            "pageNumber": "16",
+            "leafNum": 75
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "17",
+                "13837"
+            ],
+            "pageNumber": "17",
+            "leafNum": 76
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "18",
+                "40"
+            ],
+            "pageNumber": "18",
+            "leafNum": 77
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "19",
+                "c"
+            ],
+            "pageNumber": "19",
+            "leafNum": 78
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "20",
+                "418",
+                "417"
+            ],
+            "pageNumber": "20",
+            "leafNum": 79
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "21",
+                "40",
+                "8"
+            ],
+            "pageNumber": "21",
+            "leafNum": 80
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "22",
+                "40"
+            ],
+            "pageNumber": "22",
+            "leafNum": 81
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "23",
+                "310"
+            ],
+            "pageNumber": "23",
+            "leafNum": 82
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "24",
+                "40"
+            ],
+            "pageNumber": "24",
+            "leafNum": 83
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "25",
+                "D"
+            ],
+            "pageNumber": "25",
+            "leafNum": 84
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "26",
+                "40"
+            ],
+            "pageNumber": "26",
+            "leafNum": 85
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "27",
+                "2"
+            ],
+            "pageNumber": "27",
+            "leafNum": 86
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "28"
+            ],
+            "pageNumber": "28",
+            "leafNum": 87
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "8",
+                "1870"
+            ],
+            "pageNumber": "29",
+            "leafNum": 88
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "30",
+                "40",
+                "10"
+            ],
+            "pageNumber": "30",
+            "leafNum": 89
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "31",
+                "40"
+            ],
+            "pageNumber": "31",
+            "leafNum": 90
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "32",
+                "40"
+            ],
+            "pageNumber": "32",
+            "leafNum": 91
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "33",
+                "1"
+            ],
+            "pageNumber": "33",
+            "leafNum": 92
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "34",
+                "3",
+                "40"
+            ],
+            "pageNumber": "34",
+            "leafNum": 93
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "35",
+                "40"
+            ],
+            "pageNumber": "35",
+            "leafNum": 94
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "36",
+                "40"
+            ],
+            "pageNumber": "36",
+            "leafNum": 95
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "37"
+            ],
+            "pageNumber": "37",
+            "leafNum": 96
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "38",
+                "2",
+                "109"
+            ],
+            "pageNumber": "38",
+            "leafNum": 97
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "39"
+            ],
+            "pageNumber": "39",
+            "leafNum": 98
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "40",
+                "1886"
+            ],
+            "pageNumber": "40",
+            "leafNum": 99
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "13837"
+            ],
+            "pageNumber": "41",
+            "leafNum": 100
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "42",
+                "1927"
+            ],
+            "pageNumber": "42",
+            "leafNum": 101
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "43",
+                "2"
+            ],
+            "pageNumber": "43",
+            "leafNum": 102
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "44",
+                "7"
+            ],
+            "pageNumber": "44",
+            "leafNum": 103
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "45",
+                "14",
+                "127"
+            ],
+            "pageNumber": "45",
+            "leafNum": 104
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "46",
+                "34"
+            ],
+            "pageNumber": "46",
+            "leafNum": 105
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "47",
+                "23"
+            ],
+            "pageNumber": "47",
+            "leafNum": 106
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "48",
+                "40"
+            ],
+            "pageNumber": "48",
+            "leafNum": 107
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "49",
+                "13837"
+            ],
+            "pageNumber": "49",
+            "leafNum": 108
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "50",
+                "1870"
+            ],
+            "pageNumber": "50",
+            "leafNum": 109
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "5",
+                "2"
+            ],
+            "pageNumber": "51",
+            "leafNum": 110
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "52",
+                "40"
+            ],
+            "pageNumber": "52",
+            "leafNum": 111
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "53",
+                "40"
+            ],
+            "pageNumber": "53",
+            "leafNum": 112
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "54",
+                "40"
+            ],
+            "pageNumber": "54",
+            "leafNum": 113
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "55",
+                "6"
+            ],
+            "pageNumber": "55",
+            "leafNum": 114
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "56"
+            ],
+            "pageNumber": "56",
+            "leafNum": 115
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "57",
+                "13837"
+            ],
+            "pageNumber": "57",
+            "leafNum": 116
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "58",
+                "40"
+            ],
+            "pageNumber": "58",
+            "leafNum": 117
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "59",
+                "2"
+            ],
+            "pageNumber": "59",
+            "leafNum": 118
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "60",
+                "40"
+            ],
+            "pageNumber": "60",
+            "leafNum": 119
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "61",
+                "40"
+            ],
+            "pageNumber": "61",
+            "leafNum": 120
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "62",
+                "3",
+                "1868"
+            ],
+            "pageNumber": "62",
+            "leafNum": 121
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "63",
+                "100"
+            ],
+            "pageNumber": "63",
+            "leafNum": 122
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "64",
+                "21"
+            ],
+            "pageNumber": "64",
+            "leafNum": 123
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "65",
+                "I"
+            ],
+            "pageNumber": "65",
+            "leafNum": 124
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "66",
+                "40"
+            ],
+            "pageNumber": "66",
+            "leafNum": 125
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "i"
+            ],
+            "pageNumber": "67",
+            "leafNum": 126
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "68",
+                "40"
+            ],
+            "pageNumber": "68",
+            "leafNum": 127
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "69",
+                "1",
+                "1870"
+            ],
+            "pageNumber": "69",
+            "leafNum": 128
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "70",
+                "1926"
+            ],
+            "pageNumber": "70",
+            "leafNum": 129
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "71",
+                "40"
+            ],
+            "pageNumber": "71",
+            "leafNum": 130
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "72",
+                "40"
+            ],
+            "pageNumber": "72",
+            "leafNum": 131
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "73",
+                "13837"
+            ],
+            "pageNumber": "73",
+            "leafNum": 132
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "74",
+                "40"
+            ],
+            "pageNumber": "74",
+            "leafNum": 133
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "75",
+                "2"
+            ],
+            "pageNumber": "75",
+            "leafNum": 134
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "76",
+                "40"
+            ],
+            "pageNumber": "76",
+            "leafNum": 135
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "77",
+                "40"
+            ],
+            "pageNumber": "77",
+            "leafNum": 136
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "78",
+                "40"
+            ],
+            "pageNumber": "78",
+            "leafNum": 137
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "79",
+                "40"
+            ],
+            "pageNumber": "79",
+            "leafNum": 138
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "80",
+                "40"
+            ],
+            "pageNumber": "80",
+            "leafNum": 139
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "81",
+                "13837"
+            ],
+            "pageNumber": "81",
+            "leafNum": 140
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "82",
+                "40"
+            ],
+            "pageNumber": "82",
+            "leafNum": 141
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "83",
+                "30"
+            ],
+            "pageNumber": "83",
+            "leafNum": 142
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "84",
+                "40"
+            ],
+            "pageNumber": "84",
+            "leafNum": 143
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "85"
+            ],
+            "pageNumber": "85",
+            "leafNum": 144
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "86",
+                "5"
+            ],
+            "pageNumber": "86",
+            "leafNum": 145
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "87"
+            ],
+            "pageNumber": "87",
+            "leafNum": 146
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "88",
+                "4"
+            ],
+            "pageNumber": "88",
+            "leafNum": 147
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "89",
+                "M"
+            ],
+            "pageNumber": "89",
+            "leafNum": 148
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "90"
+            ],
+            "pageNumber": "90",
+            "leafNum": 149
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "91",
+                "2"
+            ],
+            "pageNumber": "91",
+            "leafNum": 150
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "92"
+            ],
+            "pageNumber": "92",
+            "leafNum": 151
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "93",
+                "1869"
+            ],
+            "pageNumber": "93",
+            "leafNum": 152
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "94"
+            ],
+            "pageNumber": "94",
+            "leafNum": 153
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "95",
+                "2"
+            ],
+            "pageNumber": "95",
+            "leafNum": 154
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "96",
+                "40"
+            ],
+            "pageNumber": "96",
+            "leafNum": 155
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "97",
+                "x"
+            ],
+            "pageNumber": "97",
+            "leafNum": 156
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "98",
+                "4325"
+            ],
+            "pageNumber": "98",
+            "leafNum": 157
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "99",
+                "2"
+            ],
+            "pageNumber": "99",
+            "leafNum": 158
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "100",
+                "145"
+            ],
+            "pageNumber": "100",
+            "leafNum": 159
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "101",
+                "40",
+                "605"
+            ],
+            "pageNumber": "101",
+            "leafNum": 160
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "102",
+                "1870"
+            ],
+            "pageNumber": "102",
+            "leafNum": 161
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "103",
+                "87"
+            ],
+            "pageNumber": "103",
+            "leafNum": 162
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "104",
+                "40"
+            ],
+            "pageNumber": "104",
+            "leafNum": 163
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "105",
+                "13837"
+            ],
+            "pageNumber": "105",
+            "leafNum": 164
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "106",
+                "15"
+            ],
+            "pageNumber": "106",
+            "leafNum": 165
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "107",
+                "2"
+            ],
+            "pageNumber": "107",
+            "leafNum": 166
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "108",
+                "1881",
+                "21"
+            ],
+            "pageNumber": "108",
+            "leafNum": 167
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "109",
+                "1881"
+            ],
+            "pageNumber": "109",
+            "leafNum": 168
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "110",
+                "40"
+            ],
+            "pageNumber": "110",
+            "leafNum": 169
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "26",
+                "39"
+            ],
+            "pageNumber": "111",
+            "leafNum": 170
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "112",
+                "320"
+            ],
+            "pageNumber": "112",
+            "leafNum": 171
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "113",
+                "13837"
+            ],
+            "pageNumber": "113",
+            "leafNum": 172
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "114",
+                "40"
+            ],
+            "pageNumber": "114",
+            "leafNum": 173
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "115",
+                "40"
+            ],
+            "pageNumber": "115",
+            "leafNum": 174
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "116",
+                "40"
+            ],
+            "pageNumber": "116",
+            "leafNum": 175
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "117",
+                "146"
+            ],
+            "pageNumber": "117",
+            "leafNum": 176
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "118",
+                "40"
+            ],
+            "pageNumber": "118",
+            "leafNum": 177
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "119",
+                "1"
+            ],
+            "pageNumber": "119",
+            "leafNum": 178
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "120",
+                "30"
+            ],
+            "pageNumber": "120",
+            "leafNum": 179
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "121",
+                "13837"
+            ],
+            "pageNumber": "121",
+            "leafNum": 180
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "122",
+                "6",
+                "1",
+                "5"
+            ],
+            "pageNumber": "122",
+            "leafNum": 181
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "123",
+                "2"
+            ],
+            "pageNumber": "123",
+            "leafNum": 182
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "124",
+                "14"
+            ],
+            "pageNumber": "124",
+            "leafNum": 183
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "125",
+                "40"
+            ],
+            "pageNumber": "125",
+            "leafNum": 184
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "126",
+                "19"
+            ],
+            "pageNumber": "126",
+            "leafNum": 185
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "127",
+                "2"
+            ],
+            "pageNumber": "127",
+            "leafNum": 186
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "128",
+                "25"
+            ],
+            "pageNumber": "128",
+            "leafNum": 187
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "129",
+                "13837"
+            ],
+            "pageNumber": "129",
+            "leafNum": 188
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "130",
+                "40"
+            ],
+            "pageNumber": "130",
+            "leafNum": 189
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "131",
+                "2"
+            ],
+            "pageNumber": "131",
+            "leafNum": 190
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "132",
+                "13"
+            ],
+            "pageNumber": "132",
+            "leafNum": 191
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "133",
+                "35"
+            ],
+            "pageNumber": "133",
+            "leafNum": 192
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "134",
+                "4",
+                "40"
+            ],
+            "pageNumber": "134",
+            "leafNum": 193
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "135",
+                "40"
+            ],
+            "pageNumber": "135",
+            "leafNum": 194
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "136",
+                "40"
+            ],
+            "pageNumber": "136",
+            "leafNum": 195
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "137",
+                "13837"
+            ],
+            "pageNumber": "137",
+            "leafNum": 196
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "138",
+                "6"
+            ],
+            "pageNumber": "138",
+            "leafNum": 197
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "139",
+                "8"
+            ],
+            "pageNumber": "139",
+            "leafNum": 198
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "140",
+                "40"
+            ],
+            "pageNumber": "140",
+            "leafNum": 199
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "141",
+                "1"
+            ],
+            "pageNumber": "141",
+            "leafNum": 200
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "142",
+                "c",
+                "40"
+            ],
+            "pageNumber": "142",
+            "leafNum": 201
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "143",
+                "40"
+            ],
+            "pageNumber": "143",
+            "leafNum": 202
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "144",
+                "40"
+            ],
+            "pageNumber": "144",
+            "leafNum": 203
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "145",
+                "13837"
+            ],
+            "pageNumber": "145",
+            "leafNum": 204
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "146",
+                "71",
+                "40"
+            ],
+            "pageNumber": "146",
+            "leafNum": 205
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "147",
+                "2"
+            ],
+            "pageNumber": "147",
+            "leafNum": 206
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "148",
+                "40"
+            ],
+            "pageNumber": "148",
+            "leafNum": 207
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "149",
+                "m"
+            ],
+            "pageNumber": "149",
+            "leafNum": 208
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "150",
+                "40"
+            ],
+            "pageNumber": "150",
+            "leafNum": 209
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "151",
+                "40"
+            ],
+            "pageNumber": "151",
+            "leafNum": 210
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "152",
+                "40"
+            ],
+            "pageNumber": "152",
+            "leafNum": 211
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "153",
+                "13837"
+            ],
+            "pageNumber": "153",
+            "leafNum": 212
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "154",
+                "i"
+            ],
+            "pageNumber": "154",
+            "leafNum": 213
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "155",
+                "2"
+            ],
+            "pageNumber": "155",
+            "leafNum": 214
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "156",
+                "33",
+                "31"
+            ],
+            "pageNumber": "156",
+            "leafNum": 215
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "157",
+                "40"
+            ],
+            "pageNumber": "157",
+            "leafNum": 216
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "158",
+                "40"
+            ],
+            "pageNumber": "158",
+            "leafNum": 217
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "159",
+                "1"
+            ],
+            "pageNumber": "159",
+            "leafNum": 218
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "160",
+                "40"
+            ],
+            "pageNumber": "160",
+            "leafNum": 219
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "161",
+                "13837"
+            ],
+            "pageNumber": "161",
+            "leafNum": 220
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "162",
+                "40"
+            ],
+            "pageNumber": "162",
+            "leafNum": 221
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "163",
+                "2"
+            ],
+            "pageNumber": "163",
+            "leafNum": 222
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "164",
+                "40"
+            ],
+            "pageNumber": "164",
+            "leafNum": 223
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "165",
+                "40"
+            ],
+            "pageNumber": "165",
+            "leafNum": 224
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "166",
+                "1883"
+            ],
+            "pageNumber": "166",
+            "leafNum": 225
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "167",
+                "40"
+            ],
+            "pageNumber": "167",
+            "leafNum": 226
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "168",
+                "42",
+                "46"
+            ],
+            "pageNumber": "168",
+            "leafNum": 227
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "169",
+                "13837"
+            ],
+            "pageNumber": "169",
+            "leafNum": 228
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "170",
+                "21"
+            ],
+            "pageNumber": "170",
+            "leafNum": 229
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "171",
+                "2"
+            ],
+            "pageNumber": "171",
+            "leafNum": 230
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "172",
+                "40"
+            ],
+            "pageNumber": "172",
+            "leafNum": 231
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "173",
+                "c"
+            ],
+            "pageNumber": "173",
+            "leafNum": 232
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "174",
+                "40"
+            ],
+            "pageNumber": "174",
+            "leafNum": 233
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "175",
+                "30"
+            ],
+            "pageNumber": "175",
+            "leafNum": 234
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "176"
+            ],
+            "pageNumber": "176",
+            "leafNum": 235
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "177",
+                "13837"
+            ],
+            "pageNumber": "177",
+            "leafNum": 236
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "178"
+            ],
+            "pageNumber": "178",
+            "leafNum": 237
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "179",
+            "leafNum": 238
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "180",
+            "leafNum": 239
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "1927",
+                "85",
+                "8",
+                "20"
+            ],
+            "pageNumber": "8",
+            "leafNum": 240
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "9",
+            "leafNum": 241
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "1871",
+                "99",
+                "38"
+            ],
+            "pageNumber": "10",
+            "leafNum": 242
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "11",
+                "56"
+            ],
+            "pageNumber": "11",
+            "leafNum": 243
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "1",
+                "1927",
+                "3"
+            ],
+            "pageNumber": "1",
+            "leafNum": 244
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "2",
+                "30"
+            ],
+            "pageNumber": "2",
+            "leafNum": 245
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "3",
+                "5"
+            ],
+            "pageNumber": "3",
+            "leafNum": 246
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "4",
+                "40"
+            ],
+            "pageNumber": "4",
+            "leafNum": 247
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "5",
+                "2",
+                "1"
+            ],
+            "pageNumber": "5",
+            "leafNum": 248
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "6",
+                "40"
+            ],
+            "pageNumber": "6",
+            "leafNum": 249
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "7",
+                "40"
+            ],
+            "pageNumber": "7",
+            "leafNum": 250
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "8",
+                "2"
+            ],
+            "pageNumber": "8",
+            "leafNum": 251
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "9",
+                "m",
+                "i",
+                "1"
+            ],
+            "pageNumber": "9",
+            "leafNum": 252
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "10",
+                "40"
+            ],
+            "pageNumber": "10",
+            "leafNum": 253
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "11",
+                "10"
+            ],
+            "pageNumber": "11",
+            "leafNum": 254
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "12",
+                "40"
+            ],
+            "pageNumber": "12",
+            "leafNum": 255
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "13",
+                "40"
+            ],
+            "pageNumber": "13",
+            "leafNum": 256
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "14",
+                "10"
+            ],
+            "pageNumber": "14",
+            "leafNum": 257
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "15",
+                "40"
+            ],
+            "pageNumber": "15",
+            "leafNum": 258
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "16",
+                "4"
+            ],
+            "pageNumber": "16",
+            "leafNum": 259
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "5",
+                "3"
+            ],
+            "pageNumber": "17",
+            "leafNum": 260
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "18",
+                "2"
+            ],
+            "pageNumber": "18",
+            "leafNum": 261
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "19"
+            ],
+            "pageNumber": "19",
+            "leafNum": 262
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "20",
+                "49"
+            ],
+            "pageNumber": "20",
+            "leafNum": 263
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "6",
+                "20"
+            ],
+            "pageNumber": "21",
+            "leafNum": 264
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "22",
+                "30"
+            ],
+            "pageNumber": "22",
+            "leafNum": 265
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "23",
+                "8"
+            ],
+            "pageNumber": "23",
+            "leafNum": 266
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "24",
+                "20"
+            ],
+            "pageNumber": "24",
+            "leafNum": 267
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "25"
+            ],
+            "pageNumber": "25",
+            "leafNum": 268
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "26"
+            ],
+            "pageNumber": "26",
+            "leafNum": 269
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "27",
+                "13"
+            ],
+            "pageNumber": "27",
+            "leafNum": 270
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "28",
+                "40"
+            ],
+            "pageNumber": "28",
+            "leafNum": 271
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "3"
+            ],
+            "pageNumber": "29",
+            "leafNum": 272
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "30",
+                "40"
+            ],
+            "pageNumber": "30",
+            "leafNum": 273
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "31",
+                "40"
+            ],
+            "pageNumber": "31",
+            "leafNum": 274
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "32"
+            ],
+            "pageNumber": "32",
+            "leafNum": 275
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "33",
+                "4",
+                "m"
+            ],
+            "pageNumber": "33",
+            "leafNum": 276
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "04",
+                "1",
+                "41"
+            ],
+            "pageNumber": "34",
+            "leafNum": 277
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "35",
+                "10"
+            ],
+            "pageNumber": "35",
+            "leafNum": 278
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "36",
+                "12",
+                "38"
+            ],
+            "pageNumber": "36",
+            "leafNum": 279
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "37",
+                "15"
+            ],
+            "pageNumber": "37",
+            "leafNum": 280
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "12",
+                "1",
+                "51"
+            ],
+            "pageNumber": "38",
+            "leafNum": 281
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "39",
+                "m",
+                "8"
+            ],
+            "pageNumber": "39",
+            "leafNum": 282
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "40",
+                "13"
+            ],
+            "pageNumber": "40",
+            "leafNum": 283
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "18"
+            ],
+            "pageNumber": "41",
+            "leafNum": 284
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "42",
+                "40"
+            ],
+            "pageNumber": "42",
+            "leafNum": 285
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "43",
+                "2"
+            ],
+            "pageNumber": "43",
+            "leafNum": 286
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "44",
+                "30"
+            ],
+            "pageNumber": "44",
+            "leafNum": 287
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "45",
+                "40"
+            ],
+            "pageNumber": "45",
+            "leafNum": 288
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "46",
+                "10"
+            ],
+            "pageNumber": "46",
+            "leafNum": 289
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "47",
+                "8"
+            ],
+            "pageNumber": "47",
+            "leafNum": 290
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "14",
+                "5"
+            ],
+            "pageNumber": "48",
+            "leafNum": 291
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "49",
+                "10"
+            ],
+            "pageNumber": "49",
+            "leafNum": 292
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "50",
+                "10"
+            ],
+            "pageNumber": "50",
+            "leafNum": 293
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "51",
+                "4"
+            ],
+            "pageNumber": "51",
+            "leafNum": 294
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "52",
+                "8",
+                "20"
+            ],
+            "pageNumber": "52",
+            "leafNum": 295
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "53",
+                "4"
+            ],
+            "pageNumber": "53",
+            "leafNum": 296
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "54",
+                "8"
+            ],
+            "pageNumber": "54",
+            "leafNum": 297
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "55",
+                "3"
+            ],
+            "pageNumber": "55",
+            "leafNum": 298
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "56",
+                "6"
+            ],
+            "pageNumber": "56",
+            "leafNum": 299
+        },
+        {
+            "confidence": 100,
+            "ocr_value": [
+                "57",
+                "548"
+            ],
+            "pageNumber": "57",
+            "leafNum": 300
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [
+                "1927",
+                "85",
+                "8",
+                "20"
+            ],
+            "pageNumber": "58",
+            "leafNum": 301
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "59",
+            "leafNum": 302
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "60",
+            "leafNum": 303
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "61",
+            "leafNum": 304
+        },
+        {
+            "confidence": 0,
+            "ocr_value": [],
+            "pageNumber": "62",
+            "leafNum": 305
+        }
+    ],
+    "confidence": 83.27868852459017
+},"server":"ia601902.us.archive.org","uniq":1157473584,"workable_servers":["ia601902.us.archive.org","ia801902.us.archive.org"]}

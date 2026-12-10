@@ -1,21 +1,23 @@
-# M2c final PDF review
+# M2e final PDF review
 
-The final cached-only Tectonic compilation contains **9 pages**. All pages were
-rendered at 110 DPI and visually inspected by the author team. The integrating
-author inspected pages 1–3 and 5–7, the federal source reviewer inspected page 4,
-and the provincial source reviewer inspected pages 8–9. The latter reviewers
-also checked earlier versions of pages 5–7 before the final layout adjustment.
+The final cached-only Tectonic compilation, built by `tools/verify.py`, contains
+**9 pages**. All pages were rendered at 110 DPI and visually inspected by the
+integrating author. The inspected PDF is the released one: its SHA-256 equals
+the value recorded in `verification/result.json`.
 
-A shortened PEI translation sentence removed a single-word page continuation
-without changing its meaning. The integrating author re-inspected every changed
-page. No clipping, overlap, missing glyphs or unreadable tables were found.
-Counts and the exact-subset disclaimer were checked. The TeX log contains no
-layout or missing-character warnings; existing system Fontconfig warnings did
-not prevent compilation or correct rendering.
+Checked on the renders: the abstract's M2e sentences; the scope table, which
+now has an M2e Manitoba row (1 document, 120 nodes) and 0 pending; the
+Manitoba paragraphs (the 1906/1927 comparison, the node construction and the
+status principle); the coverage-theorem description for zero pending rows; the
+fault summary (13 M2b, 5 M2c and 7 M2e findings, 62 in total); and the two new
+references, RSC 1906 and the 1943/1948 compilations. No clipping, overlap,
+missing glyphs or unreadable tables were found, and no layout adjustment was
+needed. The TeX log has no overfull, underfull, undefined-reference or
+missing-character warnings. Existing system Fontconfig warnings did not affect
+compilation or rendering.
 
-Every final release-page PNG is byte-identical to the corresponding inspected
-preview. This is author-team review, not external legal certification.
+This is author-team review, not external legal certification.
 
-Final PDF SHA-256: `4ede7fad2c9e97ff10b9577493827296d6f638eb89beaedaaa2fc03fd591990b`.
-Verified UTC: 2026-12-10T01:55:03.222492+00:00.
-Per-page hashes and review scope: `verification/pdf-review.json`.
+Final PDF SHA-256: `7a646b185a38b57d252f51abb77dc5658d11f07346a49c1774d6012a53326c9f`.
+Verified UTC: 2026-12-10T09:06:15.355159+00:00.
+Per-page render hashes: `verification/pdf-review.json`.

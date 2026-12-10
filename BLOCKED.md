@@ -1,5 +1,10 @@
 # BLOCKED — canadian-law-m2d source acquisition
 
+> **Resolved by M2e (2026-12-10); kept as the M2d record.** RSC 1906 c. 99 and
+> official King's Printer reprints of RSC 1927 c. 124 supplied the missing
+> ss. 19–20 wording, and the Manitoba Act, 1870 is now closed. The current
+> state is in `DONE-canadian-law-m2e.md` and `M2E-SOURCE-REVIEW.md`.
+
 **The actual pre-repeal wording of RSC 1927 c.124 ss.19–20 was not acquired.**
 Manitoba Act, 1870 remains pending, with 0 admitted provision nodes. Tasks 2–3
 were conditional on that text and were not performed. Full section 52(2)(a)+(b)

@@ -1,0 +1,13 @@
+{
+  "file": "v2-n880.jpg",
+  "url": "https://archive.org/download/revisedstatuteso02cana/page/n880.jpg",
+  "final_url": "https://ia800104.us.archive.org/BookReader/BookReaderImages.php?id=revisedstatuteso02cana&itemPath=%2F8%2Fitems%2Frevisedstatuteso02cana&server=ia800104.us.archive.org&page=n880.jpg",
+  "retrieved_utc": "2026-12-10T07:14:20.272076+00:00",
+  "status": 200,
+  "content_type": "image/jpeg",
+  "bytes": 665262,
+  "sha256": "0785a655b1ebcedbc29f68b32053985da569e293ace1d113b1cb92e89b89c5d4",
+  "source_note": "RSC 1906 volume II page image (Internet Archive leaf index n880); printed page identified only after visual review",
+  "request_method": "GET",
+  "request_body": null
+}

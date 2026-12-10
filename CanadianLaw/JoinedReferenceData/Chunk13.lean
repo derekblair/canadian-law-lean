@@ -7,10 +7,296 @@ set_option maxHeartbeats 0
 
 namespace CanadianLaw
 
-def joined_ref_M2I0114_1 : ResolvedReference joinedCorpus := {
+def joined_ref_M2I0105_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0105",
+  source := ⟨1553, by decide⟩,
+  target := ⟨1540, by decide⟩,
+  sourceKey := "CA1915/3",
+  sourceLanguage := .en,
+  targetKey := "CA1915/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; historical operation and quoted amendments retain their original temporal setting.",
+  quote := "This Act",
+  startOffset := 0,
+  endOffset := 8,
+  form := "act",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0106_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0106",
+  source := ⟨1553, by decide⟩,
+  target := ⟨1540, by decide⟩,
+  sourceKey := "CA1915/3",
+  sourceLanguage := .en,
+  targetKey := "CA1915/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; historical operation and quoted amendments retain their original temporal setting.",
+  quote := "Constitution Act, 1915",
+  startOffset := 29,
+  endOffset := 51,
+  form := "namedAct",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0107_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0107",
+  source := ⟨1540, by decide⟩,
+  target := ⟨0, by decide⟩,
+  sourceKey := "CA1915/act",
+  sourceLanguage := .en,
+  targetKey := "CA1867/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "Constitution Act, 1867",
+  startOffset := 43,
+  endOffset := 65,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0108_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0108",
+  source := ⟨1559, by decide⟩,
+  target := ⟨1564, by decide⟩,
+  sourceKey := "CA1930/1",
+  sourceLanguage := .en,
+  targetKey := "CA1930/schedule",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
+  quote := "the Schedule to this Act",
+  startOffset := 26,
+  endOffset := 50,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0109_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0109",
+  source := ⟨1559, by decide⟩,
+  target := ⟨0, by decide⟩,
+  sourceKey := "CA1930/1",
+  sourceLanguage := .en,
+  targetKey := "CA1867/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "Constitution Act, 1867",
+  startOffset := 136,
+  endOffset := 158,
+  form := "namedAct",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0110_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0110",
+  source := ⟨1560, by decide⟩,
+  target := ⟨1556, by decide⟩,
+  sourceKey := "CA1930/2",
+  sourceLanguage := .en,
+  targetKey := "CA1930/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
+  quote := "this Act",
+  startOffset := 72,
+  endOffset := 80,
+  form := "act",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0111_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0111",
+  source := ⟨1560, by decide⟩,
+  target := ⟨1556, by decide⟩,
+  sourceKey := "CA1930/2",
+  sourceLanguage := .en,
+  targetKey := "CA1930/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
+  quote := "this Act",
+  startOffset := 641,
+  endOffset := 649,
+  form := "act",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0112_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0112",
+  source := ⟨1561, by decide⟩,
+  target := ⟨1556, by decide⟩,
+  sourceKey := "CA1930/3",
+  sourceLanguage := .en,
+  targetKey := "CA1930/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
+  quote := "This Act",
+  startOffset := 0,
+  endOffset := 8,
+  form := "act",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0113_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0113",
+  source := ⟨1558, by decide⟩,
+  target := ⟨1564, by decide⟩,
+  sourceKey := "CA1930/preamble",
+  sourceLanguage := .en,
+  targetKey := "CA1930/schedule",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
+  quote := "the Schedule to this Act",
+  startOffset := 34,
+  endOffset := 58,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0114_0 : ResolvedReference joinedCorpus := {
   occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1461, by decide⟩,
+  source := ⟨1580, by decide⟩,
+  target := ⟨227, by decide⟩,
+  sourceKey := "CA1930/schedule/1/1",
+  sourceLanguage := .en,
+  targetKey := "CA1867/109",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "section one hundred and nine of the British North America Act, 1867",
+  startOffset := 115,
+  endOffset := 182,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0115_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0115",
+  source := ⟨1598, by decide⟩,
+  target := ⟨1597, by decide⟩,
+  sourceKey := "CA1930/schedule/1/12",
+  sourceLanguage := .en,
+  targetKey := "CA1930/schedule/1/11",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
+  quote := "the last preceding clause",
+  startOffset := 498,
+  endOffset := 523,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0116_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0116",
+  source := ⟨1603, by decide⟩,
+  target := ⟨1585, by decide⟩,
+  sourceKey := "CA1930/schedule/1/15",
+  sourceLanguage := .en,
+  targetKey := "CA1930/schedule/1/3",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
+  quote := "paragraph three of this agreement",
+  startOffset := 942,
+  endOffset := 975,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0117_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1580, by decide⟩,
+  sourceKey := "CA1930/schedule/1/24",
+  sourceLanguage := .en,
+  targetKey := "CA1930/schedule/1/1",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
+  quote := "The foregoing provisions of this agreement",
+  startOffset := 0,
+  endOffset := 42,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0117_1 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1581, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/2",
@@ -29,10 +315,10 @@ def joined_ref_M2I0114_1 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_2 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1465, by decide⟩,
+def joined_ref_M2I0117_2 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1585, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/3",
@@ -51,10 +337,10 @@ def joined_ref_M2I0114_2 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_3 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1466, by decide⟩,
+def joined_ref_M2I0117_3 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1586, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/4",
@@ -73,10 +359,10 @@ def joined_ref_M2I0114_3 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_4 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1467, by decide⟩,
+def joined_ref_M2I0117_4 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1587, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/5",
@@ -95,10 +381,10 @@ def joined_ref_M2I0114_4 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_5 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1469, by decide⟩,
+def joined_ref_M2I0117_5 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1589, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/6",
@@ -117,10 +403,10 @@ def joined_ref_M2I0114_5 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_6 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1470, by decide⟩,
+def joined_ref_M2I0117_6 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1590, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/7",
@@ -139,10 +425,10 @@ def joined_ref_M2I0114_6 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_7 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1472, by decide⟩,
+def joined_ref_M2I0117_7 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1592, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/8",
@@ -161,10 +447,10 @@ def joined_ref_M2I0114_7 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_8 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1473, by decide⟩,
+def joined_ref_M2I0117_8 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1593, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/9",
@@ -183,10 +469,10 @@ def joined_ref_M2I0114_8 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_9 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1475, by decide⟩,
+def joined_ref_M2I0117_9 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1595, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/10",
@@ -205,10 +491,10 @@ def joined_ref_M2I0114_9 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_10 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1477, by decide⟩,
+def joined_ref_M2I0117_10 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1597, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/11",
@@ -227,10 +513,10 @@ def joined_ref_M2I0114_10 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_11 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1478, by decide⟩,
+def joined_ref_M2I0117_11 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1598, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/12",
@@ -249,10 +535,10 @@ def joined_ref_M2I0114_11 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_12 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1479, by decide⟩,
+def joined_ref_M2I0117_12 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1599, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/13",
@@ -271,10 +557,10 @@ def joined_ref_M2I0114_12 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_13 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1481, by decide⟩,
+def joined_ref_M2I0117_13 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1601, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/14",
@@ -293,10 +579,10 @@ def joined_ref_M2I0114_13 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_14 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1483, by decide⟩,
+def joined_ref_M2I0117_14 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1603, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/15",
@@ -315,10 +601,10 @@ def joined_ref_M2I0114_14 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_15 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1484, by decide⟩,
+def joined_ref_M2I0117_15 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1604, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/16",
@@ -337,10 +623,10 @@ def joined_ref_M2I0114_15 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_16 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1486, by decide⟩,
+def joined_ref_M2I0117_16 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1606, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/17",
@@ -359,10 +645,10 @@ def joined_ref_M2I0114_16 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_17 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1488, by decide⟩,
+def joined_ref_M2I0117_17 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1608, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/18",
@@ -381,10 +667,10 @@ def joined_ref_M2I0114_17 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_18 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1492, by decide⟩,
+def joined_ref_M2I0117_18 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1612, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/19",
@@ -403,10 +689,10 @@ def joined_ref_M2I0114_18 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_19 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1494, by decide⟩,
+def joined_ref_M2I0117_19 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1614, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/20",
@@ -425,10 +711,10 @@ def joined_ref_M2I0114_19 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_20 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1498, by decide⟩,
+def joined_ref_M2I0117_20 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1618, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/21",
@@ -447,10 +733,10 @@ def joined_ref_M2I0114_20 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_21 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1499, by decide⟩,
+def joined_ref_M2I0117_21 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1619, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/22",
@@ -469,10 +755,10 @@ def joined_ref_M2I0114_21 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0114_22 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1501, by decide⟩,
+def joined_ref_M2I0117_22 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0117",
+  source := ⟨1623, by decide⟩,
+  target := ⟨1621, by decide⟩,
   sourceKey := "CA1930/schedule/1/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/23",
@@ -491,10 +777,10 @@ def joined_ref_M2I0114_22 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0115_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0115",
-  source := ⟨1472, by decide⟩,
-  target := ⟨1510, by decide⟩,
+def joined_ref_M2I0118_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0118",
+  source := ⟨1592, by decide⟩,
+  target := ⟨1630, by decide⟩,
   sourceKey := "CA1930/schedule/1/8",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/subschedule/1",
@@ -513,10 +799,10 @@ def joined_ref_M2I0115_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0116_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0116",
-  source := ⟨1473, by decide⟩,
-  target := ⟨1473, by decide⟩,
+def joined_ref_M2I0119_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0119",
+  source := ⟨1593, by decide⟩,
+  target := ⟨1593, by decide⟩,
   sourceKey := "CA1930/schedule/1/9",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/9",
@@ -535,9 +821,9 @@ def joined_ref_M2I0116_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0117_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0117",
-  source := ⟨1473, by decide⟩,
+def joined_ref_M2I0120_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0120",
+  source := ⟨1593, by decide⟩,
   target := ⟨179, by decide⟩,
   sourceKey := "CA1930/schedule/1/9",
   sourceLanguage := .en,
@@ -557,10 +843,10 @@ def joined_ref_M2I0117_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0118_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0118",
-  source := ⟨1533, by decide⟩,
-  target := ⟨1531, by decide⟩,
+def joined_ref_M2I0121_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0121",
+  source := ⟨1653, by decide⟩,
+  target := ⟨1651, by decide⟩,
   sourceKey := "CA1930/schedule/1/subschedule/1/unnumbered/5/1/unnumbered/3",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/subschedule/1/unnumbered/5/1/unnumbered/2/1",
@@ -579,10 +865,10 @@ def joined_ref_M2I0118_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0118_1 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0118",
-  source := ⟨1533, by decide⟩,
-  target := ⟨1532, by decide⟩,
+def joined_ref_M2I0121_1 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0121",
+  source := ⟨1653, by decide⟩,
+  target := ⟨1652, by decide⟩,
   sourceKey := "CA1930/schedule/1/subschedule/1/unnumbered/5/1/unnumbered/3",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/1/subschedule/1/unnumbered/5/1/unnumbered/2/2",
@@ -601,9 +887,31 @@ def joined_ref_M2I0118_1 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0119_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0119",
-  source := ⟨1570, by decide⟩,
+def joined_ref_M2I0122_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0122",
+  source := ⟨1573, by decide⟩,
+  target := ⟨937, by decide⟩,
+  sourceKey := "CA1930/schedule/1/unnumbered/8",
+  sourceLanguage := .en,
+  targetKey := "ManitobaAct1870/30",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Manitoba",
+  quote := "section thirty of the Manitoba Act",
+  startOffset := 11,
+  endOffset := 45,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0123_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0123",
+  source := ⟨1690, by decide⟩,
   target := ⟨227, by decide⟩,
   sourceKey := "CA1930/schedule/2/1",
   sourceLanguage := .en,
@@ -623,10 +931,10 @@ def joined_ref_M2I0119_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0120_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0120",
-  source := ⟨1584, by decide⟩,
-  target := ⟨1583, by decide⟩,
+def joined_ref_M2I0124_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0124",
+  source := ⟨1704, by decide⟩,
+  target := ⟨1703, by decide⟩,
   sourceKey := "CA1930/schedule/2/11",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/10",
@@ -645,10 +953,10 @@ def joined_ref_M2I0120_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0121_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0121",
-  source := ⟨1589, by decide⟩,
-  target := ⟨1622, by decide⟩,
+def joined_ref_M2I0125_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0125",
+  source := ⟨1709, by decide⟩,
+  target := ⟨1742, by decide⟩,
   sourceKey := "CA1930/schedule/2/14",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/subschedule/1",
@@ -667,10 +975,10 @@ def joined_ref_M2I0121_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0122_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0122",
-  source := ⟨1589, by decide⟩,
-  target := ⟨1622, by decide⟩,
+def joined_ref_M2I0126_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0126",
+  source := ⟨1709, by decide⟩,
+  target := ⟨1742, by decide⟩,
   sourceKey := "CA1930/schedule/2/14",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/subschedule/1",
@@ -689,10 +997,10 @@ def joined_ref_M2I0122_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0123_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0123",
-  source := ⟨1589, by decide⟩,
-  target := ⟨1572, by decide⟩,
+def joined_ref_M2I0127_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0127",
+  source := ⟨1709, by decide⟩,
+  target := ⟨1692, by decide⟩,
   sourceKey := "CA1930/schedule/2/14",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/3",
@@ -711,10 +1019,10 @@ def joined_ref_M2I0123_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0124_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0124",
-  source := ⟨1600, by decide⟩,
-  target := ⟨1152, by decide⟩,
+def joined_ref_M2I0128_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0128",
+  source := ⟨1720, by decide⟩,
+  target := ⟨1272, by decide⟩,
   sourceKey := "CA1930/schedule/2/20",
   sourceLanguage := .en,
   targetKey := "AlbertaAct1905/20/1",
@@ -733,10 +1041,10 @@ def joined_ref_M2I0124_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0125_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0125",
-  source := ⟨1604, by decide⟩,
-  target := ⟨1152, by decide⟩,
+def joined_ref_M2I0129_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0129",
+  source := ⟨1724, by decide⟩,
+  target := ⟨1272, by decide⟩,
   sourceKey := "CA1930/schedule/2/21",
   sourceLanguage := .en,
   targetKey := "AlbertaAct1905/20/1",
@@ -755,10 +1063,10 @@ def joined_ref_M2I0125_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0126_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0126",
-  source := ⟨1605, by decide⟩,
-  target := ⟨1600, by decide⟩,
+def joined_ref_M2I0130_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0130",
+  source := ⟨1725, by decide⟩,
+  target := ⟨1720, by decide⟩,
   sourceKey := "CA1930/schedule/2/22",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/20",
@@ -777,10 +1085,10 @@ def joined_ref_M2I0126_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1570, by decide⟩,
+def joined_ref_M2I0131_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1690, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/1",
@@ -799,10 +1107,10 @@ def joined_ref_M2I0127_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_1 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1571, by decide⟩,
+def joined_ref_M2I0131_1 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1691, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/2",
@@ -821,10 +1129,10 @@ def joined_ref_M2I0127_1 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_2 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1572, by decide⟩,
+def joined_ref_M2I0131_2 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1692, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/3",
@@ -843,10 +1151,10 @@ def joined_ref_M2I0127_2 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_3 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1573, by decide⟩,
+def joined_ref_M2I0131_3 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1693, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/4",
@@ -865,10 +1173,10 @@ def joined_ref_M2I0127_3 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_4 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1574, by decide⟩,
+def joined_ref_M2I0131_4 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1694, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/5",
@@ -887,10 +1195,10 @@ def joined_ref_M2I0127_4 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_5 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1576, by decide⟩,
+def joined_ref_M2I0131_5 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1696, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/6",
@@ -909,10 +1217,10 @@ def joined_ref_M2I0127_5 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_6 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1577, by decide⟩,
+def joined_ref_M2I0131_6 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1697, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/7",
@@ -931,10 +1239,10 @@ def joined_ref_M2I0127_6 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_7 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1579, by decide⟩,
+def joined_ref_M2I0131_7 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1699, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/8",
@@ -953,10 +1261,10 @@ def joined_ref_M2I0127_7 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_8 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1581, by decide⟩,
+def joined_ref_M2I0131_8 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1701, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/9",
@@ -975,10 +1283,10 @@ def joined_ref_M2I0127_8 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_9 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1583, by decide⟩,
+def joined_ref_M2I0131_9 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1703, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/10",
@@ -997,10 +1305,10 @@ def joined_ref_M2I0127_9 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_10 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1584, by decide⟩,
+def joined_ref_M2I0131_10 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1704, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/11",
@@ -1019,10 +1327,10 @@ def joined_ref_M2I0127_10 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_11 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1585, by decide⟩,
+def joined_ref_M2I0131_11 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1705, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/12",
@@ -1041,10 +1349,10 @@ def joined_ref_M2I0127_11 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_12 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1587, by decide⟩,
+def joined_ref_M2I0131_12 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1707, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/13",
@@ -1063,10 +1371,10 @@ def joined_ref_M2I0127_12 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_13 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1589, by decide⟩,
+def joined_ref_M2I0131_13 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1709, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/14",
@@ -1085,10 +1393,10 @@ def joined_ref_M2I0127_13 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0127_14 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1590, by decide⟩,
+def joined_ref_M2I0131_14 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0131",
+  source := ⟨1729, by decide⟩,
+  target := ⟨1710, by decide⟩,
   sourceKey := "CA1930/schedule/2/24",
   sourceLanguage := .en,
   targetKey := "CA1930/schedule/2/15",
@@ -1098,314 +1406,6 @@ def joined_ref_M2I0127_14 : ResolvedReference joinedCorpus := {
   quote := "The foregoing provisions of this agreement",
   startOffset := 0,
   endOffset := 42,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0127_15 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1591, by decide⟩,
-  sourceKey := "CA1930/schedule/2/24",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule/2/16",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census. S.C.1931c15 applies the October1 rather than August1,1930 date-reading rule; S.C.1940-41c22 supplies the independent Minnewanka/Anthracite rights exception, with no claim to an exact1941 effective day.",
-  quote := "The foregoing provisions of this agreement",
-  startOffset := 0,
-  endOffset := 42,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0127_16 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1593, by decide⟩,
-  sourceKey := "CA1930/schedule/2/24",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule/2/17",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census. S.C.1931c15 applies the October1 rather than August1,1930 date-reading rule; S.C.1940-41c22 supplies the independent Minnewanka/Anthracite rights exception, with no claim to an exact1941 effective day.",
-  quote := "The foregoing provisions of this agreement",
-  startOffset := 0,
-  endOffset := 42,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0127_17 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1595, by decide⟩,
-  sourceKey := "CA1930/schedule/2/24",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule/2/18",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census. S.C.1931c15 applies the October1 rather than August1,1930 date-reading rule; S.C.1940-41c22 supplies the independent Minnewanka/Anthracite rights exception, with no claim to an exact1941 effective day.",
-  quote := "The foregoing provisions of this agreement",
-  startOffset := 0,
-  endOffset := 42,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0127_18 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1597, by decide⟩,
-  sourceKey := "CA1930/schedule/2/24",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule/2/19",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census. S.C.1931c15 applies the October1 rather than August1,1930 date-reading rule; S.C.1940-41c22 supplies the independent Minnewanka/Anthracite rights exception, with no claim to an exact1941 effective day.",
-  quote := "The foregoing provisions of this agreement",
-  startOffset := 0,
-  endOffset := 42,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0127_19 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1598, by decide⟩,
-  sourceKey := "CA1930/schedule/2/24",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule/2/19a",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census. S.C.1931c15 applies the October1 rather than August1,1930 date-reading rule; S.C.1940-41c22 supplies the independent Minnewanka/Anthracite rights exception, with no claim to an exact1941 effective day.",
-  quote := "The foregoing provisions of this agreement",
-  startOffset := 0,
-  endOffset := 42,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0127_20 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1600, by decide⟩,
-  sourceKey := "CA1930/schedule/2/24",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule/2/20",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census. S.C.1931c15 applies the October1 rather than August1,1930 date-reading rule; S.C.1940-41c22 supplies the independent Minnewanka/Anthracite rights exception, with no claim to an exact1941 effective day.",
-  quote := "The foregoing provisions of this agreement",
-  startOffset := 0,
-  endOffset := 42,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0127_21 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1604, by decide⟩,
-  sourceKey := "CA1930/schedule/2/24",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule/2/21",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census. S.C.1931c15 applies the October1 rather than August1,1930 date-reading rule; S.C.1940-41c22 supplies the independent Minnewanka/Anthracite rights exception, with no claim to an exact1941 effective day.",
-  quote := "The foregoing provisions of this agreement",
-  startOffset := 0,
-  endOffset := 42,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0127_22 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1605, by decide⟩,
-  sourceKey := "CA1930/schedule/2/24",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule/2/22",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census. S.C.1931c15 applies the October1 rather than August1,1930 date-reading rule; S.C.1940-41c22 supplies the independent Minnewanka/Anthracite rights exception, with no claim to an exact1941 effective day.",
-  quote := "The foregoing provisions of this agreement",
-  startOffset := 0,
-  endOffset := 42,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0127_23 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0127",
-  source := ⟨1609, by decide⟩,
-  target := ⟨1607, by decide⟩,
-  sourceKey := "CA1930/schedule/2/24",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule/2/23",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census. S.C.1931c15 applies the October1 rather than August1,1930 date-reading rule; S.C.1940-41c22 supplies the independent Minnewanka/Anthracite rights exception, with no claim to an exact1941 effective day.",
-  quote := "The foregoing provisions of this agreement",
-  startOffset := 0,
-  endOffset := 42,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0128_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0128",
-  source := ⟨1579, by decide⟩,
-  target := ⟨1579, by decide⟩,
-  sourceKey := "CA1930/schedule/2/8",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule/2/8",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census. S.C.1931c15 applies the October1 rather than August1,1930 date-reading rule; S.C.1940-41c22 supplies the independent Minnewanka/Anthracite rights exception, with no claim to an exact1941 effective day.",
-  quote := "this paragraph",
-  startOffset := 430,
-  endOffset := 444,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0129_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0129",
-  source := ⟨1579, by decide⟩,
-  target := ⟨179, by decide⟩,
-  sourceKey := "CA1930/schedule/2/8",
-  sourceLanguage := .en,
-  targetKey := "CA1867/92/10",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "",
-  quote := "the tenth head of section ninety-two of the British North America Act, 1867",
-  startOffset := 566,
-  endOffset := 641,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0130_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0130",
-  source := ⟨1565, by decide⟩,
-  target := ⟨1154, by decide⟩,
-  sourceKey := "CA1930/schedule/2/unnumbered/7",
-  sourceLanguage := .en,
-  targetKey := "AlbertaAct1905/21",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; Alberta",
-  quote := "section twenty-one of The Alberta Act",
-  startOffset := 11,
-  endOffset := 48,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0131_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0131",
-  source := ⟨1565, by decide⟩,
-  target := ⟨1116, by decide⟩,
-  sourceKey := "CA1930/schedule/2/unnumbered/7",
-  sourceLanguage := .en,
-  targetKey := "AlbertaAct1905/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; Alberta",
-  quote := "this Act",
-  startOffset := 588,
-  endOffset := 596,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0132_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0132",
-  source := ⟨1646, by decide⟩,
-  target := ⟨227, by decide⟩,
-  sourceKey := "CA1930/schedule/3/1",
-  sourceLanguage := .en,
-  targetKey := "CA1867/109",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "",
-  quote := "section one hundred and nine of the British North America Act, 1867",
-  startOffset := 115,
-  endOffset := 182,
   form := "annotated",
   source_key_checked := rfl,
   source_language_checked := rfl,

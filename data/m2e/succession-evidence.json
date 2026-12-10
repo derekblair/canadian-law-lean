@@ -1,0 +1,44 @@
+{
+  "scope": "Documentary evidence, apart from the witness texts, for the succession RSC 1906 c. 99 -> RSC 1927 c. 124 -> repeal of Parts II and III by 1992 c. 1 s. 146 (Sch. IX, item 35). Readings of images were made visually; the current Table entry and the current XML are re-checked mechanically by tools/m2e_continuity.py.",
+  "disposal_1927": {
+    "source": "sources/m2c/revisions/rsc1927-v5-PA4308-large.png",
+    "location": "RSC 1927 vol. V, history and disposal table, p. 4308, row R.S. 1906 c. 99",
+    "reading": "Consolidated, except s. 3, repealed 1912, c. 32, s. 5; s. 5, not repealed nor consolidated.",
+    "unconsolidated_1906_sections": ["3", "5"]
+  },
+  "concordance_1927": {
+    "source": "sources/m2c/revisions/rsc1927-v5-PA4370-large.png",
+    "location": "RSC 1927 vol. V, table of Acts and parts consolidated, p. 4370",
+    "reading": "R.S. 1906 c. 99 s. 21 -> R.S. 1927 c. 124 s. 19; s. 22 -> s. 20.",
+    "pairs_1927_to_1906": {"19": "21", "20": "22"}
+  },
+  "no_amendment_1927_to_1992": [
+    {
+      "source": "sources/m2e/tables/index1942b-n142.jpg",
+      "location": "Table of Public Statutes 1907 to 1942, p. 139 (ix)",
+      "reading": "Row 'Manitoba Supplementary Provisions ... 124' (R.S. 1927) with no amendment entered.",
+      "period": "1927-1942",
+      "checked": "visually"
+    },
+    {
+      "source": "sources/m2b/prairies/public-statutes-m.html",
+      "location": "Justice Canada, Table of Public Statutes, entry R.S.C. 1927, c. 124",
+      "reading": "Part II and Part III repealed, 1992, c. 1, s. 146 (Sch. IX, item 35), in force on assent 28.02.92; no other entry.",
+      "period": "1927 to the table's currency; the same table lists pre-1985 amendments for Acts never re-revised (for example 1930, 1938, 1948 and 1951 for Manitoba Natural Resources), so it is not limited to post-1985 changes",
+      "checked": "mechanically: every reference in the entry must cite 1992, c. 1, s. 146 (Sch. IX, item 35)"
+    },
+    {
+      "source": "sources/m2e/compilations/bna1943-n231.jpg",
+      "location": "1943 compilation p. 228 (and its 1948 reissue p. 190)",
+      "reading": "ss. 19-20 carry only the source notes 'R.S., c. 99, s. 21.' and 'R.S., c. 99, s. 22.'; no amendment is noted in 1943 or 1948.",
+      "period": "1927-1948",
+      "checked": "visually"
+    }
+  ],
+  "terminal_repeal": {
+    "sources": ["sources/m2b/manitoba-followup/manitoba-supplementary-eng.xml", "sources/m2b/manitoba-followup/manitoba-supplementary-fra.xml"],
+    "citation": "1992, c. 1, s. 146 (Sch. IX, item 35)",
+    "assent": "1992-02-28",
+    "checked": "mechanically: both official XML files must mark '19 to 34' / '19 à 34' repealed by that citation"
+  }
+}
