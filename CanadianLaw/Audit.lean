@@ -43,6 +43,7 @@ import CanadianLaw.JoinedReferenceData.Chunk22
 import CanadianLaw.JoinedReferenceData.Chunk23
 import CanadianLaw.JoinedReferenceData.Chunk24
 import CanadianLaw.JoinedReferenceData.Chunk25
+import CanadianLaw.JoinedReferenceData.Chunk26
 import CanadianLaw.JoinedReferences
 import CanadianLaw.JoinedUniqueness
 import CanadianLaw.Provision
@@ -909,6 +910,16 @@ import CanadianLaw.UniquenessSupport
 #print axioms CanadianLaw.JoinedUniquenessCertificate.perm103
 #print axioms CanadianLaw.JoinedUniquenessCertificate.agree104
 #print axioms CanadianLaw.JoinedUniquenessCertificate.perm104
+#print axioms CanadianLaw.JoinedUniquenessCertificate.agree105
+#print axioms CanadianLaw.JoinedUniquenessCertificate.perm105
+#print axioms CanadianLaw.JoinedUniquenessCertificate.agree106
+#print axioms CanadianLaw.JoinedUniquenessCertificate.perm106
+#print axioms CanadianLaw.JoinedUniquenessCertificate.agree107
+#print axioms CanadianLaw.JoinedUniquenessCertificate.perm107
+#print axioms CanadianLaw.JoinedUniquenessCertificate.agree108
+#print axioms CanadianLaw.JoinedUniquenessCertificate.perm108
+#print axioms CanadianLaw.JoinedUniquenessCertificate.agree109
+#print axioms CanadianLaw.JoinedUniquenessCertificate.perm109
 #print axioms CanadianLaw.JoinedUniquenessCertificate.merge_agree000
 #print axioms CanadianLaw.JoinedUniquenessCertificate.merge_perm000
 #print axioms CanadianLaw.JoinedUniquenessCertificate.merge_agree001
@@ -1117,6 +1128,16 @@ import CanadianLaw.UniquenessSupport
 #print axioms CanadianLaw.JoinedUniquenessCertificate.merge_perm102
 #print axioms CanadianLaw.JoinedUniquenessCertificate.merge_agree103
 #print axioms CanadianLaw.JoinedUniquenessCertificate.merge_perm103
+#print axioms CanadianLaw.JoinedUniquenessCertificate.merge_agree104
+#print axioms CanadianLaw.JoinedUniquenessCertificate.merge_perm104
+#print axioms CanadianLaw.JoinedUniquenessCertificate.merge_agree105
+#print axioms CanadianLaw.JoinedUniquenessCertificate.merge_perm105
+#print axioms CanadianLaw.JoinedUniquenessCertificate.merge_agree106
+#print axioms CanadianLaw.JoinedUniquenessCertificate.merge_perm106
+#print axioms CanadianLaw.JoinedUniquenessCertificate.merge_agree107
+#print axioms CanadianLaw.JoinedUniquenessCertificate.merge_perm107
+#print axioms CanadianLaw.JoinedUniquenessCertificate.merge_agree108
+#print axioms CanadianLaw.JoinedUniquenessCertificate.merge_perm108
 #print axioms CanadianLaw.JoinedUniquenessCertificate.codes_agree
 #print axioms CanadianLaw.JoinedUniquenessCertificate.sorted_increasing
 #print axioms CanadianLaw.JoinedUniquenessCertificate.codes_nodup
@@ -1138,10 +1159,9 @@ import CanadianLaw.UniquenessSupport
 #print axioms CanadianLaw.ScheduledCoverage.pending_documents_have_no_joined_nodes
 #print axioms CanadianLaw.ScheduledCoverage.section52_ab_closed_subset_coverage
 #print axioms CanadianLaw.ScheduledCoverage.closure_counts
-#print axioms CanadianLaw.ScheduledCoverage.exact_closed_schedule_rows
-#print axioms CanadianLaw.ScheduledCoverage.exact_pending_schedule_rows
-#print axioms CanadianLaw.ScheduledCoverage.section52_ab_exact_closed_subset_coverage
-#print axioms CanadianLaw.ScheduledCoverage.full_schedule_document_coverage_not_claimed
+#print axioms CanadianLaw.ScheduledCoverage.no_pending_schedule_documents
+#print axioms CanadianLaw.ScheduledCoverage.all_scheduled_documents_present
+#print axioms CanadianLaw.ScheduledCoverage.section52_ab_full_document_coverage
 #print axioms CanadianLaw.scheduled_parent_certificate_length
 #print axioms CanadianLaw.scheduled_parents_resolve
 #print axioms CanadianLaw.ScheduledSemantics.retirement_sources_checked

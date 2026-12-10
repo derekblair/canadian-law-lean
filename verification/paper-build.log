@@ -91,8 +91,8 @@ Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 1
 Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 26: invalid constant used : monospace
 Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 34: invalid constant used : emoji
 Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 42: invalid constant used : math
-note: Rerunning TeX because "preprint.aux" changed ...
+note: Rerunning TeX because "preprint.out" changed ...
 note: Running xdvipdfmx ...
-note: Writing `/home/derekblair/projects/canadian-law-lean/worktrees/canadian-law-m3t1/paper/preprint.pdf` (73.01171875 KiB)
-note: Writing `/home/derekblair/projects/canadian-law-lean/worktrees/canadian-law-m3t1/paper/preprint.log` (15.0771484375 KiB)
+note: Writing `/home/derekblair/projects/canadian-law-lean/worktrees/canadian-law-m2e/paper/preprint.log` (15.046875 KiB)
+note: Writing `/home/derekblair/projects/canadian-law-lean/worktrees/canadian-law-m2e/paper/preprint.pdf` (67.9794921875 KiB)
 note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)

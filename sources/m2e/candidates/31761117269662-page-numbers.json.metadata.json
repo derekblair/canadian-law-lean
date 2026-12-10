@@ -1,0 +1,13 @@
+{
+  "file": "31761117269662-page-numbers.json",
+  "url": "https://archive.org/download/31761117269662/31761117269662_page_numbers.json",
+  "final_url": "https://dn720200.ca.archive.org/0/items/31761117269662/31761117269662_page_numbers.json",
+  "retrieved_utc": "2026-12-10T07:20:27.253438+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 62168,
+  "sha256": "60e6263cd6899fb532dd611e34bfe2f53f6f73a4115e5f22154d1edfcfc8a169",
+  "source_note": "Internet Archive leaf-to-printed-page map; navigation aid",
+  "request_method": "GET",
+  "request_body": null
+}

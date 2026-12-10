@@ -1,8 +1,8 @@
 # Fault and qualification catalogue
 
 The original M1 catalogue has **21 numbered findings (F001–F021)**; M2 adds
-16 findings, M2b adds13 and M2c adds5:55 catalogue findings through M2d. M3
-(Criminal Code) findings are generated from `data/m3/` into the delimited block at
+16 findings, M2b adds 13, M2c adds 5 and M2e adds 7: 62 catalogue findings through M2e.
+M3 (Criminal Code) findings are generated from `data/m3/` into the delimited block at
 the end of this file, which states its own count. These counts include
 source inconsistencies, retained historical references, translation
 differences, false proposed generalizations, and engineering/provenance
@@ -356,7 +356,7 @@ local text and to the PDF section-level cross-check.
 ## M2-S001 — Historical scheduled texts do not establish current provision status
 
 **Kind:** source-gate finding; not a newly proved legislative defect.
-**Status:** source-method gate superseded by the2026-12-09 steer. Twenty closed additions are now derived; nine exact per-document gaps remain pending.
+**Status:** source-method gate superseded by the2026-12-09 steer. Twenty closed additions are now derived; nine exact per-document gaps remain pending. Later: M2b closed eight of the nine and M2e the ninth (Manitoba); none remains pending.
 
 The DOJ French Constitutional Drafting Committee collection is a historical
 source. Its Saskatchewan Act text prints section 24, whereas the official
@@ -374,7 +374,7 @@ the frozen source policy was verified. See `BLOCKED.md` and the source reviews.
 ## M2-S002 — Committee French redrafts are not the authentic Canadian enactments
 
 **Kind:** authority distinction; prevented unsupported parallel-text inclusion.
-**Status:** authentic French bases acquired in the official RSC1985 volume; closed Canadian instruments represented bilingually. Manitoba, Alberta and Saskatchewan remain pending for document-level integration.
+**Status:** authentic French bases acquired in the official RSC1985 volume; closed Canadian instruments represented bilingually. Manitoba, Alberta and Saskatchewan remain pending for document-level integration. Later: M2b integrated Alberta and Saskatchewan and M2e Manitoba, each bilingually from the official RSC1985 base.
 
 The [committee introduction](https://justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/intro.html?wbdisable=true)
 explains that its work includes proposed redrafts of Canadian enactments that
@@ -434,6 +434,10 @@ integration/amendment audit and supply no provision nodes. Their precise missing
 in `PIN-MANIFEST-M2.md` and `M2-SOURCE-REVIEW.md`. The headline theorem covers M1 and the
 20 closed additions, not all s.52(2)(b) documents. Pending does not mean zero legal provisions.
 
+Resolved: M2b closed eight of the nine documents and M2e the ninth, the
+Manitoba Act, 1870 (M2E-F001). No document remains pending; the headline
+theorem is now `section52_ab_full_document_coverage` (M2B-F010).
+
 ## M2-F002 — schedule provenance references target the1977 amending Act
 
 Six M1 occurrences in schedule rows28–29 concern the1976-77 c.28 amendments (s.38(1),
@@ -488,6 +492,11 @@ M2c follow-up: primary Manitoba-specific1886/1906 entries and the authentic
 1876French witness are now obtained. Qualified constitutional retention is
 recorded; the remaining exact documentary gap is the pre-repeal wording of
 1927c124ss19–20. See M2C-F001 and M2C-F005 below.
+
+M2e follow-up: that gap is closed (M2E-F001). The constitutional
+reconciliation is applied node by node in `data/m2e/manitoba-decisions.json`,
+under the M2c status principle, with a recorded basis for every status
+(M2E-F005 to M2E-F007).
 
 ## M2B-F002 — A current approval-Act display may omit a separate agreement change
 
@@ -675,6 +684,12 @@ admitted current consolidation. Its59 research coordinates (including title
 and preamble) must not be advertised as formal-node additions. The review and
 exact corrections are in `data/m2c/manitoba-transcription-review.md` and its JSON.
 
+M2e follow-up: the reviewed base, unchanged, is now the source of Manitoba's
+admitted DERIVED consolidation. Its 59 coordinates, plus the Act root, become
+60 formal nodes per language, each with a status and basis decided in
+`data/m2e/manitoba-decisions.json`; the reviewed witness itself is still not
+the current text.
+
 ## M2C-F005 — A concordance cannot substitute for the missing1927 clauses
 
 The primary1927tables establish1906c99ss21–22 →1927c124ss19–20, but their
@@ -685,6 +700,104 @@ pending and contributes no formal nodes; all13retained mentions are individually
 re-reported in `M2C-MENTION-REVIEW.md`. The full-coverage target is unsupported
 at the required source standard, so the exact-subset theorem is preserved.
 See `M2C-SOURCE-REVIEW.md` and `data/m2c/provincial-1927-search.md`.
+
+Resolved in M2e (M2E-F001): RSC 1906 c. 99 is openly digitized, and the
+official 1943/1948 reprints of RSC 1927 c. 124 supply ss. 19-20, so the
+wording comparison was made from page images rather than inferred from
+the concordance. Row 2 is now closed.
+
+## M2E-F001 — The 1927 wording of ss. 19-20 is established through an official reprint
+
+RSC 1906 c. 99 (Internet Archive revisedstatuteso02cana) and RSC 1927 c. 124
+were transcribed from page images; OCR served only as a finding aid. The 1927
+text comes from the King's Printer reprint of 1943, reissued from the same
+setting in 1948, and for ss. 5-17 from a photographic facsimile of the 1927
+print itself. RSC 1927 c. 124 ss. 19-20 agree with RSC 1906 c. 99 ss. 21-22
+word for word and mark for mark, marginal notes included. The 1927 print of
+ss. 19-20 was not seen. Against the 1927 print of ss. 5-17 (1,694 words) the
+reprint has no wording deviation; it silently corrects one misspelling
+(transfered, s. 7) and adds one comma (s. 15). The wording of ss. 19-20 is
+therefore established at that measured fidelity, and their exact 1927
+punctuation and spelling are attested only through the reprint. This closes
+M2C-F005. See `data/m2e/continuity.md` and `M2E-SOURCE-REVIEW.md`.
+
+## M2E-F002 — The 1927 text of sixteen other sections differs from 1906
+
+Continuity is section-specific. In 16 of the 34 compared sections the 1927
+text differs from 1906: the comparison records 11 wording, 11 punctuation,
+5 capitalization and 5 hyphenation differences and 2 misprints. For example,
+"block lines" became "base and meridian lines" (s. 5), the 1871 Manitoba
+statute is dated by calendar year (s. 7), "Parliament of the United Kingdom"
+became "Parliament of Great Britain" (s. 4), and the definitions of s. 2 were
+reordered. Agreement in ss. 19-20 says nothing about the rest of the
+chapter, and none of these changes is carried into the constitutional text:
+the successor chapter remains provenance for s. 32 only.
+See `data/m2e/continuity.md`.
+
+## M2E-F003 — Printed misprints in the 1927 witnesses are preserved, not corrected
+
+The 1927 print misspells *transfered* (s. 7). The 1943 reprint, and the 1948
+reissue from the same setting, print *provinec* (s. 2) and *suprise* (s. 33);
+whether either comes from the 1927 print cannot be determined, because the
+facsimile covers ss. 5-17 only. The 1948 footnote corrects the 1943
+"55-59 V." to "58-59 V.". The transcriptions keep each witness as printed, and
+the comparison classifies such points separately from wording changes. None
+falls in ss. 19-20.
+
+## M2E-F004 — The 1877 boundary description is spliced at an editorial cut
+
+S.C. 1877, c. 6, s. 1 repeals "[a]ll that portion of section one ... setting
+forth, as therein described, the boundaries" without quoting the words it
+repeals. The derived s. 1 keeps the 1870 words that create and name the
+Province, through "be bounded as follows: that is to say," and "et bornée
+comme suit, savoir:", and inserts the 1877 description verbatim from
+"Commencing at the intersection" and "Commençant à l'intersection". The
+spliced English therefore reads "that is to say, Commencing", with the 1877
+capital. The 1870 text is kept as historical_text. The French description's
+printed "parallèle de longitude nord" (M2C-F003) is preserved. The 1881 and
+1912 enlargements remain independent enactments (M2B-F009), so the node states
+no present boundary. The English transcription was checked against a local OCR
+(10 replace, 0 delete and 10 insert disagreements, all OCR noise confirmed on
+the images). No French OCR model is installed, so the French was checked
+against the English instead: the two descriptions name the same 134 numerals,
+ordinals and directions in the same order.
+
+## M2E-F005 — Section 27 is spent on its express three-year term
+
+M2c left s. 27 pending, cautioning that the historical revenue character of a
+clause does not by itself make it spent. M2e marks it spent on the clause's own
+words: the customs duties were continued "for the period of three years from
+and after the passing of this Act" (assented 12 May 1870), and the proceeds
+rule concerns "such duties". This applies the M2c status principle that text
+whose own temporal limit is exhausted is spent. It is not a repeal, and the
+1886 Schedule A listing is not applied (M2C-F001).
+
+## M2E-F006 — Schedule-based repeals carry a marker, not a repeal sentence
+
+Section 20 carries the exact repeal sentence of CA1982 Schedule item 2(2) in
+each language, as Saskatchewan Act s. 24 carries SI/2022-25's. Sections 35 and
+36 were repealed by general clauses read with schedules: 1875 c. 49 s. 76 and
+Schedule A ("if not already expired", in force 7 October 1876), and 1886 c. 4
+s. 5(2) and Schedule A (in force 1 March 1887 by proclamation of 24 January
+1887). Neither instrument has a sentence about the section alone, so these
+nodes carry "Repealed." / "Abrogé.", as CA1915/1/2 does, with the 1870 text as
+historical_text. Section 36 continued the 1869 temporary-government Act for
+the territory outside the Province, so the CA1871 s. 6 limit that retains the
+Province's own provisions does not apply to it (`data/m2c/revision-chain.md`).
+
+## M2E-F007 — Superseded but unconditional text keeps the inForce label
+
+Several Manitoba sections are superseded in operation without being repealed:
+for example, the Senate formula of s. 3 (CA1915 gives six senators), the
+24-member Assembly of s. 14 (C.C.S.M. c. L110 gives 57), the founding
+franchise of s. 17 and the grant of s. 25 (CA1907 s. 1). They keep the
+editorial label inForce, with the superseding law named in statusBasis. Spent
+is reserved for text whose own limit is exhausted (ss. 16, 17(4), 18, 27) or
+whose institution was expressly abolished (the Legislative Council, ss. 10-13).
+Alberta Act s. 4 is spent while Manitoba s. 3 is not because the Alberta clause
+itself provides for the increase to six. The labels are text-status labels,
+not findings of present legal operation.
+See `data/m2e/manitoba-decisions.json`.
 
 <!-- M3 findings: generated by tools/m3_faults.py; do not edit by hand -->
 

@@ -1,26 +1,34 @@
-# Milestone 19 — M3 tranche 1: Criminal Code snapshot and pin
+# Milestone 19 — M2e source acquisition
 
-**Source gate: PASS for the primary sources. Build: not applicable to this source-only milestone.**
+**RSC 1906 c. 99 acquired: yes. A witness of RSC 1927 c. 124 ss. 19–20: found.**
+Transcription, visual review and the continuity verdict are later milestones;
+nothing in this commit admits Manitoba nodes or changes the formal corpus.
 
-The Justice Laws consolidation of the *Criminal Code*, R.S.C. 1985, c. C-46, is
-pinned in both authoritative languages: English and French XML (primary
-structured sources) and the English full-text HTML (independent inventory
-witness), each with URL, retrieval timestamp, byte count and SHA-256 in a
-sidecar and in `sources/m3/criminal-code/MANIFEST.json`. The French full-text
-HTML and both index pages were still being retried through connection resets
-when this milestone was cut; every attempt is logged in
-`data/m3/acquisition.json`, and they are added by a later commit if retrieval
-succeeds. Nothing in the census depends on them.
+What was pinned (64 raw responses under `sources/m2e/`, each with URL, final
+URL, retrieval UTC, bytes and SHA-256; ledger `data/m2e/attempts.json`):
 
-`PIN-MANIFEST-M3.md` (generated) records the snapshot date (retrieved
-2026-12-10 UTC; consolidation point in time 2026-07-18), exact section and unit
-counts by Part and status in both languages (1,696 sections: 1,568 in force,
-127 repealed, 1 editorial placeholder; English and French section inventories
-agree exactly), the bilingual position, the schedules and forms, the
-not-in-force amendment apparatus (29 items, parsed identically in both
-languages) and the whole-Code tranche map (43 divisions in 11 tranches, in
-order). Pin-level catalogue findings are generated into FAULTS.md (M3-F001–F005).
+- **RSC 1906 c. 99, complete**: Internet Archive `revisedstatuteso02cana`
+  (S. E. Dawson print, UCLA copy), leaves n878–n886 = printed pp. 1761–1769,
+  plus the blank verso n877, blank p. 1770 (n887) and c. 100's first page
+  (n888, p. 1771) proving the chapter boundaries; item metadata, leaf map and
+  the volume's OCR text (finding aid only). Leaves n878 and n882–n884 are
+  byte-identical to the M2c pins of the same pages.
+- **RSC 1927 c. 124, complete, in two official King's Printer reprints**:
+  *British North America Act and Amendments … 1867–1943* (Ottawa, Edmond
+  Cloutier, Printer to the King, 1943; IA `31761117269662`) pp. 224–231, and its
+  1948 edition (IA `31761117269688`) pp. 186–193, each with title page, NOTE and
+  table of contents. Both reprint Part III, including ss. 19–20.
+- **Amendment-history witnesses**: the official 1942 *Table of Public Statutes
+  1907 to 1942* row for R.S. 1927 c. 124 (p. 139/ix; no amendments listed) and
+  Bligh's 1919 *Statutory annotations* p. 37 (no c. 99 entry; it also omits the
+  known 1912 c. 32 s. 5 repeal, so its silence is weak evidence).
+- Catalogue records for every full-text-search candidate, including two
+  lending-restricted copies that were **not** opened.
 
-Regenerate: `python3 tools/m3_extract.py && python3 tools/m3_manifest.py &&
-python3 tools/m3_faults.py`; verify bytes: `python3 tools/m3_snapshot.py --verify`
-and `python3 tools/source_manifest.py`.
+The Internet Archive full-text search response itself is not retained because
+the service echoes the requesting client's network identifiers; its query and
+hit list are recorded in `data/m2e/fts-searches.json`. Blank front-matter leaves
+fetched only to find title pages were discarded. `tools/archival_snapshot.py`
+generalizes the M2d snapshot helper (which now delegates to it) and refuses
+truncated bodies; `tools/stage_ledger.py` writes the per-stage ledger. The
+offline source manifest verifies 404 raw files.

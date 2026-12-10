@@ -17,38 +17,42 @@ stated scopes. The findings are M3-F001–M3-F034 in [FAULTS.md](FAULTS.md). The
 include terms defined but unused, terms used but undefined, homonyms,
 conditional definitions, and bilingual structure asymmetries.
 
-M2c narrows Manitoba's source gap but keeps it **pending**: the actual
-pre-repeal wording of RSC1927 c124 ss19–20 remains unpinned. The primary
-revision entries,1875/1877 modifiers and authentic1876 French witness were
-recovered. [The source verdict](M2C-SOURCE-REVIEW.md) records the exact remaining
-link; [the provision ledger](M2C-PROVISION-INVENTORY.md) and
-[mention audit](M2C-MENTION-REVIEW.md) preserve the findings. No Manitoba nodes
-or full-coverage claim are added. Counts and the exact-subset scope below remain.
+M2e closes the last pending schedule row. The Manitoba Act, 1870 (row 2) was
+held back by one link: the pre-repeal wording of RSC 1927 c. 124 ss. 19–20,
+the last statutory successors of its s. 32. RSC 1906 c. 99 is openly digitized,
+and official King's Printer reprints of the 1927 chapter supply ss. 19–20.
+Transcribed from page images, they agree word for word and mark for mark with
+1906 ss. 21–22, at a reprint fidelity measured against the actual 1927 print
+([source review](M2E-SOURCE-REVIEW.md), [collation](data/m2e/continuity.md)).
+Manitoba now has **120 DERIVED nodes (60 English, 60 French)** built from the
+M2c reviewed bilingual base, with the 1877 boundary description, the CA1982 long
+title and the repeals of ss. 20, 35 and 36 applied, and a recorded status basis
+for every node ([decisions](data/m2e/manitoba-decisions.json)).
 
-M2b closes **eight of the nine previously pending documents**. The current corpus
-contains **2,513 provision/version and structural nodes across 31 document
-identities**: 889 unchanged M1 nodes and 1,624 nodes from 28 additional scheduled
-documents. All 30 schedule rows are inventoried; **Manitoba Act, 1870 remains
-pending**, with its remaining successor-text gap recorded.
+The corpus contains **2,633 provision/version and structural nodes across 32
+document identities**: 889 unchanged M1 nodes and 1,744 nodes from the 29
+scheduled documents other than CA1867, which M1 supplies. Every schedule row is
+now represented: row 1 by M1 and rows 2–30 by closed packages. M2b closed eight of the nine documents M2 left pending; M2c narrowed
+Manitoba's gap and M2d recorded its exact blocker.
 
 Texts added after M1 are labelled **DERIVED consolidations**, with pinned sources,
 amendment chains, language authority and editorial status qualifications. They
-are not presented as Justice Laws current consolidations. The eight new closures
-and all nine verdicts appear in [M2B-COVERAGE.md](M2B-COVERAGE.md).
+are not presented as Justice Laws current consolidations. The nine follow-up
+verdicts appear in [M2B-COVERAGE.md](M2B-COVERAGE.md).
 
-The joined reference layer contains **1,104 occurrences and 1,651 checked target
-edges**, including 184 former M1 external mentions promoted through their schedule
-rows. It retains 367 typed external mentions, including 13 pending-document
-mentions. Of the **53 original M2 pending occurrences**, **42 resolve and 11 have
-individual fault records** in [M2B-MENTION-REVIEW.md](M2B-MENTION-REVIEW.md).
-The total residual count also includes two mentions in newly added text.
+The joined reference layer contains **1,166 occurrences and 1,715 checked target
+edges**, including 192 former M1 external mentions promoted through their schedule
+rows. It retains 355 typed external mentions, none of them to a pending document.
+All **53 original M2 pending occurrences** now resolve
+([M2B-MENTION-REVIEW.md](M2B-MENTION-REVIEW.md)), as do the 13 retained
+Manitoba-related mentions ([M2C-MENTION-REVIEW.md](M2C-MENTION-REVIEW.md)).
 
 The headline theorem is
-`CanadianLaw.ScheduledCoverage.section52_ab_exact_closed_subset_coverage`.
-It names schedule rows 1 and 3–30 as included and row 2 as pending; proves the M1
-and closed scheduled roots are present; traces every joined node to that scope;
-and excludes pending identities from the nodes. **Full section 52(2)(b) coverage
-is not claimed.** Source closure and interpretation remain external judgments.
+`CanadianLaw.ScheduledCoverage.section52_ab_full_document_coverage`.
+It states that the schedule rows are exactly 1–30; proves the M1 section
+52(2)(a) roots and every scheduled root are present; traces every joined node to
+those documents; and shows that no row is pending. Source closure, exhaustive
+transcription and interpretation remain external judgments.
 
 See [PIN-MANIFEST-M2.md](PIN-MANIFEST-M2.md) for the full inventory,
 [M2B-INTEGRATION-REVIEW.md](M2B-INTEGRATION-REVIEW.md) for author-team review,
@@ -82,7 +86,7 @@ states 308; a theorem verifies the discrepancy without changing the source.
 
 Read [CONTENTS.md](CONTENTS.md) for the module catalogue,
 [PIN-MANIFEST.md](PIN-MANIFEST.md) for exact scope and counts,
-[FAULTS.md](FAULTS.md) for M1, M2, M2b and M3 findings and qualifications, and the
+[FAULTS.md](FAULTS.md) for M1 to M3 findings and qualifications, and the
 [preprint](paper/preprint.pdf) for the methods and trust boundary.
 
 ## Build and reproduce

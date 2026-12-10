@@ -1,12 +1,12 @@
 # M2b document coverage and retained mentions
 
-The coverage theorem establishes the exact declared closed subset; full section 52(2)(b) coverage is not claimed.
+The coverage theorem establishes full scheduled-document identity coverage for section 52(2)(a) and (b). It does not prove exhaustive legal transcription or correctness of the external source-chain audit.
 
-Headline theorem: `CanadianLaw.ScheduledCoverage.section52_ab_exact_closed_subset_coverage`.
+Headline theorem: `CanadianLaw.ScheduledCoverage.section52_ab_full_document_coverage`.
 
 | Row | Scheduled document | Verdict | EN / FR nodes | In force / repealed / spent |
 |---:|---|---|---|---|
-| 2 | Manitoba Act, 1870 | pending | Pending | Pending |
+| 2 | Manitoba Act, 1870 | closed | 60 / 60 | 98 / 6 / 16 |
 | 3 | Rupert’s Land and North-Western Territory Order | closed | 93 / 0 | 90 / 0 / 3 |
 | 4 | British Columbia Terms of Union | closed | 40 / 0 | 34 / 0 / 6 |
 | 6 | Prince Edward Island Terms of Union | closed | 42 / 3 | 40 / 0 / 5 |
@@ -16,8 +16,8 @@ Headline theorem: `CanadianLaw.ScheduledCoverage.section52_ab_exact_closed_subse
 | 16 | Constitution Act, 1930 | closed | 357 / 354 | 711 / 0 / 0 |
 | 21 | Newfoundland Act | closed | 233 / 15 | 247 / 0 / 1 |
 
-Joined corpus: 2,513 nodes, 1,104 reference occurrences, 1,651 checked target edges.
-All 53 retained M2 mentions: 42 resolved, 11 individually fault-reported; see `M2B-MENTION-REVIEW.md`.
+Joined corpus: 2,633 nodes, 1,166 reference occurrences, 1,715 checked target edges.
+All 53 retained M2 mentions: 53 resolved, 0 individually fault-reported; see `M2B-MENTION-REVIEW.md`.
 
 Status labels remain source-specific editorial classifications. An unrepealed historical instrument clause is not necessarily a current executable rule.
 

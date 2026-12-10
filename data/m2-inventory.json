@@ -41,10 +41,8 @@
       ],
       "whole_act_repeal_in_schedule": false,
       "act": "ManitobaAct1870",
-      "closure_state": "pending",
-      "missing_links": [
-        "Obtain and compare the actual pre-repeal text of RSC1927 c124 ss19–20 against RSC1906 c99 ss21–22 and the terminal1992 repeal. The1927 disposal table and exact concordance now establish the transfer mapping, but neither reproduces these clauses; current bilingual repeal-marker XML and the1978 extract of ss5–17 do not fill that wording gap. No constitutional deletion or unchanged successor wording is inferred."
-      ],
+      "closure_state": "closed",
+      "missing_links": [],
       "source_files": [
         "sources/m2/rsc-appendices-1985.pdf",
         "sources/semantics/61997ed1.html",
@@ -183,7 +181,26 @@
         "sources/m2c/revisions/rsc1927-v5-page4371.json",
         "sources/m2c/revisions/rsc1927-v5-page4372.json",
         "sources/m2c/revisions/rsc1927-v5-search-manitoba.html",
-        "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf"
+        "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf",
+        "sources/m2e/rsc1906/v2-n878.jpg",
+        "sources/m2e/rsc1906/v2-n879.jpg",
+        "sources/m2e/rsc1906/v2-n880.jpg",
+        "sources/m2e/rsc1906/v2-n881.jpg",
+        "sources/m2e/rsc1906/v2-n882.jpg",
+        "sources/m2e/rsc1906/v2-n883.jpg",
+        "sources/m2e/rsc1906/v2-n884.jpg",
+        "sources/m2e/rsc1906/v2-n885.jpg",
+        "sources/m2e/rsc1906/v2-n886.jpg",
+        "sources/m2e/compilations/bna1943-n227.jpg",
+        "sources/m2e/compilations/bna1943-n228.jpg",
+        "sources/m2e/compilations/bna1943-n229.jpg",
+        "sources/m2e/compilations/bna1943-n230.jpg",
+        "sources/m2e/compilations/bna1943-n231.jpg",
+        "sources/m2e/compilations/bna1943-n232.jpg",
+        "sources/m2e/compilations/bna1943-n233.jpg",
+        "sources/m2e/compilations/bna1943-n234.jpg",
+        "sources/m2/uk-simple-uk-15-enacted.xml",
+        "sources/m2/uk-simple-uk-14.pdf"
       ],
       "schedule_name_en": "An Act to amend and continue the Act 32-33 Victoria chapter 3; and to establish and provide for the Government of the Province of Manitoba, 1870, 33 Vict., c. 3 (Can.)",
       "base_census": {
@@ -212,7 +229,7 @@
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
           "provision": "RSC1985 Appendix II No.8, PDF pp.203–212",
-          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+          "effect": "Official bilingual historical base (Appendix II No. 8, PDF pp. 203-212), reviewed in M2c; the current text and status of every coordinate are derived under data/m2e/manitoba-decisions.json."
         },
         {
           "source": "sources/semantics/61997ed1.html",
@@ -234,7 +251,7 @@
           "source": "sources/m2b/manitoba-followup/manitoba-supplementary-eng.xml",
           "parallel_source": "sources/m2b/manitoba-followup/manitoba-supplementary-fra.xml",
           "provision": "Manitoba Supplementary Provisions Act,RSC1927c124,ss19–34 current repeal marker",
-          "effect": "Official bilingual repository independently confirms ordinary successor repeal1992c1s146ScheduleIXitem35. Actual pre-repealss19–20 wording remains unpinned. M2c records the qualified constitutional-retention rationale; ordinary successor repeal is not inferred to delete original32."
+          "effect": "Official bilingual repository confirms the ordinary successor repeal by 1992, c. 1, s. 146 (Sch. IX, item 35). The pre-repeal wording of RSC 1927 c. 124 ss. 19-20 is now established through RSC 1906 c. 99 ss. 21-22 (data/m2e/continuity.json); that repeal of the statutory successors does not repeal constitutional s. 32."
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
@@ -270,7 +287,7 @@
         {
           "source": "sources/m2c/revisions/rsc1927-v5-PA4370-large.png",
           "provision": "1927concordancep4370",
-          "effect": "Maps1906c99ss21–22 to1927c124ss19–20; does not reproduce successor words."
+          "effect": "Maps 1906 c. 99 ss. 21-22 to 1927 c. 124 ss. 19-20; the 1927 wording itself is read from the official 1943 reprint and compared in data/m2e/continuity.json."
         },
         {
           "source": "sources/m2c/federal/1875-c49-en-p281.jpg",
@@ -285,7 +302,7 @@
         {
           "source": "sources/m2c/federal/1877-c6-en-p32.jpg",
           "provision": "1877c6s1,continuesp33;title/preamblep31",
-          "effect": "Only boundary-description portion of1870s1 expressly replaced; French full text separately pinned with its printed anomaly preserved."
+          "effect": "Replaces only the boundary-description portion of 1870 s. 1. The substituted description is transcribed in English and French (data/m2e/text/1877-c6-s1-en.json, -fr.json) and spliced into s. 1 after the retained 1870 words."
         },
         {
           "source": "sources/m2c/provincial/manitoba1876-fr-PA132.png",
@@ -301,22 +318,70 @@
           "source": "sources/m2c/base/scc2013-reasons-bilingual.pdf",
           "provision": "2013SCC14paras9–12,91–94,154–155",
           "effect": "Constitutional-promise context; no general decision that revision repeal extinguished original31/32."
+        },
+        {
+          "source": "sources/m2e/rsc1906/v2-n882.jpg",
+          "parallel_source": "sources/m2e/rsc1906/v2-n883.jpg",
+          "provision": "RSC 1906 c. 99 ss. 21-22, printed pp. 1765-1766 (Internet Archive revisedstatuteso02cana)",
+          "effect": "The 1906 revision of the s. 32 statutory successors, transcribed from the page images with the whole chapter (data/m2e/text/rsc1906-c99.json)."
+        },
+        {
+          "source": "sources/m2e/compilations/bna1943-n231.jpg",
+          "provision": "RSC 1927 c. 124 ss. 19-20 in the King's Printer reprint, British North America Act and Amendments, 1943, p. 228",
+          "effect": "Transcribed (data/m2e/text/rsc1927-c124-bna1943.json); identical in wording and marginal notes to RSC 1906 c. 99 ss. 21-22 (data/m2e/continuity.json), at the reprint fidelity measured against the 1927 print of ss. 5-17."
+        },
+        {
+          "source": "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf",
+          "provision": "RSC 1927 c. 124 ss. 5-17, photographic facsimile of the 1927 print, PDF pp. 353-356",
+          "effect": "Calibrates the 1943 reprint against the actual 1927 print: no wording deviation; one corrected misspelling and one added comma (data/m2e/continuity.json)."
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
+          "provision": "Proclamation of 1887-01-24 bringing the Revised Statutes of Canada, 1886 into force on 1887-03-01, physical PDF pp. 210-211 (printed pp. 190-191)",
+          "effect": "Dates the repeal of s. 36 under 1886 c. 4 s. 5(2) and Schedule A."
         }
       ],
-      "language_position": "Authentic Canadian English and French RSC base visually reviewed. Direct1875/1877 changes and provincial1876 Act have authenticated parallel witnesses. Judicial and statutory successor sources are provenance only; no assistant translation or Committee redraft substitutes for enacted text.",
-      "counts": null,
-      "representation": "PENDING; no formal provision nodes",
-      "source_stage": "M2c source audit; historical transcription reviewed, no current consolidation admitted",
-      "source_chain_verdict": "pending: exact1927 successor wording not pinned; earlier broad revision/1875/1877/provincial source gaps narrowed by the M2c primary evidence",
-      "source_followup": "M2C-SOURCE-REVIEW.md",
-      "closure_basis": "Partial source-chain closure only.1886/1906 primary dispositions support qualified constitutional retention; direct1875/1877 modifiers and authentic1876 provincial chain are pinned. The requested1927 successor-wording comparison is still unclosed. Later independent boundary instruments are bounded provenance, not a current-geometry model.",
+      "language_position": "Authentic Canadian English and French RSC base visually reviewed. Direct1875/1877 changes and provincial1876 Act have authenticated parallel witnesses. Judicial and statutory successor sources are provenance only; no assistant translation or Committee redraft substitutes for enacted text. The 1877 boundary description is spliced from the official English and French 1877 prints, and the CA1982 long title and s. 20 repeal are taken from its authoritative English and French schedule.",
+      "counts": {
+        "nodes": 120,
+        "sections": 72,
+        "by_status": {
+          "inForce": 98,
+          "repealed": 6,
+          "spent": 16
+        },
+        "by_language": {
+          "en": 60,
+          "fr": 60
+        }
+      },
+      "representation": "DERIVED consolidation",
+      "source_chain_verdict": "closed: the last M2c gap, the pre-repeal wording of RSC 1927 c. 124 ss. 19-20, is established identical to RSC 1906 c. 99 ss. 21-22 (data/m2e/continuity.json); every M2c coordinate has an M2e status decision (data/m2e/manitoba-decisions.json).",
+      "source_followup": "M2C-SOURCE-REVIEW.md; M2E-SOURCE-REVIEW.md",
+      "closure_basis": "Complete bilingual founding text from the official RSC 1985 reprint as reviewed in M2c, with every express textual change applied: the 1877 c. 6 boundary description in s. 1, the CA1982 long title, the CA1982 repeal of s. 20, and the general repeals of s. 35 (1875 c. 49) and s. 36 (R.S.C. 1886 Schedule A). The 1886 and 1906 revisions are not applied to the Province's provisions beyond Parliament's authority (1886 c. 4 s. 5(2); CA1871 s. 6; M2C-F001). Later independent constitutional, federal and provincial rules qualify operation and are named at each node without being substituted into the founding text.",
+      "current_effect_qualification": "No present boundary, Senate or Commons seat number, franchise, Assembly size or duration, grant, land title or Métis entitlement follows from retention of the 1870 wording. Status labels are editorial: express repeals are repealed; texts whose own time limit or condition is exhausted, or whose institution (the Legislative Council) was abolished, are spent; everything else is inForce with the qualifying law named in its statusBasis.",
+      "source_method": "M2c's visually reviewed transcription of the official bilingual RSC 1985 Appendix II No. 8 (PDF pp. 203-212; data/m2c/manitoba-reviewed-base.json), split at its printed clause labels, with marginal notes from the M2c census table; the 1877 boundary description transcribed from the official English and French annual statutes (data/m2e/text/1877-c6-s1-*.json); CA1982 texts from the M1 corpus. tools/m2e_manitoba.py applies data/m2e/manitoba-decisions.json and fails on an undecided coordinate, a changed M2c non-pending status or an English/French structural mismatch.",
+      "source_pages": [
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212
+      ],
       "language_position_evidence": {
         "included": [
           "en",
           "fr"
         ],
-        "basis": "Authentic Canadian English and French RSC base visually reviewed. Direct1875/1877 changes and provincial1876 Act have authenticated parallel witnesses. Judicial and statutory successor sources are provenance only; no assistant translation or Committee redraft substitutes for enacted text."
-      }
+        "basis": "Authentic Canadian English and French RSC base visually reviewed. Direct1875/1877 changes and provincial1876 Act have authenticated parallel witnesses. Judicial and statutory successor sources are provenance only; no assistant translation or Committee redraft substitutes for enacted text. The 1877 boundary description is spliced from the official English and French 1877 prints, and the CA1982 long title and s. 20 repeal are taken from its authoritative English and French schedule."
+      },
+      "derived_snapshot": "sources/derived/m2b/ManitobaAct1870.md",
+      "derived_snapshot_sha256": "359c87f69170dd5f16bb2f5c80c3bb70e73ec91a918e23ae3c587308968bf528"
     },
     {
       "schedule_item": 3,
@@ -2731,10 +2796,10 @@
   "counts": {
     "schedule_rows": 30,
     "m1_schedule_documents": 1,
-    "additional_closed_documents": 28,
-    "pending_documents": 1,
-    "included_document_identities": 31,
-    "m2_nodes": 1624,
-    "joined_nodes": 2513
+    "additional_closed_documents": 29,
+    "pending_documents": 0,
+    "included_document_identities": 32,
+    "m2_nodes": 1744,
+    "joined_nodes": 2633
   }
 }

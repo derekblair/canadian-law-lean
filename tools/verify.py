@@ -43,6 +43,7 @@ def main():
     generated += [p for p in [ROOT/'M2C-PROVISION-INVENTORY.md', ROOT/'M2C-MENTION-REVIEW.md'] if p.exists()]
     generated += [ROOT/'PIN-MANIFEST-M3.md',ROOT/'FAULTS.md',ROOT/'paper/m3-statistics.tex',
                   ROOT/'sources/m3/criminal-code/MANIFEST.md',ROOT/'sources/m3/criminal-code/MANIFEST.json']
+    generated += [p for p in [ROOT/'data/m2e/continuity.md'] if p.exists()]
     before={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in generated}
     run(['python3','tools/snapshot_m2.py','--verify'])
     run(['python3','tools/m3_snapshot.py','--verify'])
@@ -54,6 +55,8 @@ def main():
     scripts += [p.name for p in sorted((ROOT/'tools').glob('m2b_*.py'))
                 if p.name in {'m2b_prairies.py', 'm2b_union_orders.py', 'm2b_boundary_resources_newfoundland.py'}]
     if (ROOT/'data/m2c/manitoba-dispositions.json').exists():scripts.append('m2c_manitoba_inventory.py')
+    if (ROOT/'data/m2e/continuity.json').exists():
+        scripts += ['m2e_transcription_checks.py','m2e_continuity.py','m2e_manitoba.py']
     scripts += ['assemble_m2.py','generate_m2_lean.py',
                 'extract_m2_new_references.py','assemble_m2_references.py','m2_fault_report.py']
     if (ROOT/'data/m2b/retained-mentions-baseline.json').exists():scripts.append('m2b_mention_audit.py')
@@ -99,7 +102,7 @@ def main():
     run(['pdfinfo',str(pdf)],'pdfinfo.log')
     corpus=json.loads((ROOT/'data/corpus.json').read_text())
     refs=json.loads((ROOT/'data/references.json').read_text())
-    faults=len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+|M2B-[\w-]+|M2C-[\w-]+|M3-F\d{3})',(ROOT/'FAULTS.md').read_text(),re.M))
+    faults=len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+|M2B-[\w-]+|M2C-[\w-]+|M2E-[\w-]+|M3-F\d{3})',(ROOT/'FAULTS.md').read_text(),re.M))
     m3_faults=len(re.findall(r'^## M3-F\d{3}',(ROOT/'FAULTS.md').read_text(),re.M))
     m3_nodes=json.loads((ROOT/'data/m3/nodes.json').read_text())
     m3_refs=json.loads((ROOT/'data/m3/references.json').read_text())['counts']

@@ -1,0 +1,13 @@
+{
+  "file": "index1942b-page-numbers.json",
+  "url": "https://archive.org/download/31761117110775/31761117110775_page_numbers.json",
+  "final_url": "https://dn720003.ca.archive.org/0/items/31761117110775/31761117110775_page_numbers.json",
+  "retrieved_utc": "2026-12-10T07:16:17.519007+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 25905,
+  "sha256": "d31a4ac0e20e3152a727caed1e08781289c667bf55f9804c32d2505fca125546",
+  "source_note": "Internet Archive leaf-to-printed-page map for the 1942 table; navigation aid",
+  "request_method": "GET",
+  "request_body": null
+}

@@ -1,0 +1,13 @@
+{
+  "file": "v2-metadata.json",
+  "url": "https://archive.org/metadata/revisedstatuteso02cana",
+  "final_url": "https://archive.org/metadata/revisedstatuteso02cana",
+  "retrieved_utc": "2026-12-10T07:13:41.765125+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 177009,
+  "sha256": "f45de51281afcb009d7e63b1ce7e6ba6728c6455550b7965b350b1a611df2c6b",
+  "source_note": "Internet Archive item metadata for RSC 1906 volume II (UCLA copy); catalogue evidence",
+  "request_method": "GET",
+  "request_body": null
+}

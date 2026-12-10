@@ -1,0 +1,13 @@
+{
+  "file": "31761117269688-page-numbers.json",
+  "url": "https://archive.org/download/31761117269688/31761117269688_page_numbers.json",
+  "final_url": "https://dn760008.eu.archive.org/0/items/31761117269688/31761117269688_page_numbers.json",
+  "retrieved_utc": "2026-12-10T07:20:27.769261+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 76444,
+  "sha256": "e66bd25b7412d104d0fca6c495843c0e8cf3a26d957b42ba8f9f84642bb60a28",
+  "source_note": "Internet Archive leaf-to-printed-page map; navigation aid",
+  "request_method": "GET",
+  "request_body": null
+}

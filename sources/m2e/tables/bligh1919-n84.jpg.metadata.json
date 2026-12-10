@@ -1,0 +1,13 @@
+{
+  "file": "bligh1919-n84.jpg",
+  "url": "https://archive.org/download/cu31924018104129/page/n84.jpg",
+  "final_url": "https://ia903205.us.archive.org/BookReader/BookReaderImages.php?id=cu31924018104129&itemPath=%2F27%2Fitems%2Fcu31924018104129&server=ia903205.us.archive.org&page=n84.jpg",
+  "retrieved_utc": "2026-12-10T07:18:09.100660+00:00",
+  "status": 200,
+  "content_type": "image/jpeg",
+  "bytes": 263250,
+  "sha256": "c32d3b22dc38219eb8d76ccca78f7e9ee3dd43471c956debe29abcdd96ed927b",
+  "source_note": "Bligh 1919 annotations page image (leaf index n84); located near the chapter 98-104 entries; reviewed visually",
+  "request_method": "GET",
+  "request_body": null
+}

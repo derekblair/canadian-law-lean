@@ -1,0 +1,13 @@
+{
+  "file": "bligh1919-djvu.txt",
+  "url": "https://archive.org/download/cu31924018104129/cu31924018104129_djvu.txt",
+  "final_url": "https://ia803205.us.archive.org/27/items/cu31924018104129/cu31924018104129_djvu.txt",
+  "retrieved_utc": "2026-12-10T07:17:46.347325+00:00",
+  "status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "bytes": 138420,
+  "sha256": "712dd0e2fd53b76b9d4d494bca672760eff5bf5d18ebda0a27a23c434fe68e68",
+  "source_note": "Internet Archive OCR text of Bligh 1919 statutory annotations; finding aid only",
+  "request_method": "GET",
+  "request_body": null
+}

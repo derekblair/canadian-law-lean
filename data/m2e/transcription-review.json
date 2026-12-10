@@ -1,0 +1,88 @@
+{
+  "scope": "Hand review of the M2e witness transcriptions. Each OCR cross-check below is re-run by tools/m2e_transcription_checks.py, which fails unless the disagreement counts still equal the reviewed counts, so a changed transcription cannot keep a stale adjudication. Image readings cite the printed page; the witness files map pages to pinned images.",
+  "ocr_crosschecks": [
+    {
+      "witness_file": "data/m2e/text/rsc1906-c99.json",
+      "ocr": "sources/m2e/rsc1906/v2-djvu.txt",
+      "ocr_lines": [69712, 70401],
+      "reviewed_counts": {"replace": 77, "delete": 1, "insert": 98},
+      "adjudication": "Every replace and delete is an OCR misreading: the page image agrees with the transcription. Every insert is OCR text with no counterpart in the transcribed string: marginal notes, running heads, folios and specks. No transcribed word lacks support in the image.",
+      "image_confirmations": [
+        {"section": "6", "page": "1762", "point": "end of text and source note", "reading": "Parliament of Canada. | 51 V., c. 33, s. 1."},
+        {"section": "12", "page": "1764", "point": "source note", "reading": "58-59 V. c. 30, s. 3. (no comma after V.)"},
+        {"section": "22", "page": "1766", "point": "commas", "reading": "was, or, that those ... eighty-six, or, if the claim"},
+        {"section": "28", "page": "1768", "point": "end of subsection (3) and source note", "reading": "before the commissioners. | R.S., c. 48, ss. 7 and 8."}
+      ]
+    },
+    {
+      "witness_file": "data/m2e/text/rsc1927-c124-bna1943.json",
+      "ocr": "sources/m2e/candidates/31761117269662-djvu.txt",
+      "ocr_lines": [18012, 18887],
+      "reviewed_counts": {"replace": 49, "delete": 5, "insert": 52},
+      "adjudication": "Every replace and delete is an OCR misreading or a stray speck read as a character; the page image agrees with the transcription. Every insert is a marginal note, running head, folio, the editor's footnote or noise.",
+      "image_confirmations": [
+        {"section": "24", "page": "229", "point": "subsection (3)", "reading": "this section from the clerk (no comma after section)"},
+        {"section": "15", "page": "227", "point": "comma", "reading": "on the report of the Minister, transfer (comma printed; the 1927 print has none)"},
+        {"section": "7", "page": "225", "point": "spelling", "reading": "to have transferred to the Province (the 1927 print has transfered)"},
+        {"section": "9", "page": "226", "point": "end of paragraph (b)", "reading": "such outer two miles;"},
+        {"section": "20", "page": "228", "point": "whole section", "reading": "As transcribed, ending 'provisions of this Part.' with a single full stop."}
+      ]
+    },
+    {
+      "witness_file": "data/m2e/text/rsc1927-c124-bna1943.json",
+      "ocr": "sources/m2e/candidates/31761117269688-djvu.txt",
+      "ocr_lines": [15171, 17421],
+      "role": "OCR of the 1948 edition (IA 31761117269688, pp. 186-193) against the 1943 transcription",
+      "reviewed_counts": {"replace": 57, "delete": 3, "insert": 16},
+      "adjudication": "Every disagreement is an OCR misreading, a layout intrusion (headings, running heads, marginal notes, folios, the 1948 editor's footnotes and commentary at the end of the chapter) or a speck, except the two text readings checked on the 1948 images below, both of which agree with the 1943 transcription.",
+      "image_confirmations": [
+        {"section": "2", "page": "186", "point": "paragraph (c)", "reading": "the provinec of Manitoba (OCR: provinee)"},
+        {"section": "12", "page": "189", "point": "last word", "reading": "heretofore used or opened. (lower case; OCR: Opened)"},
+        {"section": "20", "page": "190", "point": "final full stop", "reading": "this Part. (the OCR's second dot is one of the specks this page shows at many line ends; the 1943 print has one full stop)"},
+        {"section": "21", "page": "191", "point": "source note", "reading": "R.S., c. 99, s. 23. (OCR dropped it)"},
+        {"section": "34", "page": "193", "point": "source note", "reading": "R.S., c. 99, s. 36. (OCR aligned it with the editor's commentary)"}
+      ]
+    },
+    {
+      "witness_file": "data/m2e/text/1877-c6-s1-en.json",
+      "ocr": "data/m2e/ocr/1877-c6-en.txt",
+      "ocr_lines": [6, 117],
+      "role": "Local OCR (tesseract 5.5.5, eng, --psm 4) of the pinned 1877 c. 6 pages 32 and 33, concatenated in page order, against the English transcription of s. 1",
+      "reviewed_counts": {"replace": 10, "delete": 0, "insert": 10},
+      "adjudication": "Every replace is an OCR misreading. Three words divided at a line end kept an OCR hyphen (Manitoba, intersection, township); three word pairs were run together where the OCR read a raised spacing dot at a line end as a hyphen and joined the next line (nine and, to the, township number); four disagreements have misread letters (westerly limit; limit respectively, whose second word also kept a hyphen; easterly; said). Every insert is OCR text with no counterpart in the transcribed string: the marginal note and margin specks beside the lead-in, raised spacing dots read as stops, and the p. 33 running head with the catchword tion from the foot of p. 32. The page images agree with the transcription at every disagreement.",
+      "image_confirmations": [
+        {"section": "1", "page": "32", "point": "line end after nine", "reading": "townships seven, eight, nine | and ten, to the southerly limit (the mark after nine is a raised spacing dot like those after the, latter, to and township on nearby lines, not a hyphen)"},
+        {"section": "1", "page": "32", "point": "foot of page", "reading": "to its intersec- | catchword tion; p. 33 opens tion with the southerly limit"}
+      ]
+    }
+  ],
+  "bilingual_sequence_checks": [
+    {
+      "witnesses": {"en": "data/m2e/text/1877-c6-s1-en.json", "fr": "data/m2e/text/1877-c6-s1-fr.json"},
+      "scope": "The substituted boundary description: from each witness's substitution_marker to the end of section 1.",
+      "purpose": "No French OCR model is installed on this machine (tesseract lists eng and osd only), so the French transcription has no OCR cross-check. Instead the French and English descriptions must name the same numerals, ordinals and compass directions in the same order, which checks every township, range, correction line and turn of the boundary.",
+      "vocabulary": {
+        "en": {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8", "nine": "9", "ten": "10", "eleven": "11", "twelve": "12", "thirteen": "13", "fourteen": "14", "fifteen": "15", "sixteen": "16", "seventeen": "17", "eighteen": "18", "first": "1st", "second": "2nd", "third": "3rd", "fourth": "4th", "tenth": "10th", "twelfth": "12th", "forty-ninth": "49th", "north": "N", "northerly": "N", "south": "S", "southerly": "S", "east": "E", "easterly": "E", "west": "W", "westerly": "W"},
+        "fr": {"un": "1", "deux": "2", "trois": "3", "quatre": "4", "cinq": "5", "six": "6", "sept": "7", "huit": "8", "neuf": "9", "dix": "10", "onze": "11", "douze": "12", "treize": "13", "quatorze": "14", "quinze": "15", "seize": "16", "dix-sept": "17", "dix-huit": "18", "première": "1st", "seconde": "2nd", "troisième": "3rd", "quatrième": "4th", "dixième": "10th", "douzième": "12th", "quarante-neuvième": "49th", "nord": "N", "sud": "S", "est": "E", "ouest": "W", "occidentale": "W"}
+      },
+      "reviewed_tokens": 134
+    }
+  ],
+  "edition_1948": {
+    "item": "Internet Archive 31761117269688, British North America Act and Amendments, 1948 edition, pp. 186-193 (pinned leaves sources/m2e/compilations/bna1948-n191.jpg ... bna1948-n198.jpg)",
+    "passages_read_on_the_images": [
+      "p. 186: s. 2 including 'provinec'; ss. 3-4 ('Parliament of Great Britain applicable to'); editor's footnote (145) '58-59 V., c. 30 (Roads and Road Allowances in Manitoba), 1895.'",
+      "p. 187: s. 6 end and s. 7 ('to have transferred to the Province')",
+      "p. 189: ss. 11 end - 15 ('Minister, transfer'; 'opened.' lower case; s. 13 note 's. 15' with its final stop broken)",
+      "p. 190: s. 18(b), the Part III heading, s. 19 and s. 20 in full",
+      "p. 191: s. 21",
+      "p. 193: s. 31 source note 'R.S., c. 99. s. 33.', s. 33 'suprise', s. 34"
+    ],
+    "finding": "Every passage read agrees with the 1943 transcription word for word and mark for mark, including its two departures from the 1927 print (s. 7 'transferred', s. 15 'Minister, transfer') and its three misprints ('provinec', 'c. 99. s. 33.', 'suprise'). Line breaks are identical in every passage compared (s. 7, ss. 12-15, ss. 18(b)-20); only page breaks, running heads and the editor's footnotes differ, and the 1948 footnote corrects the 1943 '55-59' to '58-59'. The 1948 statute text is therefore printed from the 1943 setting: it confirms the 1943 reading of ss. 19-20 but is not independent evidence of the 1927 print."
+  },
+  "facsimile_1978": {
+    "witness_file": "data/m2e/text/rsc1927-c124-facsimile1978.json",
+    "renders": "pdftoppm at 220 dpi (reading) and 300 dpi (the resolution of the page's 1-bit text mask) of PDF pages 353-356",
+    "finding": "Read line by line against the 1943 transcription of ss. 5-17: same words, marginal notes and section structure, except the 1927 print's 'transfered' (s. 7) and 'Minister transfer' without a comma (s. 15), each confirmed at 300 dpi. The reproduction prints comma tails as bare dots throughout (calibrated on s. 5 'subdivided. and', s. 6 'township. the fact', s. 7 'Province. the Governor'), so its comma/full-stop and semicolon/colon distinctions are not evidence; see the witness file's punctuation_ambiguities."
+  }
+}

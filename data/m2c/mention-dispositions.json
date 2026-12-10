@@ -2,7 +2,7 @@
   "scope": "All13 Manitoba-related pending occurrences at M2b;11 descend from originalM2pending53,2were newly extracted inM2b.",
   "baseline_commit": "97093849c7a908e0d370ac297e1dc03bf49a6bf3",
   "counts": {
-    "fault-reported": 13
+    "resolved": 13
   },
   "occurrences": [
     {
@@ -13,10 +13,16 @@
       "quote": "An Act to amend and continue the Act 32-33 Victoria chapter 3; and to establish and provide for the Government of the Province of Manitoba, 1870, 33 Vict., c. 3 (Can.)",
       "id": "E0094",
       "original_m2_baseline_id": "E0094",
-      "disposition": "fault-reported",
-      "current_id": "E0094",
-      "fault_id": "M2C-MENTION-E0094",
-      "reason": "Pending document excluded: Obtain and compare the actual pre-repeal text of RSC1927 c124 ss19–20 against RSC1906 c99 ss21–22 and the terminal1992 repeal. The1927 disposal table and exact concordance now establish the transfer mapping, but neither reproduces these clauses; current bilingual repeal-marker XML and the1978 extract of ss5–17 do not fill that wording gap. No constitutional deletion or unchanged successor wording is inferred."
+      "disposition": "resolved",
+      "current_id": "P_E0094",
+      "targets": [
+        {
+          "key": "ManitobaAct1870/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Manitoba"
+        }
+      ]
     },
     {
       "source_key": "CA1982/schedule/2",
@@ -26,10 +32,16 @@
       "quote": "Manitoba Act, 1870",
       "id": "E0095",
       "original_m2_baseline_id": "E0095",
-      "disposition": "fault-reported",
-      "current_id": "E0095",
-      "fault_id": "M2C-MENTION-E0095",
-      "reason": "Pending document excluded: Obtain and compare the actual pre-repeal text of RSC1927 c124 ss19–20 against RSC1906 c99 ss21–22 and the terminal1992 repeal. The1927 disposal table and exact concordance now establish the transfer mapping, but neither reproduces these clauses; current bilingual repeal-marker XML and the1978 extract of ss5–17 do not fill that wording gap. No constitutional deletion or unchanged successor wording is inferred."
+      "disposition": "resolved",
+      "current_id": "P_E0095",
+      "targets": [
+        {
+          "key": "ManitobaAct1870/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Manitoba"
+        }
+      ]
     },
     {
       "source_key": "CA1982/schedule/2/1",
@@ -39,10 +51,16 @@
       "quote": "Manitoba Act, 1870",
       "id": "E0096",
       "original_m2_baseline_id": "E0096",
-      "disposition": "fault-reported",
-      "current_id": "E0096",
-      "fault_id": "M2C-MENTION-E0096",
-      "reason": "Pending document excluded: Obtain and compare the actual pre-repeal text of RSC1927 c124 ss19–20 against RSC1906 c99 ss21–22 and the terminal1992 repeal. The1927 disposal table and exact concordance now establish the transfer mapping, but neither reproduces these clauses; current bilingual repeal-marker XML and the1978 extract of ss5–17 do not fill that wording gap. No constitutional deletion or unchanged successor wording is inferred."
+      "disposition": "resolved",
+      "current_id": "P_E0096",
+      "targets": [
+        {
+          "key": "ManitobaAct1870/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Manitoba"
+        }
+      ]
     },
     {
       "source_key": "CA1982/schedule/2/2",
@@ -52,10 +70,16 @@
       "quote": "Section 20",
       "id": "E0097",
       "original_m2_baseline_id": "E0097",
-      "disposition": "fault-reported",
-      "current_id": "E0097",
-      "fault_id": "M2C-MENTION-E0097",
-      "reason": "Pending document excluded: Obtain and compare the actual pre-repeal text of RSC1927 c124 ss19–20 against RSC1906 c99 ss21–22 and the terminal1992 repeal. The1927 disposal table and exact concordance now establish the transfer mapping, but neither reproduces these clauses; current bilingual repeal-marker XML and the1978 extract of ss5–17 do not fill that wording gap. No constitutional deletion or unchanged successor wording is inferred."
+      "disposition": "resolved",
+      "current_id": "P_E0097",
+      "targets": [
+        {
+          "key": "ManitobaAct1870/20",
+          "language": "en",
+          "status": "repealed",
+          "territorial_qualification": "Canada; Manitoba"
+        }
+      ]
     },
     {
       "source_key": "CA1982/schedule/2",
@@ -65,10 +89,16 @@
       "quote": "Acte pour amender et continuer l’acte trente-deux et trente-trois Victoria, chapitre trois, et pour établir et constituer le gouvernement de la province du Manitoba, 1870, 33 Victoria, c. 3 (Canada)",
       "id": "E0213",
       "original_m2_baseline_id": "E0213",
-      "disposition": "fault-reported",
-      "current_id": "E0213",
-      "fault_id": "M2C-MENTION-E0213",
-      "reason": "Pending document excluded: Obtain and compare the actual pre-repeal text of RSC1927 c124 ss19–20 against RSC1906 c99 ss21–22 and the terminal1992 repeal. The1927 disposal table and exact concordance now establish the transfer mapping, but neither reproduces these clauses; current bilingual repeal-marker XML and the1978 extract of ss5–17 do not fill that wording gap. No constitutional deletion or unchanged successor wording is inferred."
+      "disposition": "resolved",
+      "current_id": "P_E0213",
+      "targets": [
+        {
+          "key": "ManitobaAct1870/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Manitoba"
+        }
+      ]
     },
     {
       "source_key": "CA1982/schedule/2",
@@ -78,10 +108,16 @@
       "quote": "Loi de 1870 sur le Manitoba",
       "id": "E0214",
       "original_m2_baseline_id": "E0214",
-      "disposition": "fault-reported",
-      "current_id": "E0214",
-      "fault_id": "M2C-MENTION-E0214",
-      "reason": "Pending document excluded: Obtain and compare the actual pre-repeal text of RSC1927 c124 ss19–20 against RSC1906 c99 ss21–22 and the terminal1992 repeal. The1927 disposal table and exact concordance now establish the transfer mapping, but neither reproduces these clauses; current bilingual repeal-marker XML and the1978 extract of ss5–17 do not fill that wording gap. No constitutional deletion or unchanged successor wording is inferred."
+      "disposition": "resolved",
+      "current_id": "P_E0214",
+      "targets": [
+        {
+          "key": "ManitobaAct1870/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Manitoba"
+        }
+      ]
     },
     {
       "source_key": "CA1982/schedule/2/1",
@@ -91,10 +127,16 @@
       "quote": "Loi de 1870 sur le Manitoba",
       "id": "E0215",
       "original_m2_baseline_id": "E0215",
-      "disposition": "fault-reported",
-      "current_id": "E0215",
-      "fault_id": "M2C-MENTION-E0215",
-      "reason": "Pending document excluded: Obtain and compare the actual pre-repeal text of RSC1927 c124 ss19–20 against RSC1906 c99 ss21–22 and the terminal1992 repeal. The1927 disposal table and exact concordance now establish the transfer mapping, but neither reproduces these clauses; current bilingual repeal-marker XML and the1978 extract of ss5–17 do not fill that wording gap. No constitutional deletion or unchanged successor wording is inferred."
+      "disposition": "resolved",
+      "current_id": "P_E0215",
+      "targets": [
+        {
+          "key": "ManitobaAct1870/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Manitoba"
+        }
+      ]
     },
     {
       "source_key": "CA1982/schedule/2/2",
@@ -104,10 +146,16 @@
       "quote": "article 20",
       "id": "E0216",
       "original_m2_baseline_id": "E0216",
-      "disposition": "fault-reported",
-      "current_id": "E0216",
-      "fault_id": "M2C-MENTION-E0216",
-      "reason": "Pending document excluded: Obtain and compare the actual pre-repeal text of RSC1927 c124 ss19–20 against RSC1906 c99 ss21–22 and the terminal1992 repeal. The1927 disposal table and exact concordance now establish the transfer mapping, but neither reproduces these clauses; current bilingual repeal-marker XML and the1978 extract of ss5–17 do not fill that wording gap. No constitutional deletion or unchanged successor wording is inferred."
+      "disposition": "resolved",
+      "current_id": "P_E0216",
+      "targets": [
+        {
+          "key": "ManitobaAct1870/20",
+          "language": "fr",
+          "status": "repealed",
+          "territorial_qualification": "Canada; Manitoba"
+        }
+      ]
     },
     {
       "source_key": "CA1871/5",
@@ -117,10 +165,16 @@
       "quote": "Manitoba Act, 1870",
       "id": "M2E0021",
       "original_m2_baseline_id": "M2E0003",
-      "disposition": "fault-reported",
-      "current_id": "M2E0021",
-      "fault_id": "M2C-MENTION-M2E0021",
-      "reason": "Named Manitoba founding Act, schedule row 2. Unclosed document identities: ManitobaAct1870; see current inventory missing_links."
+      "disposition": "resolved",
+      "current_id": "M2I0057",
+      "targets": [
+        {
+          "key": "ManitobaAct1870/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Manitoba"
+        }
+      ]
     },
     {
       "source_key": "CA1871/6",
@@ -130,10 +184,16 @@
       "quote": "the last-mentioned Act of the said Parliament",
       "id": "M2E0022",
       "original_m2_baseline_id": "M2E0004",
-      "disposition": "fault-reported",
-      "current_id": "M2E0022",
-      "fault_id": "M2C-MENTION-M2E0022",
-      "reason": "The second Act named in CA1871s5 is ManitobaAct1870. Unclosed document identities: ManitobaAct1870; see current inventory missing_links."
+      "disposition": "resolved",
+      "current_id": "M2I0059",
+      "targets": [
+        {
+          "key": "ManitobaAct1870/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Manitoba"
+        }
+      ]
     },
     {
       "source_key": "CA1907/1/3",
@@ -143,10 +203,28 @@
       "quote": "the Acts establishing those provinces",
       "id": "M2E0025",
       "original_m2_baseline_id": "M2E0007",
-      "disposition": "fault-reported",
-      "current_id": "M2E0025",
-      "fault_id": "M2C-MENTION-M2E0025",
-      "reason": "Context names Manitoba, Saskatchewan and Alberta; the reference is to all three founding Acts. Unclosed document identities: ManitobaAct1870; see current inventory missing_links."
+      "disposition": "resolved",
+      "current_id": "M2I0072",
+      "targets": [
+        {
+          "key": "ManitobaAct1870/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Manitoba"
+        },
+        {
+          "key": "SaskatchewanAct1905/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Saskatchewan"
+        },
+        {
+          "key": "AlbertaAct1905/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Alberta"
+        }
+      ]
     },
     {
       "source_key": "CA1930/schedule/1/unnumbered/8",
@@ -156,10 +234,16 @@
       "quote": "section thirty of the Manitoba Act",
       "id": "M2E0051",
       "original_m2_baseline_id": null,
-      "disposition": "fault-reported",
-      "current_id": "M2E0051",
-      "fault_id": "M2C-MENTION-M2E0051",
-      "reason": "Historical recital quotes ManitobaAct s30; target status must come from a source-closed provision, never from the recital alone. Source chain pending."
+      "disposition": "resolved",
+      "current_id": "M2I0122",
+      "targets": [
+        {
+          "key": "ManitobaAct1870/30",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Manitoba"
+        }
+      ]
     },
     {
       "source_key": "CA1930/schedule/1/unnumbered/8",
@@ -169,10 +253,16 @@
       "quote": "l’article trente de la Loi du Manitoba",
       "id": "M2E0236",
       "original_m2_baseline_id": null,
-      "disposition": "fault-reported",
-      "current_id": "M2E0236",
-      "fault_id": "M2C-MENTION-M2E0236",
-      "reason": "Historical recital quotes ManitobaAct s30; target status must come from a source-closed provision, never from the recital alone. Source chain pending."
+      "disposition": "resolved",
+      "current_id": "M2I0484",
+      "targets": [
+        {
+          "key": "ManitobaAct1870/30",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Manitoba"
+        }
+      ]
     }
   ]
 }
