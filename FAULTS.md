@@ -599,3 +599,18 @@ The source audit therefore records a table citation anomaly, supported by
 the primary printed annual editions; it does not invent a second 1930
 resource amendment or silently treat a finding aid as infallible. The
 incorrect table entry is retained as retrieved evidence.
+
+## M2B-F013 — Numbered Term and clause references need a wider candidate audit
+
+A second author-team review found explicit Newfoundland references written
+as word-numbered Terms which the inherited subdivision grammar did not flag.
+It also found agreement-clause and preceding/foregoing-provision references
+requiring local scope. Successful target resolution for the extracted set
+did not establish that these additional phrases had been captured. The
+reviewed rules now give every identified case an explicit disposition,
+including inserted resource paragraphs 19a/20A in applicable foregoing ranges.
+The candidate scan additionally checks capitalized Term/Terms and clause
+tokens; own headings and generic legislative descriptions have explicit
+exclusions. Exact spans and reviewed target sets remain in the data. This
+repairs a known extraction gap without claiming exhaustive natural-language
+reference discovery.

@@ -16,7 +16,7 @@ Headline theorem: `CanadianLaw.ScheduledCoverage.section52_ab_exact_closed_subse
 | 16 | Constitution Act, 1930 | closed | 357 / 354 | 711 / 0 / 0 |
 | 21 | Newfoundland Act | closed | 233 / 15 | 247 / 0 / 1 |
 
-Joined corpus: 2,513 nodes, 1,068 reference occurrences, 1,382 checked target edges.
+Joined corpus: 2,513 nodes, 1,104 reference occurrences, 1,651 checked target edges.
 All 53 retained M2 mentions: 42 resolved, 11 individually fault-reported; see `M2B-MENTION-REVIEW.md`.
 
 Status labels remain source-specific editorial classifications. An unrepealed historical instrument clause is not necessarily a current executable rule.

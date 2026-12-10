@@ -23,6 +23,10 @@ def rules(node, closed):
             outside(pattern, 'pendingScheduledDocument', reason + ' Target source chain remains pending; see inventory.')
 
     if act == 'RupertLandOrder1870':
+        if path == ['schedule', 'B', '2']:
+            inside(r'Terms, as stated in the Letter from Sir Frederic Rogers of 9th March, 1869',
+                   [act + '/schedule/B/1/terms'],
+                   'Quoted heading identifies the repeated proposal terms; the official omission pointer refers to the complete earlier included block.')
         if path == ['2']:
             inside(r'the Schedule of the aforesaid Deed of Surrender', [act + '/schedule/C/table'],
                    'The trading-post/acreage table appended to the Deed, not ScheduleA orB of the Order.')
@@ -85,7 +89,15 @@ def exclusions(node):
     act = node['act']
     path = node['path']
     result = brn_exclusions(node)
+    if node['kind'] == 'act' and act in {'BritishColumbiaTerms1871', 'PrinceEdwardIslandTerms1873'}:
+        result.append(dict(pattern=r'\bTerms\b', reason='Own Act title, not a separate cross-reference.'))
+    if act == 'StatuteWestminster1931' and path == ['6']:
+        result.append(dict(pattern=r'a suspending clause', reason='Generic description of a legislative suspension mechanism, not an identified provision reference.'))
+    if act == 'CA1930' and node['kind'] == 'heading':
+        result.append(dict(pattern=r'^Financial Terms$', reason='Own printed subject heading, not a reference to numbered Terms.'))
     if act == 'RupertLandOrder1870':
+        if path == ['schedule', 'B', '1', 'terms']:
+            result.append(dict(pattern=r'^Terms', reason='Own printed heading of this included proposal-terms block.'))
         if path in [['preamble', 'surrender'], ['schedule', 'C', 'deed'], ['schedule', 'C', 'execution']]:
             result.append(dict(pattern=r'\bparts\b', reason='Geographic parts of British North America in the surrender description.'))
         if path == ['schedule', 'C', 'table']:

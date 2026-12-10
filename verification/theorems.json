@@ -107,22 +107,22 @@
   {
     "name": "CanadianLaw.joined_resolved_edge_count",
     "module": "CanadianLaw.JoinedReferences",
-    "line": 33
+    "line": 37
   },
   {
     "name": "CanadianLaw.joined_every_internal_reference_resolves",
     "module": "CanadianLaw.JoinedReferences",
-    "line": 34
+    "line": 38
   },
   {
     "name": "CanadianLaw.joined_references_preserve_territorial_qualification",
     "module": "CanadianLaw.JoinedReferences",
-    "line": 38
+    "line": 42
   },
   {
     "name": "CanadianLaw.joined_external_reference_count",
     "module": "CanadianLaw.JoinedReferences",
-    "line": 408
+    "line": 418
   },
   {
     "name": "CanadianLaw.JoinedUniquenessCertificate.agree000",

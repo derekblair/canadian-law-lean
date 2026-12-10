@@ -11,9 +11,9 @@ amendment chains, language authority and editorial status qualifications. They
 are not presented as Justice Laws current consolidations. The eight new closures
 and all nine verdicts appear in [M2B-COVERAGE.md](M2B-COVERAGE.md).
 
-The joined reference layer contains **1,068 occurrences and 1,382 checked target
+The joined reference layer contains **1,104 occurrences and 1,651 checked target
 edges**, including 184 former M1 external mentions promoted through their schedule
-rows. It retains 361 typed external mentions, including 13 pending-document
+rows. It retains 367 typed external mentions, including 13 pending-document
 mentions. Of the **53 original M2 pending occurrences**, **42 resolve and 11 have
 individual fault records** in [M2B-MENTION-REVIEW.md](M2B-MENTION-REVIEW.md).
 The total residual count also includes two mentions in newly added text.

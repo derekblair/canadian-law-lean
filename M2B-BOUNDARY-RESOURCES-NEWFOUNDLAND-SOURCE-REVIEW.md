@@ -197,6 +197,43 @@ agreement points to its two alternatives, not the outer 1930 Manitoba and
 Alberta agreements. A further bilingual review confirms that “the last preceding clause” / “la clause précédente” in Manitoba paragraph 12 and Alberta/Saskatchewan paragraph 11 points internally to Manitoba paragraph 11 or Alberta/Saskatchewan paragraph 10. The separately incorporated paragraphs 1–6 and 8 belong to the Canada–Ontario agreement of 24 March 1924, confirmed by 14–15 George V, chapter 48, and remain external; the earlier annotation’s 1894 date was incorrect. Foreign statutes and non-scheduled Canadian statutes remain
 typed external references; unsupported provision identities are not fabricated.
 
+A second independent token-and-context review found seven omitted Newfoundland
+word-number Term citations, now recorded as twelve target relations. The narrower
+Term 34 reference to Term 33(j) and eight nested or self-referential paragraph
+occurrences retain their precise scope. French Term 17(1)'s “la présente clause”
+points to the Term 17 container. Named Terms of Union references in the Act's
+long title, preamble, sections 1, 2 and 3(2), and schedule preamble point to the
+schedule. The French section 3(2) reference points only to its limited structural
+French container, without asserting a complete enacted French translation.
+Printed Terms headings are explicitly excluded as self-labels. In the schedule
+preamble, descriptions of the earlier proposed terms and negotiations are
+excluded with reasons; the final “terms hereinafter set forth” is an internal
+schedule reference.
+
+The sixteen English/French CA1930 clause-token occurrences were checked in
+context. The six references to clause three in Manitoba, Alberta and Saskatchewan
+paragraph 5 concern the Crown–Hudson's Bay Company agreement of 23 December
+1924, approved by P.C. 2158 of 19 December 1924, and remain external. British
+Columbia paragraph 9's “this clause” resolves to itself, and paragraph 14's
+“foregoing clauses” resolves to paragraphs 1–13. The four agreements' later
+variation clauses refer to all preceding numbered provisions, including current
+Alberta paragraph 19a and Saskatchewan paragraph 20A. The separate park-only
+references in Saskatchewan paragraph 17 and British Columbia paragraph 20 resolve
+only to paragraphs 14–16 and 14–19 respectively, in both retained languages.
+
+Newfoundland Term 6(2)'s “the foregoing” and Term 24(2)(a)'s “foregoing
+restriction” refer to preceding text within their own paragraphs. Term 34(d)'s
+“foregoing provisions” refers to paragraphs 34(a)–(c). Term 24(2)'s “following
+conditions” is explicitly recorded as a structural introduction to its three
+children, already represented by parent-child relations. The final isolated
+joined audit scans 1,624 new nodes and records 562 internal occurrences, 982
+occurrence-target pairs and 274 external occurrences, with no missing targets or
+unclassified candidates. Of those occurrences, 179 internal and 177 external
+belong to these three owned documents. The exact counts and fifteen newly
+reviewed anaphoric occurrences are recorded in `data/m2b/brn-validation.json`.
+These checks bound the reviewed syntax and context; zero candidates is not a
+proof that unrestricted natural language contains no other possible references.
+
 The structural census retains unrepealed temporal and conditional wording. It
 does not establish present boundary lines, land ownership, continuing election
 arrangements, jurisdiction in a concrete case, or judicial interpretation.

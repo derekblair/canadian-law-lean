@@ -44,7 +44,7 @@ sources. M2 adds only source-closed scheduled enactments; pending identities rem
 | [ScheduleInventory](CanadianLaw/ScheduleInventory.lean) |All 30 frozen rows, 28 closed additions, Manitoba pending; literal closed/pending row lists in the headline coverage theorem. |
 | [ScheduledParents](CanadianLaw/ScheduledParents.lean) |Proof-carrying parent identities, languages and Acts. |
 | [JoinedUniqueness](CanadianLaw/JoinedUniqueness.lean) |Distinct language/key coordinates over the joined corpus. |
-| [JoinedReferences](CanadianLaw/JoinedReferences.lean) | 1,382 checked edges and 361 typed external/pending mentions; M1 references preserved separately. |
+| [JoinedReferences](CanadianLaw/JoinedReferences.lean) | 1,651 checked edges and 367 typed external/pending mentions; M1 references preserved separately. |
 | [ScheduledSemantics](CanadianLaw/ScheduledSemantics.lean) |Source-linked retirement boundary and historical 1975 Senate arithmetic. |
 | [PIN-MANIFEST-M2.md](PIN-MANIFEST-M2.md) |Full schedule inventory, per-document language/status counts, amendment chains and pending links. |
 | [M2-SOURCE-REVIEW.md](M2-SOURCE-REVIEW.md) |Historical M2 source/subset review and explicit legal trust boundary; M2b review is separate below. |

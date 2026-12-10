@@ -233,7 +233,16 @@ def main():
                 unresolved.append(row)
             offset += len(chunk)
         assert offset == len(value)
-        review.append({"key":node["key"],"language":node["language"],"text_sha256":sha256(value.encode()).hexdigest(),"internal_occurrences":len(internal)-before_i,"external_occurrences":len(external)-before_e,"unclassified_candidates":[c for r in segment_reviews for c in r.get("unclassified_candidates",[])],"scope_segments":segments if len(segments)>1 or node.get("reference_scope") else [],"reviewed_exclusions":exclusions+[c for r in segment_reviews for c in r.get("reviewed_exclusions",[])]})
+        all_exclusions = exclusions + [c for r in segment_reviews for c in r.get('reviewed_exclusions', [])]
+        candidates = [c for r in segment_reviews for c in r.get('unclassified_candidates', [])]
+        covered = [(r['start'], r['end']) for r in internal[before_i:] + external[before_e:] + all_exclusions]
+        # The M1 grammar does not treat named Terms or agreement clauses as
+        # statutory subdivisions. Require an explicit disposition here too.
+        for match in re.finditer(r'\b(?:Terms?|[Cc]lauses?)\b', value):
+            if not any(start <= match.start() and match.end() <= end for start, end in covered):
+                candidates.append(dict(start=match.start(), end=match.end(), quote=match.group(),
+                                       reason='Unclassified Term/clause candidate in scheduled text.'))
+        review.append({"key":node["key"],"language":node["language"],"text_sha256":sha256(value.encode()).hexdigest(),"internal_occurrences":len(internal)-before_i,"external_occurrences":len(external)-before_e,"unclassified_candidates":candidates,"scope_segments":segments if len(segments)>1 or node.get("reference_scope") else [],"reviewed_exclusions":all_exclusions})
     for prefix, records in [("M2I",internal),("M2E",external)]:
         records.sort(key=lambda r:(r["language"],r["source_key"],r["start"],r["end"]))
         for i, row in enumerate(records,1):
@@ -269,6 +278,10 @@ offline and deterministic.
 The M1 parser handles shared numeric, named-Act and local-reference syntax.
 Reviewed rules handle words such as “section eighteen”, descriptive pointers,
 historic external chapters, and the limited scope of inserted quotations.
+The candidate audit additionally requires explicit dispositions for capitalized
+Term/Terms and English/French clause tokens, including word-number lists and
+reviewed anaphora. Own headings and generic clause descriptions are distinguished
+from cross-references; zero candidates is still not an exhaustive-language proof.
 CA1960's “subsection (2)” points to CA1867/99/2, and CA1965's corresponding
 English/French quotation points to CA1867/29/2. Those references do not point
 to similarly numbered provisions of their amending instruments. Act headings

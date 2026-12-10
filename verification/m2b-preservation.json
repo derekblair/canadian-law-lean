@@ -1,0 +1,16 @@
+{
+  "baseline_commit": "01a047434de1b61e97d0e62201e92f6c6d8be12c",
+  "m1": {
+    "data/corpus.json": {
+      "sha256": "699b0b8f90d5d914ba9cab213b7f23fe031969d289c614cc8ad49518a9ecb4fb",
+      "byte_identical": true
+    },
+    "data/references.json": {
+      "sha256": "ce3f35b8de1055d99054e7972c00d33322ebf87f3b0ba78cbb7da87b42f41c87",
+      "byte_identical": true
+    }
+  },
+  "m2_original_nodes": 198,
+  "m2_all_original_node_records_unchanged": true,
+  "method": "M1 byte comparison and full198-node deep equality against the merged M2 baseline; separately from the kernel M1-prefix theorem."
+}

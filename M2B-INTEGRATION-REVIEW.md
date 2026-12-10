@@ -47,6 +47,17 @@ no blocking defect. Follow-up hardening rejects frozen schedule-field overrides
 and duplicate baseline occurrence IDs or coordinates. This remains an
 internal author-team review, not an external legal or adversarial audit.
 
+## Final reference coverage review
+
+A second author-team reviewer compared the internal CA1930 and Newfoundland
+reference interpretations with source and target text. No mistaken existing
+target was found in that bounded review, but omitted word-numbered Term
+citations and clause/anaphoric phrases were identified. The correction is
+recorded in M2B-F013. Explicit scope annotations and a wider Term/clause
+candidate scan now account for those cases, including inserted paragraphs
+inside relevant preceding ranges. This reinforces the separation between
+finite target resolution and completeness of language extraction.
+
 ## Verification pending
 
 The source milestone is committed and pushed at38d8e21. Full package integration,

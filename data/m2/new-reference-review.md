@@ -2,8 +2,8 @@
 
 `python tools/extract_m2_new_references.py` scans 1624 nodes from 28
 closed scheduled documents in the shared package registry. M1 extraction remains unchanged.
-It records 526 internal occurrences, 713
-occurrence-target pairs, 268 typed external occurrences, zero missing
+It records 562 internal occurrences, 982
+occurrence-target pairs, 274 typed external occurrences, zero missing
 internal targets and zero unclassified subdivision-keyword candidates.
 
 Each reference retains its exact normalized-text quotation and character span.
@@ -15,6 +15,10 @@ offline and deterministic.
 The M1 parser handles shared numeric, named-Act and local-reference syntax.
 Reviewed rules handle words such as “section eighteen”, descriptive pointers,
 historic external chapters, and the limited scope of inserted quotations.
+The candidate audit additionally requires explicit dispositions for capitalized
+Term/Terms and English/French clause tokens, including word-number lists and
+reviewed anaphora. Own headings and generic clause descriptions are distinguished
+from cross-references; zero candidates is still not an exhaustive-language proof.
 CA1960's “subsection (2)” points to CA1867/99/2, and CA1965's corresponding
 English/French quotation points to CA1867/29/2. Those references do not point
 to similarly numbered provisions of their amending instruments. Act headings
