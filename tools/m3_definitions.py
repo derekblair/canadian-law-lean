@@ -327,8 +327,8 @@ class Graph:
         return paths
 
     def base(self, surface):
-        """The defined terms a surface is a form of."""
-        return {term for _, term in self.defining[surface]}
+        """The defined terms a surface is a form of, in a fixed order."""
+        return sorted({term for _, term in self.defining[surface]})
 
     def occurrences(self, node):
         site = self.sites.get(('en', self.path(node)))
