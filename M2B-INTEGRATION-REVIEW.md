@@ -58,8 +58,24 @@ candidate scan now account for those cases, including inserted paragraphs
 inside relevant preceding ranges. This reinforces the separation between
 finite target resolution and completeness of language extraction.
 
-## Verification pending
+## Final release verification
 
-The source milestone is committed and pushed at38d8e21. Full package integration,
-final clean build, named-theorem axiom audit and final paper review are not yet
-complete. This paragraph will be replaced by the observed final results.
+The persistent fresh release gate completed with exit 0 at 2026-12-10T00:30:51.302130+00:00.
+`lake clean` followed by `lake build` passed all 58 jobs. All 680 public named
+theorems were audited; dependencies are only subsets of `propext`,
+`Classical.choice`, and `Quot.sound`. The forbidden-proof scan found zero
+`sorry`, `admit`, `native_decide`, added axioms or other prohibited escapes.
+Offline regeneration was byte-stable. The source manifest verifies 121 raw files.
+
+The final corpus has 2,513 nodes and 1,651 reference edges from 1,104 occurrences.
+All 53 baseline mentions have outcomes: 42 resolved and 11 individually fault-reported.
+Manitoba remains pending, so the theorem explicitly covers schedule rows 1 and 3–30
+and excludes row 2. Source closure and interpretation remain external judgments.
+The M1 corpus/reference files and all 198 original M2 node records are unchanged,
+as recorded in `verification/m2b-preservation.json`.
+
+The final 8-page PDF compiled with cached TeX resources. All final page renders
+match the inspected preview; see `verification/pdf-review.md` and its JSON.
+The prior SIGTERM 143 attempt was not counted as success. The final run and
+all counts are recorded in `verification/result.json`, `verification/build.log`
+and `verification/axioms.log`.

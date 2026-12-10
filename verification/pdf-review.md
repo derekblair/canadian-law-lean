@@ -1,9 +1,13 @@
-# Final M2 PDF inspection
+# M2b final PDF review
 
-The seven-page final PDF was rendered at85dpi with pdftoppm and every page
-was visually inspected. Tables, equations, source paths and M2 coverage
-qualifications are legible; no clipping or overlap was found. TeX reports
-zero overfull/underfull layout warnings. Existing system fontconfig warnings
-did not prevent successful cached-only compilation; no system settings changed.
+The final cached-only Tectonic compilation contains **8 pages**. Every page was
+rendered at 100 DPI and its PNG bytes match the inspected final-source preview.
+The author-team reviewers visually checked pages 1–4 and 5–8 respectively;
+the integrating author also inspected earlier layouts and relevant source pages.
+No clipping, overlapping text/tables, missing glyphs or unreadable wrapping was
+observed. Counts, citations and the exact-subset disclaimer were checked.
 
-PDF SHA-256: `e409712aea944d4c936607973550275f33ed896dd9c78945d0af7b77424c8214`.
+Final PDF SHA-256: `9101231f1edfd5c0d048224d1ffb4b044748f3df83b571828dd860818b9f50c9`.
+Verified UTC: 2026-12-10T00:30:51.302130+00:00.
+Per-page hashes and review scope: `verification/pdf-review.json`.
+This is author-team review, not external legal certification.
