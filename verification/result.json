@@ -1,9 +1,9 @@
 {
-  "verified_utc": "2026-12-10T09:06:15.355159+00:00",
+  "verified_utc": "2026-12-10T10:11:18.566464+00:00",
   "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
   "clean_build_exit_code": 0,
   "forbidden_proof_count": 0,
-  "named_theorems": 699,
+  "named_theorems": 1308,
   "axiom_audit": "PASS: all dependencies are permitted standard axioms",
   "axiom_dependencies": {
     "CanadianLaw.Generated.canadaAct1982EN_size": [],
@@ -16,6 +16,304 @@
     "CanadianLaw.bilingual_sizes": [],
     "CanadianLaw.bilingual_bijection": [],
     "CanadianLaw.bilingual_numbering_parts_status": [],
+    "CanadianLaw.CriminalCode.one_language_lists_exact": [],
+    "CanadianLaw.CriminalCode.one_language_nodes_unmatched": [],
+    "CanadianLaw.CriminalCode.pair_counts": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree000": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree001": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree002": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree003": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree004": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree005": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree006": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree007": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree008": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree009": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree010": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree011": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree012": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree013": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree014": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree015": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree016": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree017": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree018": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree019": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree020": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree021": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree022": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree023": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree024": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree025": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree026": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree027": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree028": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree029": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree030": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree031": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree032": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree033": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree034": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree035": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree036": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree037": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree038": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree039": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree040": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree041": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree042": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree043": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree044": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree045": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree046": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree047": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree048": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree049": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree050": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree051": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree052": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree053": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree054": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree055": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree056": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree057": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree058": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree059": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree060": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree061": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree062": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree063": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree064": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree065": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree066": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree067": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree068": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree069": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.agree070": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree000": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree001": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree002": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree003": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree004": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree005": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree006": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree007": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree008": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree009": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree010": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree011": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree012": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree013": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree014": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree015": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree016": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree017": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree018": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree019": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree020": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree021": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree022": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree023": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree024": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree025": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree026": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree027": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree028": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree029": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree030": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree031": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree032": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree033": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree034": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree035": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree036": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree037": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree038": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree039": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree040": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree041": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree042": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree043": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree044": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree045": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree046": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree047": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree048": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree049": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree050": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree051": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree052": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree053": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree054": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree055": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree056": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree057": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree058": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree059": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree060": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree061": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree062": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree063": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree064": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree065": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree066": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree067": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree068": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_agree069": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.sorted_increasing": [],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.labels_agree": [],
+    "CanadianLaw.CriminalCode.census_sizes": [],
+    "CanadianLaw.CriminalCode.census_bilingual_agreement": [],
+    "CanadianLaw.CriminalCode.census_status_counts": [],
+    "CanadianLaw.CriminalCode.census_division_order": [],
+    "CanadianLaw.CriminalCode.tranche_map_covers_code": [],
+    "CanadianLaw.CriminalCode.tranche_one_is_first": [],
+    "CanadianLaw.CriminalCode.corpus_sizes": [],
+    "CanadianLaw.CriminalCode.languages_separated": [],
+    "CanadianLaw.CriminalCode.single_act": [],
+    "CanadianLaw.CriminalCode.tranche_one_scope": [],
+    "CanadianLaw.CriminalCode.source_records": [],
+    "CanadianLaw.CriminalCode.consolidation_statuses_only": [],
+    "CanadianLaw.CriminalCode.repealed_exact": [],
+    "CanadianLaw.CriminalCode.kind_counts": [],
+    "CanadianLaw.CriminalCode.use_counts": [],
+    "CanadianLaw.CriminalCode.term_counts": [],
+    "CanadianLaw.CriminalCode.ungoverned_uses_exact": [],
+    "CanadianLaw.CriminalCode.self_uses_exact": [],
+    "CanadianLaw.CriminalCode.every_use_governed_or_reported": [],
+    "CanadianLaw.CriminalCode.english_sites_paired": [],
+    "CanadianLaw.CriminalCode.french_only_sites_exact": [],
+    "CanadianLaw.CriminalCode.parents_precede": [],
+    "CanadianLaw.CriminalCode.roots_exact": [],
+    "CanadianLaw.CriminalCode.internalEdges00_checked": [],
+    "CanadianLaw.CriminalCode.internalEdges01_checked": [],
+    "CanadianLaw.CriminalCode.internalEdges02_checked": [],
+    "CanadianLaw.CriminalCode.internalEdges03_checked": [],
+    "CanadianLaw.CriminalCode.internalEdges04_checked": [],
+    "CanadianLaw.CriminalCode.internalEdges05_checked": [],
+    "CanadianLaw.CriminalCode.internalEdges06_checked": [],
+    "CanadianLaw.CriminalCode.internal_targets_in_force": [],
+    "CanadianLaw.CriminalCode.forward_edge_count": [],
+    "CanadianLaw.CriminalCode.forward_tranche_counts": [],
+    "CanadianLaw.CriminalCode.forward_repealed_targets_exact": [],
+    "CanadianLaw.CriminalCode.external_reference_count": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree000": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree001": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree002": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree003": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree004": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree005": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree006": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree007": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree008": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree009": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree010": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree011": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree012": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree013": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree014": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree015": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree016": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree017": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree018": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree019": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree020": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree021": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree022": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree023": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree024": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree025": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree026": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree027": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree028": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree029": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree030": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree031": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree032": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree033": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree034": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree035": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree036": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree037": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree038": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree039": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree040": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree041": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree042": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree043": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree044": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree045": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree046": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree047": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree048": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree049": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree050": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree051": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree052": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree053": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree054": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree055": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree056": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.agree057": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree000": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree001": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree002": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree003": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree004": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree005": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree006": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree007": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree008": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree009": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree010": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree011": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree012": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree013": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree014": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree015": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree016": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree017": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree018": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree019": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree020": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree021": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree022": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree023": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree024": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree025": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree026": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree027": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree028": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree029": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree030": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree031": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree032": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree033": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree034": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree035": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree036": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree037": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree038": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree039": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree040": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree041": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree042": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree043": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree044": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree045": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree046": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree047": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree048": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree049": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree050": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree051": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree052": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree053": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree054": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree055": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_agree056": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.sorted_increasing": [],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.coordinates_agree": [],
     "CanadianLaw.scheduled_corpus_size": [],
     "CanadianLaw.joined_corpus_size": [],
     "CanadianLaw.scheduled_source_records_present": [],
@@ -365,6 +663,1470 @@
     ],
     "CanadianLaw.literal_graphs_are_not_identical": [
       "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.english_partner_certificate": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.french_partner_certificate": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.partners_inverse": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.bilingual_pair_completeness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm000": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm001": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm002": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm003": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm004": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm005": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm006": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm007": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm008": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm009": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm010": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm011": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm012": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm013": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm014": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm015": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm016": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm017": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm018": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm019": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm020": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm021": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm022": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm023": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm024": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm025": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm026": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm027": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm028": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm029": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm030": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm031": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm032": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm033": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm034": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm035": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm036": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm037": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm038": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm039": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm040": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm041": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm042": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm043": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm044": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm045": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm046": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm047": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm048": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm049": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm050": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm051": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm052": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm053": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm054": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm055": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm056": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm057": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm058": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm059": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm060": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm061": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm062": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm063": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm064": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm065": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm066": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm067": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm068": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm069": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.perm070": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm000": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm001": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm002": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm003": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm004": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm005": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm006": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm007": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm008": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm009": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm010": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm011": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm012": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm013": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm014": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm015": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm016": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm017": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm018": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm019": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm020": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm021": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm022": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm023": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm024": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm025": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm026": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm027": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm028": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm029": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm030": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm031": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm032": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm033": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm034": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm035": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm036": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm037": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm038": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm039": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm040": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm041": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm042": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm043": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm044": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm045": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm046": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm047": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm048": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm049": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm050": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm051": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm052": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm053": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm054": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm055": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm056": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm057": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm058": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm059": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm060": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm061": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm062": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm063": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm064": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm065": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm066": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm067": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm068": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.merge_perm069": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.codes_agree": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.codes_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.CensusLabelCertificate.compact_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.census_labels_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.tranche_one_sections_complete": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.all_keys_qualified": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.terms00_sites": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.terms01_sites": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.terms02_sites": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.terms03_sites": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.terms04_sites": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.term_sites_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses00_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses01_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses02_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses03_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses04_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses05_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses06_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses07_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses08_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses09_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses10_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses11_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses12_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.uses_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.ambiguous_uses_exact": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.conditional_uses_exact": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.defined_but_unused_exact": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.incorporations_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.parent_certificate": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.every_parent_resolves": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.internal_edges_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.internal_reference_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.every_internal_reference_resolves": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.forwardEdges00_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.forwardEdges01_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.forwardEdges02_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.forwardEdges03_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.forwardEdges04_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.forwardEdges05_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.forwardEdges06_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.forward_edges_checked": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.forward_edges_target_later_tranches": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.exists_of_witnessed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.resolveAll_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.ForwardEdge.later_of_targetCheck": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm000": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm001": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm002": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm003": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm004": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm005": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm006": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm007": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm008": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm009": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm010": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm011": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm012": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm013": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm014": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm015": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm016": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm017": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm018": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm019": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm020": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm021": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm022": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm023": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm024": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm025": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm026": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm027": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm028": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm029": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm030": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm031": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm032": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm033": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm034": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm035": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm036": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm037": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm038": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm039": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm040": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm041": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm042": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm043": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm044": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm045": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm046": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm047": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm048": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm049": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm050": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm051": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm052": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm053": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm054": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm055": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm056": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.perm057": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm000": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm001": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm002": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm003": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm004": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm005": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm006": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm007": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm008": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm009": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm010": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm011": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm012": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm013": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm014": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm015": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm016": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm017": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm018": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm019": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm020": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm021": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm022": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm023": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm024": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm025": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm026": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm027": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm028": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm029": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm030": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm031": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm032": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm033": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm034": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm035": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm036": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm037": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm038": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm039": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm040": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm041": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm042": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm043": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm044": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm045": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm046": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm047": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm048": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm049": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm050": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm051": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm052": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm053": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm054": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm055": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.merge_perm056": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.codes_agree": [
+      "propext"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.codes_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.UniquenessCertificate.compact_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.CriminalCode.no_coordinate_collisions": [
+      "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "CanadianLaw.joined_m1_prefix": [
@@ -2072,7 +3834,7 @@
   "internal_occurrences": 358,
   "resolved_reference_edges": 485,
   "external_occurrences": 277,
-  "fault_catalogue_entries": 62,
+  "fault_catalogue_entries": 96,
   "m2_inventory": {
     "schedule_rows": 30,
     "m1_schedule_documents": 1,
@@ -2101,6 +3863,118 @@
   },
   "completeness_theorem": "CanadianLaw.ScheduledCoverage.section52_ab_full_document_coverage",
   "coverage_scope": "M1 plus 29 source-closed additions; 0 pending documents explicitly excluded",
-  "pdf_sha256": "7a646b185a38b57d252f51abb77dc5658d11f07346a49c1774d6012a53326c9f",
+  "m3_tranche1": {
+    "nodes": {
+      "en": 708,
+      "fr": 681
+    },
+    "references": {
+      "occurrences": {
+        "en": 307,
+        "fr": 306
+      },
+      "internal": {
+        "en": 223,
+        "fr": 223
+      },
+      "forward": {
+        "en": 220,
+        "fr": 220
+      },
+      "external": {
+        "en": 64,
+        "fr": 63
+      },
+      "unresolved": {},
+      "repealed_targets": {
+        "en": 1,
+        "fr": 1
+      },
+      "forward_by_tranche": {
+        "en": {
+          "2": 77,
+          "3": 13,
+          "4": 62,
+          "5": 34,
+          "7": 6,
+          "8": 5,
+          "9": 2,
+          "10": 11,
+          "11": 10
+        },
+        "fr": {
+          "2": 77,
+          "3": 13,
+          "4": 62,
+          "5": 34,
+          "7": 6,
+          "8": 5,
+          "9": 2,
+          "10": 11,
+          "11": 10
+        }
+      },
+      "forward_by_kind": {
+        "en": {
+          "form": 5,
+          "paragraph": 19,
+          "part": 3,
+          "section": 173,
+          "subsection": 20
+        },
+        "fr": {
+          "form": 5,
+          "paragraph": 19,
+          "part": 3,
+          "section": 173,
+          "subsection": 20
+        }
+      }
+    },
+    "definition_graph": {
+      "index_sites": {
+        "en": 518,
+        "fr": 518
+      },
+      "unscoped_index_sites": {
+        "en": 2,
+        "fr": 3
+      },
+      "term_nodes": {
+        "en-tranche-1": 127,
+        "en-tranche-2": 20,
+        "en-tranche-5": 2,
+        "en-tranche-7": 1,
+        "en-tranche-8": 1,
+        "fr-tranche-1": 136,
+        "fr-tranche-2": 20,
+        "fr-tranche-5": 2,
+        "fr-tranche-7": 1,
+        "fr-tranche-8": 1
+      },
+      "uses": 831,
+      "modes": {
+        "external": 1,
+        "mention": 12,
+        "pointer": 4,
+        "scope": 814
+      },
+      "elsewhere": 637
+    },
+    "definition_findings": {
+      "defined_but_unused": 42,
+      "used_but_undefined": 72,
+      "ungoverned_uses": 16,
+      "conditional_uses": 5,
+      "unmatched_pointers": 0,
+      "ambiguous_uses": 3,
+      "self_uses": 36,
+      "double_act_wide": 3,
+      "incorporations": 8,
+      "bilingual_term_counts": 9
+    },
+    "fault_catalogue_entries": 34
+  },
+  "pdf_sha256": "cb8075a1dbd12b490731bcee38c30c01bb87ec59eb9e7ed0874976a1bc4c6eb6",
   "reproducibility": "PASS"
 }
