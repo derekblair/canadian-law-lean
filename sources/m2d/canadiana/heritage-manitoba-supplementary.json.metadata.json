@@ -1,0 +1,13 @@
+{
+  "file": "heritage-manitoba-supplementary.json",
+  "url": "https://heritage-beta.canadiana.ca/catalogue.json?q=%22Manitoba+Supplementary%22&search_field=all_fields&per_page=100&lang=en",
+  "final_url": "https://heritage-beta.canadiana.ca/catalogue.json?q=%22Manitoba+Supplementary%22&search_field=all_fields&per_page=100&lang=en",
+  "retrieved_utc": "2026-12-10T02:46:59.572782+00:00",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 55424,
+  "sha256": "0f415901b88a2dad07865c5fa00156d1eade5db5b25dd0f3cc91ff2715787e66",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

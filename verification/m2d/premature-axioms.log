@@ -1,0 +1,1 @@
+CanadianLaw/Audit.lean:2:0: error: object file '/home/derekblair/projects/canadian-law-lean/worktrees/canadian-law-m2d/.lake/build/lib/lean/CanadianLaw/JoinedReferenceData/Chunk00.olean' of module CanadianLaw.JoinedReferenceData.Chunk00 does not exist

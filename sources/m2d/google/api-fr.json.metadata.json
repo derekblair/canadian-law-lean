@@ -1,0 +1,13 @@
+{
+  "file": "api-fr.json",
+  "url": "https://www.googleapis.com/books/v1/volumes?q=intitle%3Astatuts+revises+canada+1927&maxResults=40",
+  "final_url": "https://www.googleapis.com/books/v1/volumes?q=intitle%3Astatuts+revises+canada+1927&maxResults=40",
+  "retrieved_utc": "2026-12-10T02:46:51.934437+00:00",
+  "status": 429,
+  "content_type": "application/json; charset=UTF-8",
+  "bytes": 1306,
+  "sha256": "af45e310a64dbe31acddc7156ae2b6df63f60a5fcecf2b3c44bb897f6efe6f2e",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

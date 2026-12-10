@@ -1,0 +1,13 @@
+{
+  "file": "year1927.json",
+  "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28statutes+OR+statuts%29+AND+%28year%3A1927+OR+year%3A1928%29%29&output=json&rows=500&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator",
+  "final_url": "https://archive.org/advancedsearch.php?q=%28title%3A%28statutes+OR+statuts%29+AND+%28year%3A1927+OR+year%3A1928%29%29&output=json&rows=500&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator",
+  "retrieved_utc": "2026-12-10T02:46:10.698733+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 4470,
+  "sha256": "45e6001d0a8e0454c90226ee881e63433a692e4945aab680120e98719faba177",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

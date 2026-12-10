@@ -1,0 +1,13 @@
+{
+  "file": "form-search.html",
+  "url": "https://www.canadiana.ca/search/post",
+  "final_url": "https://www.canadiana.ca/search/?q0.0=ti%3A%22revised+statutes%22",
+  "retrieved_utc": "2026-12-10T02:45:33.655864+00:00",
+  "status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 109005,
+  "sha256": "fc1b155312faa73dc0cfa12731e452d921a58a79fa8c3b0488a59db2830ef93e",
+  "source_note": "Submitted public search form",
+  "request_method": "POST",
+  "request_body": "q=%22revised+statutes%22&field=ti&include_issues=on"
+}

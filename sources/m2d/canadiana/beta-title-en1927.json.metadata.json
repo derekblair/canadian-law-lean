@@ -1,0 +1,13 @@
+{
+  "file": "beta-title-en1927.json",
+  "url": "https://www2-beta.canadiana.ca/catalogue.json?q=%22revised+statutes%22+1927&search_field=full_title_tsim&lang=en&per_page=100",
+  "final_url": "https://www2-beta.canadiana.ca/catalogue.json?q=%22revised+statutes%22+1927&search_field=full_title_tsim&lang=en&per_page=100",
+  "retrieved_utc": "2026-12-10T02:46:29.237302+00:00",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 2897,
+  "sha256": "2722798770ef61ae20cbc16074c6284f27d9f8910e1645bd091a8d583ea976e8",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

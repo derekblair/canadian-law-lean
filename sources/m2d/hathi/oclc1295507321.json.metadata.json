@@ -1,0 +1,13 @@
+{
+  "file": "oclc1295507321.json",
+  "url": "https://catalog.hathitrust.org/api/volumes/full/oclc/1295507321.json",
+  "final_url": "https://catalog.hathitrust.org/api/volumes/full/oclc/1295507321.json",
+  "retrieved_utc": "2026-12-10T02:47:28.447180+00:00",
+  "status": 403,
+  "content_type": "text/html; charset=iso-8859-1",
+  "bytes": 905,
+  "sha256": "32db1f7c8c4b320b0e8ada02ed0708a6ec76a65843814c0ce3046646d7df0211",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

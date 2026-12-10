@@ -1,0 +1,13 @@
+{
+  "file": "oclc1295507321.js",
+  "url": "https://books.google.com/books?jscmd=viewapi&bibkeys=OCLC:1295507321",
+  "final_url": "https://books.google.com/books?jscmd=viewapi&bibkeys=OCLC:1295507321",
+  "retrieved_utc": "2026-12-10T02:47:18.375917+00:00",
+  "status": 200,
+  "content_type": "application/javascript; charset=UTF-8",
+  "bytes": 542,
+  "sha256": "bb1ef99138c3646c98dcd2aeda695073bdbbfb095874ddfee32e542ac352ad36",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

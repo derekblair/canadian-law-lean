@@ -1,0 +1,13 @@
+{
+  "file": "manitoba.json",
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28Manitoba%29+AND+%28title%3A%28supplementary%29+OR+title%3A%28dispositions%29%29&output=json&rows=500&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator",
+  "final_url": "https://archive.org/advancedsearch.php?q=title%3A%28Manitoba%29+AND+%28title%3A%28supplementary%29+OR+title%3A%28dispositions%29%29&output=json&rows=500&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator",
+  "retrieved_utc": "2026-12-10T02:46:10.698340+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 24814,
+  "sha256": "8e461b1e2f1a29755c9f7129d0371e76f3237e16f26723ca27f0ed19b821a45c",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

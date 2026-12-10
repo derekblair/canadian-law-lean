@@ -1,0 +1,13 @@
+{
+  "file": "heritage-supplementary-results.html",
+  "url": "https://heritage-beta.canadiana.ca/catalogue?q=%22Manitoba+Supplementary%22&search_field=all_fields&per_page=100&lang=en",
+  "final_url": "https://heritage-beta.canadiana.ca/catalogue?q=%22Manitoba+Supplementary%22&search_field=all_fields&per_page=100&lang=en",
+  "retrieved_utc": "2026-12-10T02:47:27.410093+00:00",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 99614,
+  "sha256": "e7b71a924ac86b99912cc33e6732c43df6ee59fcea8bae478e06c170d7feeaa6",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

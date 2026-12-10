@@ -1,0 +1,13 @@
+{
+  "file": "publications-search.html",
+  "url": "https://publications.gc.ca/site/eng/search/search.html",
+  "final_url": "https://publications.gc.ca/site/eng/search/search.html",
+  "retrieved_utc": "2026-12-10T02:46:52.982212+00:00",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 177634,
+  "sha256": "f707f44bdcb80f7e968be60fea017ef3f0abfb70256b13a06a5b31b3b0e2cb9d",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

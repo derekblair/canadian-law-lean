@@ -1,0 +1,13 @@
+{
+  "file": "OL21831123M.json",
+  "url": "https://openlibrary.org/books/OL21831123M.json",
+  "final_url": "https://openlibrary.org/books/OL21831123M.json",
+  "retrieved_utc": "2026-12-10T02:47:42.186346+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "bytes": 658,
+  "sha256": "f1fd5f66238f4408729f83b4af57588773e861fa2fa43daf8f2f6332d5bddeca",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

@@ -1,0 +1,13 @@
+{
+  "file": "publications-revised-page2.html",
+  "url": "https://publications.gc.ca/site/eng/search/search.html?ast=%22revised+statutes%22&page=2",
+  "final_url": "https://publications.gc.ca/site/eng/search/search.html?ast=%22revised+statutes%22&page=2",
+  "retrieved_utc": "2026-12-10T02:47:53.913622+00:00",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 195120,
+  "sha256": "f49d273d6b383d0f3a75267599d80db3d801e90d37899e6b4fe849d8926eee15",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

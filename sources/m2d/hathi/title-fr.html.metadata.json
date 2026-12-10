@@ -1,0 +1,13 @@
+{
+  "file": "title-fr.html",
+  "url": "https://catalog.hathitrust.org/Search/Home?lookfor=statuts+revises+canada+1927&type=all&inst=",
+  "final_url": "https://catalog.hathitrust.org/Search/Home?lookfor=statuts+revises+canada+1927&type=all&inst=",
+  "retrieved_utc": "2026-12-10T02:46:24.106318+00:00",
+  "status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 5383,
+  "sha256": "584f1028fb3268c781a2a0a0e2b59ed54f5f009b18a79709c93d43452818238c",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}

@@ -1,0 +1,13 @@
+{
+  "file": "beta-supplementaires.json",
+  "url": "https://www2-beta.canadiana.ca/catalogue.json?q=%22dispositions+suppl%C3%A9mentaires%22+Manitoba&search_field=all_fields&lang=en&per_page=100",
+  "final_url": "https://www2-beta.canadiana.ca/catalogue.json?q=%22dispositions+suppl%C3%A9mentaires%22+Manitoba&search_field=all_fields&lang=en&per_page=100",
+  "retrieved_utc": "2026-12-10T02:46:16.286137+00:00",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 57079,
+  "sha256": "6a43b6204791fdec1d425f8051aea6696a25823337aa938c1711a51a8c107703",
+  "source_note": "Catalogue/access finding; statutory contents not yet reviewed",
+  "request_method": "GET",
+  "request_body": null
+}
