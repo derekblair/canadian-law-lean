@@ -1,0 +1,446 @@
+{
+  "scope": "Final owned package; common joined extractor run in isolated output directory. No shared generated files altered.",
+  "documents": {
+    "OntarioBoundaryAct1889": {
+      "nodes": 13,
+      "by_language": {
+        "en": 13
+      },
+      "by_status": {
+        "inForce": 13
+      }
+    },
+    "CA1930": {
+      "nodes": 711,
+      "by_language": {
+        "en": 357,
+        "fr": 354
+      },
+      "by_status": {
+        "inForce": 711
+      }
+    },
+    "NewfoundlandAct1949": {
+      "nodes": 248,
+      "by_language": {
+        "en": 233,
+        "fr": 15
+      },
+      "by_status": {
+        "inForce": 247,
+        "spent": 1
+      }
+    }
+  },
+  "joined_new_nodes_scanned": 1624,
+  "joined_internal": 562,
+  "joined_internal_pairs": 982,
+  "joined_external": 274,
+  "unresolved": 0,
+  "unclassified": 0,
+  "owned_internal": 179,
+  "owned_external": 177,
+  "validation": [
+    "Finalnodehashes",
+    "Act-qualifiedkeyuniqueness",
+    "Same-languageparentclosure",
+    "50NewfoundlandTerms",
+    "12annualgrantamounts",
+    "7electoraldivisions",
+    "Completefouragreementnumberranges",
+    "OriginalScheduleTextcoverageexceptintentional1961para7replacements",
+    "Reference-spans-and-target-identities",
+    "IndependentreadingofthegenericBRNreferenceedges",
+    "Bilingual1930Indian-reservepreceding-clausereferencespointtoMB11/AB10/SK10; incorporated1924agreementparagraphsremainexternal",
+    "Complete numbered Newfoundland Term citation scan: seven newly recorded occurrences/twelve targets, plus existing narrower33(j) target",
+    "Eight nested/self Newfoundland paragraph occurrences checked for exact scoped target",
+    "All sixteen CA1930 clause keyword occurrences reviewed: six1924externalclause3, sixpreviousIndianreserveclauses, twoBCself9, twoBCforegoing1–13 plus their bilingual source scope",
+    "Capitalized Term/Terms and bilingual clause token audit: every candidate resolved, externally classified, or explicitly excluded as a printed heading.",
+    "Bilingual whole-earlier CA1930 agreement references include retained inserted Alberta19a and Saskatchewan20A; park-only references resolve only to Saskatchewan14–16 or BritishColumbia14–19.",
+    "NL6(2) and24(2)(a) local foregoing phrases resolve to their own paragraphs; NL34(d) resolves to34(a)–(c).",
+    "Named Newfoundland Terms of Union references outside numbered Terms resolve to the schedule; French3(2) targets only the limited French structural container.",
+    "NL24(2) following conditions is explicitly excluded as a parent-child introduction; earlier negotiation phrases in schedule preamble are excluded, while the final terms hereinafter set forth resolve to the enacted schedule."
+  ],
+  "explicit_newfoundland_term_references": [
+    {
+      "source_key": "NewfoundlandAct1949/term/22/6",
+      "quote": "Terms eleven, twelve, thirteen and eighteen",
+      "target_keys": [
+        "NewfoundlandAct1949/term/11",
+        "NewfoundlandAct1949/term/12",
+        "NewfoundlandAct1949/term/13",
+        "NewfoundlandAct1949/term/18"
+      ]
+    },
+    {
+      "source_key": "NewfoundlandAct1949/term/24/1",
+      "quote": "Term twenty-five",
+      "target_keys": [
+        "NewfoundlandAct1949/term/25"
+      ]
+    },
+    {
+      "source_key": "NewfoundlandAct1949/term/25/2",
+      "quote": "Term thirty-one",
+      "target_keys": [
+        "NewfoundlandAct1949/term/31"
+      ]
+    },
+    {
+      "source_key": "NewfoundlandAct1949/term/25/2",
+      "quote": "Term thirty-three",
+      "target_keys": [
+        "NewfoundlandAct1949/term/33"
+      ]
+    },
+    {
+      "source_key": "NewfoundlandAct1949/term/27/5",
+      "quote": "Term twenty-six",
+      "target_keys": [
+        "NewfoundlandAct1949/term/26"
+      ]
+    },
+    {
+      "source_key": "NewfoundlandAct1949/term/33/j",
+      "quote": "Term thirty-four",
+      "target_keys": [
+        "NewfoundlandAct1949/term/34"
+      ]
+    },
+    {
+      "source_key": "NewfoundlandAct1949/term/40",
+      "quote": "Terms thirty-eight, forty-one, and forty-two",
+      "target_keys": [
+        "NewfoundlandAct1949/term/38",
+        "NewfoundlandAct1949/term/41",
+        "NewfoundlandAct1949/term/42"
+      ]
+    }
+  ],
+  "reviewed_anaphoric_references": [
+    {
+      "source_key": "CA1930/schedule/1/24",
+      "language": "en",
+      "quote": "The foregoing provisions of this agreement",
+      "target_keys": [
+        "CA1930/schedule/1/1",
+        "CA1930/schedule/1/2",
+        "CA1930/schedule/1/3",
+        "CA1930/schedule/1/4",
+        "CA1930/schedule/1/5",
+        "CA1930/schedule/1/6",
+        "CA1930/schedule/1/7",
+        "CA1930/schedule/1/8",
+        "CA1930/schedule/1/9",
+        "CA1930/schedule/1/10",
+        "CA1930/schedule/1/11",
+        "CA1930/schedule/1/12",
+        "CA1930/schedule/1/13",
+        "CA1930/schedule/1/14",
+        "CA1930/schedule/1/15",
+        "CA1930/schedule/1/16",
+        "CA1930/schedule/1/17",
+        "CA1930/schedule/1/18",
+        "CA1930/schedule/1/19",
+        "CA1930/schedule/1/20",
+        "CA1930/schedule/1/21",
+        "CA1930/schedule/1/22",
+        "CA1930/schedule/1/23"
+      ]
+    },
+    {
+      "source_key": "CA1930/schedule/2/24",
+      "language": "en",
+      "quote": "The foregoing provisions of this agreement",
+      "target_keys": [
+        "CA1930/schedule/2/1",
+        "CA1930/schedule/2/2",
+        "CA1930/schedule/2/3",
+        "CA1930/schedule/2/4",
+        "CA1930/schedule/2/5",
+        "CA1930/schedule/2/6",
+        "CA1930/schedule/2/7",
+        "CA1930/schedule/2/8",
+        "CA1930/schedule/2/9",
+        "CA1930/schedule/2/10",
+        "CA1930/schedule/2/11",
+        "CA1930/schedule/2/12",
+        "CA1930/schedule/2/13",
+        "CA1930/schedule/2/14",
+        "CA1930/schedule/2/15",
+        "CA1930/schedule/2/16",
+        "CA1930/schedule/2/17",
+        "CA1930/schedule/2/18",
+        "CA1930/schedule/2/19",
+        "CA1930/schedule/2/19a",
+        "CA1930/schedule/2/20",
+        "CA1930/schedule/2/21",
+        "CA1930/schedule/2/22",
+        "CA1930/schedule/2/23"
+      ]
+    },
+    {
+      "source_key": "CA1930/schedule/3/17",
+      "language": "en",
+      "quote": "the foregoing provisions of this agreement on the subject of parks",
+      "target_keys": [
+        "CA1930/schedule/3/14",
+        "CA1930/schedule/3/15",
+        "CA1930/schedule/3/16"
+      ]
+    },
+    {
+      "source_key": "CA1930/schedule/3/26",
+      "language": "en",
+      "quote": "The foregoing provisions of this agreement",
+      "target_keys": [
+        "CA1930/schedule/3/1",
+        "CA1930/schedule/3/2",
+        "CA1930/schedule/3/3",
+        "CA1930/schedule/3/4",
+        "CA1930/schedule/3/5",
+        "CA1930/schedule/3/6",
+        "CA1930/schedule/3/7",
+        "CA1930/schedule/3/8",
+        "CA1930/schedule/3/9",
+        "CA1930/schedule/3/10",
+        "CA1930/schedule/3/11",
+        "CA1930/schedule/3/12",
+        "CA1930/schedule/3/13",
+        "CA1930/schedule/3/14",
+        "CA1930/schedule/3/15",
+        "CA1930/schedule/3/16",
+        "CA1930/schedule/3/17",
+        "CA1930/schedule/3/18",
+        "CA1930/schedule/3/19",
+        "CA1930/schedule/3/20",
+        "CA1930/schedule/3/20A",
+        "CA1930/schedule/3/21",
+        "CA1930/schedule/3/22",
+        "CA1930/schedule/3/23",
+        "CA1930/schedule/3/24",
+        "CA1930/schedule/3/25"
+      ]
+    },
+    {
+      "source_key": "CA1930/schedule/4/20",
+      "language": "en",
+      "quote": "the foregoing provisions of this agreement on the subject of parks",
+      "target_keys": [
+        "CA1930/schedule/4/14",
+        "CA1930/schedule/4/15",
+        "CA1930/schedule/4/16",
+        "CA1930/schedule/4/17",
+        "CA1930/schedule/4/18",
+        "CA1930/schedule/4/19"
+      ]
+    },
+    {
+      "source_key": "CA1930/schedule/4/26",
+      "language": "en",
+      "quote": "The foregoing provisions of this agreement",
+      "target_keys": [
+        "CA1930/schedule/4/1",
+        "CA1930/schedule/4/2",
+        "CA1930/schedule/4/3",
+        "CA1930/schedule/4/4",
+        "CA1930/schedule/4/5",
+        "CA1930/schedule/4/6",
+        "CA1930/schedule/4/7",
+        "CA1930/schedule/4/8",
+        "CA1930/schedule/4/9",
+        "CA1930/schedule/4/10",
+        "CA1930/schedule/4/11",
+        "CA1930/schedule/4/12",
+        "CA1930/schedule/4/13",
+        "CA1930/schedule/4/14",
+        "CA1930/schedule/4/15",
+        "CA1930/schedule/4/16",
+        "CA1930/schedule/4/17",
+        "CA1930/schedule/4/18",
+        "CA1930/schedule/4/19",
+        "CA1930/schedule/4/20",
+        "CA1930/schedule/4/21",
+        "CA1930/schedule/4/22",
+        "CA1930/schedule/4/23",
+        "CA1930/schedule/4/24",
+        "CA1930/schedule/4/25"
+      ]
+    },
+    {
+      "source_key": "NewfoundlandAct1949/term/24/2/a",
+      "language": "en",
+      "quote": "the foregoing restriction",
+      "target_keys": [
+        "NewfoundlandAct1949/term/24/2/a"
+      ]
+    },
+    {
+      "source_key": "NewfoundlandAct1949/term/34/d",
+      "language": "en",
+      "quote": "the foregoing provisions",
+      "target_keys": [
+        "NewfoundlandAct1949/term/34/a",
+        "NewfoundlandAct1949/term/34/b",
+        "NewfoundlandAct1949/term/34/c"
+      ]
+    },
+    {
+      "source_key": "NewfoundlandAct1949/term/6/2",
+      "language": "en",
+      "quote": "the foregoing",
+      "target_keys": [
+        "NewfoundlandAct1949/term/6/2"
+      ]
+    },
+    {
+      "source_key": "CA1930/schedule/1/24",
+      "language": "fr",
+      "quote": "Les dispositions précédentes de la présente convention",
+      "target_keys": [
+        "CA1930/schedule/1/1",
+        "CA1930/schedule/1/2",
+        "CA1930/schedule/1/3",
+        "CA1930/schedule/1/4",
+        "CA1930/schedule/1/5",
+        "CA1930/schedule/1/6",
+        "CA1930/schedule/1/7",
+        "CA1930/schedule/1/8",
+        "CA1930/schedule/1/9",
+        "CA1930/schedule/1/10",
+        "CA1930/schedule/1/11",
+        "CA1930/schedule/1/12",
+        "CA1930/schedule/1/13",
+        "CA1930/schedule/1/14",
+        "CA1930/schedule/1/15",
+        "CA1930/schedule/1/16",
+        "CA1930/schedule/1/17",
+        "CA1930/schedule/1/18",
+        "CA1930/schedule/1/19",
+        "CA1930/schedule/1/20",
+        "CA1930/schedule/1/21",
+        "CA1930/schedule/1/22",
+        "CA1930/schedule/1/23"
+      ]
+    },
+    {
+      "source_key": "CA1930/schedule/2/24",
+      "language": "fr",
+      "quote": "Les dispositions précédentes de la présente convention",
+      "target_keys": [
+        "CA1930/schedule/2/1",
+        "CA1930/schedule/2/2",
+        "CA1930/schedule/2/3",
+        "CA1930/schedule/2/4",
+        "CA1930/schedule/2/5",
+        "CA1930/schedule/2/6",
+        "CA1930/schedule/2/7",
+        "CA1930/schedule/2/8",
+        "CA1930/schedule/2/9",
+        "CA1930/schedule/2/10",
+        "CA1930/schedule/2/11",
+        "CA1930/schedule/2/12",
+        "CA1930/schedule/2/13",
+        "CA1930/schedule/2/14",
+        "CA1930/schedule/2/15",
+        "CA1930/schedule/2/16",
+        "CA1930/schedule/2/17",
+        "CA1930/schedule/2/18",
+        "CA1930/schedule/2/19",
+        "CA1930/schedule/2/19a",
+        "CA1930/schedule/2/20",
+        "CA1930/schedule/2/21",
+        "CA1930/schedule/2/22",
+        "CA1930/schedule/2/23"
+      ]
+    },
+    {
+      "source_key": "CA1930/schedule/3/17",
+      "language": "fr",
+      "quote": "les dispositions précédentes de la présente convention au sujet des parcs",
+      "target_keys": [
+        "CA1930/schedule/3/14",
+        "CA1930/schedule/3/15",
+        "CA1930/schedule/3/16"
+      ]
+    },
+    {
+      "source_key": "CA1930/schedule/3/26",
+      "language": "fr",
+      "quote": "Les dispositions précédentes de la présente convention",
+      "target_keys": [
+        "CA1930/schedule/3/1",
+        "CA1930/schedule/3/2",
+        "CA1930/schedule/3/3",
+        "CA1930/schedule/3/4",
+        "CA1930/schedule/3/5",
+        "CA1930/schedule/3/6",
+        "CA1930/schedule/3/7",
+        "CA1930/schedule/3/8",
+        "CA1930/schedule/3/9",
+        "CA1930/schedule/3/10",
+        "CA1930/schedule/3/11",
+        "CA1930/schedule/3/12",
+        "CA1930/schedule/3/13",
+        "CA1930/schedule/3/14",
+        "CA1930/schedule/3/15",
+        "CA1930/schedule/3/16",
+        "CA1930/schedule/3/17",
+        "CA1930/schedule/3/18",
+        "CA1930/schedule/3/19",
+        "CA1930/schedule/3/20",
+        "CA1930/schedule/3/20A",
+        "CA1930/schedule/3/21",
+        "CA1930/schedule/3/22",
+        "CA1930/schedule/3/23",
+        "CA1930/schedule/3/24",
+        "CA1930/schedule/3/25"
+      ]
+    },
+    {
+      "source_key": "CA1930/schedule/4/20",
+      "language": "fr",
+      "quote": "les dispositions précédentes de la présente convention au sujet des parcs",
+      "target_keys": [
+        "CA1930/schedule/4/14",
+        "CA1930/schedule/4/15",
+        "CA1930/schedule/4/16",
+        "CA1930/schedule/4/17",
+        "CA1930/schedule/4/18",
+        "CA1930/schedule/4/19"
+      ]
+    },
+    {
+      "source_key": "CA1930/schedule/4/26",
+      "language": "fr",
+      "quote": "Les dispositions précédentes de la présente convention",
+      "target_keys": [
+        "CA1930/schedule/4/1",
+        "CA1930/schedule/4/2",
+        "CA1930/schedule/4/3",
+        "CA1930/schedule/4/4",
+        "CA1930/schedule/4/5",
+        "CA1930/schedule/4/6",
+        "CA1930/schedule/4/7",
+        "CA1930/schedule/4/8",
+        "CA1930/schedule/4/9",
+        "CA1930/schedule/4/10",
+        "CA1930/schedule/4/11",
+        "CA1930/schedule/4/12",
+        "CA1930/schedule/4/13",
+        "CA1930/schedule/4/14",
+        "CA1930/schedule/4/15",
+        "CA1930/schedule/4/16",
+        "CA1930/schedule/4/17",
+        "CA1930/schedule/4/18",
+        "CA1930/schedule/4/19",
+        "CA1930/schedule/4/20",
+        "CA1930/schedule/4/21",
+        "CA1930/schedule/4/22",
+        "CA1930/schedule/4/23",
+        "CA1930/schedule/4/24",
+        "CA1930/schedule/4/25"
+      ]
+    }
+  ]
+}

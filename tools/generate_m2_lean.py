@@ -200,7 +200,44 @@ def render_inventory(folder, inventory, m1, tags):
         f'    additionalClosedActs.length = {closed_count} ∧ pendingScheduleActs.length = {pending_count} := by decide', '',
     ]
     if pending_count:
-        lines += ['theorem full_schedule_document_coverage_not_claimed : pendingScheduleActs ≠ [] := by decide', '']
+        closed_items = [str(d['schedule_item']) for d in inventory if d['closure_state'] != 'pending']
+        pending_items = [str(d['schedule_item']) for d in inventory if d['closure_state'] == 'pending']
+        lines += [
+            '/-- Exact scheduled subset, independently visible in the theorem statement. -/',
+            'theorem exact_closed_schedule_rows :',
+            '    (scheduleDocuments.filter (fun d => d.closure != .pending)).map ScheduleDocument.item =',
+            '      ' + lean_list(closed_items) + ' := by decide +kernel', '',
+            'theorem exact_pending_schedule_rows :',
+            '    (scheduleDocuments.filter (fun d => d.closure == .pending)).map ScheduleDocument.item =',
+            '      ' + lean_list(pending_items) + ' := by decide +kernel', '',
+            '/-- The headline subset theorem names the literal included and excluded rows. -/',
+            'theorem section52_ab_exact_closed_subset_coverage :',
+            '    (scheduleDocuments.filter (fun d => d.closure != .pending)).map ScheduleDocument.item =',
+            '      ' + lean_list(closed_items) + ' ∧',
+            '    (scheduleDocuments.filter (fun d => d.closure == .pending)).map ScheduleDocument.item =',
+            '      ' + lean_list(pending_items) + ' ∧',
+            '    ([Act.canadaAct1982, Act.ca1982]).all joinedEnglishRootActs.contains = true ∧',
+            '    closedScheduleActs.all joinedEnglishRootActs.contains = true ∧',
+            '    joinedCorpus.toList.all (fun p => includedActs.contains p.act) = true ∧',
+            '    joinedCorpus.toList.all (fun p => !pendingScheduleActs.contains p.act) = true :=',
+            '  ⟨exact_closed_schedule_rows, exact_pending_schedule_rows, section52_ab_closed_subset_coverage⟩', '',
+            'theorem full_schedule_document_coverage_not_claimed : pendingScheduleActs ≠ [] := by decide', '',
+        ]
+    else:
+        lines += [
+            'theorem no_pending_schedule_documents : pendingScheduleActs = [] := by decide +kernel', '',
+            'theorem all_scheduled_documents_present :',
+            '    allScheduleActs.all joinedEnglishRootActs.contains = true := by decide +kernel', '',
+            '/-- Full document-identity coverage of s52(2)(a) and (b). Source closure and exhaustive',
+            'legal transcription remain external editorial judgments, not kernel conclusions. -/',
+            'theorem section52_ab_full_document_coverage :',
+            '    ([Act.canadaAct1982, Act.ca1982]).all joinedEnglishRootActs.contains = true ∧',
+            '    allScheduleActs.all joinedEnglishRootActs.contains = true ∧',
+            '    joinedCorpus.toList.all (fun p => (m1Acts ++ allScheduleActs).contains p.act) = true ∧',
+            '    pendingScheduleActs = [] := by',
+            '  refine ⟨section52_2_a_documents_present, all_scheduled_documents_present, ?_, no_pending_schedule_documents⟩',
+            '  decide +kernel', '',
+        ]
     lines += ['end CanadianLaw.ScheduledCoverage']
     write_module(folder, 'ScheduleInventory', lines)
 

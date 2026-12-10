@@ -1,4 +1,4 @@
-# M1 and M2 catalogue
+# M1, M2 and M2b catalogue
 
 | Module | Contents |
 |---|---|
@@ -26,7 +26,7 @@
 | [data/corpus.json](data/corpus.json) | Reproducible normalized provision data and status provenance. |
 | [data/references.json](data/references.json) | Exact occurrence spans, resolved target metadata, typed external mentions and per-node review register. |
 | [REFERENCE-REVIEW.md](REFERENCE-REVIEW.md) | Extraction grammar, manual classifications, completeness boundary and bilingual exceptions. |
-| [FAULTS.md](FAULTS.md) | M1 and M2 findings with source and amendment provenance. |
+| [FAULTS.md](FAULTS.md) | M1, M2 and M2b findings with source and amendment provenance. |
 | [SEMANTIC-NOTES.md](SEMANTIC-NOTES.md) | Explicit modeling assumptions and source qualifications. |
 | [paper/preprint.tex](paper/preprint.tex) | Editable preprint source. |
 | [paper/preprint.pdf](paper/preprint.pdf) | Compiled preprint. |
@@ -35,19 +35,35 @@
 Generators live under [tools/](tools/). All extraction uses the pinned local
 sources. M2 adds only source-closed scheduled enactments; pending identities remain inventory records.
 
-## M2 modules and evidence
+## Scheduled-document modules and evidence
 
 | Module or file | Contents |
 |---|---|
-| [ScheduledData](CanadianLaw/ScheduledData.lean) | 198 derived provision nodes for 20 closed additions. |
-| [JoinedCorpus](CanadianLaw/JoinedCorpus.lean) | 1,087 nodes, M1 prefix preservation, qualified keys and recorded source hashes. |
-| [ScheduleInventory](CanadianLaw/ScheduleInventory.lean) |All 30 frozen rows,20 closed additions,9 pending, finite closed-subset coverage and pending exclusion. |
+| [ScheduledData](CanadianLaw/ScheduledData.lean) | 1,624 derived provision nodes for 28 closed additions. |
+| [JoinedCorpus](CanadianLaw/JoinedCorpus.lean) | 2,513 nodes, M1 prefix preservation, qualified keys and recorded source hashes. |
+| [ScheduleInventory](CanadianLaw/ScheduleInventory.lean) |All 30 frozen rows, 28 closed additions, Manitoba pending; literal closed/pending row lists in the headline coverage theorem. |
 | [ScheduledParents](CanadianLaw/ScheduledParents.lean) |Proof-carrying parent identities, languages and Acts. |
 | [JoinedUniqueness](CanadianLaw/JoinedUniqueness.lean) |Distinct language/key coordinates over the joined corpus. |
-| [JoinedReferences](CanadianLaw/JoinedReferences.lean) | 813 checked edges and 166 typed external/pending mentions; M1 references preserved separately. |
+| [JoinedReferences](CanadianLaw/JoinedReferences.lean) | 1,651 checked edges and 367 typed external/pending mentions; M1 references preserved separately. |
 | [ScheduledSemantics](CanadianLaw/ScheduledSemantics.lean) |Source-linked retirement boundary and historical 1975 Senate arithmetic. |
 | [PIN-MANIFEST-M2.md](PIN-MANIFEST-M2.md) |Full schedule inventory, per-document language/status counts, amendment chains and pending links. |
-| [M2-SOURCE-REVIEW.md](M2-SOURCE-REVIEW.md) |Independent source/subset review and explicit legal trust boundary. |
+| [M2-SOURCE-REVIEW.md](M2-SOURCE-REVIEW.md) |Historical M2 source/subset review and explicit legal trust boundary; M2b review is separate below. |
 | [data/m2-corpus.json](data/m2-corpus.json) |Derived nodes and additional source/quotation-scope metadata. |
 | [data/m2-references.json](data/m2-references.json) |Joined occurrence spans, source contexts, target statuses and retained external reasons. |
 | [M2-FAULT-DETAILS.md](M2-FAULT-DETAILS.md) |All marked-target reference observations and finite numbering/hierarchy checks. |
+
+## M2b evidence
+
+| File | Contents |
+|---|---|
+| [M2B-COVERAGE](M2B-COVERAGE.md) | All nine follow-up document verdicts, counts and exact coverage claim. |
+| [M2B-MENTION-REVIEW](M2B-MENTION-REVIEW.md) | Every one of the original 53 pending mentions: 42 resolved, 11 individually fault-reported. |
+| [M2B-INTEGRATION-REVIEW](M2B-INTEGRATION-REVIEW.md) | Author-team source comparisons, code review and release evidence. |
+| [Prairie review](M2B-PRAIRIES-SOURCE-REVIEW.md) | Alberta/Saskatchewan bilingual transcription and Manitoba residual gaps. |
+| [Union-Order review](M2B-UNION-ORDERS-SOURCE-REVIEW.md) | Rupert's Land, British Columbia and PEI source chains. |
+| [Boundary/resource/Newfoundland review](M2B-BOUNDARY-RESOURCES-NEWFOUNDLAND-SOURCE-REVIEW.md) | Complete schedules, current amendments, authority and territorial qualifications. |
+| [Manitoba follow-up](data/m2b/manitoba-followup.md) | Sources obtained, qualified repeal problem and exact remaining links. |
+| [M2b source decisions](data/m2b/) | Reproducible transcriptions, source decisions, acquisition and mention ledgers. |
+
+The corpus and reference JSON filenames retain their M2 names because M2b extends
+the same structural layer. There is no separate parallel formal corpus.

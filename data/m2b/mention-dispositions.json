@@ -1,0 +1,898 @@
+{
+  "scope": "Exactly the 53 retained M2 occurrences; no new extraction completeness claim",
+  "baseline_commit": "01a04743",
+  "counts": {
+    "resolved": 42,
+    "fault-reported": 11
+  },
+  "occurrences": [
+    {
+      "source_key": "CA1982/schedule/10",
+      "language": "en",
+      "start": 0,
+      "end": 62,
+      "quote": "Canada (Ontario Boundary) Act, 1889, 52-53 Vict., c. 28 (U.K.)",
+      "baseline_id": "E0060",
+      "disposition": "resolved",
+      "current_id": "P_E0060",
+      "targets": [
+        {
+          "key": "OntarioBoundaryAct1889/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Ontario; retained 1889 instrument. Present boundaries also depend on the independent Ontario Boundaries Extension Act1912, its1950 amendment, and Ontario-Manitoba Boundary Act1953-54. No claim that the1889 description alone states the present boundary."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/10",
+      "language": "en",
+      "start": 65,
+      "end": 102,
+      "quote": "| Canada (Ontario Boundary) Act, 1889",
+      "baseline_id": "E0061",
+      "disposition": "resolved",
+      "current_id": "P_E0061",
+      "targets": [
+        {
+          "key": "OntarioBoundaryAct1889/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Ontario; retained 1889 instrument. Present boundaries also depend on the independent Ontario Boundaries Extension Act1912, its1950 amendment, and Ontario-Manitoba Boundary Act1953-54. No claim that the1889 description alone states the present boundary."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/12",
+      "language": "en",
+      "start": 0,
+      "end": 48,
+      "quote": "The Alberta Act, 1905, 4-5 Edw. VII, c. 3 (Can.)",
+      "baseline_id": "E0064",
+      "disposition": "resolved",
+      "current_id": "P_E0064",
+      "targets": [
+        {
+          "key": "AlbertaAct1905/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Alberta"
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/12",
+      "language": "en",
+      "start": 51,
+      "end": 64,
+      "quote": "| Alberta Act",
+      "baseline_id": "E0065",
+      "disposition": "resolved",
+      "current_id": "P_E0065",
+      "targets": [
+        {
+          "key": "AlbertaAct1905/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Alberta"
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/13",
+      "language": "en",
+      "start": 0,
+      "end": 54,
+      "quote": "The Saskatchewan Act, 1905, 4-5 Edw. VII, c. 42 (Can.)",
+      "baseline_id": "E0066",
+      "disposition": "resolved",
+      "current_id": "P_E0066",
+      "targets": [
+        {
+          "key": "SaskatchewanAct1905/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Saskatchewan"
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/13",
+      "language": "en",
+      "start": 57,
+      "end": 75,
+      "quote": "| Saskatchewan Act",
+      "baseline_id": "E0067",
+      "disposition": "resolved",
+      "current_id": "P_E0067",
+      "targets": [
+        {
+          "key": "SaskatchewanAct1905/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Saskatchewan"
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/16",
+      "language": "en",
+      "start": 0,
+      "end": 60,
+      "quote": "British North America Act, 1930, 20-21, Geo. V, c. 26 (U.K.)",
+      "baseline_id": "E0078",
+      "disposition": "resolved",
+      "current_id": "P_E0078",
+      "targets": [
+        {
+          "key": "CA1930/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/16",
+      "language": "en",
+      "start": 63,
+      "end": 72,
+      "quote": "Section 3",
+      "baseline_id": "E0079",
+      "disposition": "resolved",
+      "current_id": "P_E0079",
+      "targets": [
+        {
+          "key": "CA1930/3",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/16",
+      "language": "en",
+      "start": 127,
+      "end": 135,
+      "quote": "This Act",
+      "baseline_id": "E0080",
+      "disposition": "resolved",
+      "current_id": "P_E0080",
+      "targets": [
+        {
+          "key": "CA1930/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/16",
+      "language": "en",
+      "start": 156,
+      "end": 178,
+      "quote": "Constitution Act, 1930",
+      "baseline_id": "E0081",
+      "disposition": "resolved",
+      "current_id": "P_E0081",
+      "targets": [
+        {
+          "key": "CA1930/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/16",
+      "language": "en",
+      "start": 183,
+      "end": 205,
+      "quote": "Constitution Act, 1930",
+      "baseline_id": "E0082",
+      "disposition": "resolved",
+      "current_id": "P_E0082",
+      "targets": [
+        {
+          "key": "CA1930/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/2",
+      "language": "en",
+      "start": 0,
+      "end": 167,
+      "quote": "An Act to amend and continue the Act 32-33 Victoria chapter 3; and to establish and provide for the Government of the Province of Manitoba, 1870, 33 Vict., c. 3 (Can.)",
+      "baseline_id": "E0094",
+      "disposition": "fault-reported",
+      "current_id": "E0094",
+      "fault_id": "M2B-MENTION-E0094",
+      "reason": "Pending document excluded: Pin and compare Manitoba-specific1886/1906 revision disposition entries and transferred texts:1886 c12 s1, c47 s3, c48 s2;1906 c99 ss21–22;1927 c124 ss19–20. Official general revision authorities and bilingual current successor repeal are now pinned, but qualified1886 repeal, savings and CA1871 s6 require section-specific constitutional reconciliation, especially original31–32.; Pin and integrate direct1877 c6 s1 and1875 c49 s76 modifying clauses. Justice Table M supplies their identities but not exact clauses or complete application to the constitutional host.; Authenticate provincial1876 Manitoba39 Vict c28 in the required languages and reconcile ssI–III with original9–13 and later provincial constitutional legislation. A labelled secondary English scan, official current bilingual Legislative Assembly Act s2 and official institutional history are now pinned; they do not yet establish the complete exact constitutional transformation."
+    },
+    {
+      "source_key": "CA1982/schedule/2",
+      "language": "en",
+      "start": 170,
+      "end": 188,
+      "quote": "Manitoba Act, 1870",
+      "baseline_id": "E0095",
+      "disposition": "fault-reported",
+      "current_id": "E0095",
+      "fault_id": "M2B-MENTION-E0095",
+      "reason": "Pending document excluded: Pin and compare Manitoba-specific1886/1906 revision disposition entries and transferred texts:1886 c12 s1, c47 s3, c48 s2;1906 c99 ss21–22;1927 c124 ss19–20. Official general revision authorities and bilingual current successor repeal are now pinned, but qualified1886 repeal, savings and CA1871 s6 require section-specific constitutional reconciliation, especially original31–32.; Pin and integrate direct1877 c6 s1 and1875 c49 s76 modifying clauses. Justice Table M supplies their identities but not exact clauses or complete application to the constitutional host.; Authenticate provincial1876 Manitoba39 Vict c28 in the required languages and reconcile ssI–III with original9–13 and later provincial constitutional legislation. A labelled secondary English scan, official current bilingual Legislative Assembly Act s2 and official institutional history are now pinned; they do not yet establish the complete exact constitutional transformation."
+    },
+    {
+      "source_key": "CA1982/schedule/2/1",
+      "language": "en",
+      "start": 68,
+      "end": 86,
+      "quote": "Manitoba Act, 1870",
+      "baseline_id": "E0096",
+      "disposition": "fault-reported",
+      "current_id": "E0096",
+      "fault_id": "M2B-MENTION-E0096",
+      "reason": "Pending document excluded: Pin and compare Manitoba-specific1886/1906 revision disposition entries and transferred texts:1886 c12 s1, c47 s3, c48 s2;1906 c99 ss21–22;1927 c124 ss19–20. Official general revision authorities and bilingual current successor repeal are now pinned, but qualified1886 repeal, savings and CA1871 s6 require section-specific constitutional reconciliation, especially original31–32.; Pin and integrate direct1877 c6 s1 and1875 c49 s76 modifying clauses. Justice Table M supplies their identities but not exact clauses or complete application to the constitutional host.; Authenticate provincial1876 Manitoba39 Vict c28 in the required languages and reconcile ssI–III with original9–13 and later provincial constitutional legislation. A labelled secondary English scan, official current bilingual Legislative Assembly Act s2 and official institutional history are now pinned; they do not yet establish the complete exact constitutional transformation."
+    },
+    {
+      "source_key": "CA1982/schedule/2/2",
+      "language": "en",
+      "start": 0,
+      "end": 10,
+      "quote": "Section 20",
+      "baseline_id": "E0097",
+      "disposition": "fault-reported",
+      "current_id": "E0097",
+      "fault_id": "M2B-MENTION-E0097",
+      "reason": "Pending document excluded: Pin and compare Manitoba-specific1886/1906 revision disposition entries and transferred texts:1886 c12 s1, c47 s3, c48 s2;1906 c99 ss21–22;1927 c124 ss19–20. Official general revision authorities and bilingual current successor repeal are now pinned, but qualified1886 repeal, savings and CA1871 s6 require section-specific constitutional reconciliation, especially original31–32.; Pin and integrate direct1877 c6 s1 and1875 c49 s76 modifying clauses. Justice Table M supplies their identities but not exact clauses or complete application to the constitutional host.; Authenticate provincial1876 Manitoba39 Vict c28 in the required languages and reconcile ssI–III with original9–13 and later provincial constitutional legislation. A labelled secondary English scan, official current bilingual Legislative Assembly Act s2 and official institutional history are now pinned; they do not yet establish the complete exact constitutional transformation."
+    },
+    {
+      "source_key": "CA1982/schedule/21",
+      "language": "en",
+      "start": 0,
+      "end": 60,
+      "quote": "British North America Act, 1949, 12-13 Geo. VI, c. 22 (U.K.)",
+      "baseline_id": "E0100",
+      "disposition": "resolved",
+      "current_id": "P_E0100",
+      "targets": [
+        {
+          "key": "NewfoundlandAct1949/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Newfoundland and Labrador. Unrepealed historical arrangements retain their temporal/conditional wording; this census does not assert that initial elections, grants, transitional administration or electoral boundaries remain practically operative."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/21",
+      "language": "en",
+      "start": 63,
+      "end": 72,
+      "quote": "Section 3",
+      "baseline_id": "E0101",
+      "disposition": "resolved",
+      "current_id": "P_E0101",
+      "targets": [
+        {
+          "key": "NewfoundlandAct1949/3",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Newfoundland and Labrador. Unrepealed historical arrangements retain their temporal/conditional wording; this census does not assert that initial elections, grants, transitional administration or electoral boundaries remain practically operative."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/21",
+      "language": "en",
+      "start": 127,
+      "end": 135,
+      "quote": "This Act",
+      "baseline_id": "E0102",
+      "disposition": "resolved",
+      "current_id": "P_E0102",
+      "targets": [
+        {
+          "key": "NewfoundlandAct1949/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Newfoundland and Labrador. Unrepealed historical arrangements retain their temporal/conditional wording; this census does not assert that initial elections, grants, transitional administration or electoral boundaries remain practically operative."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/21",
+      "language": "en",
+      "start": 156,
+      "end": 172,
+      "quote": "Newfoundland Act",
+      "baseline_id": "E0103",
+      "disposition": "resolved",
+      "current_id": "P_E0103",
+      "targets": [
+        {
+          "key": "NewfoundlandAct1949/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Newfoundland and Labrador. Unrepealed historical arrangements retain their temporal/conditional wording; this census does not assert that initial elections, grants, transitional administration or electoral boundaries remain practically operative."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/21",
+      "language": "en",
+      "start": 177,
+      "end": 193,
+      "quote": "Newfoundland Act",
+      "baseline_id": "E0104",
+      "disposition": "resolved",
+      "current_id": "P_E0104",
+      "targets": [
+        {
+          "key": "NewfoundlandAct1949/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Newfoundland and Labrador. Unrepealed historical arrangements retain their temporal/conditional wording; this census does not assert that initial elections, grants, transitional administration or electoral boundaries remain practically operative."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/3",
+      "language": "en",
+      "start": 0,
+      "end": 136,
+      "quote": "Order of Her Majesty in Council admitting Rupert’s Land and the North-Western Territory into the Union, dated the 23rd day of June, 1870",
+      "baseline_id": "E0138",
+      "disposition": "resolved",
+      "current_id": "P_E0138",
+      "targets": [
+        {
+          "key": "RupertLandOrder1870/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/3",
+      "language": "en",
+      "start": 139,
+      "end": 188,
+      "quote": "| Rupert’s Land and North-Western Territory Order",
+      "baseline_id": "E0139",
+      "disposition": "resolved",
+      "current_id": "P_E0139",
+      "targets": [
+        {
+          "key": "RupertLandOrder1870/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/4",
+      "language": "en",
+      "start": 0,
+      "end": 107,
+      "quote": "Order of Her Majesty in Council admitting British Columbia into the Union, dated the 16th day of May, 1871.",
+      "baseline_id": "E0145",
+      "disposition": "resolved",
+      "current_id": "P_E0145",
+      "targets": [
+        {
+          "key": "BritishColumbiaTerms1871/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/4",
+      "language": "en",
+      "start": 110,
+      "end": 143,
+      "quote": "| British Columbia Terms of Union",
+      "baseline_id": "E0146",
+      "disposition": "resolved",
+      "current_id": "P_E0146",
+      "targets": [
+        {
+          "key": "BritishColumbiaTerms1871/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/6",
+      "language": "en",
+      "start": 0,
+      "end": 112,
+      "quote": "Order of Her Majesty in Council admitting Prince Edward Island into the Union, dated the 26th day of June, 1873.",
+      "baseline_id": "E0152",
+      "disposition": "resolved",
+      "current_id": "P_E0152",
+      "targets": [
+        {
+          "key": "PrinceEdwardIslandTerms1873/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/6",
+      "language": "en",
+      "start": 115,
+      "end": 152,
+      "quote": "| Prince Edward Island Terms of Union",
+      "baseline_id": "E0153",
+      "disposition": "resolved",
+      "current_id": "P_E0153",
+      "targets": [
+        {
+          "key": "PrinceEdwardIslandTerms1873/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/10",
+      "language": "fr",
+      "start": 0,
+      "end": 70,
+      "quote": "Acte du Canada (limites d’Ontario) 1889, 52-53 Victoria, c. 28 (R.-U.)",
+      "baseline_id": "E0183",
+      "disposition": "resolved",
+      "current_id": "P_E0183",
+      "targets": [
+        {
+          "key": "OntarioBoundaryAct1889/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Ontario; retained 1889 instrument. Present boundaries also depend on the independent Ontario Boundaries Extension Act1912, its1950 amendment, and Ontario-Manitoba Boundary Act1953-54. No claim that the1889 description alone states the present boundary."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/10",
+      "language": "fr",
+      "start": 73,
+      "end": 126,
+      "quote": "| Loi de 1889 sur le Canada (frontières de l’Ontario)",
+      "baseline_id": "E0184",
+      "disposition": "resolved",
+      "current_id": "P_E0184",
+      "targets": [
+        {
+          "key": "OntarioBoundaryAct1889/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Ontario; retained 1889 instrument. Present boundaries also depend on the independent Ontario Boundaries Extension Act1912, its1950 amendment, and Ontario-Manitoba Boundary Act1953-54. No claim that the1889 description alone states the present boundary."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/12",
+      "language": "fr",
+      "start": 0,
+      "end": 55,
+      "quote": "Acte de l’Alberta, 1905, 4-5 Édouard VII, c. 3 (Canada)",
+      "baseline_id": "E0187",
+      "disposition": "resolved",
+      "current_id": "P_E0187",
+      "targets": [
+        {
+          "key": "AlbertaAct1905/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Alberta"
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/12",
+      "language": "fr",
+      "start": 58,
+      "end": 77,
+      "quote": "| Loi sur l’Alberta",
+      "baseline_id": "E0188",
+      "disposition": "resolved",
+      "current_id": "P_E0188",
+      "targets": [
+        {
+          "key": "AlbertaAct1905/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Alberta"
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/13",
+      "language": "fr",
+      "start": 0,
+      "end": 62,
+      "quote": "Acte de la Saskatchewan, 1905, 4-5 Édouard VII, c. 42 (Canada)",
+      "baseline_id": "E0189",
+      "disposition": "resolved",
+      "current_id": "P_E0189",
+      "targets": [
+        {
+          "key": "SaskatchewanAct1905/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Saskatchewan"
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/13",
+      "language": "fr",
+      "start": 65,
+      "end": 90,
+      "quote": "| Loi sur la Saskatchewan",
+      "baseline_id": "E0190",
+      "disposition": "resolved",
+      "current_id": "P_E0190",
+      "targets": [
+        {
+          "key": "SaskatchewanAct1905/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Saskatchewan"
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/16",
+      "language": "fr",
+      "start": 0,
+      "end": 75,
+      "quote": "Acte de l’Amérique du Nord britannique, 1930, 20-21 George V, c. 26 (R.-U.)",
+      "baseline_id": "E0199",
+      "disposition": "resolved",
+      "current_id": "P_E0199",
+      "targets": [
+        {
+          "key": "CA1930/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/16",
+      "language": "fr",
+      "start": 80,
+      "end": 89,
+      "quote": "article 3",
+      "baseline_id": "E0200",
+      "disposition": "resolved",
+      "current_id": "P_E0200",
+      "targets": [
+        {
+          "key": "CA1930/3",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/16",
+      "language": "fr",
+      "start": 149,
+      "end": 178,
+      "quote": "Loi constitutionnelle de 1930",
+      "baseline_id": "E0201",
+      "disposition": "resolved",
+      "current_id": "P_E0201",
+      "targets": [
+        {
+          "key": "CA1930/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/16",
+      "language": "fr",
+      "start": 184,
+      "end": 213,
+      "quote": "Loi constitutionnelle de 1930",
+      "baseline_id": "E0202",
+      "disposition": "resolved",
+      "current_id": "P_E0202",
+      "targets": [
+        {
+          "key": "CA1930/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/2",
+      "language": "fr",
+      "start": 0,
+      "end": 198,
+      "quote": "Acte pour amender et continuer l’acte trente-deux et trente-trois Victoria, chapitre trois, et pour établir et constituer le gouvernement de la province du Manitoba, 1870, 33 Victoria, c. 3 (Canada)",
+      "baseline_id": "E0213",
+      "disposition": "fault-reported",
+      "current_id": "E0213",
+      "fault_id": "M2B-MENTION-E0213",
+      "reason": "Pending document excluded: Pin and compare Manitoba-specific1886/1906 revision disposition entries and transferred texts:1886 c12 s1, c47 s3, c48 s2;1906 c99 ss21–22;1927 c124 ss19–20. Official general revision authorities and bilingual current successor repeal are now pinned, but qualified1886 repeal, savings and CA1871 s6 require section-specific constitutional reconciliation, especially original31–32.; Pin and integrate direct1877 c6 s1 and1875 c49 s76 modifying clauses. Justice Table M supplies their identities but not exact clauses or complete application to the constitutional host.; Authenticate provincial1876 Manitoba39 Vict c28 in the required languages and reconcile ssI–III with original9–13 and later provincial constitutional legislation. A labelled secondary English scan, official current bilingual Legislative Assembly Act s2 and official institutional history are now pinned; they do not yet establish the complete exact constitutional transformation."
+    },
+    {
+      "source_key": "CA1982/schedule/2",
+      "language": "fr",
+      "start": 201,
+      "end": 228,
+      "quote": "Loi de 1870 sur le Manitoba",
+      "baseline_id": "E0214",
+      "disposition": "fault-reported",
+      "current_id": "E0214",
+      "fault_id": "M2B-MENTION-E0214",
+      "reason": "Pending document excluded: Pin and compare Manitoba-specific1886/1906 revision disposition entries and transferred texts:1886 c12 s1, c47 s3, c48 s2;1906 c99 ss21–22;1927 c124 ss19–20. Official general revision authorities and bilingual current successor repeal are now pinned, but qualified1886 repeal, savings and CA1871 s6 require section-specific constitutional reconciliation, especially original31–32.; Pin and integrate direct1877 c6 s1 and1875 c49 s76 modifying clauses. Justice Table M supplies their identities but not exact clauses or complete application to the constitutional host.; Authenticate provincial1876 Manitoba39 Vict c28 in the required languages and reconcile ssI–III with original9–13 and later provincial constitutional legislation. A labelled secondary English scan, official current bilingual Legislative Assembly Act s2 and official institutional history are now pinned; they do not yet establish the complete exact constitutional transformation."
+    },
+    {
+      "source_key": "CA1982/schedule/2/1",
+      "language": "fr",
+      "start": 60,
+      "end": 87,
+      "quote": "Loi de 1870 sur le Manitoba",
+      "baseline_id": "E0215",
+      "disposition": "fault-reported",
+      "current_id": "E0215",
+      "fault_id": "M2B-MENTION-E0215",
+      "reason": "Pending document excluded: Pin and compare Manitoba-specific1886/1906 revision disposition entries and transferred texts:1886 c12 s1, c47 s3, c48 s2;1906 c99 ss21–22;1927 c124 ss19–20. Official general revision authorities and bilingual current successor repeal are now pinned, but qualified1886 repeal, savings and CA1871 s6 require section-specific constitutional reconciliation, especially original31–32.; Pin and integrate direct1877 c6 s1 and1875 c49 s76 modifying clauses. Justice Table M supplies their identities but not exact clauses or complete application to the constitutional host.; Authenticate provincial1876 Manitoba39 Vict c28 in the required languages and reconcile ssI–III with original9–13 and later provincial constitutional legislation. A labelled secondary English scan, official current bilingual Legislative Assembly Act s2 and official institutional history are now pinned; they do not yet establish the complete exact constitutional transformation."
+    },
+    {
+      "source_key": "CA1982/schedule/2/2",
+      "language": "fr",
+      "start": 2,
+      "end": 12,
+      "quote": "article 20",
+      "baseline_id": "E0216",
+      "disposition": "fault-reported",
+      "current_id": "E0216",
+      "fault_id": "M2B-MENTION-E0216",
+      "reason": "Pending document excluded: Pin and compare Manitoba-specific1886/1906 revision disposition entries and transferred texts:1886 c12 s1, c47 s3, c48 s2;1906 c99 ss21–22;1927 c124 ss19–20. Official general revision authorities and bilingual current successor repeal are now pinned, but qualified1886 repeal, savings and CA1871 s6 require section-specific constitutional reconciliation, especially original31–32.; Pin and integrate direct1877 c6 s1 and1875 c49 s76 modifying clauses. Justice Table M supplies their identities but not exact clauses or complete application to the constitutional host.; Authenticate provincial1876 Manitoba39 Vict c28 in the required languages and reconcile ssI–III with original9–13 and later provincial constitutional legislation. A labelled secondary English scan, official current bilingual Legislative Assembly Act s2 and official institutional history are now pinned; they do not yet establish the complete exact constitutional transformation."
+    },
+    {
+      "source_key": "CA1982/schedule/21",
+      "language": "fr",
+      "start": 0,
+      "end": 76,
+      "quote": "Acte de l’Amérique du Nord britannique, 1949, 12-13 George VI, c. 22 (R.-U.)",
+      "baseline_id": "E0219",
+      "disposition": "resolved",
+      "current_id": "P_E0219",
+      "targets": [
+        {
+          "key": "NewfoundlandAct1949/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Newfoundland and Labrador. Unrepealed historical arrangements retain their temporal/conditional wording; this census does not assert that initial elections, grants, transitional administration or electoral boundaries remain practically operative."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/21",
+      "language": "fr",
+      "start": 81,
+      "end": 90,
+      "quote": "article 3",
+      "baseline_id": "E0220",
+      "disposition": "resolved",
+      "current_id": "P_E0220",
+      "targets": [
+        {
+          "key": "NewfoundlandAct1949/3",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Newfoundland and Labrador. Unrepealed historical arrangements retain their temporal/conditional wording; this census does not assert that initial elections, grants, transitional administration or electoral boundaries remain practically operative."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/21",
+      "language": "fr",
+      "start": 150,
+      "end": 169,
+      "quote": "Loi sur Terre-Neuve",
+      "baseline_id": "E0221",
+      "disposition": "resolved",
+      "current_id": "P_E0221",
+      "targets": [
+        {
+          "key": "NewfoundlandAct1949/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Newfoundland and Labrador. Unrepealed historical arrangements retain their temporal/conditional wording; this census does not assert that initial elections, grants, transitional administration or electoral boundaries remain practically operative."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/21",
+      "language": "fr",
+      "start": 175,
+      "end": 194,
+      "quote": "Loi sur Terre-Neuve",
+      "baseline_id": "E0222",
+      "disposition": "resolved",
+      "current_id": "P_E0222",
+      "targets": [
+        {
+          "key": "NewfoundlandAct1949/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Newfoundland and Labrador. Unrepealed historical arrangements retain their temporal/conditional wording; this census does not assert that initial elections, grants, transitional administration or electoral boundaries remain practically operative."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/3",
+      "language": "fr",
+      "start": 0,
+      "end": 116,
+      "quote": "Arrêté en conseil de Sa Majesté admettant la Terre de Rupert et le territoire du Nord-Ouest, en date du 23 juin 1870",
+      "baseline_id": "E0256",
+      "disposition": "resolved",
+      "current_id": "P_E0256",
+      "targets": [
+        {
+          "key": "RupertLandOrder1870/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/3",
+      "language": "fr",
+      "start": 119,
+      "end": 192,
+      "quote": "| Décret en conseil sur la Terre de Rupert et le territoire du Nord-Ouest",
+      "baseline_id": "E0257",
+      "disposition": "resolved",
+      "current_id": "P_E0257",
+      "targets": [
+        {
+          "key": "RupertLandOrder1870/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/4",
+      "language": "fr",
+      "start": 0,
+      "end": 89,
+      "quote": "Arrêté en conseil de Sa Majesté admettant la Colombie-Britannique, en date du 16 mai 1871",
+      "baseline_id": "E0262",
+      "disposition": "resolved",
+      "current_id": "P_E0262",
+      "targets": [
+        {
+          "key": "BritishColumbiaTerms1871/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/4",
+      "language": "fr",
+      "start": 92,
+      "end": 145,
+      "quote": "| Conditions de l’adhésion de la Colombie-Britannique",
+      "baseline_id": "E0263",
+      "disposition": "resolved",
+      "current_id": "P_E0263",
+      "targets": [
+        {
+          "key": "BritishColumbiaTerms1871/act",
+          "language": "en",
+          "status": "inForce",
+          "territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/6",
+      "language": "fr",
+      "start": 0,
+      "end": 90,
+      "quote": "Arrêté en conseil de Sa Majesté admettant l’Île-du-Prince-Édouard, en date du 26 juin 1873",
+      "baseline_id": "E0268",
+      "disposition": "resolved",
+      "current_id": "P_E0268",
+      "targets": [
+        {
+          "key": "PrinceEdwardIslandTerms1873/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1982/schedule/6",
+      "language": "fr",
+      "start": 93,
+      "end": 146,
+      "quote": "| Conditions de l’adhésion de l’Île-du-Prince-Édouard",
+      "baseline_id": "E0269",
+      "disposition": "resolved",
+      "current_id": "P_E0269",
+      "targets": [
+        {
+          "key": "PrinceEdwardIslandTerms1873/act",
+          "language": "fr",
+          "status": "inForce",
+          "territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
+        }
+      ]
+    },
+    {
+      "source_key": "CA1871/5",
+      "language": "en",
+      "start": 206,
+      "end": 224,
+      "quote": "Manitoba Act, 1870",
+      "baseline_id": "M2E0003",
+      "disposition": "fault-reported",
+      "current_id": "M2E0021",
+      "fault_id": "M2B-MENTION-M2E0003",
+      "reason": "Named Manitoba founding Act, schedule row 2. Unclosed document identities: ManitobaAct1870; see current inventory missing_links."
+    },
+    {
+      "source_key": "CA1871/6",
+      "language": "en",
+      "start": 135,
+      "end": 180,
+      "quote": "the last-mentioned Act of the said Parliament",
+      "baseline_id": "M2E0004",
+      "disposition": "fault-reported",
+      "current_id": "M2E0022",
+      "fault_id": "M2B-MENTION-M2E0004",
+      "reason": "The second Act named in CA1871s5 is ManitobaAct1870. Unclosed document identities: ManitobaAct1870; see current inventory missing_links."
+    },
+    {
+      "source_key": "CA1907/1/3",
+      "language": "en",
+      "start": 228,
+      "end": 265,
+      "quote": "the Acts establishing those provinces",
+      "baseline_id": "M2E0007",
+      "disposition": "fault-reported",
+      "current_id": "M2E0025",
+      "fault_id": "M2B-MENTION-M2E0007",
+      "reason": "Context names Manitoba, Saskatchewan and Alberta; the reference is to all three founding Acts. Unclosed document identities: ManitobaAct1870; see current inventory missing_links."
+    }
+  ]
+}

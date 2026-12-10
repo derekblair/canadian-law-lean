@@ -1,0 +1,9 @@
+{
+  "observed_utc": "2026-12-10T00:05:13.088008+00:00",
+  "exit_code": 143,
+  "last_completed_jobs": 31,
+  "total_jobs": 54,
+  "lean_error_reported": false,
+  "all_lean_children_gone_when_checked": true,
+  "interpretation": "Execution ended by SIGTERM before build completion; cause not established. This attempt is not counted as a passing clean build. A corrected reference graph will receive a new clean release gate under a persistent runner."
+}

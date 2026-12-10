@@ -1,26 +1,36 @@
 # Canadian constitutional law in Lean 4
 
-The current corpus combines M1 with **20 audited additional scheduled documents**:
-**1,087 provision/version and structural nodes across 23 document identities**.
-All 30 rows of the Constitution Act, 1982 schedule are inventoried; **nine remain
-pending and are explicitly excluded from the completeness claim**. M2 texts are
-labelled **DERIVED consolidations**, backed by official historical bases and
-individually provenanced amendment/repeal chains. They are not represented as
-Justice Laws current consolidations.
+M2b closes **eight of the nine previously pending documents**. The current corpus
+contains **2,513 provision/version and structural nodes across 31 document
+identities**: 889 unchanged M1 nodes and 1,624 nodes from 28 additional scheduled
+documents. All 30 schedule rows are inventoried; **Manitoba Act, 1870 remains
+pending**, with its precise source and constitutional-reconciliation gaps recorded.
 
-The joined reference layer contains **659 extracted occurrences and 813 checked
-target edges**, including 142 former M1 external mentions promoted through their
-schedule rows. It retains 166 typed external/pending mentions with reasons.
-The coverage theorem is
-`CanadianLaw.ScheduledCoverage.section52_ab_closed_subset_coverage`:
-M1 and closed-document roots are present, every joined node belongs to that scope,
-and pending documents contribute no nodes. Source completeness and interpretation
-remain external editorial judgments.
+Texts added after M1 are labelled **DERIVED consolidations**, with pinned sources,
+amendment chains, language authority and editorial status qualifications. They
+are not presented as Justice Laws current consolidations. The eight new closures
+and all nine verdicts appear in [M2B-COVERAGE.md](M2B-COVERAGE.md).
 
-See [PIN-MANIFEST-M2.md](PIN-MANIFEST-M2.md), [M2-SOURCE-REVIEW.md](M2-SOURCE-REVIEW.md),
-[M2-REFERENCE-REVIEW.md](M2-REFERENCE-REVIEW.md), and
-[M2-FAULT-DETAILS.md](M2-FAULT-DETAILS.md) for the full inventory and qualifications.
-The following M1 results remain preserved as an exact corpus prefix.
+The joined reference layer contains **1,104 occurrences and 1,651 checked target
+edges**, including 184 former M1 external mentions promoted through their schedule
+rows. It retains 367 typed external mentions, including 13 pending-document
+mentions. Of the **53 original M2 pending occurrences**, **42 resolve and 11 have
+individual fault records** in [M2B-MENTION-REVIEW.md](M2B-MENTION-REVIEW.md).
+The total residual count also includes two mentions in newly added text.
+
+The headline theorem is
+`CanadianLaw.ScheduledCoverage.section52_ab_exact_closed_subset_coverage`.
+It names schedule rows 1 and 3–30 as included and row 2 as pending; proves the M1
+and closed scheduled roots are present; traces every joined node to that scope;
+and excludes pending identities from the nodes. **Full section 52(2)(b) coverage
+is not claimed.** Source closure and interpretation remain external judgments.
+
+See [PIN-MANIFEST-M2.md](PIN-MANIFEST-M2.md) for the full inventory,
+[M2B-INTEGRATION-REVIEW.md](M2B-INTEGRATION-REVIEW.md) for author-team review,
+and [M2-REFERENCE-REVIEW.md](M2-REFERENCE-REVIEW.md) and
+[M2-FAULT-DETAILS.md](M2-FAULT-DETAILS.md) for reference qualifications.
+Earlier M1/M2 completion tokens remain historical records. The following M1
+results remain preserved as an exact corpus prefix.
 
 M1 models the Justice Laws office consolidation of the Constitution Act, 1867
 (English), Constitution Act, 1982 (English/French, including the Charter), and
@@ -47,7 +57,7 @@ states 308; a theorem verifies the discrepancy without changing the source.
 
 Read [CONTENTS.md](CONTENTS.md) for the module catalogue,
 [PIN-MANIFEST.md](PIN-MANIFEST.md) for exact scope and counts,
-[FAULTS.md](FAULTS.md) for M1 and M2 findings and qualifications, and the
+[FAULTS.md](FAULTS.md) for M1, M2 and M2b findings and qualifications, and the
 [preprint](paper/preprint.pdf) for the methods and trust boundary.
 
 ## Build and reproduce

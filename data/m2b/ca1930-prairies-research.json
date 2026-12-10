@@ -1,0 +1,156 @@
+{
+  "scope": "Supplemental Prairie source-chain review for Constitution Act, 1930; does not itself create provision nodes",
+  "reviewed_utc": "2026-12-09",
+  "source_prefix": "sources/m2b/prairies/",
+  "supplemental_agreements": [
+    {
+      "citation": "S.C. 1931, c. 15",
+      "title": "The Alberta Natural Resources Act, No. 2",
+      "source": "canada-statutes-1931.pdf",
+      "physical_pages": [
+        145,
+        146
+      ],
+      "printed_pages": "75–76",
+      "authority": "Scanned King's Printer annual statute, downloaded from Wikimedia's mirror of Internet Archive actsofparl1931v01cana. The issuer is official; the download host is a third-party mirror, not the Justice website.",
+      "visual_review": "Both pages rendered and inspected; chapter, assent, complete two-section Act, complete scheduled agreement, signatures and printer imprint verified.",
+      "assent": "1931-08-03",
+      "agreement_date": "1930-07-29",
+      "operative_effect": "Section 2 confirms the scheduled agreement. Agreement paragraph 1 requires any expression defining a date by reference to which either party's powers or rights are altered to be read as referring to 1 October 1930 instead of 1 August 1930, notwithstanding the original agreement. This is a general reading rule, not an instruction deleting and substituting a numbered original paragraph.",
+      "affected_original_paragraphs_expressly_named_in_preamble": [
+        1,
+        6,
+        8,
+        9,
+        18,
+        20,
+        21,
+        23,
+        25
+      ],
+      "consolidation_treatment": "Retain original numbered wording with explicit date-reading qualification; do not claim the unqualified formula supplies the actual transfer date. The agreement's paragraph 2 requires recommendations for implementing legislation. Alberta's 1962 government Bill 18 explanatory note identifies the provincial 1931 ratification as S.A. 1931, c. 5.",
+      "limitation": "This supplemental review did not acquire the French annual-statute version or the enacted provincial 1931 chapter. No invented bilingual replacement text is supplied. No date expression is silently rewritten."
+    },
+    {
+      "citation": "S.C. 1931, c. 51",
+      "title": "The Saskatchewan Natural Resources Acts",
+      "sources": [
+        "sk-resources-1931-eng.xml",
+        "sk-resources-1931-fra.xml"
+      ],
+      "authority": "Official Justice Canada XML repository, immutable commit 855cdfc65207a6906c414e09a77d7f93267c5356; the files state consolidation current to 2025-07-25. Live Justice HTML was located at https://laws.justice.gc.ca/eng/acts/T-10.5/FullText.html but the local raw HTTP retrieval reset.",
+      "assent": "1931-08-03",
+      "agreement_date": "1930-08-07",
+      "operative_effect": "Section 2 confirms the scheduled agreement. Agreement paragraph 1 applies the same general date-reading rule: 1 October 1930 instead of 1 August 1930. No numbered original paragraph is expressly deleted and substituted.",
+      "affected_original_paragraphs_expressly_named_in_preamble": [
+        1,
+        6,
+        8,
+        9,
+        19,
+        21,
+        22,
+        25,
+        28
+      ],
+      "consolidation_treatment": "Retain original numbered wording with an explicit date-reading qualification. Both authentic federal language versions of the supplemental rule are pinned."
+    },
+    {
+      "citation": "S.C. 1940–41, c. 22",
+      "title_as_printed": "The Natural Resources Transfor (Amendment) Act, 1941",
+      "title_note": "The short-title line in the annual printed Act appears as Transfor; the commonly cited title is Natural Resources Transfer (Amendment) Act, 1941. This source review does not silently normalize the printed title as quoted text.",
+      "source": "canada-statutes-1940-1941.pdf",
+      "physical_pages": [
+        135,
+        136,
+        137,
+        138,
+        139
+      ],
+      "printed_pages": "125–129",
+      "authority": "Scanned King's Printer annual statute, downloaded from Wikimedia's mirror of Internet Archive actsofparl194041v01cana. The issuer is official; the download host is a third-party mirror.",
+      "visual_review": "All five pages rendered and inspected; chapter 22, assent 14 June 1941, sections 1–3, complete scheduled agreement paragraphs 1(a)–(f) and 2–4, signatures and printer imprint verified.",
+      "assent": "1941-06-14",
+      "agreement_date": "1941-03-28",
+      "operative_effect": "Act section 2 confirms a separate agreement; section 3 authorizes the licence notwithstanding the National Parks Act. Agreement paragraph 1 grants specified Minnewanka storage, diversion, Ghost River conduit, transmission, electricity-sale and related rights to Calgary Power, notwithstanding the 1929 natural resources agreement. Paragraph 2 retains the area in Banff National Park; paragraph 3 subjects the licence to the Dominion Water Power Act and safeguards downstream rights. Paragraph 4 sets the effective date to the first day of the month following the later federal or provincial approval.",
+      "consolidation_treatment": "Independent supplemental exception to the original park/resource arrangements; no original numbered paragraph is expressly deleted, substituted or added. Preserve the original wording with an explicit supplemental-rights qualification rather than inventing replacement text.",
+      "provincial_approval_evidence": "The official Alberta 1962 Bill 18 explanatory note lists S.A. 1941, c. 72 among the Acts ratifying earlier amendments. It is corroborating legislative provenance, not the enacted 1941 chapter itself.",
+      "limitation": "This review does not assert an exact effective day or transcribe a missing French supplemental text."
+    }
+  ],
+  "school_lands_1961": {
+    "federal_citation": "S.C. 1960–61, c. 62, Natural Resources Transfer (School Lands) Amendment Act, 1961",
+    "federal_assent": "1961-09-29",
+    "federal_sources_owned_by_brn": [
+      "sources/m2b/boundary-resources-newfoundland/school-resources-eng.xml",
+      "sources/m2b/boundary-resources-newfoundland/school-resources-fra.xml",
+      "sources/m2b/boundary-resources-newfoundland/schoollands1961-en.html"
+    ],
+    "schedule_mapping": {
+      "A": "Manitoba",
+      "B": "Alberta",
+      "C": "Saskatchewan"
+    },
+    "textual_effect": "Each scheduled agreement paragraph 1 expressly deletes and substitutes original paragraph 7. Each paragraph 2 requires approval by both Parliament and the provincial legislature. Use the exact bilingual federal replacement text; current Justice versions of the original approval Acts retaining 1951 paragraph 7 are insufficient by themselves.",
+    "provincial_approvals": [
+      {
+        "province": "Manitoba",
+        "source": "mb-natural-resources-1961.html",
+        "citation": "The Manitoba Natural Resources Transfer Act Amendment Act, 1963, C.C.S.M. c. N70",
+        "authority": "Current official Manitoba bilingual statute, https://web2.gov.mb.ca/laws/statutes/ccsm/n070.php",
+        "evidence": "Section 1 expressly approves, ratifies and confirms the agreement dated 13 July 1961; the Schedule contains the same paragraph 7 substitution and concurrent-approval condition.",
+        "approval_condition": "Evidenced by current enacted approval section; no historical effective-day claim is required for the current consolidation."
+      },
+      {
+        "province": "Alberta",
+        "sources": [
+          "ab-bill18-1962.pdf",
+          "ab-journal-1962.pdf",
+          "ab-journals-catalog-source.html",
+          "ab-bills-1962.html"
+        ],
+        "citation": "The Alberta Natural Resources Act Amendment Act, 1962; Alberta Bill 18 (14th Legislature, 4th Session)",
+        "chapter_locator": "S.A. 1962, c. 57 is a secondary research locator from Alberta Law Review 1981, volume XIX no. 2, p. 162 n. 116; closure here rests on the official bill plus official assent journal, not that secondary chapter citation.",
+        "authority": "Bill PDF is hosted by the Legislative Assembly. Journal scan is published and contributed by the Legislative Assembly of Alberta / Alberta Legislature Library on Internet Archive, expressly linked from its official library catalogue. Assembly journal page states journals are the permanent official record and directs pre-1963 searches to that catalogue.",
+        "bill_evidence": "Bill 18 printed page 1 (physical page 3), section 2, expressly approves, ratifies and confirms the 13 July 1961 agreement; section 3 provides commencement on assent. The complete scheduled agreement follows on physical pages 3–5.",
+        "journal_evidence": "1962 Journal physical page 101 / printed page 97 records third reading and passage on 30 March 1962. Physical pages 103–104 / printed pages 99–100 list Bill 18 among the bills and record Royal Assent on 30 March 1962. Physical page 90 / printed page 86 records the bill reported and ordered for third reading, without an amendment entry for Bill 18. Index physical page 130 confirms those stages.",
+        "assent": "1962-03-30",
+        "approval_condition": "Evidenced by the exact official bill, unamended passage record and official Royal Assent record."
+      },
+      {
+        "province": "Saskatchewan",
+        "sources": [
+          "sk-journal-1962.pdf",
+          "sk-hansard-1962-03-26.pdf"
+        ],
+        "citation": "An Act to ratify an Agreement between the Government of Canada and the Government of Saskatchewan; Saskatchewan Bill 38 (14th Legislature, 3rd Session)",
+        "chapter_locator": "S.S. 1962, c. 33 is identified in the Law Society of Saskatchewan Historical Table of Public Statutes 1909–1978, printed p. 313 (physical p. 317), as omitted from the 1965 consolidation. That secondary table is a locator; the approval conclusion relies on the official assembly record.",
+        "authority": "Official Saskatchewan Legislative Assembly Journal and Hansard, downloaded from legassembly.sk.ca and docs.legassembly.sk.ca respectively.",
+        "journal_evidence": "Journal physical pages 178–180 / printed pages 179–181 record Bill 38 among the bills receiving Royal Assent on 14 April 1962. The Lieutenant-Governor's closing speech, physical page 181 / printed page 182, expressly states ratification was the final step needed to vest the Province with full control of the school lands and fund.",
+        "identification_evidence": "Hansard 26 March 1962, physical/printed pages 42–46, identifies Bill 38 as ratification of the Canada–Saskatchewan School Lands Fund agreement and gives the substance of the paragraph 7 replacement: the Province determines administration or disposition. This links the otherwise generic bill title to the federal scheduled agreement.",
+        "assent": "1962-04-14",
+        "approval_condition": "Evidenced by official enactment record, explicit subject identification and Lieutenant-Governor's confirmation that ratification completed the transfer of full control. The separate annual chapter was not acquired."
+      }
+    ]
+  },
+  "table_s_citation_reconciliation": {
+    "table_entry": "The pinned official Justice Table S lists Saskatchewan Natural Resources Act, No. 2 separately as 1930, c. 51. This entry was investigated independently; it was not silently conflated with 1931, c. 51.",
+    "primary_1930_first_session_evidence": {
+      "source": "canada-statutes-1930-private.pdf",
+      "physical_pages": [
+        3,
+        5
+      ],
+      "edition": "King’s Printer 1930 annual Acts, fourth session of sixteenth Parliament, Part II, Local and Private Acts. Downloaded from Wikimedia mirror of Internet Archive actsofparl1930v02cana; official edition, third-party download host.",
+      "finding": "Physical page 5, printed page 3, is chapter 51: An Act respecting The Algoma Central and Hudson Bay Railway Company, assented to 30 May 1930. Its sole section extends railway construction deadlines. It contains no Saskatchewan resource provision. Physical page 3 confirms edition and session. Both pages were rendered and visually inspected."
+    },
+    "positive_title_identity": "The pinned official bilingual 1931, c. 51 XML section 1 expressly gives the short title Saskatchewan Natural Resources Act, No. 2, and permits it and the 1930, c. 41 original to be cited together as Saskatchewan Natural Resources Acts.",
+    "verdict": "Table S’s separate 1930, c. 51 year is contradicted by the original annual chapter and the complete later-1930 session table. Treat it as a documented bibliographic citation anomaly referring to the No. 2 Act positively identified as 1931, c. 51, not an unreviewed separate Saskatchewan amendment. No statutory text is changed based on the table anomaly.",
+    "review_history": "An initial inference that the table year was a typo was withdrawn because it lacked direct annual evidence. The present conclusion rests on independently acquired original annual evidence and the authoritative 1931 title clause.",
+    "primary_later_1930_session_evidence": {
+      "source": "canada-statutes-1931.pdf",
+      "physical_page": 11,
+      "finding": "This bound volume includes the later 1930 session before the 1931 session. Its complete table of public general Acts is expressly labelled First Session, Seventeenth Parliament, 21 George V, 1930. It lists only chapters 1–3, all assented to 22 September 1930: unemployment relief, Customs Act, Customs Tariff. Thus the later 1930 session does not supply a different chapter 51. The table page was rendered and visually inspected."
+    }
+  }
+}

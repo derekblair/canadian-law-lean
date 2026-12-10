@@ -71,7 +71,8 @@ def main():
               'genericLegislation':'genericLegislation',
               **{k:k for k in ['outOfScopeStatute','outOfScopeProvision','historicalOutOfScopeProvision',
                   'historicalOutOfScopeProvisions','pendingScheduledDocument','pendingScheduledDocuments',
-                  'foreignConstitutionalDocuments']}}[r['kind']]
+                  'foreignConstitutionalDocuments','genericConstitutionalCompetence',
+                  'mixedConstitutionalStatutes']}}[r['kind']]
         external.append('  { '+', '.join([f'occurrence := {q(r["id"])}',f'sourceKey := {q(r["source_key"])}',
                f'language := .{r["language"]}',f'quote := {q(r["quote"])}',f'startOffset := {r["start"]}',
                f'endOffset := {r["end"]}',f'kind := .{kind}',f'sourceType := {q(r["kind"])}',f'targetLabel := {q(r["target_label"])}'])+' }')

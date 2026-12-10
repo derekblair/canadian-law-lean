@@ -1,0 +1,25 @@
+{
+  "stage": "Final release PDF verified",
+  "pages": 8,
+  "render_dpi": 100,
+  "author_team_review": {
+    "pages_1_to_4": "union_orders",
+    "pages_5_to_8": "prairies"
+  },
+  "integrating_author_prior_visual_checks": "Earlier full layout and final relevant source pages inspected; all final pages independently reviewed by the author team.",
+  "layout_result": "No clipping, overlap, missing glyphs or unreadable tables; counts and exact-subset disclaimer checked.",
+  "page_png_sha256": {
+    "1": "dbd2599d7ef8d95fffb7ef915d2ff2b3a8e198658e66e654356a6392876de872",
+    "2": "fa52fa8990206adfee128ab17e0c9eb0b487f4745aa958c8710d2663806ecb12",
+    "3": "fec4a3a6f36543d7f24ab813a96ce4de37245f395a666e9f9f600446b8fedc53",
+    "4": "ab0183975a2162f22a82d99d975907ef7c79e760a8a586889021abfaa22e3701",
+    "5": "d0475a5afff46234ed37e7a881a75b79f938f84bdc22bc65087cd04321acb12c",
+    "6": "57bffbad522901ad1f6ceba03700105056f7da55aa725c317a6a428e584319e4",
+    "7": "e898f082d3a3c45c3c183d837a5ef5b722d4110a3457b285a7b523edf49a3a17",
+    "8": "f43151e064068099d76e71b933f2ac6d11f7d720db431ea54af333478b85de98"
+  },
+  "pdf_sha256_at_inspection": "4d1fc1941bd261fab148b2a3b7679d31ba05ee424454972f2564493710e4b83a",
+  "verified_utc": "2026-12-10T00:30:51.302130+00:00",
+  "final_pdf_sha256": "9101231f1edfd5c0d048224d1ffb4b044748f3df83b571828dd860818b9f50c9",
+  "final_render_identical_to_inspected": true
+}

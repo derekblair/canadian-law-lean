@@ -1,0 +1,12 @@
+{
+  "url": "https://publications.gc.ca/collections/collection_2017/rncan-nrcan/M52-4-1-1996-eng.pdf",
+  "retrieved_utc": "2026-12-09T23:34:03.665990+00:00",
+  "request_note": "Followed archive notice with transient cookie jar; no cookies persisted",
+  "status": 200,
+  "final_url": "https://publications.gc.ca/site/archivee-archived.html?url=https%3A%2F%2Fpublications.gc.ca%2Fcollections%2Fcollection_2017%2Frncan-nrcan%2FM52-4-1-1996-eng.pdf",
+  "content_type": "text/html",
+  "content_validation": "Expected PDF; received non-PDF response, retained as evidence only",
+  "file": "nrcan-boundary-manual.response.html",
+  "bytes": 18551,
+  "sha256": "096547c2b9af0559374f824bc92860b4f0b1f9ac89bfea37147e467fee46b65c"
+}

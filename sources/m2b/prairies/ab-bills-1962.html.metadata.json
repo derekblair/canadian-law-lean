@@ -1,0 +1,10 @@
+{
+  "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=14&session=4",
+  "retrieved_utc": "2026-12-09T23:42:51.444299+00:00",
+  "status": 200,
+  "final_url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=14&session=4",
+  "content_type": "text/html",
+  "file": "ab-bills-1962.html",
+  "bytes": 215485,
+  "sha256": "81da6a8daffd3b719c1937384ce09277a204b7f322a2cf9affcbbaf9a1c4e264"
+}

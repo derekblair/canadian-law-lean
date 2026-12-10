@@ -1,0 +1,131 @@
+{
+  "normalization": "Whitespace; line-end hyphenation (lexical compound hyphens preserved); OCR I/l versus1 in printed11th/11e ordinals and ordinal spacing normalized after visual review. Margin type-size and coordinate separation excludes notes from body.",
+  "corrections": [
+    {
+      "act": "AlbertaAct1905",
+      "language": "en",
+      "area": "sections",
+      "key": "5",
+      "old": "terrnination",
+      "new": "termination",
+      "source_pages": [
+        282
+      ]
+    },
+    {
+      "act": "AlbertaAct1905",
+      "language": "en",
+      "area": "sections",
+      "key": "24",
+      "old": "Pacifie",
+      "new": "Pacific",
+      "source_pages": [
+        288,
+        289
+      ]
+    },
+    {
+      "act": "SaskatchewanAct1905",
+      "language": "en",
+      "area": "sections",
+      "key": "2",
+      "old": "Wwince",
+      "new": "province",
+      "source_pages": [
+        302
+      ]
+    },
+    {
+      "act": "SaskatchewanAct1905",
+      "language": "en",
+      "area": "sections",
+      "key": "22",
+      "old": "liabilitics",
+      "new": "liabilities",
+      "source_pages": [
+        308,
+        309
+      ]
+    },
+    {
+      "act": "SaskatchewanAct1905",
+      "language": "fr",
+      "area": "sections",
+      "key": "14",
+      "old": "inutatis",
+      "new": "mutatis",
+      "source_pages": [
+        304
+      ]
+    },
+    {
+      "act": "SaskatchewanAct1905",
+      "language": "fr",
+      "area": "sections",
+      "key": "17",
+      "old": "41) Rien",
+      "new": "«(1) Rien",
+      "source_pages": [
+        306,
+        307
+      ]
+    },
+    {
+      "act": "SaskatchewanAct1905",
+      "language": "fr",
+      "area": "sections",
+      "key": "17",
+      "old": "((lors de l'union»",
+      "new": "«lors de l'union»",
+      "source_pages": [
+        306,
+        307
+      ]
+    },
+    {
+      "act": "SaskatchewanAct1905",
+      "language": "fr",
+      "area": "schedule",
+      "key": "13",
+      "old": "de Ja dite",
+      "new": "de la dite",
+      "source_pages": [
+        313
+      ]
+    },
+    {
+      "act": "SaskatchewanAct1905",
+      "language": "fr",
+      "area": "schedule",
+      "key": "20",
+      "old": "compre nant",
+      "new": "comprenant",
+      "source_pages": [
+        315,
+        316
+      ]
+    },
+    {
+      "act": "SaskatchewanAct1905",
+      "language": "fr",
+      "area": "schedule",
+      "key": "21",
+      "old": "24e .et",
+      "new": "24e et",
+      "source_pages": [
+        316
+      ]
+    },
+    {
+      "act": "AlbertaAct1905",
+      "language": "en",
+      "area": "schedule",
+      "key": "21",
+      "old": "fdllows",
+      "new": "follows",
+      "source_pages": [
+        297
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "10": {
+    "closure_state": "closed",
+    "missing_links": [],
+    "source_files": [
+      "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf",
+      "sources/m2b/boundary-resources-newfoundland/ontario1950-officialprint.pdf",
+      "sources/m2b/boundary-resources-newfoundland/ontario1954-officialprint.pdf"
+    ],
+    "amendment_chain": [
+      {
+        "source": "sources/m2/complex-ontario1889-uk.pdf",
+        "provision": "Chapter28,pp1–2",
+        "effect": "Complete1889base: preamble,ss1–2,addressSchedule."
+      },
+      {
+        "source": "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf",
+        "provision": "S.C.1912c40,officialcompilationPDFpp186–187",
+        "effect": "s2 adds territory to existingOntario; does not substitute1889text."
+      },
+      {
+        "source": "sources/m2b/boundary-resources-newfoundland/ontario1950-officialprint.pdf",
+        "provision": "S.C.1950c16,PDFpp117–118",
+        "effect": "Amends1912boundarytext only; no1889substitution."
+      },
+      {
+        "source": "sources/m2b/boundary-resources-newfoundland/ontario1954-officialprint.pdf",
+        "provision": "S.C.1953-54c9,PDFpp39–42",
+        "effect": "s2 independentlydeclares surveyedOntario-Manitobaboundary; does not rewrite1889description."
+      }
+    ]
+  },
+  "16": {
+    "closure_state": "closed",
+    "missing_links": [],
+    "amendment_chain": [
+      {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "provision": "AppendixII No26,PDFpp333–372",
+        "effect": "ThreeImperialsections,fouragreements,andattachedsubschedules."
+      },
+      {
+        "source": "sources/m2b/boundary-resources-newfoundland/ab-resources-eng.xml",
+        "provision": "CurrentJusticeCanadianapprovalSchedule; bilingualcounterpart separatelypinned",
+        "effect": "ABconsolidationincludes1938c36,1945c10,1951c37; supplemental1931/1941Actsauditedseparately."
+      },
+      {
+        "source": "sources/m2b/boundary-resources-newfoundland/mb-resources-eng.xml",
+        "provision": "CurrentJusticeCanadianapprovalSchedule; bilingualcounterpart separatelypinned",
+        "effect": "MBconsolidationincludes1938c36,1948c60,1951c53."
+      },
+      {
+        "source": "sources/m2b/boundary-resources-newfoundland/sk-resources-eng.xml",
+        "provision": "CurrentJusticeCanadianapprovalSchedule; bilingualcounterpart separatelypinned",
+        "effect": "SKconsolidationincludes1938c36,1947c45,1948c69,1951c60; related1931provisionsseparate."
+      },
+      {
+        "source": "sources/m2b/boundary-resources-newfoundland/school-resources-eng.xml",
+        "provision": "1960-61c62SchedulesA(MB),B(AB),C(SK),para1",
+        "effect": "Replacepara7schoollandswording; provincialapprovalconditionunderpara2reviewedseparately."
+      },
+      {
+        "source": "sources/m2b/prairies/canada-statutes-1931.pdf",
+        "provision": "S.C.1931c15,PDFpp145–146",
+        "effect": "Alberta agreement date-reading override: October1 replaces August1,1930 as referent of operative date expressions; original numbered wording retained qualified."
+      },
+      {
+        "source": "sources/m2b/prairies/sk-resources-1931-eng.xml",
+        "provision": "S.C.1931c51s2 and scheduled agreementpara1; parallelFrench XML pinned",
+        "effect": "Saskatchewan identical operative date-reading qualification; no substituted numbered1930paragraph."
+      },
+      {
+        "source": "sources/m2b/prairies/canada-statutes-1940-1941.pdf",
+        "provision": "S.C.1940-41c22,PDFpp135–139",
+        "effect": "IndependentMinnewanka/Anthracite rights exception notwithstanding1929agreement, area retainedinBanffPark. Exacteffective1941daynotasserted."
+      },
+      {
+        "source": "sources/m2b/prairies/mb-natural-resources-1961.html",
+        "provision": "CCSMN70s1 andSchedule",
+        "effect": "Current Manitoba enactedapprovalconfirms1961schoollandsagreement; conditionforpara7replacementestablished."
+      },
+      {
+        "source": "sources/m2b/prairies/ab-bill18-1962.pdf",
+        "provision": "Bill18s2 andSchedule; assentjournalPDFpp103–104",
+        "effect": "Exact1961agreementapprovalandunamendedpassage/assent30March1962establishtheAlbertaapprovalcondition."
+      },
+      {
+        "source": "sources/m2b/prairies/sk-journal-1962.pdf",
+        "provision": "PDFpp178–181; parallelHansard26March1962pp42–46",
+        "effect": "Bill38identifiedasschoollandsapproval; assent14April1962andclosingSpeechconfirmationestablishSaskatchewancondition."
+      },
+      {
+        "source": "sources/m2b/prairies/canada-statutes-1930-private.pdf",
+        "provision": "1930c51,PDFp5;1930September-sessionTOCin1931annualvolumePDFp11",
+        "effect": "JusticeTableS separately lists SaskatchewanNaturalResourcesActNo2,1930c51. Actual1930c51isAlgomaCentral/HudsonBayRailwayAct; September1930sessionhasonlyc1–3. Indexcitationanomalyrecorded, notinventedresourcesamendment orassumedcorrectionto1931."
+      }
+    ],
+    "source_files": [
+      "sources/m2b/prairies/canada-statutes-1931.pdf",
+      "sources/m2b/prairies/canada-statutes-1940-1941.pdf",
+      "sources/m2b/prairies/canada-statutes-1930-private.pdf",
+      "sources/m2b/prairies/sk-resources-1931-eng.xml",
+      "sources/m2b/prairies/sk-resources-1931-fra.xml",
+      "sources/m2b/prairies/mb-natural-resources-1961.html",
+      "sources/m2b/prairies/ab-bill18-1962.pdf",
+      "sources/m2b/prairies/ab-journal-1962.pdf",
+      "sources/m2b/prairies/ab-journals-catalog-source.html",
+      "sources/m2b/prairies/sk-journal-1962.pdf",
+      "sources/m2b/prairies/sk-hansard-1962-03-26.pdf",
+      "sources/m2/public-statutes-s.html"
+    ],
+    "source_qualifications": [
+      "Justice XML current-toJuly2025;2003-01-01databaseversiondateisnotlegalamendmentdate.",
+      "FrenchagreementnodesarestatutoryCanadianapprovalSchedulewitnesses; noFrenchImperialconstitutionalScheduleenactmentorindependentconstitutionalco-authorityclaimed.1961FrenchSchedulelabelTraductionpreservedasauthorityqualification.",
+      "1931and1941AlbertaofficialannualeditionsdownloadedthroughWikimedia/InternetArchive; originalFrenchsupplementsandprovincialannualchaptersnotacquired.NoFrenchreplacementtextorexact1941commencementdayinvented.",
+      "SchoollandsprovincialapprovalreliesonofficialManitobaActandAlberta/Saskatchewanofficialenactmentrecords; separateannualchaptersnotacquired."
+    ]
+  },
+  "21": {
+    "closure_state": "closed",
+    "missing_links": [],
+    "source_files": [
+      "sources/m2b/boundary-resources-newfoundland/public-statutes-n.html",
+      "sources/m2b/boundary-resources-newfoundland/newfoundland1987-reprint.pdf",
+      "sources/m2b/boundary-resources-newfoundland/newfoundland1997-reprint.pdf",
+      "sources/m2b/boundary-resources-newfoundland/newfoundland1998-direct.pdf",
+      "sources/m2b/boundary-resources-newfoundland/newfoundland1998-errata.pdf",
+      "sources/m2b/boundary-resources-newfoundland/newfoundland2001-direct.pdf",
+      "sources/m2b/boundary-resources-newfoundland/statute-repeals1969.pdf"
+    ],
+    "amendment_chain": [
+      {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "provision": "AppendixII No32,PDFpp393–415",
+        "effect": "Completebaseincludingfulls2,Terms1–50,12-yeargranttableand7electoraldistricts. OriginalUKXMLstructurecrosscheckedagainstCanadianprint."
+      },
+      {
+        "source": "sources/semantics/61997ed1.html",
+        "provision": "CA1982s53Scheduleitem21",
+        "effect": "SubstitutesEnglishandFrenchshorttitle,s3; modernizedconstitutionalreferencesfollowRSCnotes."
+      },
+      {
+        "source": "sources/m2b/boundary-resources-newfoundland/newfoundland1987-reprint.pdf",
+        "provision": "SI/88-11 ss1–2,officialbilingualreprintatnon-governmentmirror",
+        "effect": "Renumbers3→3(1),addsbilingual3(2);Term17additionlaterwhollysuperseded."
+      },
+      {
+        "source": "sources/m2b/boundary-resources-newfoundland/newfoundland1997-reprint.pdf",
+        "provision": "SI/97-55s1,officialbilingualreprintatnon-governmentmirror",
+        "effect": "ReplacesTerm17; itselfwhollysuperseded1998.1998erratumcorrectsonlyproclamationintroductoryformula."
+      },
+      {
+        "source": "sources/m2b/boundary-resources-newfoundland/newfoundland1998-direct.pdf",
+        "provision": "SI/98-25s1,officialGazetteextra,p2",
+        "effect": "WholereplacementTerm17(1)–(3),authenticbothlanguages."
+      },
+      {
+        "source": "sources/m2b/boundary-resources-newfoundland/newfoundland2001-direct.pdf",
+        "provision": "SI/2001-117ss1–5,officialGazetteextra,p2",
+        "effect": "Exactprovince-namephrasegloballyinTerms; targeted33(g),38,42,46(2)words. No blanketNewfoundlandrenaming."
+      },
+      {
+        "source": "sources/m2b/boundary-resources-newfoundland/statute-repeals1969.pdf",
+        "provision": "UK1969c52s1,SchedulePtVI,s7(2)",
+        "effect": "UKrepealofs2effective1970-01-01; doesnotjustifyinheritedM2false1950repealclaimorautomaticCanadiantextdeletion. CanadianRSC1985stillprintss2; retainedwordingclassifiedspenteditorially."
+      }
+    ]
+  }
+}

@@ -4,8 +4,8 @@
   "missing_parents": [],
   "pending_node_leakage": [],
   "reference_status_counts": {
-    "spent": 6,
-    "repealed": 50
+    "spent": 35,
+    "repealed": 52
   },
   "references_to_marked_targets": [
     {
@@ -513,7 +513,163 @@
       "target_territorial_qualification": "Canada"
     },
     {
-      "occurrence": "M2I0020",
+      "occurrence": "M2I0006",
+      "source": "AlbertaAct1905/13",
+      "source_language": "en",
+      "source_status": "spent",
+      "quote": "the schedule to this Act",
+      "target": "AlbertaAct1905/schedule",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Complete original1905 electoral Schedule, incorporated by s13 until later provincial provision. Spent is editorial classification of the founding districts, not a claim of textual repeal. Land-survey section and township numbers are cadastral coordinates, not statutory cross-references.",
+      "target_territorial_qualification": "Canada; Alberta"
+    },
+    {
+      "occurrence": "M2I0034",
+      "source": "AlbertaAct1905/schedule",
+      "source_language": "en",
+      "source_status": "spent",
+      "quote": "Section 13",
+      "target": "AlbertaAct1905/13",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Initial25-member Assembly and1905 electoral Schedule, expressly conditional on later provincial legislation; not current seats or boundaries.",
+      "target_territorial_qualification": "Canada; Alberta"
+    },
+    {
+      "occurrence": "M2I0047",
+      "source": "BritishColumbiaTerms1871/schedule/commons",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[The balance of the Address is identical in form with the Address of the Senate and is omitted for that reason.]",
+      "target": "BritishColumbiaTerms1871/schedule/union-date",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "One-time admission-date and first-election arrangement, implemented by this Order.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0047",
+      "source": "BritishColumbiaTerms1871/schedule/commons",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[The balance of the Address is identical in form with the Address of the Senate and is omitted for that reason.]",
+      "target": "BritishColumbiaTerms1871/3",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Original support-grant formula superseded by the independently enacted CA1907 s1(4). Historical text is retained; not present grant arithmetic.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0047",
+      "source": "BritishColumbiaTerms1871/schedule/commons",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[The balance of the Address is identical in form with the Address of the Senate and is omitted for that reason.]",
+      "target": "BritishColumbiaTerms1871/7",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Transitional customs arrangement expressly expires on assimilation. Retained as historical text, not a separate present customs regime.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0047",
+      "source": "BritishColumbiaTerms1871/schedule/commons",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[The balance of the Address is identical in form with the Address of the Senate and is omitted for that reason.]",
+      "target": "BritishColumbiaTerms1871/12",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Express ten-year construction-interest guarantee tied to completion of the historical Esquimalt graving dock; not a perpetual guarantee.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0048",
+      "source": "BritishColumbiaTerms1871/schedule/legislative-council",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[The balance of the Address is set forth at length in the Address of the Senate.]",
+      "target": "BritishColumbiaTerms1871/3",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Original support-grant formula superseded by the independently enacted CA1907 s1(4). Historical text is retained; not present grant arithmetic.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0048",
+      "source": "BritishColumbiaTerms1871/schedule/legislative-council",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[The balance of the Address is set forth at length in the Address of the Senate.]",
+      "target": "BritishColumbiaTerms1871/7",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Transitional customs arrangement expressly expires on assimilation. Retained as historical text, not a separate present customs regime.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0048",
+      "source": "BritishColumbiaTerms1871/schedule/legislative-council",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[The balance of the Address is set forth at length in the Address of the Senate.]",
+      "target": "BritishColumbiaTerms1871/12",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Express ten-year construction-interest guarantee tied to completion of the historical Esquimalt graving dock; not a perpetual guarantee.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0048",
+      "source": "BritishColumbiaTerms1871/schedule/legislative-council",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[The balance of the Address is set forth at length in the Address of the Senate.]",
+      "target": "BritishColumbiaTerms1871/schedule/union-date",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "One-time admission-date and first-election arrangement, implemented by this Order.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0051",
+      "source": "BritishColumbiaTerms1871/schedule/report-terms-pointer",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[Here follow the terms of Union as stated supra, in the Address of the Legislative Council of British Columbia.]",
+      "target": "BritishColumbiaTerms1871/3",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Original support-grant formula superseded by the independently enacted CA1907 s1(4). Historical text is retained; not present grant arithmetic.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0051",
+      "source": "BritishColumbiaTerms1871/schedule/report-terms-pointer",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[Here follow the terms of Union as stated supra, in the Address of the Legislative Council of British Columbia.]",
+      "target": "BritishColumbiaTerms1871/7",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Transitional customs arrangement expressly expires on assimilation. Retained as historical text, not a separate present customs regime.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0051",
+      "source": "BritishColumbiaTerms1871/schedule/report-terms-pointer",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[Here follow the terms of Union as stated supra, in the Address of the Legislative Council of British Columbia.]",
+      "target": "BritishColumbiaTerms1871/12",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Express ten-year construction-interest guarantee tied to completion of the historical Esquimalt graving dock; not a perpetual guarantee.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0074",
       "source": "CA1907/1/5",
       "source_language": "en",
       "source_status": "inForce",
@@ -525,7 +681,7 @@
       "target_territorial_qualification": ""
     },
     {
-      "occurrence": "M2I0029",
+      "occurrence": "M2I0083",
       "source": "CA1907/schedule",
       "source_language": "en",
       "source_status": "inForce",
@@ -537,7 +693,7 @@
       "target_territorial_qualification": ""
     },
     {
-      "occurrence": "M2I0031",
+      "occurrence": "M2I0085",
       "source": "CA1907/schedule/conclusion",
       "source_language": "en",
       "source_status": "inForce",
@@ -549,7 +705,7 @@
       "target_territorial_qualification": ""
     },
     {
-      "occurrence": "M2I0040",
+      "occurrence": "M2I0094",
       "source": "CA1915/1/1/vi",
       "source_language": "en",
       "source_status": "inForce",
@@ -561,7 +717,7 @@
       "target_territorial_qualification": ""
     },
     {
-      "occurrence": "M2I0081",
+      "occurrence": "M2I0189",
       "source": "CA1975No1/2",
       "source_language": "en",
       "source_status": "spent",
@@ -573,7 +729,163 @@
       "target_territorial_qualification": "Canada"
     },
     {
-      "occurrence": "M2I0103",
+      "occurrence": "M2I0290",
+      "source": "PrinceEdwardIslandTerms1873/schedule/house-of-assembly",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra, and the Address concludes with a paragraph identical with the last paragraph of the Address of the Legislative Council of Prince Edward Island, supra.]",
+      "target": "PrinceEdwardIslandTerms1873/schedule/terms/6",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Original government/legislature grant formula independently superseded by CA1907s1(4); historical text is not current grant arithmetic.",
+      "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
+    },
+    {
+      "occurrence": "M2I0290",
+      "source": "PrinceEdwardIslandTerms1873/schedule/house-of-assembly",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra, and the Address concludes with a paragraph identical with the last paragraph of the Address of the Legislative Council of Prince Edward Island, supra.]",
+      "target": "PrinceEdwardIslandTerms1873/schedule/terms/15",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Admission-date and first-election direction implemented by the1873 Order; retained historical text.",
+      "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
+    },
+    {
+      "occurrence": "M2I0290",
+      "source": "PrinceEdwardIslandTerms1873/schedule/house-of-assembly",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra, and the Address concludes with a paragraph identical with the last paragraph of the Address of the Legislative Council of Prince Edward Island, supra.]",
+      "target": "PrinceEdwardIslandTerms1873/schedule/legislative-elections",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Address direction governing first federal election only; source includes signature and date.",
+      "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
+    },
+    {
+      "occurrence": "M2I0292",
+      "source": "PrinceEdwardIslandTerms1873/schedule/legislative-council",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+      "target": "PrinceEdwardIslandTerms1873/schedule/terms/6",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Original government/legislature grant formula independently superseded by CA1907s1(4); historical text is not current grant arithmetic.",
+      "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
+    },
+    {
+      "occurrence": "M2I0292",
+      "source": "PrinceEdwardIslandTerms1873/schedule/legislative-council",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+      "target": "PrinceEdwardIslandTerms1873/schedule/terms/15",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Admission-date and first-election direction implemented by the1873 Order; retained historical text.",
+      "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
+    },
+    {
+      "occurrence": "M2I0293",
+      "source": "PrinceEdwardIslandTerms1873/schedule/senate",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+      "target": "PrinceEdwardIslandTerms1873/schedule/terms/6",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Original government/legislature grant formula independently superseded by CA1907s1(4); historical text is not current grant arithmetic.",
+      "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
+    },
+    {
+      "occurrence": "M2I0293",
+      "source": "PrinceEdwardIslandTerms1873/schedule/senate",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+      "target": "PrinceEdwardIslandTerms1873/schedule/terms/15",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Admission-date and first-election direction implemented by the1873 Order; retained historical text.",
+      "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
+    },
+    {
+      "occurrence": "M2I0309",
+      "source": "RupertLandOrder1870/6",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "the last Article",
+      "target": "RupertLandOrder1870/5",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Express fifty-year claim window after the 1870 surrender has expired. This classification does not extinguish acquired grants or determine surviving consequences.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0337",
+      "source": "RupertLandOrder1870/schedule/C/6",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "the last Article",
+      "target": "RupertLandOrder1870/schedule/C/5",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Express fifty-year claim window after the 1870 acceptance expired; surviving acquired rights are not adjudicated.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0343",
+      "source": "RupertLandOrder1870/schedule/C/deed",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "the following Articles",
+      "target": "RupertLandOrder1870/schedule/C/5",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Express fifty-year claim window after the 1870 acceptance expired; surviving acquired rights are not adjudicated.",
+      "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
+    },
+    {
+      "occurrence": "M2I0350",
+      "source": "SaskatchewanAct1905/13",
+      "source_language": "en",
+      "source_status": "spent",
+      "quote": "the schedule to this Act",
+      "target": "SaskatchewanAct1905/schedule",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Complete original1905 electoral Schedule, incorporated by s13 until later provincial provision. Spent is editorial classification of the founding districts, not a claim of textual repeal. Land-survey section and township numbers are cadastral coordinates, not statutory cross-references.",
+      "target_territorial_qualification": "Canada; Saskatchewan"
+    },
+    {
+      "occurrence": "M2I0373",
+      "source": "SaskatchewanAct1905/24",
+      "source_language": "en",
+      "source_status": "repealed",
+      "quote": "Section 24",
+      "target": "SaskatchewanAct1905/24",
+      "target_language": "en",
+      "target_status": "repealed",
+      "target_status_basis": "SI/2022-25 Schedule s1 repeals s24; s2 deems the repeal made on1966-08-29, retroactive to that date. Node carries the exact authoritative repeal sentence, not obsolete exemption wording.",
+      "target_territorial_qualification": "Canada; Saskatchewan"
+    },
+    {
+      "occurrence": "M2I0380",
+      "source": "SaskatchewanAct1905/schedule",
+      "source_language": "en",
+      "source_status": "spent",
+      "quote": "Section 13",
+      "target": "SaskatchewanAct1905/13",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "Initial25-member Assembly and1905 electoral Schedule, expressly conditional on later provincial legislation; not current seats or boundaries.",
+      "target_territorial_qualification": "Canada; Saskatchewan"
+    },
+    {
+      "occurrence": "M2I0382",
       "source": "StatuteWestminster1931/10/1",
       "source_language": "en",
       "source_status": "inForce",
@@ -585,7 +897,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0104",
+      "occurrence": "M2I0383",
       "source": "StatuteWestminster1931/10/1",
       "source_language": "en",
       "source_status": "inForce",
@@ -597,7 +909,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0106",
+      "occurrence": "M2I0385",
       "source": "StatuteWestminster1931/10/1",
       "source_language": "en",
       "source_status": "inForce",
@@ -609,7 +921,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0107",
+      "occurrence": "M2I0386",
       "source": "StatuteWestminster1931/10/1",
       "source_language": "en",
       "source_status": "inForce",
@@ -621,7 +933,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0109",
+      "occurrence": "M2I0388",
       "source": "StatuteWestminster1931/10/2",
       "source_language": "en",
       "source_status": "inForce",
@@ -633,7 +945,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0118",
+      "occurrence": "M2I0397",
       "source": "StatuteWestminster1931/5",
       "source_language": "en",
       "source_status": "inForce",
@@ -645,7 +957,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0119",
+      "occurrence": "M2I0398",
       "source": "StatuteWestminster1931/6",
       "source_language": "en",
       "source_status": "inForce",
@@ -657,7 +969,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0129",
+      "occurrence": "M2I0408",
       "source": "StatuteWestminster1931/9/3",
       "source_language": "en",
       "source_status": "inForce",
@@ -669,7 +981,31 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0150",
+      "occurrence": "M2I0415",
+      "source": "AlbertaAct1905/13",
+      "source_language": "fr",
+      "source_status": "spent",
+      "quote": "l'annexe de la présente loi",
+      "target": "AlbertaAct1905/schedule",
+      "target_language": "fr",
+      "target_status": "spent",
+      "target_status_basis": "Complete original1905 electoral Schedule, incorporated by s13 until later provincial provision. Spent is editorial classification of the founding districts, not a claim of textual repeal. Land-survey section and township numbers are cadastral coordinates, not statutory cross-references.",
+      "target_territorial_qualification": "Canada; Alberta"
+    },
+    {
+      "occurrence": "M2I0443",
+      "source": "AlbertaAct1905/schedule",
+      "source_language": "fr",
+      "source_status": "spent",
+      "quote": "Article 13",
+      "target": "AlbertaAct1905/13",
+      "target_language": "fr",
+      "target_status": "spent",
+      "target_status_basis": "Initial25-member Assembly and1905 electoral Schedule, expressly conditional on later provincial legislation; not current seats or boundaries.",
+      "target_territorial_qualification": "Canada; Alberta"
+    },
+    {
+      "occurrence": "M2I0510",
       "source": "CA1975No1/2",
       "source_language": "fr",
       "source_status": "spent",
@@ -679,18 +1015,46 @@
       "target_status": "repealed",
       "target_status_basis": "DERIVED: Constitution Act, 1982 s.53(1), Schedule item 24, Column II repeals the entire Act; English and French repeal instructions checked. RSC1985 Appendix II No.36 independently marks the whole Act repealed.",
       "target_territorial_qualification": "Canada"
+    },
+    {
+      "occurrence": "M2I0532",
+      "source": "SaskatchewanAct1905/13",
+      "source_language": "fr",
+      "source_status": "spent",
+      "quote": "l'annexe à la présente loi",
+      "target": "SaskatchewanAct1905/schedule",
+      "target_language": "fr",
+      "target_status": "spent",
+      "target_status_basis": "Complete original1905 electoral Schedule, incorporated by s13 until later provincial provision. Spent is editorial classification of the founding districts, not a claim of textual repeal. Land-survey section and township numbers are cadastral coordinates, not statutory cross-references.",
+      "target_territorial_qualification": "Canada; Saskatchewan"
+    },
+    {
+      "occurrence": "M2I0555",
+      "source": "SaskatchewanAct1905/24",
+      "source_language": "fr",
+      "source_status": "repealed",
+      "quote": "article 24",
+      "target": "SaskatchewanAct1905/24",
+      "target_language": "fr",
+      "target_status": "repealed",
+      "target_status_basis": "SI/2022-25 Schedule s1 repeals s24; s2 deems the repeal made on1966-08-29, retroactive to that date. Node carries the exact authoritative repeal sentence, not obsolete exemption wording.",
+      "target_territorial_qualification": "Canada; Saskatchewan"
+    },
+    {
+      "occurrence": "M2I0562",
+      "source": "SaskatchewanAct1905/schedule",
+      "source_language": "fr",
+      "source_status": "spent",
+      "quote": "article 13",
+      "target": "SaskatchewanAct1905/13",
+      "target_language": "fr",
+      "target_status": "spent",
+      "target_status_basis": "Initial25-member Assembly and1905 electoral Schedule, expressly conditional on later provincial legislation; not current seats or boundaries.",
+      "target_territorial_qualification": "Canada; Saskatchewan"
     }
   ],
   "pending_documents": [
-    "ManitobaAct1870",
-    "RupertLandOrder1870",
-    "BritishColumbiaTerms1871",
-    "PrinceEdwardIslandTerms1873",
-    "OntarioBoundaryAct1889",
-    "AlbertaAct1905",
-    "SaskatchewanAct1905",
-    "CA1930",
-    "NewfoundlandAct1949"
+    "ManitobaAct1870"
   ],
   "interpretation": "References to repeal/spent markers often record repeal or amendment history; they are not automatically legal defects. Status labels are editorial source-specific classifications; qualifications remain attached."
 }

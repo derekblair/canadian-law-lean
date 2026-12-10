@@ -1,0 +1,280 @@
+{
+  "status": "M2b source-stage ledger; no new nodes asserted at this milestone",
+  "documents": [
+    {
+      "schedule_item": 2,
+      "column_i_act_affected": "An Act to amend and continue the Act 32-33 Victoria chapter 3; and to establish and provide for the Government of the Province of Manitoba, 1870, 33 Vict., c. 3 (Can.)",
+      "column_ii_amendment": "(1) The long title is repealed and the following substituted therefor:“Manitoba Act, 1870.”(2) Section 20 is repealed.",
+      "column_iii_new_name": "Manitoba Act, 1870",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en",
+        "fr"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "ManitobaAct1870",
+      "closure_state": "pending",
+      "missing_links": [
+        "Pin and compare Manitoba-specific1886/1906 revision disposition entries and transferred texts:1886 c12 s1, c47 s3, c48 s2;1906 c99 ss21–22;1927 c124 ss19–20. Official general revision authorities and bilingual current successor repeal are now pinned, but qualified1886 repeal, savings and CA1871 s6 require section-specific constitutional reconciliation, especially original31–32.",
+        "Pin and integrate direct1877 c6 s1 and1875 c49 s76 modifying clauses. Justice Table M supplies their identities but not exact clauses or complete application to the constitutional host.",
+        "Authenticate provincial1876 Manitoba39 Vict c28 in the required languages and reconcile ssI–III with original9–13 and later provincial constitutional legislation. A labelled secondary English scan, official current bilingual Legislative Assembly Act s2 and official institutional history are now pinned; they do not yet establish the complete exact constitutional transformation."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2b/prairies/public-statutes-m.html",
+        "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
+        "sources/m2b/manitoba-followup/manitoba-supplementary-eng.xml",
+        "sources/m2b/manitoba-followup/manitoba-supplementary-fra.xml",
+        "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
+        "sources/m2b/manitoba-followup/manitoba-assembly-official-history.pdf",
+        "sources/m2b/manitoba-followup/manitoba1876-secondary.pdf",
+        "sources/m2b/manitoba-followup/mb-metis-trial-judgment-regulator-record.pdf"
+      ],
+      "schedule_name_en": "An Act to amend and continue the Act 32-33 Victoria chapter 3; and to establish and provide for the Government of the Province of Manitoba, 1870, 33 Vict., c. 3 (Can.)",
+      "base_census": {
+        "rsc_appendix_ii_number": 8,
+        "rsc_pdf_pages": [
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212
+        ],
+        "scope": "Base page range verified; exact current constituent census pending integration, never represented as zero."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.8, PDF pp.203–212",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 2",
+          "effect": "(1) The long title is repealed and the following substituted therefor:“Manitoba Act, 1870.”(2) Section 20 is repealed."
+        },
+        {
+          "source": "sources/m2b/prairies/public-statutes-m.html",
+          "provision": "Manitoba Act,1870 entry",
+          "effect": "Enumerates prior revision/repeal chains absent from the old pending ledger; it is an amendment finding aid, not substituted statute text."
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
+          "provision": "Official INAC compilation: physical pp207–212(1886),217–220(1906),228–231(1927)",
+          "effect": "General revision Acts and proclamations pinned.1886c4s5(2) qualifies repeal by Parliament legislative authority;ss6–7 preserve anterior matters. Manitoba-specific schedule entries are absent from the Indian-legislation extracts. No unqualified constitutional deletion inferred."
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/manitoba-supplementary-eng.xml",
+          "parallel_source": "sources/m2b/manitoba-followup/manitoba-supplementary-fra.xml",
+          "provision": "Manitoba Supplementary Provisions Act,RSC1927c124,ss19–34 current repeal marker",
+          "effect": "Official bilingual repository independently confirms ordinary successor repeal1992c1s146ScheduleIXitem35. Pre-repealss19–20 and resulting constitutional-host effect remain unresolved."
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
+          "provision": "C.C.S.M.c.L110,s2 ands3(1),official bilingual PDF current2026-12-07",
+          "effect": "Current provincial legislature consists of Lieutenant Governor and Assembly of57members. Does not supply full original1876amending chain."
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/manitoba1876-secondary.pdf",
+          "corroborating_source": "sources/m2b/manitoba-followup/manitoba-assembly-official-history.pdf",
+          "provision": "Manitoba39Victc28,ssI–IV;official history printedp23",
+          "effect": "Secondary-host originalEnglishscan supplies1876abolition clauses;official institutional history corroborates event. Official enacted source and authenticFrench counterpart not obtained; no substantive nodes derived."
+        }
+      ],
+      "language_position": "Authentic Canadian bilingual RSC base required and available.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "basis": "Authentic Canadian bilingual RSC base required and available."
+      },
+      "representation": "PENDING; no formal provision nodes",
+      "derived_provisions": [],
+      "source_stage": "M2b source milestone; transcription and emission follow separately",
+      "source_chain_verdict": "pending; general revision authorities and current successor/provincial texts pinned, but exact transfer clauses, qualified constitutional repeal effect and provincial1876 transformation remain unresolved",
+      "source_followup": "data/m2b/manitoba-followup.md"
+    },
+    {
+      "schedule_item": 12,
+      "column_i_act_affected": "The Alberta Act, 1905, 4-5 Edw. VII, c. 3 (Can.)",
+      "column_ii_amendment": "",
+      "column_iii_new_name": "Alberta Act",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en",
+        "fr"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "AlbertaAct1905",
+      "closure_state": "pending",
+      "missing_links": [
+        "Bilingual transcription and provision integration under review; official source chain identified."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-a.html"
+      ],
+      "schedule_name_en": "The Alberta Act, 1905, 4-5 Edw. VII, c. 3 (Can.)",
+      "base_census": {
+        "rsc_appendix_ii_number": 20,
+        "rsc_pdf_pages": [
+          281,
+          282,
+          283,
+          284,
+          285,
+          286,
+          287,
+          288,
+          289,
+          290,
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298,
+          299
+        ],
+        "scope": "Verified ss.1–25, not ss.1–27 as incorrectly described by the prior pending ledger; complete 25-division electoral Schedule."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.20, PDF pp.281–299",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 12",
+          "effect": "Renamed by Column III: Alberta Act"
+        },
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "CA1930 s1, physical p334; Alberta agreement beginning p344",
+          "effect": "Agreement has force of law notwithstanding earlier Canadian Acts; does not direct textual deletion or substitution of original s21. Retained instrument text requires express override qualification."
+        }
+      ],
+      "language_position": "Authentic Canadian bilingual RSC base required and available.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "basis": "Authentic Canadian bilingual RSC base required and available."
+      },
+      "representation": "PENDING; no formal provision nodes",
+      "derived_provisions": [],
+      "source_stage": "M2b source milestone; transcription and emission follow separately",
+      "source_chain_verdict": "closed candidate; exact bilingual transcription under review before node emission"
+    },
+    {
+      "schedule_item": 13,
+      "column_i_act_affected": "The Saskatchewan Act, 1905, 4-5 Edw. VII, c. 42 (Can.)",
+      "column_ii_amendment": "",
+      "column_iii_new_name": "Saskatchewan Act",
+      "inventory_source": "sources/m2/schedule-en.html",
+      "original_enactment_languages": [
+        "en",
+        "fr"
+      ],
+      "whole_act_repeal_in_schedule": false,
+      "act": "SaskatchewanAct1905",
+      "closure_state": "pending",
+      "missing_links": [
+        "Bilingual transcription and provision integration under review; official source chain identified."
+      ],
+      "source_files": [
+        "sources/m2/rsc-appendices-1985.pdf",
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html",
+        "sources/m2/public-statutes-s.html",
+        "sources/m2/saskatchewan-2022.html",
+        "sources/m2b/prairies/saskatchewan-2022-en.html",
+        "sources/m2b/prairies/saskatchewan-2022-fr.html"
+      ],
+      "schedule_name_en": "The Saskatchewan Act, 1905, 4-5 Edw. VII, c. 42 (Can.)",
+      "base_census": {
+        "rsc_appendix_ii_number": 21,
+        "rsc_pdf_pages": [
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314,
+          315,
+          316,
+          317
+        ],
+        "scope": "Verified ss.1–25, not ss.1–27 as incorrectly described by the prior pending ledger; complete 25-division electoral Schedule."
+      },
+      "amendment_chain": [
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "RSC1985 Appendix II No.21, PDF pp.301–317",
+          "effect": "Official historical base located; complete current derivation remains pending at the stated integration links."
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "parallel_source": "sources/justice/fra-fulltext.html",
+          "provision": "CA1982 s.53(1)–(2), Schedule item 13",
+          "effect": "Renamed by Column III: Saskatchewan Act"
+        },
+        {
+          "source": "sources/m2/saskatchewan-2022.html",
+          "provision": "Constitution Amendment, 2022 (Saskatchewan Act), SI/2022-25 ss.1–2",
+          "effect": "Repeal Saskatchewan Act s.24 with retroactive effect to 1966-08-29; English source pinned, bilingual integration pending."
+        },
+        {
+          "source": "sources/m2/rsc-appendices-1985.pdf",
+          "provision": "CA1930 s1, physical p334; Saskatchewan agreement beginning p355",
+          "effect": "Agreement has force of law notwithstanding earlier Canadian Acts; does not direct textual deletion or substitution of original s21. Retained instrument text requires express override qualification."
+        },
+        {
+          "source": "sources/m2b/prairies/saskatchewan-2022-fr.html",
+          "parallel_source": "sources/m2b/prairies/saskatchewan-2022-en.html",
+          "provision": "SI/2022-25 Schedule ss1–2",
+          "effect": "Exact bilingual s24 repeal, retroactive to1966-08-29."
+        }
+      ],
+      "language_position": "Authentic Canadian bilingual RSC base required and available.",
+      "counts": null,
+      "language_position_evidence": {
+        "included": [
+          "en",
+          "fr"
+        ],
+        "basis": "Authentic Canadian bilingual RSC base required and available."
+      },
+      "representation": "PENDING; no formal provision nodes",
+      "derived_provisions": [],
+      "source_stage": "M2b source milestone; transcription and emission follow separately",
+      "source_chain_verdict": "closed candidate; exact bilingual transcription under review before node emission"
+    }
+  ]
+}
