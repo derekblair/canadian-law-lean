@@ -1,9 +1,9 @@
 {
-  "verified_utc": "2026-12-10T01:55:03.222492+00:00",
+  "verified_utc": "2026-12-10T09:06:15.355159+00:00",
   "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
   "clean_build_exit_code": 0,
   "forbidden_proof_count": 0,
-  "named_theorems": 680,
+  "named_theorems": 699,
   "axiom_audit": "PASS: all dependencies are permitted standard axioms",
   "axiom_dependencies": {
     "CanadianLaw.Generated.canadaAct1982EN_size": [],
@@ -125,6 +125,11 @@
     "CanadianLaw.JoinedUniquenessCertificate.agree102": [],
     "CanadianLaw.JoinedUniquenessCertificate.agree103": [],
     "CanadianLaw.JoinedUniquenessCertificate.agree104": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree105": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree106": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree107": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree108": [],
+    "CanadianLaw.JoinedUniquenessCertificate.agree109": [],
     "CanadianLaw.JoinedUniquenessCertificate.merge_agree000": [],
     "CanadianLaw.JoinedUniquenessCertificate.merge_agree001": [],
     "CanadianLaw.JoinedUniquenessCertificate.merge_agree002": [],
@@ -229,6 +234,11 @@
     "CanadianLaw.JoinedUniquenessCertificate.merge_agree101": [],
     "CanadianLaw.JoinedUniquenessCertificate.merge_agree102": [],
     "CanadianLaw.JoinedUniquenessCertificate.merge_agree103": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree104": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree105": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree106": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree107": [],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_agree108": [],
     "CanadianLaw.JoinedUniquenessCertificate.sorted_increasing": [],
     "CanadianLaw.JoinedUniquenessCertificate.coordinates_agree": [],
     "CanadianLaw.external_reference_count": [],
@@ -903,6 +913,31 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm105": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm106": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm107": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm108": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.perm109": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CanadianLaw.JoinedUniquenessCertificate.merge_perm000": [
       "propext",
       "Classical.choice",
@@ -1423,6 +1458,31 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm104": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm105": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm106": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm107": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CanadianLaw.JoinedUniquenessCertificate.merge_perm108": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CanadianLaw.JoinedUniquenessCertificate.codes_agree": [
       "propext"
     ],
@@ -1505,22 +1565,17 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "CanadianLaw.ScheduledCoverage.exact_closed_schedule_rows": [
+    "CanadianLaw.ScheduledCoverage.no_pending_schedule_documents": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
-    "CanadianLaw.ScheduledCoverage.exact_pending_schedule_rows": [
+    "CanadianLaw.ScheduledCoverage.all_scheduled_documents_present": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
-    "CanadianLaw.ScheduledCoverage.section52_ab_exact_closed_subset_coverage": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
-    "CanadianLaw.ScheduledCoverage.full_schedule_document_coverage_not_claimed": [
+    "CanadianLaw.ScheduledCoverage.section52_ab_full_document_coverage": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -2017,35 +2072,35 @@
   "internal_occurrences": 358,
   "resolved_reference_edges": 485,
   "external_occurrences": 277,
-  "fault_catalogue_entries": 55,
+  "fault_catalogue_entries": 62,
   "m2_inventory": {
     "schedule_rows": 30,
     "m1_schedule_documents": 1,
-    "additional_closed_documents": 28,
-    "pending_documents": 1,
-    "included_document_identities": 31,
-    "m2_nodes": 1624,
-    "joined_nodes": 2513
+    "additional_closed_documents": 29,
+    "pending_documents": 0,
+    "included_document_identities": 32,
+    "m2_nodes": 1744,
+    "joined_nodes": 2633
   },
-  "m2_provision_instances": 1624,
-  "joined_provision_instances": 2513,
+  "m2_provision_instances": 1744,
+  "joined_provision_instances": 2633,
   "joined_references": {
     "m1_edges": 485,
-    "promoted_m1_occurrences": 184,
-    "new_occurrences": 562,
-    "new_edges": 982,
-    "joined_occurrences": 1104,
-    "joined_edges": 1651,
-    "external_occurrences": 367,
-    "pending_document_mentions": 13,
+    "promoted_m1_occurrences": 192,
+    "new_occurrences": 616,
+    "new_edges": 1038,
+    "joined_occurrences": 1166,
+    "joined_edges": 1715,
+    "external_occurrences": 355,
+    "pending_document_mentions": 0,
     "target_statuses": {
-      "inForce": 1564,
-      "spent": 35,
-      "repealed": 52
+      "inForce": 1622,
+      "spent": 37,
+      "repealed": 56
     }
   },
-  "completeness_theorem": "CanadianLaw.ScheduledCoverage.section52_ab_exact_closed_subset_coverage",
-  "coverage_scope": "M1 plus 28 source-closed additions; 1 pending documents explicitly excluded",
-  "pdf_sha256": "4ede7fad2c9e97ff10b9577493827296d6f638eb89beaedaaa2fc03fd591990b",
+  "completeness_theorem": "CanadianLaw.ScheduledCoverage.section52_ab_full_document_coverage",
+  "coverage_scope": "M1 plus 29 source-closed additions; 0 pending documents explicitly excluded",
+  "pdf_sha256": "7a646b185a38b57d252f51abb77dc5658d11f07346a49c1774d6012a53326c9f",
   "reproducibility": "PASS"
 }

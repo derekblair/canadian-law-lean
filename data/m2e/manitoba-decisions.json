@@ -1,0 +1,730 @@
+{
+  "scope": "M2e editorial decisions that turn the reviewed M2c Manitoba research ledger into formal DERIVED-consolidation nodes. tools/m2e_manitoba.py applies them and fails unless data/m2e/continuity.json records the RSC 1927 c. 124 ss. 19-20 wording as established, every M2c coordinate is decided here, and every M2c status other than pending is kept.",
+  "status_principle": "M2b labels, as stated for Manitoba in data/m2c/provincial-chain.md: repealed only for an express repeal; spent where the text's own temporal or conditional limit is exhausted (first instance, first election, within six months, for three years, until the Legislature otherwise provides and it has) or its institution was expressly abolished; otherwise inForce, an editorial text-status label with the named superseding or qualifying law recorded at the node. A node mixing an exhausted limb with a continuing one stays inForce.",
+  "default_basis": "Unrepealed instrument text in the official bilingual RSC1985 reprint, checked against current Justice amendment table. inForce is an editorial text-status label, not a claim that every historical arrangement still operates.",
+  "territorial_qualification": "Canada; Manitoba",
+  "root": {
+    "text": {
+      "en": "MANITOBA ACT, 1870",
+      "fr": "LOI DE 1870 SUR LE MANITOBA"
+    },
+    "source_pages": [
+      203
+    ]
+  },
+  "long_title": {
+    "from_m1": "CA1982/schedule/2/1",
+    "rule": "The node text is the words CA1982 Schedule item 2(1) substitutes for the long title, read from the M1 English and French nodes. The words are taken with the closing full stop that both authoritative languages print inside the quotation marks; the RSC 1985 editorial note on p. 203 quotes them without it.",
+    "basis": "CA1982 s. 53(1), Schedule item 2(1), in force 1982-04-17, repealed the long title and substituted these words. The 1870 long title, printed on RSC 1985 Appendix II p. 203, is kept as historical_text.",
+    "historical_text": {
+      "en": "An Act to amend and continue the Act 32 and 33 Victoria, chapter 3; and to establish and provide for the Government of the Province of Manitoba",
+      "fr": "Acte pour amender et continuer l'acte trente-deux et trente-trois Victoria, chapitre trois, et pour établir et constituer le gouvernement de la province de Manitoba"
+    },
+    "historical_source_pages": [
+      203
+    ],
+    "substitution_effective_date": "1982-04-17"
+  },
+  "boundary_substitution": {
+    "coordinate": "1",
+    "witnesses": {
+      "en": "data/m2e/text/1877-c6-s1-en.json",
+      "fr": "data/m2e/text/1877-c6-s1-fr.json"
+    },
+    "source": {
+      "en": "sources/m2c/federal/1877-c6-en-p32.jpg",
+      "fr": "sources/m2c/federal/1877-c6-fr-p33.jpg"
+    },
+    "repealed_portion_starts": {
+      "en": "commencing at the point where",
+      "fr": "Partant du point où"
+    },
+    "determination": "S.C. 1877, c. 6, s. 1 repeals 'all that portion of section one ... setting forth, as therein described, the boundaries' without quoting it. The repealed portion is taken to be the description that follows 'that is to say,' / 'savoir:' to the end of the section; the 1870 words creating and naming the Province, with that lead-in, are kept, and the 1877 description is inserted after them. The alternative reading, that the lead-in is repealed too, would leave the section without a verb for the description."
+  },
+  "repeal_nodes": {
+    "20": {
+      "from_m1": "CA1982/schedule/2/2"
+    },
+    "35": {
+      "text": {
+        "en": "Repealed.",
+        "fr": "Abrogé."
+      },
+      "source": {
+        "en": "sources/m2c/federal/1875-c49-en-p281.jpg",
+        "fr": "sources/m2c/federal/1875-c49-fr-p294.jpg"
+      },
+      "source_pages": {
+        "en": [
+          281,
+          282
+        ],
+        "fr": [
+          294,
+          295
+        ]
+      }
+    },
+    "36": {
+      "text": {
+        "en": "Repealed.",
+        "fr": "Abrogé."
+      },
+      "source": {
+        "en": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+        "fr": "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg"
+      },
+      "source_pages": {
+        "en": [
+          2280
+        ],
+        "fr": [
+          2376
+        ]
+      }
+    }
+  },
+  "repeal_text_convention": "Section 20 carries the exact repeal sentence of CA1982 Schedule item 2(2), read from the M1 English and French nodes, as Saskatchewan Act s. 24 carries SI/2022-25's. Sections 35 and 36 were repealed by general clauses read with a schedule (1875 c. 49 s. 76 and Schedule A; 1886 c. 4 s. 5(2) and Schedule A), which have no section-specific sentence, so they carry the consolidation marker Repealed. / Abrogé., as CA1915/1/2 does for its schedule-based repeal. Each repealed node keeps its 1870 text as historical_text.",
+  "subdivisions": {
+    "17": {
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "style": "numbered",
+      "kind": "subsection",
+      "note": "The Act calls these sub-sections (this fourth sub-section). The trailing proviso limits only clause 4 and stays with 17/4."
+    },
+    "22": {
+      "labels": [
+        "1",
+        "2",
+        "3"
+      ],
+      "style": "parenthesized",
+      "kind": "subsection"
+    },
+    "26": {
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "style": "numbered",
+      "kind": "paragraph"
+    },
+    "32": {
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "style": "parenthesized",
+      "kind": "subsection"
+    }
+  },
+  "marginal_note_join": "; ",
+  "marginal_note_attachments": {
+    "17, proviso": "17/4"
+  },
+  "references_scope": "Reviewed reference decisions attached to the generated nodes as reference_rules and reference_exclusions, which tools/extract_m2_new_references.py applies before its common grammar. Each rule must match the node text; the extractor checks every span and target.",
+  "references": {
+    "preamble": {
+      "en": {
+        "exclusions": [
+          {
+            "pattern": "\\bpart\\b",
+            "reason": "Ordinary geographic or fractional use (part of the Territories, the Province or a fund); no legislative Part is designated."
+          }
+        ]
+      }
+    },
+    "1": {
+      "en": {
+        "rules": [
+          {
+            "pattern": "the 146th Section of the Constitution Act, 1867",
+            "targets": [
+              "CA1867/146"
+            ],
+            "reason": "Ordinal section number with the named Act: CA1867 s. 146, the admission power under which the Order in Council is made."
+          }
+        ]
+      },
+      "fr": {
+        "rules": [
+          {
+            "pattern": "146e article de la Loi constitutionnelle de 1867",
+            "targets": [
+              "CA1867/146"
+            ],
+            "reason": "Ordinal section number with the named Act: CA1867 s. 146, the admission power under which the Order in Council is made."
+          }
+        ]
+      }
+    },
+    "2": {
+      "en": {
+        "rules": [
+          {
+            "pattern": "the said Act",
+            "targets": [
+              "CA1867/act"
+            ],
+            "reason": "Anaphora for the Constitution Act, 1867, named earlier in the same section."
+          }
+        ],
+        "exclusions": [
+          {
+            "pattern": "\\bparts\\b",
+            "reason": "Ordinary use: those portions of the Constitution Act, 1867 specially applicable to particular provinces; no legislative Part is designated."
+          }
+        ]
+      },
+      "fr": {
+        "rules": [
+          {
+            "pattern": "la loi précitée|cette loi",
+            "targets": [
+              "CA1867/act"
+            ],
+            "reason": "Anaphora for the Loi constitutionnelle de 1867, named earlier in the same section."
+          }
+        ]
+      }
+    },
+    "4": {
+      "en": {
+        "rules": [
+          {
+            "pattern": "the fifty-first section of the Constitution Act, 1867",
+            "targets": [
+              "CA1867/51"
+            ],
+            "reason": "Ordinal section number with the named Act: CA1867 s. 51, the readjustment rule (M1 text as amended)."
+          }
+        ]
+      },
+      "fr": {
+        "rules": [
+          {
+            "pattern": "cinquante et unième article de la Loi constitutionnelle de 1867",
+            "targets": [
+              "CA1867/51"
+            ],
+            "reason": "Ordinal section number with the named Act: CA1867 s. 51, the readjustment rule (M1 text as amended)."
+          }
+        ]
+      }
+    },
+    "16": {
+      "en": {
+        "rules": [
+          {
+            "pattern": "the Rupert's Land and North-Western Territory Order",
+            "targets": [
+              "RupertLandOrder1870/act"
+            ],
+            "reason": "Named scheduled document (schedule row 3) under its CA1982 s. 53(2) name, as the RSC 1985 reprint prints it."
+          }
+        ]
+      },
+      "fr": {
+        "rules": [
+          {
+            "pattern": "Décret en conseil sur la Terre de Rupert et le Territoire du Nord-Ouest",
+            "targets": [
+              "RupertLandOrder1870/act"
+            ],
+            "reason": "Named scheduled document (schedule row 3) under its CA1982 s. 53(2) name, as the RSC 1985 reprint prints it."
+          }
+        ]
+      }
+    },
+    "17/4": {
+      "en": {
+        "rules": [
+          {
+            "pattern": "this fourth sub-section",
+            "targets": [
+              "ManitobaAct1870/17/4"
+            ],
+            "reason": "Self-reference: the proviso limits the fourth clause of s. 17, the node that carries it."
+          }
+        ]
+      },
+      "fr": {
+        "rules": [
+          {
+            "pattern": "ce quatrième paragraphe",
+            "targets": [
+              "ManitobaAct1870/17/4"
+            ],
+            "reason": "Self-reference: the proviso limits the fourth clause of s. 17, the node that carries it."
+          }
+        ]
+      }
+    },
+    "22/1": {
+      "en": {
+        "exclusions": [
+          {
+            "pattern": "\\bclass\\b",
+            "reason": "Ordinary use: a class of persons holding denominational-school rights; not an enumerated class of subjects."
+          }
+        ]
+      }
+    },
+    "22/3": {
+      "fr": {
+        "rules": [
+          {
+            "pattern": "cet article|même article",
+            "targets": [
+              "ManitobaAct1870/22"
+            ],
+            "reason": "Anaphora for the present section, as 'présent article' in the same clause; the English reads 'this section' throughout."
+          }
+        ]
+      }
+    },
+    "27": {
+      "en": {
+        "exclusions": [
+          {
+            "pattern": "\\bpart\\b",
+            "reason": "Ordinary geographic or fractional use (part of the Territories, the Province or a fund); no legislative Part is designated."
+          }
+        ]
+      }
+    },
+    "30": {
+      "en": {
+        "rules": [
+          {
+            "pattern": "the agreement for the surrender of Rupert's Land by the Hudson's Bay Company to Her Majesty",
+            "targets": [
+              "RupertLandOrder1870/schedule/C"
+            ],
+            "reason": "Descriptive reference to the Hudson's Bay Company's surrender of Rupert's Land, whose conditions are in the Deed of Surrender scheduled to the Rupert's Land and North-Western Territory Order (Schedule C). Container reference, as for Alberta Act s. 23; no claim that every clause has present executory effect."
+          }
+        ]
+      },
+      "fr": {
+        "rules": [
+          {
+            "pattern": "l'acte de cession de la Terre de Rupert consenti par la compagnie de la Baie d'Hudson à Sa Majesté",
+            "targets": [
+              "RupertLandOrder1870/schedule/C"
+            ],
+            "reason": "Descriptive reference to the Hudson's Bay Company's surrender of Rupert's Land, whose conditions are in the Deed of Surrender scheduled to the Rupert's Land and North-Western Territory Order (Schedule C). Container reference, as for Alberta Act s. 23; no claim that every clause has present executory effect."
+          }
+        ]
+      }
+    },
+    "31": {
+      "en": {
+        "exclusions": [
+          {
+            "pattern": "\\bparts\\b",
+            "reason": "Ordinary geographic or fractional use (part of the Territories, the Province or a fund); no legislative Part is designated."
+          }
+        ]
+      }
+    },
+    "32/3": {
+      "en": {
+        "exclusions": [
+          {
+            "pattern": "\\bpart\\b",
+            "reason": "Ordinary geographic or fractional use (part of the Territories, the Province or a fund); no legislative Part is designated."
+          }
+        ]
+      }
+    },
+    "32/4": {
+      "en": {
+        "exclusions": [
+          {
+            "pattern": "\\bparts\\b",
+            "reason": "Ordinary geographic or fractional use (part of the Territories, the Province or a fund); no legislative Part is designated."
+          }
+        ]
+      }
+    },
+    "34": {
+      "en": {
+        "rules": [
+          {
+            "pattern": "the conditions under which that Company surrendered Rupert's Land to Her Majesty",
+            "targets": [
+              "RupertLandOrder1870/schedule/C"
+            ],
+            "reason": "Descriptive reference to the Hudson's Bay Company's surrender of Rupert's Land, whose conditions are in the Deed of Surrender scheduled to the Rupert's Land and North-Western Territory Order (Schedule C). Container reference, as for Alberta Act s. 23; no claim that every clause has present executory effect."
+          }
+        ]
+      },
+      "fr": {
+        "rules": [
+          {
+            "pattern": "les conditions auxquelles cette compagnie a cédé la Terre de Rupert à Sa Majesté",
+            "targets": [
+              "RupertLandOrder1870/schedule/C"
+            ],
+            "reason": "Descriptive reference to the Hudson's Bay Company's surrender of Rupert's Land, whose conditions are in the Deed of Surrender scheduled to the Rupert's Land and North-Western Territory Order (Schedule C). Container reference, as for Alberta Act s. 23; no claim that every clause has present executory effect."
+          }
+        ]
+      }
+    }
+  },
+  "document": {
+    "status": "M2e reviewed replacement for row 2: the Manitoba Act, 1870 is closed as a DERIVED consolidation now that the RSC 1927 c. 124 ss. 19-20 wording is established.",
+    "source_chain_verdict": "closed: the last M2c gap, the pre-repeal wording of RSC 1927 c. 124 ss. 19-20, is established identical to RSC 1906 c. 99 ss. 21-22 (data/m2e/continuity.json); every M2c coordinate has an M2e status decision (data/m2e/manitoba-decisions.json).",
+    "closure_basis": "Complete bilingual founding text from the official RSC 1985 reprint as reviewed in M2c, with every express textual change applied: the 1877 c. 6 boundary description in s. 1, the CA1982 long title, the CA1982 repeal of s. 20, and the general repeals of s. 35 (1875 c. 49) and s. 36 (R.S.C. 1886 Schedule A). The 1886 and 1906 revisions are not applied to the Province's provisions beyond Parliament's authority (1886 c. 4 s. 5(2); CA1871 s. 6; M2C-F001). Later independent constitutional, federal and provincial rules qualify operation and are named at each node without being substituted into the founding text.",
+    "current_effect_qualification": "No present boundary, Senate or Commons seat number, franchise, Assembly size or duration, grant, land title or Métis entitlement follows from retention of the 1870 wording. Status labels are editorial: express repeals are repealed; texts whose own time limit or condition is exhausted, or whose institution (the Legislative Council) was abolished, are spent; everything else is inForce with the qualifying law named in its statusBasis.",
+    "source_method": "M2c's visually reviewed transcription of the official bilingual RSC 1985 Appendix II No. 8 (PDF pp. 203-212; data/m2c/manitoba-reviewed-base.json), split at its printed clause labels, with marginal notes from the M2c census table; the 1877 boundary description transcribed from the official English and French annual statutes (data/m2e/text/1877-c6-s1-*.json); CA1982 texts from the M1 corpus. tools/m2e_manitoba.py applies data/m2e/manitoba-decisions.json and fails on an undecided coordinate, a changed M2c non-pending status or an English/French structural mismatch.",
+    "language_position_addition": "The 1877 boundary description is spliced from the official English and French 1877 prints, and the CA1982 long title and s. 20 repeal are taken from its authoritative English and French schedule.",
+    "source_followup": "M2C-SOURCE-REVIEW.md; M2E-SOURCE-REVIEW.md",
+    "amendment_chain_updates": [
+      {
+        "source": "sources/m2/rsc-appendices-1985.pdf",
+        "effect": "Official bilingual historical base (Appendix II No. 8, PDF pp. 203-212), reviewed in M2c; the current text and status of every coordinate are derived under data/m2e/manitoba-decisions.json."
+      },
+      {
+        "source": "sources/m2b/manitoba-followup/manitoba-supplementary-eng.xml",
+        "effect": "Official bilingual repository confirms the ordinary successor repeal by 1992, c. 1, s. 146 (Sch. IX, item 35). The pre-repeal wording of RSC 1927 c. 124 ss. 19-20 is now established through RSC 1906 c. 99 ss. 21-22 (data/m2e/continuity.json); that repeal of the statutory successors does not repeal constitutional s. 32."
+      },
+      {
+        "source": "sources/m2c/revisions/rsc1927-v5-PA4370-large.png",
+        "effect": "Maps 1906 c. 99 ss. 21-22 to 1927 c. 124 ss. 19-20; the 1927 wording itself is read from the official 1943 reprint and compared in data/m2e/continuity.json."
+      },
+      {
+        "source": "sources/m2c/federal/1877-c6-en-p32.jpg",
+        "effect": "Replaces only the boundary-description portion of 1870 s. 1. The substituted description is transcribed in English and French (data/m2e/text/1877-c6-s1-en.json, -fr.json) and spliced into s. 1 after the retained 1870 words."
+      }
+    ],
+    "amendment_chain_additions": [
+      {
+        "source": "sources/m2e/rsc1906/v2-n882.jpg",
+        "parallel_source": "sources/m2e/rsc1906/v2-n883.jpg",
+        "provision": "RSC 1906 c. 99 ss. 21-22, printed pp. 1765-1766 (Internet Archive revisedstatuteso02cana)",
+        "effect": "The 1906 revision of the s. 32 statutory successors, transcribed from the page images with the whole chapter (data/m2e/text/rsc1906-c99.json)."
+      },
+      {
+        "source": "sources/m2e/compilations/bna1943-n231.jpg",
+        "provision": "RSC 1927 c. 124 ss. 19-20 in the King's Printer reprint, British North America Act and Amendments, 1943, p. 228",
+        "effect": "Transcribed (data/m2e/text/rsc1927-c124-bna1943.json); identical in wording and marginal notes to RSC 1906 c. 99 ss. 21-22 (data/m2e/continuity.json), at the reprint fidelity measured against the 1927 print of ss. 5-17."
+      },
+      {
+        "source": "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf",
+        "provision": "RSC 1927 c. 124 ss. 5-17, photographic facsimile of the 1927 print, PDF pp. 353-356",
+        "effect": "Calibrates the 1943 reprint against the actual 1927 print: no wording deviation; one corrected misspelling and one added comma (data/m2e/continuity.json)."
+      },
+      {
+        "source": "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
+        "provision": "Proclamation of 1887-01-24 bringing the Revised Statutes of Canada, 1886 into force on 1887-03-01, physical PDF pp. 210-211 (printed pp. 190-191)",
+        "effect": "Dates the repeal of s. 36 under 1886 c. 4 s. 5(2) and Schedule A."
+      }
+    ]
+  },
+  "provisions": {
+    "title": {
+      "status": "inForce",
+      "node": "longTitle"
+    },
+    "preamble": {
+      "status": "inForce"
+    },
+    "1": {
+      "status": "inForce",
+      "basis": "Section 1 as amended: the boundary description substituted by S.C. 1877, c. 6, s. 1 (English and French; its preamble recites the CA1871 boundary power and Manitoba's consent) replaces the 1870 description, and the 1870 words creating and naming the Province are kept. The 1881 (S.C. 1881, c. 14) and 1912 (S.C. 1912, c. 32) enlargements are independent enactments, not textual substitutions (M2B-F009); this text states no present boundary. The 1886 Schedule A listing reaches only what Parliament could repeal (1886 c. 4 s. 5(2)) and is not applied (M2C-F001).",
+      "evidence": [
+        "data/m2e/text/1877-c6-s1-en.json",
+        "data/m2e/text/1877-c6-s1-fr.json",
+        "sources/m2c/federal/1881-c14-en-p96.jpg",
+        "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf"
+      ]
+    },
+    "2": {
+      "status": "inForce"
+    },
+    "3": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text whose staged two-, three- and four-member Senate formula is superseded in operation: CA1915 s. 1, notwithstanding any Act of the Canadian Parliament (CA1915/1/1), and present CA1867 s. 22 give Manitoba six senators. Unlike Alberta Act s. 4, it has no proviso anticipating that change and no time limit, so it is not marked spent. Its R.S.C. 1886 c. 12 s. 1 consolidation and the 1906 disposal (dropped as an Imperial Act) are not a constitutional repeal (M2C-F001).",
+      "evidence": [
+        "sources/m2/uk-simple-uk-15-enacted.xml",
+        "sources/m2c/revisions/rsc1886-en-p189.jpg",
+        "sources/m2c/revisions/rsc1906-table-c12.jpg"
+      ]
+    },
+    "4": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text. The first-instance four-member, four-district arrangement is a completed step; the proviso, readjustment after each decennial census under CA1867 s. 51, continues to name the host rule (M1 CA1867/51 as amended), so the mixed text is not marked spent. The 1886 Schedule A listing is not applied (1886 c. 4 s. 5(2); CA1871 s. 6; M2C-F001)."
+    },
+    "5": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text superseded in operation. Its voter rule applied 'Until the Parliament of Canada otherwise provides', and Parliament has (Canada Elections Act, S.C. 2000, c. 9, ss. 3 and 65, pinned in English and French); its member-qualification limb is not expressly conditional, so the node is not marked spent. The 1886 Schedule A listing is not applied (1886 c. 4 s. 5(2); CA1871 s. 6; M2C-F001).",
+      "evidence": [
+        "sources/m2c/base/canada-elections-eng.xml",
+        "sources/m2c/base/canada-elections-fra.xml"
+      ]
+    },
+    "6": {
+      "status": "inForce"
+    },
+    "7": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text. Its first-instance limit of five persons is historical; the continuing rule is the Lieutenant-Governor's power to compose the Executive Council."
+    },
+    "8": {
+      "status": "inForce"
+    },
+    "9": {
+      "status": "inForce",
+      "basis": "Unrepealed text establishing the Legislature. Its two-House composition is superseded by the provincial Act 39 Vict. c. 28 (1876), s. I (English and authentic French pinned), and C.C.S.M. c. L110 s. 2 provides the present unicameral Legislature; no repeal or substitution naming s. 9 was located (M2C-F002).",
+      "evidence": [
+        "sources/m2b/manitoba-followup/manitoba1876-secondary.pdf",
+        "sources/m2c/provincial/manitoba1876-fr-PA132.png",
+        "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf"
+      ]
+    },
+    "10": {
+      "status": "spent",
+      "basis": "Composition and appointment of the Legislative Council, which ceased to exist, with its members' offices, on passage of 39 Vict. c. 28 (1876), s. II (English and authentic French pinned). Spent records that named abolition, not a textual repeal (M2C-F002).",
+      "evidence": [
+        "sources/m2c/provincial/manitoba1876-fr-PA132.png"
+      ]
+    },
+    "11": {
+      "status": "spent",
+      "basis": "Speaker of the Legislative Council, abolished with its members' offices by 39 Vict. c. 28 (1876), s. II. Not the Assembly Speaker. Spent records the named abolition, not a textual repeal (M2C-F002)."
+    },
+    "12": {
+      "status": "spent",
+      "basis": "Quorum of the Legislative Council, abolished by 39 Vict. c. 28 (1876), s. II. Spent records the named abolition, not a textual repeal (M2C-F002)."
+    },
+    "13": {
+      "status": "spent",
+      "basis": "Voting in the Legislative Council, abolished by 39 Vict. c. 28 (1876), s. II. Spent records the named abolition, not a textual repeal (M2C-F002)."
+    },
+    "14": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text. The 24-member composition is superseded in operation by C.C.S.M. c. L110 ss. 3(1)-(2) (57 members, one for each electoral division). Not expressly time-limited, unlike s. 16, so not marked spent (data/m2c/provincial-chain.md)."
+    },
+    "15": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text. The majority quorum is superseded in operation by C.C.S.M. c. L110 s. 8 (quorum of ten including the Speaker). No express repeal located."
+    },
+    "16": {
+      "status": "spent",
+      "basis": "The division into 24 electoral divisions was to be made within six months of the Rupert's Land and North-Western Territory Order; that founding direction is exhausted. Present divisions: C.C.S.M. c. E40 ss. 7(1)-(2). Spent does not date the original proclamation.",
+      "evidence": [
+        "sources/m2c/provincial/manitoba-electoral-divisions-current.pdf"
+      ]
+    },
+    "17": {
+      "status": "inForce",
+      "basis": "Unrepealed text of the founding franchise. CA1871 s. 6 preserves the Manitoba Legislature's power over elector qualifications, and The Elections Act, C.C.S.M. c. E30 s. 5, states present eligibility; the 1870 sex, age, subject-status and householder tests are not present rules (data/m2c/provincial-chain.md).",
+      "evidence": [
+        "sources/m2c/provincial/manitoba-elections-current.pdf"
+      ]
+    },
+    "17/1": {
+      "status": "inForce",
+      "basis_from": "17"
+    },
+    "17/2": {
+      "status": "inForce",
+      "basis_from": "17"
+    },
+    "17/3": {
+      "status": "inForce",
+      "basis_from": "17"
+    },
+    "17/4": {
+      "status": "spent",
+      "basis": "The fourth sub-section and its proviso, kept together, applied only to the first election held under the Act; that express limit is exhausted. Present eligibility: C.C.S.M. c. E30 s. 5."
+    },
+    "18": {
+      "status": "spent",
+      "basis": "First-election machinery operative until the Legislature of the Province otherwise provides; it has (C.C.S.M. c. E30 Parts 4-5, especially ss. 34-39 and 49-50). Spent records the satisfied condition, not a repeal."
+    },
+    "19": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text. The four-year duration is superseded in operation by C.C.S.M. c. L110 s. 4 (five years), E30 s. 49.1 (fixed dates, subject to dissolution) and CA1982 s. 4; the dissolution and session-calling words continue, so the mixed text is not marked spent."
+    },
+    "20": {
+      "status": "repealed",
+      "basis": "Repealed by CA1982 s. 53(1), Schedule item 2(2), in force 1982-04-17. The node carries the exact repeal sentence of the authoritative English and French schedule; the 1870 text is kept as historical_text. C.C.S.M. c. L110 s. 5 and CA1982 s. 5 separately require annual sittings and do not revive it.",
+      "repeal_effective_date": "1982-04-17",
+      "evidence": [
+        "sources/semantics/61997ed1.html",
+        "sources/justice/fra-fulltext.html"
+      ]
+    },
+    "21": {
+      "status": "inForce",
+      "basis": "Unrepealed incorporation of the CA1867 Commons provisions on the Speaker and voting. Present Assembly rules are in C.C.S.M. c. L110 ss. 9 and 28-31. Not a Council provision; no express repeal located."
+    },
+    "22": {
+      "status": "inForce"
+    },
+    "22/1": {
+      "status": "inForce"
+    },
+    "22/2": {
+      "status": "inForce"
+    },
+    "22/3": {
+      "status": "inForce"
+    },
+    "23": {
+      "status": "inForce"
+    },
+    "24": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text. S.C. 1912, c. 32, s. 4 independently provides later capital-interest terms; no present payment is computed from this section.",
+      "evidence": [
+        "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf"
+      ]
+    },
+    "25": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text. CA1907 s. 1 substitutes its grants for the existing grants under any Act establishing a province (CA1907/1/5), so the 1870 amounts are historical provenance, not present payments. The 1886 Schedule A listing is not applied (1886 c. 4 s. 5(2); CA1871 s. 6; M2C-F001).",
+      "evidence": [
+        "sources/m2/uk-simple-uk-14.pdf"
+      ]
+    },
+    "26": {
+      "status": "inForce"
+    },
+    "26/1": {
+      "status": "inForce"
+    },
+    "26/2": {
+      "status": "inForce"
+    },
+    "26/3": {
+      "status": "inForce"
+    },
+    "26/4": {
+      "status": "inForce"
+    },
+    "26/5": {
+      "status": "inForce"
+    },
+    "26/6": {
+      "status": "inForce"
+    },
+    "26/7": {
+      "status": "inForce"
+    },
+    "26/8": {
+      "status": "inForce"
+    },
+    "26/9": {
+      "status": "inForce"
+    },
+    "27": {
+      "status": "spent",
+      "basis": "The customs duties were continued for the period of three years from and after the passing of this Act (assent 1870-05-12), and the proceeds rule applies to those duties; that express term is exhausted. Spent records the textual limit, not a repeal: the 1886 Schedule A listing is not applied (1886 c. 4 s. 5(2); CA1871 s. 6; M2C-F001)."
+    },
+    "28": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text: a continuing rule applying federal customs laws declared applicable by the Governor General in Council. The 1886 Schedule A listing is not applied (1886 c. 4 s. 5(2); CA1871 s. 6; M2C-F001)."
+    },
+    "29": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text: a continuing rule applying federal inland revenue laws declared applicable by the Governor General in Council. The 1886 Schedule A listing is not applied (1886 c. 4 s. 5(2); CA1871 s. 6; M2C-F001)."
+    },
+    "30": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text, subject to CA1930 s. 1 and the confirmed Manitoba natural-resources agreement, which have force of law notwithstanding any Act of the Parliament of Canada (CA1930/1, CA1930/schedule/1); no present federal ownership follows from the 1870 words. Consolidated as R.S.C. 1886 c. 47 s. 3 and omitted in 1906 as beyond Parliament's competence; neither is a constitutional repeal (M2C-F001).",
+      "evidence": [
+        "sources/m2c/revisions/rsc1886-en-p708.jpg",
+        "sources/m2c/revisions/rsc1906-table-c47.jpg"
+      ]
+    },
+    "31": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text. The 1886 Schedule A listing is not applied (1886 c. 4 s. 5(2); CA1871 s. 6), despite Justice Table M's shorthand (M2C-F001). Manitoba Metis Federation Inc. v. Canada, 2013 SCC 14 (pinned in English and French) is constitutional context, not a ruling on the 1886 revision. No present individual land entitlement is asserted.",
+      "evidence": [
+        "sources/m2c/base/scc2013-reasons-bilingual.pdf"
+      ]
+    },
+    "32": {
+      "status": "inForce",
+      "basis": "Unrepealed constitutional text. Its ordinary statutory successors, R.S.C. 1886 c. 48 s. 2, then R.S.C. 1906 c. 99 ss. 21-22, then R.S.C. 1927 c. 124 ss. 19-20 (wording established identical to 1906 in data/m2e/continuity.json), set 1886 claim deadlines and were repealed by 1992, c. 1, s. 146 (Sch. IX, item 35). They are composite provenance, not replacement text, and their repeal does not repeal s. 32. No present individual title or entitlement is asserted.",
+      "evidence": [
+        "sources/m2c/revisions/rsc1886-en-p709.jpg",
+        "sources/m2e/rsc1906/v2-n882.jpg",
+        "sources/m2e/rsc1906/v2-n883.jpg",
+        "sources/m2e/compilations/bna1943-n231.jpg",
+        "data/m2e/continuity.json",
+        "sources/m2b/manitoba-followup/manitoba-supplementary-eng.xml",
+        "sources/m2b/manitoba-followup/manitoba-supplementary-fra.xml"
+      ]
+    },
+    "32/1": {
+      "status": "inForce",
+      "basis_from": "32"
+    },
+    "32/2": {
+      "status": "inForce",
+      "basis_from": "32"
+    },
+    "32/3": {
+      "status": "inForce",
+      "basis_from": "32"
+    },
+    "32/4": {
+      "status": "inForce",
+      "basis_from": "32"
+    },
+    "32/5": {
+      "status": "inForce",
+      "basis_from": "32"
+    },
+    "33": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text, subject to CA1930 s. 1 and the confirmed Manitoba natural-resources agreement, which govern the later resource transfer independently (CA1930/1, CA1930/schedule/1). The 1886 Schedule A listing is not applied (1886 c. 4 s. 5(2); CA1871 s. 6; M2C-F001)."
+    },
+    "34": {
+      "status": "inForce",
+      "basis": "Unrepealed instrument text. Consolidated with s. 30 as R.S.C. 1886 c. 47 s. 3 and omitted in 1906 as beyond Parliament's competence; neither is a constitutional repeal (M2C-F001)."
+    },
+    "35": {
+      "status": "repealed",
+      "territorial_qualification": "Canada; North-West Territories outside the Province of Manitoba",
+      "basis": "Repealed, if not already expired, by S.C. 1875, c. 49, s. 76 and Schedule A, which names section 35, with savings for accrued duties, rights, liabilities and offences. The 1875 Act came into force by proclamation on 1876-10-07 (official 1877 notices in English and French). The node carries the consolidation marker; the 1870 text is kept as historical_text.",
+      "repeal_effective_date": "1876-10-07",
+      "evidence": [
+        "sources/m2c/federal/1875-c49-en-p282.jpg",
+        "sources/m2c/federal/1875-c49-fr-p295.jpg",
+        "sources/m2c/federal/1877-proclamation-candidate-liv.jpg",
+        "sources/m2c/federal/1877-proclamation-fr-plvi.jpg"
+      ]
+    },
+    "36": {
+      "status": "repealed",
+      "territorial_qualification": "Canada; North-West Territories outside the Province of Manitoba",
+      "basis": "Repealed by the 1886 revision: S.C. 1886, c. 4, s. 5(2) repeals the Schedule A enactments so far as within Parliament's authority, Schedule A lists s. 36 (English and French), and the Revised Statutes came into force on 1887-03-01 by proclamation of 1887-01-24. Section 36 continued the 1869 temporary-government Act for the territory outside the Province, so the Manitoba-specific limit in CA1871 s. 6 does not supply the retention applied to the Province's provisions (data/m2c/revision-chain.md). Its own term (until 1 January 1871 and the end of the next session of Parliament) is not used to date a lapse. The node carries the consolidation marker; the 1870 text is kept as historical_text.",
+      "repeal_effective_date": "1887-03-01",
+      "evidence": [
+        "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
+        "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+        "sources/m2c/revisions/rsc1886-fr-v2-p2376.jpg"
+      ]
+    }
+  }
+}

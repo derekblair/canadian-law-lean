@@ -1,0 +1,42 @@
+{
+  "witness": "1877-c6-s1-fr",
+  "description": "Statuts du Canada, 1877, 40 Victoria, chapitre 6, Acte concernant les limites de la Province de Manitoba, section 1 (French), as printed in the official French annual volume, printed pp. 33-35.",
+  "printer": "Official French annual statutes of Canada, 1877 (title page pinned as sources/m2c/federal/1877-fr-title.jpg).",
+  "copy": "Canadiana oocihm.9_01840_6_1, pages 175-177; image URLs, retrieval times and SHA-256 in the adjacent .metadata.json files.",
+  "pages": {
+    "33": "sources/m2c/federal/1877-c6-fr-p33.jpg",
+    "34": "sources/m2c/federal/1877-c6-fr-p34.jpg",
+    "35": "sources/m2c/federal/1877-c6-fr-p35.jpg"
+  },
+  "method": "Read from the page images in overlapping crops at about 0.8x the scan resolution, with doubtful marks (six, cinq, quatre) re-read at full resolution. No French OCR model is installed on this machine, so no OCR cross-check was made; instead tools/m2e_transcription_checks.py checks that the French and English descriptions name the same directions, townships, ranges and correction lines in the same order.",
+  "conventions": [
+    "Wording, spelling, accents, capitalization and punctuation are as printed, except that apostrophes are recorded as U+0027, as in the reviewed M2c base text into which this description is spliced.",
+    "A hyphen at a line end that only divides a word is removed (interna-/tionale -> internationale). A line-end hyphen is kept only in a compound this print hyphenates mid-line elsewhere; each case is listed in line_end_hyphens_kept.",
+    "Typographic spacing before ; and : is not reproduced, and the missing space in cité,trente-trois is supplied.",
+    "The printer's catchwords at the foot of p. 33 (dit) and p. 34 (quarante-neuvième) repeat the first word of the next page and are not transcribed.",
+    "The marginal note is recorded separately from the enacted text."
+  ],
+  "substitution_marker": "Commençant à l'intersection",
+  "substitution_note": "The enacted text after savoir: is the description substituted for the repealed boundary portion of the Manitoba Act, 1870, s. 1. The lead-in before it is the repealing instruction and is not inserted into the 1870 section.",
+  "printed_anomalies": [
+    {
+      "page": "34",
+      "reading": "jusqu'à son intersection par le quarante-neuvième parallèle de longitude nord",
+      "english": "to the intersection thereof, by the forty-ninth parallel of north latitude",
+      "note": "Printed longitude where the English and the French continuation on p. 35 read latitude. Preserved as printed (M2C-F003)."
+    }
+  ],
+  "sections": [
+    {
+      "number": "1",
+      "pages": ["33", "34", "35"],
+      "headings": [],
+      "marginal_notes": ["Anciennes limites abrogées, et nouvelles limites établies."],
+      "text": "Toute cette partie de la première section de l'acte ci-dessus cité, trente-trois Victoria, chapitre trois, établissant, tel qu'elles y sont décrites, les limites de la province de Manitoba, est par le présent abrogée, et ce qui suit y est substitué et est destiné à décrire les véritables limites de la province, savoir: Commençant à l'intersection de la ligne frontière internationale, ou le quarante-neuvième parallèle de latitude nord, par la limite occidentale du township numéro un dans le douzième rang ouest du méridien principal dans Manitoba; de là franc nord, en suivant la limite occidentale, respectivement, des townships un et deux, jusqu'à son intersection par la limite sud de la réserve de chemin sur la première ligne corrective; de là franc ouest en suivant cette dernière jusqu'à son intersection par la limite ouest du township trois dans le dit douzième rang ouest; de là franc nord en suivant la limite ouest, respectivement, des townships trois, quatre, cinq et six du dit douzième rang jusqu'à la limite sud de la réserve de chemin sur la seconde ligne corrective; de là à l'ouest sur cette dernière jusqu'à son intersection par la limite ouest du township sept dans le dit douzième rang; de là franc nord sur la limite ouest, respectivement, des townships sept, huit, neuf et dix, jusqu'à la limite sud de la réserve de chemin sur la troisième ligne corrective; de là franc ouest en suivant cette dernière jusqu'à son intersection par la limite ouest du township onze dans le dit douzième rang ouest du méridien principal; de là franc nord en suivant la limite ouest, respectivement, des townships onze, douze, treize et quatorze, jusqu'à la limite sud de la réserve de chemin sur la quatrième ligne corrective; de là à l'ouest en suivant cette dernière jusqu'à son intersection par la limite ouest du township quinze dans le dit douzième rang ouest du méridien principal; de là franc nord en suivant la limite ouest, respectivement, des townships quinze, seize et dix-sept, dans le dit douzième rang ouest, jusqu'à la limite sud de la réserve de chemin qui forme la limite nord du dit township numéro dix-sept; de là franc est en suivant la dite limite sud de la réserve de chemin entre les townships dix-sept et dix-huit du système d'arpentage des terres fédérales (la dite ligne traversant les lacs Manitoba et Winnipeg), jusqu'à la limite est du township dix-sept du dixième rang est du méridien principal; de là franc sud en suivant la limite est, respectivement, des townships dix-sept, seize et quinze, jusqu'à la limite sud de la réserve de chemin sur la quatrième ligne corrective; de là franc ouest en suivant cette dernière jusqu'à son intersection par la limite est du township quatorze du dit dixième rang est; de là franc sud en suivant la limite est, respectivement, des townships quatorze, treize, douze et onze, jusqu'à son intersection avec la limite sud de la réserve de chemin sur la troisième ligne corrective; de là franc ouest en suivant cette dernière jusqu'à son intersection avec la limite est du township dix dans le dit dixième rang est; de là franc sud en suivant la limite est, respectivement, des townships dix, neuf, huit et sept, jusqu'à son intersection par la limite sud de la réserve de chemin sur la seconde ligne corrective; de là franc ouest en suivant cette dernière jusqu'à son intersection avec la limite est du township six dans le dit dixième rang est du méridien principal; de là franc sud en suivant la limite est, respectivement, des townships six, cinq, quatre et trois, jusqu'à son intersection par la ligne sud de la réserve de chemin sur la première ligne corrective; de là franc ouest en suivant cette dernière jusqu'à son intersection avec la limite est du township deux dans le dit dixième rang est; de là franc sud en suivant la ligne est, respectivement, des townships deux et un, jusqu'à son intersection par le quarante-neuvième parallèle de longitude nord, ou la ligne frontière internationale susdite; et de là franc ouest en suivant le dit quarante-neuvième parallèle de latitude nord, ou la ligne frontière internationale, jusqu'au point de départ.",
+      "source_note": null
+    }
+  ],
+  "line_end_hyphens_kept": [
+    {"page": "34", "word": "quarante-neuvième", "evidence": "printed mid-line as quarante-neuvième on p. 33 and p. 35"}
+  ]
+}

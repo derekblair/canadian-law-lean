@@ -1,0 +1,31 @@
+{
+  "witness": "1877-c6-s1-en",
+  "description": "Statutes of Canada, 1877, 40 Victoria, chapter 6, An Act respecting the boundaries of the Province of Manitoba, section 1 (English), as printed in the official annual volume, printed pp. 32-33.",
+  "printer": "Official English annual statutes of Canada, 1877 (title page pinned as sources/m2c/federal/1877-en-title.jpg).",
+  "copy": "Canadiana oocihm.9_08051_6_1, pages 170-171; image URLs, retrieval times and SHA-256 in the adjacent .metadata.json files.",
+  "pages": {
+    "32": "sources/m2c/federal/1877-c6-en-p32.jpg",
+    "33": "sources/m2c/federal/1877-c6-en-p33.jpg"
+  },
+  "method": "Read from the page images in overlapping crops at about 0.6x the scan resolution. A local OCR of the same images (tesseract 5.5.5, eng, --psm 4; stored as data/m2e/ocr/1877-c6-en.txt) was used only as an independent check: data/m2e/transcription-checks.json lists every token disagreement and data/m2e/transcription-review.json records how the image settled each class.",
+  "conventions": [
+    "Wording, spelling, capitalization and punctuation are as printed.",
+    "A hyphen at a line end that only divides a word is removed (Man-/itoba -> Manitoba). No line-end hyphen in this section is lexical.",
+    "Typographic spacing before ; and : is not reproduced (that is to say :— -> that is to say:—).",
+    "The printer's catchword at the foot of p. 32 (tion) repeats the first syllable of p. 33 and is not transcribed.",
+    "The marginal note is recorded separately from the enacted text."
+  ],
+  "substitution_marker": "Commencing at the intersection",
+  "substitution_note": "The enacted text after that is to say:— is the description substituted for the repealed boundary portion of Manitoba Act, 1870, s. 1. The lead-in before it is the repealing instruction and is not inserted into the 1870 section.",
+  "sections": [
+    {
+      "number": "1",
+      "pages": ["32", "33"],
+      "headings": [],
+      "marginal_notes": ["Former boundaries repealed and new boundaries described."],
+      "text": "All that portion of section one of the above recited Act, thirty-third Victoria, chapter three, setting forth, as therein described, the boundaries of the Province of Manitoba, is hereby repealed, and the following is substituted in lieu thereof, and is intended to describe the true boundaries of the Province, that is to say:—Commencing at the intersection of the International Boundary or forty-ninth parallel of north latitude, by the westerly boundary of township number one in the twelfth range west of the principal meridian in Manitoba; thence due north, following the westerly boundary, respectively, of townships one and two, to the intersection thereof by the southerly limit of the road allowance on the first correction line; thence due west along the latter to the intersection thereof by the westerly limit of township three in the aforesaid twelfth range west; thence due north following the westerly limit respectively, of townships three, four, five and six in the said twelfth range to the southerly limit of the road allowance on the second correction line; thence westerly upon the latter to the intersection thereof by the westerly limit of township seven in the aforesaid twelfth range; thence due north upon the westerly limit respectively of townships seven, eight, nine and ten, to the southerly limit of the road allowance on the third correction line; thence due west along the latter to the intersection thereof by the westerly limit of township eleven in the said twelfth range west of the principal meridian; thence due north along the westerly limit respectively, of townships eleven, twelve, thirteen and fourteen, to the southerly limit of the road allowance on the fourth correction line; thence westerly along the latter to the intersection thereof by the westerly limit of township fifteen in the said twelfth range west of the principal meridian; thence due north along the westerly limit respectively of townships fifteen, sixteen and seventeen, in the said twelfth range west to the southerly limit of the road allowance, the northerly boundary of the said township number seventeen; thence due east following the said southerly limit of the road allowance between townships seventeen and eighteen in the system of Dominion land surveys, (the said line crossing Lakes Manitoba and Winnipeg) to the easterly boundary of township seventeen in the tenth range east of the principal meridian; thence due south along the easterly boundary, respectively, of townships seventeen, sixteen and fifteen to the southerly limit of the road allowance on the fourth correction line; thence due west along the latter to its intersection by the easterly limit of township fourteen in the aforesaid tenth range east; thence due south along the easterly limit, respectively, of townships fourteen, thirteen, twelve, and eleven, to its intersection with the southerly limit of the road allowance on the third correction line; thence due west along the latter to its intersection with the easterly limit of township ten in the said tenth range east; thence due south along the easterly limit, respectively of townships ten, nine, eight and seven, to the intersection thereof by the southerly limit of the road allowance on the second correction line, thence due west along the latter to its intersection with the easterly limit of township six in the said tenth range east of the principal meridian; thence due south along the easterly limit, respectively, of townships six, five, four and three, to the intersection thereof, by the southerly limit of the road allowance on the first correction line; thence due west along the latter to its intersection with the easterly limit of township two in the said tenth range east; thence due south along the easterly limit, respectively, of townships two and one, to the intersection thereof, by the forty-ninth parallel of north latitude or the International Boundary line aforesaid; and thence due west following upon the said forty-ninth parallel of north latitude, or the International Boundary line, to the place of beginning.",
+      "source_note": null
+    }
+  ],
+  "line_end_hyphens_kept": []
+}

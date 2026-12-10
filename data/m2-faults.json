@@ -4,8 +4,8 @@
   "missing_parents": [],
   "pending_node_leakage": [],
   "reference_status_counts": {
-    "spent": 35,
-    "repealed": 52
+    "spent": 37,
+    "repealed": 56
   },
   "references_to_marked_targets": [
     {
@@ -249,6 +249,18 @@
       "target_territorial_qualification": "Canada"
     },
     {
+      "occurrence": "P_E0097",
+      "source": "CA1982/schedule/2/2",
+      "source_language": "en",
+      "source_status": "inForce",
+      "quote": "Section 20",
+      "target": "ManitobaAct1870/20",
+      "target_language": "en",
+      "target_status": "repealed",
+      "target_status_basis": "Repealed by CA1982 s. 53(1), Schedule item 2(2), in force 1982-04-17. The node carries the exact repeal sentence of the authoritative English and French schedule; the 1870 text is kept as historical_text. C.C.S.M. c. L110 s. 5 and CA1982 s. 5 separately require annual sittings and do not revive it.",
+      "target_territorial_qualification": "Canada; Manitoba"
+    },
+    {
       "occurrence": "P_E0098",
       "source": "CA1982/schedule/20",
       "source_language": "en",
@@ -415,6 +427,18 @@
       "target_status": "repealed",
       "target_status_basis": "DERIVED: Constitution Act, 1982 s.53(1), Schedule item 19, Column II repeals the entire Act; English and French repeal instructions checked. RSC1985 Appendix II No.29 independently marks the whole Act repealed.",
       "target_territorial_qualification": "Canada"
+    },
+    {
+      "occurrence": "P_E0216",
+      "source": "CA1982/schedule/2/2",
+      "source_language": "fr",
+      "source_status": "inForce",
+      "quote": "article 20",
+      "target": "ManitobaAct1870/20",
+      "target_language": "fr",
+      "target_status": "repealed",
+      "target_status_basis": "Repealed by CA1982 s. 53(1), Schedule item 2(2), in force 1982-04-17. The node carries the exact repeal sentence of the authoritative English and French schedule; the 1870 text is kept as historical_text. C.C.S.M. c. L110 s. 5 and CA1982 s. 5 separately require annual sittings and do not revive it.",
+      "target_territorial_qualification": "Canada; Manitoba"
     },
     {
       "occurrence": "P_E0217",
@@ -669,7 +693,7 @@
       "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
     },
     {
-      "occurrence": "M2I0074",
+      "occurrence": "M2I0077",
       "source": "CA1907/1/5",
       "source_language": "en",
       "source_status": "inForce",
@@ -681,7 +705,7 @@
       "target_territorial_qualification": ""
     },
     {
-      "occurrence": "M2I0083",
+      "occurrence": "M2I0086",
       "source": "CA1907/schedule",
       "source_language": "en",
       "source_status": "inForce",
@@ -693,7 +717,7 @@
       "target_territorial_qualification": ""
     },
     {
-      "occurrence": "M2I0085",
+      "occurrence": "M2I0088",
       "source": "CA1907/schedule/conclusion",
       "source_language": "en",
       "source_status": "inForce",
@@ -705,7 +729,7 @@
       "target_territorial_qualification": ""
     },
     {
-      "occurrence": "M2I0094",
+      "occurrence": "M2I0097",
       "source": "CA1915/1/1/vi",
       "source_language": "en",
       "source_status": "inForce",
@@ -717,7 +741,7 @@
       "target_territorial_qualification": ""
     },
     {
-      "occurrence": "M2I0189",
+      "occurrence": "M2I0193",
       "source": "CA1975No1/2",
       "source_language": "en",
       "source_status": "spent",
@@ -729,7 +753,31 @@
       "target_territorial_qualification": "Canada"
     },
     {
-      "occurrence": "M2I0290",
+      "occurrence": "M2I0208",
+      "source": "ManitobaAct1870/17/4",
+      "source_language": "en",
+      "source_status": "spent",
+      "quote": "this fourth sub-section",
+      "target": "ManitobaAct1870/17/4",
+      "target_language": "en",
+      "target_status": "spent",
+      "target_status_basis": "The fourth sub-section and its proviso, kept together, applied only to the first election held under the Act; that express limit is exhausted. Present eligibility: C.C.S.M. c. E30 s. 5.",
+      "target_territorial_qualification": "Canada; Manitoba"
+    },
+    {
+      "occurrence": "M2I0213",
+      "source": "ManitobaAct1870/20",
+      "source_language": "en",
+      "source_status": "repealed",
+      "quote": "Section 20",
+      "target": "ManitobaAct1870/20",
+      "target_language": "en",
+      "target_status": "repealed",
+      "target_status_basis": "Repealed by CA1982 s. 53(1), Schedule item 2(2), in force 1982-04-17. The node carries the exact repeal sentence of the authoritative English and French schedule; the 1870 text is kept as historical_text. C.C.S.M. c. L110 s. 5 and CA1982 s. 5 separately require annual sittings and do not revive it.",
+      "target_territorial_qualification": "Canada; Manitoba"
+    },
+    {
+      "occurrence": "M2I0318",
       "source": "PrinceEdwardIslandTerms1873/schedule/house-of-assembly",
       "source_language": "en",
       "source_status": "inForce",
@@ -741,7 +789,7 @@
       "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
     },
     {
-      "occurrence": "M2I0290",
+      "occurrence": "M2I0318",
       "source": "PrinceEdwardIslandTerms1873/schedule/house-of-assembly",
       "source_language": "en",
       "source_status": "inForce",
@@ -753,7 +801,7 @@
       "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
     },
     {
-      "occurrence": "M2I0290",
+      "occurrence": "M2I0318",
       "source": "PrinceEdwardIslandTerms1873/schedule/house-of-assembly",
       "source_language": "en",
       "source_status": "inForce",
@@ -765,7 +813,7 @@
       "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
     },
     {
-      "occurrence": "M2I0292",
+      "occurrence": "M2I0320",
       "source": "PrinceEdwardIslandTerms1873/schedule/legislative-council",
       "source_language": "en",
       "source_status": "inForce",
@@ -777,7 +825,7 @@
       "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
     },
     {
-      "occurrence": "M2I0292",
+      "occurrence": "M2I0320",
       "source": "PrinceEdwardIslandTerms1873/schedule/legislative-council",
       "source_language": "en",
       "source_status": "inForce",
@@ -789,7 +837,7 @@
       "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
     },
     {
-      "occurrence": "M2I0293",
+      "occurrence": "M2I0321",
       "source": "PrinceEdwardIslandTerms1873/schedule/senate",
       "source_language": "en",
       "source_status": "inForce",
@@ -801,7 +849,7 @@
       "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
     },
     {
-      "occurrence": "M2I0293",
+      "occurrence": "M2I0321",
       "source": "PrinceEdwardIslandTerms1873/schedule/senate",
       "source_language": "en",
       "source_status": "inForce",
@@ -813,7 +861,7 @@
       "target_territorial_qualification": "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules."
     },
     {
-      "occurrence": "M2I0309",
+      "occurrence": "M2I0337",
       "source": "RupertLandOrder1870/6",
       "source_language": "en",
       "source_status": "inForce",
@@ -825,7 +873,7 @@
       "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
     },
     {
-      "occurrence": "M2I0337",
+      "occurrence": "M2I0365",
       "source": "RupertLandOrder1870/schedule/C/6",
       "source_language": "en",
       "source_status": "inForce",
@@ -837,7 +885,7 @@
       "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
     },
     {
-      "occurrence": "M2I0343",
+      "occurrence": "M2I0371",
       "source": "RupertLandOrder1870/schedule/C/deed",
       "source_language": "en",
       "source_status": "inForce",
@@ -849,7 +897,7 @@
       "target_territorial_qualification": "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments."
     },
     {
-      "occurrence": "M2I0350",
+      "occurrence": "M2I0378",
       "source": "SaskatchewanAct1905/13",
       "source_language": "en",
       "source_status": "spent",
@@ -861,7 +909,7 @@
       "target_territorial_qualification": "Canada; Saskatchewan"
     },
     {
-      "occurrence": "M2I0373",
+      "occurrence": "M2I0401",
       "source": "SaskatchewanAct1905/24",
       "source_language": "en",
       "source_status": "repealed",
@@ -873,7 +921,7 @@
       "target_territorial_qualification": "Canada; Saskatchewan"
     },
     {
-      "occurrence": "M2I0380",
+      "occurrence": "M2I0408",
       "source": "SaskatchewanAct1905/schedule",
       "source_language": "en",
       "source_status": "spent",
@@ -885,7 +933,7 @@
       "target_territorial_qualification": "Canada; Saskatchewan"
     },
     {
-      "occurrence": "M2I0382",
+      "occurrence": "M2I0410",
       "source": "StatuteWestminster1931/10/1",
       "source_language": "en",
       "source_status": "inForce",
@@ -897,7 +945,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0383",
+      "occurrence": "M2I0411",
       "source": "StatuteWestminster1931/10/1",
       "source_language": "en",
       "source_status": "inForce",
@@ -909,7 +957,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0385",
+      "occurrence": "M2I0413",
       "source": "StatuteWestminster1931/10/1",
       "source_language": "en",
       "source_status": "inForce",
@@ -921,7 +969,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0386",
+      "occurrence": "M2I0414",
       "source": "StatuteWestminster1931/10/1",
       "source_language": "en",
       "source_status": "inForce",
@@ -933,7 +981,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0388",
+      "occurrence": "M2I0416",
       "source": "StatuteWestminster1931/10/2",
       "source_language": "en",
       "source_status": "inForce",
@@ -945,7 +993,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0397",
+      "occurrence": "M2I0425",
       "source": "StatuteWestminster1931/5",
       "source_language": "en",
       "source_status": "inForce",
@@ -957,7 +1005,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0398",
+      "occurrence": "M2I0426",
       "source": "StatuteWestminster1931/6",
       "source_language": "en",
       "source_status": "inForce",
@@ -969,7 +1017,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0408",
+      "occurrence": "M2I0436",
       "source": "StatuteWestminster1931/9/3",
       "source_language": "en",
       "source_status": "inForce",
@@ -981,7 +1029,7 @@
       "target_territorial_qualification": "Repealed only in so far as applying to Canada; this node asserts no repeal for another Dominion."
     },
     {
-      "occurrence": "M2I0415",
+      "occurrence": "M2I0443",
       "source": "AlbertaAct1905/13",
       "source_language": "fr",
       "source_status": "spent",
@@ -993,7 +1041,7 @@
       "target_territorial_qualification": "Canada; Alberta"
     },
     {
-      "occurrence": "M2I0443",
+      "occurrence": "M2I0471",
       "source": "AlbertaAct1905/schedule",
       "source_language": "fr",
       "source_status": "spent",
@@ -1005,7 +1053,7 @@
       "target_territorial_qualification": "Canada; Alberta"
     },
     {
-      "occurrence": "M2I0510",
+      "occurrence": "M2I0539",
       "source": "CA1975No1/2",
       "source_language": "fr",
       "source_status": "spent",
@@ -1017,7 +1065,31 @@
       "target_territorial_qualification": "Canada"
     },
     {
-      "occurrence": "M2I0532",
+      "occurrence": "M2I0553",
+      "source": "ManitobaAct1870/17/4",
+      "source_language": "fr",
+      "source_status": "spent",
+      "quote": "ce quatrième paragraphe",
+      "target": "ManitobaAct1870/17/4",
+      "target_language": "fr",
+      "target_status": "spent",
+      "target_status_basis": "The fourth sub-section and its proviso, kept together, applied only to the first election held under the Act; that express limit is exhausted. Present eligibility: C.C.S.M. c. E30 s. 5.",
+      "target_territorial_qualification": "Canada; Manitoba"
+    },
+    {
+      "occurrence": "M2I0559",
+      "source": "ManitobaAct1870/20",
+      "source_language": "fr",
+      "source_status": "repealed",
+      "quote": "article 20",
+      "target": "ManitobaAct1870/20",
+      "target_language": "fr",
+      "target_status": "repealed",
+      "target_status_basis": "Repealed by CA1982 s. 53(1), Schedule item 2(2), in force 1982-04-17. The node carries the exact repeal sentence of the authoritative English and French schedule; the 1870 text is kept as historical_text. C.C.S.M. c. L110 s. 5 and CA1982 s. 5 separately require annual sittings and do not revive it.",
+      "target_territorial_qualification": "Canada; Manitoba"
+    },
+    {
+      "occurrence": "M2I0586",
       "source": "SaskatchewanAct1905/13",
       "source_language": "fr",
       "source_status": "spent",
@@ -1029,7 +1101,7 @@
       "target_territorial_qualification": "Canada; Saskatchewan"
     },
     {
-      "occurrence": "M2I0555",
+      "occurrence": "M2I0609",
       "source": "SaskatchewanAct1905/24",
       "source_language": "fr",
       "source_status": "repealed",
@@ -1041,7 +1113,7 @@
       "target_territorial_qualification": "Canada; Saskatchewan"
     },
     {
-      "occurrence": "M2I0562",
+      "occurrence": "M2I0616",
       "source": "SaskatchewanAct1905/schedule",
       "source_language": "fr",
       "source_status": "spent",
@@ -1053,8 +1125,6 @@
       "target_territorial_qualification": "Canada; Saskatchewan"
     }
   ],
-  "pending_documents": [
-    "ManitobaAct1870"
-  ],
+  "pending_documents": [],
   "interpretation": "References to repeal/spent markers often record repeal or amendment history; they are not automatically legal defects. Status labels are editorial source-specific classifications; qualifications remain attached."
 }

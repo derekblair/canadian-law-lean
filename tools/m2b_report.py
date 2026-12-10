@@ -5,9 +5,11 @@ from pathlib import Path
 import json
 import re
 
-from scheduled_packages import FOLLOWUP_ITEMS
+from scheduled_packages import BASE_STAGE, FOLLOWUP_ITEMS, package_owners
 
 ROOT = Path(__file__).resolve().parents[1]
+# The original M2 closures are fixed history; the paper's scope table states them.
+ORIGINAL_M2_CLOSED = (20, 198)
 
 
 def tex(value):
@@ -24,13 +26,22 @@ def main():
     language = Counter(p['language'] for p in nodes)
     pending = [d for d in inventory['documents'] if d['closure_state'] == 'pending']
     theorem = 'section52_ab_exact_closed_subset_coverage' if pending else 'section52_ab_full_document_coverage'
+    owners = package_owners()
+    closed_by, nodes_by = Counter(), Counter()
+    for d in inventory['documents']:
+        if d['closure_state'] == 'closed' and d['schedule_item'] in owners:
+            closed_by[owners[d['schedule_item']]] += 1
+            nodes_by[owners[d['schedule_item']]] += d['counts']['nodes']
+    assert (closed_by[BASE_STAGE], nodes_by[BASE_STAGE]) == ORIGINAL_M2_CLOSED, (closed_by, nodes_by)
+    assert sum(closed_by.values()) == counts['additional_closed_documents'] and sum(nodes_by.values()) == len(nodes)
     fault_text = (ROOT / 'FAULTS.md').read_text()
-    faults = len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+|M2B-[\w-]+|M2C-[\w-]+)', fault_text, re.M))
+    faults = len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+|M2B-[\w-]+|M2C-[\w-]+|M2E-[\w-]+)', fault_text, re.M))
     macros = dict(
         AddedDocuments=counts['additional_closed_documents'], PendingDocuments=len(pending),
         IncludedDocuments=counts['included_document_identities'], ScheduledNodes=len(nodes),
         JoinedNodes=counts['joined_nodes'], ClosedScheduledDocuments=1 + counts['additional_closed_documents'],
-        FollowupClosed=counts['additional_closed_documents'] - 20, FollowupNodes=len(nodes) - 198,
+        FollowupClosed=closed_by['m2b'], FollowupNodes=nodes_by['m2b'],
+        ContinuityClosed=closed_by['m2e'], ContinuityNodes=nodes_by['m2e'],
         ScheduledEnglish=language['en'], ScheduledFrench=language['fr'],
         ScheduledInForce=status['inForce'], ScheduledRepealed=status['repealed'], ScheduledSpent=status['spent'],
         JoinedOccurrences=refs['joined_occurrences'], JoinedEdges=refs['joined_edges'],
@@ -42,6 +53,7 @@ def main():
         NamedTheorems=len(json.loads((ROOT / 'verification/theorems.json').read_text())),
         CatalogueFaults=faults, FollowupFaults=len(re.findall(r'^## M2B-[\w-]+', fault_text, re.M)),
         ManitobaFaults=len(re.findall(r'^## M2C-[\w-]+', fault_text, re.M)),
+        ContinuityFaults=len(re.findall(r'^## M2E-[\w-]+', fault_text, re.M)),
     )
     lines = ['% Generated offline by tools/m2b_report.py.']
     lines += ['\\newcommand{\\' + name + '}{' + f'{value:,}' + '}' for name, value in macros.items()]

@@ -2290,6 +2290,306 @@
           "context": ", s . 36 . [...] "
         }
       ]
+    },
+    {
+      "witness_file": "data/m2e/text/1877-c6-s1-en.json",
+      "ocr": "data/m2e/ocr/1877-c6-en.txt",
+      "ocr_lines": [
+        6,
+        117
+      ],
+      "role": "Local OCR (tesseract 5.5.5, eng, --psm 4) of the pinned 1877 c. 6 pages 32 and 33, concatenated in page order, against the English transcription of s. 1",
+      "adjudication": "Every replace is an OCR misreading. Three words divided at a line end kept an OCR hyphen (Manitoba, intersection, township); three word pairs were run together where the OCR read a raised spacing dot at a line end as a hyphen and joined the next line (nine and, to the, township number); four disagreements have misread letters (westerly limit; limit respectively, whose second word also kept a hyphen; easterly; said). Every insert is OCR text with no counterpart in the transcribed string: the marginal note and margin specks beside the lead-in, raised spacing dots read as stops, and the p. 33 running head with the catchword tion from the foot of p. 32. The page images agree with the transcription at every disagreement.",
+      "image_confirmations": [
+        {
+          "section": "1",
+          "page": "32",
+          "point": "line end after nine",
+          "reading": "townships seven, eight, nine | and ten, to the southerly limit (the mark after nine is a raised spacing dot like those after the, latter, to and township on nearby lines, not a hyphen)"
+        },
+        {
+          "section": "1",
+          "page": "32",
+          "point": "foot of page",
+          "reading": "to its intersec- | catchword tion; p. 33 opens tion with the southerly limit"
+        }
+      ],
+      "transcription_tokens": 734,
+      "counts": {
+        "replace": 10,
+        "delete": 0,
+        "insert": 10
+      },
+      "disagreements": [
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Former boun -",
+          "context": " [...] 1 . All that portion"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "g : s \" ; ' ; fl re - ,",
+          "context": "the above recited Act , [...] thirty-third Victoria , chapter three"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "Yew bonn .",
+          "context": "setting forth , as therein [...] described , the boundaries of"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "daries de -",
+          "context": "Province of Manitoba , is [...] hereby repealed , and the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": "sermed :",
+          "context": "following is substituted in lieu [...] thereof , and is intended"
+        },
+        {
+          "op": "replace",
+          "transcription": "Manitoba",
+          "ocr": "Man-itoba",
+          "context": "of the principal meridian in [...] ; thence due north ,"
+        },
+        {
+          "op": "replace",
+          "transcription": "westerly limit",
+          "ocr": "westeriy hmit",
+          "context": "the intersection thereof by the [...] of township three in the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "the westerly limit of township [...] three in the aforesaid twelfth"
+        },
+        {
+          "op": "replace",
+          "transcription": "intersection",
+          "ocr": "inter-section",
+          "context": "upon the latter to the [...] thereof by the westerly limit"
+        },
+        {
+          "op": "replace",
+          "transcription": "nine and",
+          "ocr": "nineand",
+          "context": "townships seven , eight , [...] ten , to the southerly"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ":",
+          "context": "due west along the latter [...] to the intersection thereof by"
+        },
+        {
+          "op": "replace",
+          "transcription": "township",
+          "ocr": "town-ship",
+          "context": "by the westerly limit of [...] eleven in the said twelfth"
+        },
+        {
+          "op": "replace",
+          "transcription": "to the",
+          "ocr": "tothe",
+          "context": "thence westerly along the latter [...] intersection thereof by the westerly"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "the westerly limit of township [...] fifteen in the said twelfth"
+        },
+        {
+          "op": "replace",
+          "transcription": "limit respectively",
+          "ocr": "limt respec-tively",
+          "context": "due north along the westerly [...] of townships fifteen , sixteen"
+        },
+        {
+          "op": "replace",
+          "transcription": "township number",
+          "ocr": "townshipnumber",
+          "context": "northerly boundary of the said [...] seventeen ; thence due east"
+        },
+        {
+          "op": "replace",
+          "transcription": "easterly",
+          "ocr": "easierly",
+          "context": "and Winnipeg ) to the [...] boundary of township seventeen in"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ".",
+          "context": "of township seventeen in the [...] tenth range east of the"
+        },
+        {
+          "op": "insert",
+          "transcription": "",
+          "ocr": ". 187 % . Boundaries of Manitoba . Chaps . 6 , 7 . 33 tion",
+          "context": "eleven , to its intersection [...] with the southerly limit of"
+        },
+        {
+          "op": "replace",
+          "transcription": "said",
+          "ocr": "sald",
+          "context": "due west following upon the [...] forty-ninth parallel of north latitude"
+        }
+      ]
+    }
+  ],
+  "bilingual_sequence_checks": [
+    {
+      "witnesses": {
+        "en": "data/m2e/text/1877-c6-s1-en.json",
+        "fr": "data/m2e/text/1877-c6-s1-fr.json"
+      },
+      "scope": "The substituted boundary description: from each witness's substitution_marker to the end of section 1.",
+      "purpose": "No French OCR model is installed on this machine (tesseract lists eng and osd only), so the French transcription has no OCR cross-check. Instead the French and English descriptions must name the same numerals, ordinals and compass directions in the same order, which checks every township, range, correction line and turn of the boundary.",
+      "tokens": 134,
+      "identical": true,
+      "sequence": [
+        "49th",
+        "N",
+        "W",
+        "1",
+        "12th",
+        "W",
+        "N",
+        "W",
+        "1",
+        "2",
+        "S",
+        "1st",
+        "W",
+        "W",
+        "3",
+        "12th",
+        "W",
+        "N",
+        "W",
+        "3",
+        "4",
+        "5",
+        "6",
+        "12th",
+        "S",
+        "2nd",
+        "W",
+        "W",
+        "7",
+        "12th",
+        "N",
+        "W",
+        "7",
+        "8",
+        "9",
+        "10",
+        "S",
+        "3rd",
+        "W",
+        "W",
+        "11",
+        "12th",
+        "W",
+        "N",
+        "W",
+        "11",
+        "12",
+        "13",
+        "14",
+        "S",
+        "4th",
+        "W",
+        "W",
+        "15",
+        "12th",
+        "W",
+        "N",
+        "W",
+        "15",
+        "16",
+        "17",
+        "12th",
+        "W",
+        "S",
+        "N",
+        "17",
+        "E",
+        "S",
+        "17",
+        "18",
+        "E",
+        "17",
+        "10th",
+        "E",
+        "S",
+        "E",
+        "17",
+        "16",
+        "15",
+        "S",
+        "4th",
+        "W",
+        "E",
+        "14",
+        "10th",
+        "E",
+        "S",
+        "E",
+        "14",
+        "13",
+        "12",
+        "11",
+        "S",
+        "3rd",
+        "W",
+        "E",
+        "10",
+        "10th",
+        "E",
+        "S",
+        "E",
+        "10",
+        "9",
+        "8",
+        "7",
+        "S",
+        "2nd",
+        "W",
+        "E",
+        "6",
+        "10th",
+        "E",
+        "S",
+        "E",
+        "6",
+        "5",
+        "4",
+        "3",
+        "S",
+        "1st",
+        "W",
+        "E",
+        "2",
+        "10th",
+        "E",
+        "S",
+        "E",
+        "2",
+        "1",
+        "49th",
+        "N",
+        "W",
+        "49th",
+        "N"
+      ]
     }
   ],
   "edition_1948": {

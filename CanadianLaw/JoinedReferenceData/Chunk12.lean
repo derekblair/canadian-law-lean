@@ -7,10 +7,186 @@ set_option maxHeartbeats 0
 
 namespace CanadianLaw
 
+def joined_ref_M2I0051_5 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0051",
+  source := ⟨1138, by decide⟩,
+  target := ⟨1126, by decide⟩,
+  sourceKey := "BritishColumbiaTerms1871/schedule/report-terms-pointer",
+  sourceLanguage := .en,
+  targetKey := "BritishColumbiaTerms1871/6",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
+  quote := "[Here follow the terms of Union as stated supra, in the Address of the Legislative Council of British Columbia.]",
+  startOffset := 0,
+  endOffset := 112,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0051_6 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0051",
+  source := ⟨1138, by decide⟩,
+  target := ⟨1127, by decide⟩,
+  sourceKey := "BritishColumbiaTerms1871/schedule/report-terms-pointer",
+  sourceLanguage := .en,
+  targetKey := "BritishColumbiaTerms1871/7",
+  targetLanguage := .en,
+  targetStatus := .spent,
+  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
+  quote := "[Here follow the terms of Union as stated supra, in the Address of the Legislative Council of British Columbia.]",
+  startOffset := 0,
+  endOffset := 112,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0051_7 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0051",
+  source := ⟨1138, by decide⟩,
+  target := ⟨1128, by decide⟩,
+  sourceKey := "BritishColumbiaTerms1871/schedule/report-terms-pointer",
+  sourceLanguage := .en,
+  targetKey := "BritishColumbiaTerms1871/8",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
+  quote := "[Here follow the terms of Union as stated supra, in the Address of the Legislative Council of British Columbia.]",
+  startOffset := 0,
+  endOffset := 112,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0051_8 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0051",
+  source := ⟨1138, by decide⟩,
+  target := ⟨1129, by decide⟩,
+  sourceKey := "BritishColumbiaTerms1871/schedule/report-terms-pointer",
+  sourceLanguage := .en,
+  targetKey := "BritishColumbiaTerms1871/9",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
+  quote := "[Here follow the terms of Union as stated supra, in the Address of the Legislative Council of British Columbia.]",
+  startOffset := 0,
+  endOffset := 112,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0051_9 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0051",
+  source := ⟨1138, by decide⟩,
+  target := ⟨1130, by decide⟩,
+  sourceKey := "BritishColumbiaTerms1871/schedule/report-terms-pointer",
+  sourceLanguage := .en,
+  targetKey := "BritishColumbiaTerms1871/10",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
+  quote := "[Here follow the terms of Union as stated supra, in the Address of the Legislative Council of British Columbia.]",
+  startOffset := 0,
+  endOffset := 112,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0051_10 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0051",
+  source := ⟨1138, by decide⟩,
+  target := ⟨1131, by decide⟩,
+  sourceKey := "BritishColumbiaTerms1871/schedule/report-terms-pointer",
+  sourceLanguage := .en,
+  targetKey := "BritishColumbiaTerms1871/11",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
+  quote := "[Here follow the terms of Union as stated supra, in the Address of the Legislative Council of British Columbia.]",
+  startOffset := 0,
+  endOffset := 112,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0051_11 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0051",
+  source := ⟨1138, by decide⟩,
+  target := ⟨1132, by decide⟩,
+  sourceKey := "BritishColumbiaTerms1871/schedule/report-terms-pointer",
+  sourceLanguage := .en,
+  targetKey := "BritishColumbiaTerms1871/12",
+  targetLanguage := .en,
+  targetStatus := .spent,
+  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
+  quote := "[Here follow the terms of Union as stated supra, in the Address of the Legislative Council of British Columbia.]",
+  startOffset := 0,
+  endOffset := 112,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0051_12 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0051",
+  source := ⟨1138, by decide⟩,
+  target := ⟨1133, by decide⟩,
+  sourceKey := "BritishColumbiaTerms1871/schedule/report-terms-pointer",
+  sourceLanguage := .en,
+  targetKey := "BritishColumbiaTerms1871/13",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
+  quote := "[Here follow the terms of Union as stated supra, in the Address of the Legislative Council of British Columbia.]",
+  startOffset := 0,
+  endOffset := 112,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
 def joined_ref_M2I0051_13 : ResolvedReference joinedCorpus := {
   occurrence := "M2I0051",
-  source := ⟨1018, by decide⟩,
-  target := ⟨1014, by decide⟩,
+  source := ⟨1138, by decide⟩,
+  target := ⟨1134, by decide⟩,
   sourceKey := "BritishColumbiaTerms1871/schedule/report-terms-pointer",
   sourceLanguage := .en,
   targetKey := "BritishColumbiaTerms1871/14",
@@ -31,7 +207,7 @@ def joined_ref_M2I0051_13 : ResolvedReference joinedCorpus := {
 
 def joined_ref_M2I0052_0 : ResolvedReference joinedCorpus := {
   occurrence := "M2I0052",
-  source := ⟨1019, by decide⟩,
+  source := ⟨1139, by decide⟩,
   target := ⟨268, by decide⟩,
   sourceKey := "BritishColumbiaTerms1871/schedule/senate-conclusion",
   sourceLanguage := .en,
@@ -53,7 +229,7 @@ def joined_ref_M2I0052_0 : ResolvedReference joinedCorpus := {
 
 def joined_ref_M2I0053_0 : ResolvedReference joinedCorpus := {
   occurrence := "M2I0053",
-  source := ⟨1015, by decide⟩,
+  source := ⟨1135, by decide⟩,
   target := ⟨268, by decide⟩,
   sourceKey := "BritishColumbiaTerms1871/schedule/union-date",
   sourceLanguage := .en,
@@ -75,7 +251,7 @@ def joined_ref_M2I0053_0 : ResolvedReference joinedCorpus := {
 
 def joined_ref_M2I0054_0 : ResolvedReference joinedCorpus := {
   occurrence := "M2I0054",
-  source := ⟨983, by decide⟩,
+  source := ⟨1103, by decide⟩,
   target := ⟨435, by decide⟩,
   sourceKey := "BritishColumbiaTerms1871/title-note",
   sourceLanguage := .en,
@@ -97,8 +273,8 @@ def joined_ref_M2I0054_0 : ResolvedReference joinedCorpus := {
 
 def joined_ref_M2I0055_0 : ResolvedReference joinedCorpus := {
   occurrence := "M2I0055",
-  source := ⟨1024, by decide⟩,
-  target := ⟨1022, by decide⟩,
+  source := ⟨1144, by decide⟩,
+  target := ⟨1142, by decide⟩,
   sourceKey := "CA1871/1",
   sourceLanguage := .en,
   targetKey := "CA1871/act",
@@ -119,8 +295,8 @@ def joined_ref_M2I0055_0 : ResolvedReference joinedCorpus := {
 
 def joined_ref_M2I0056_0 : ResolvedReference joinedCorpus := {
   occurrence := "M2I0056",
-  source := ⟨1024, by decide⟩,
-  target := ⟨1022, by decide⟩,
+  source := ⟨1144, by decide⟩,
+  target := ⟨1142, by decide⟩,
   sourceKey := "CA1871/1",
   sourceLanguage := .en,
   targetKey := "CA1871/act",
@@ -141,8 +317,30 @@ def joined_ref_M2I0056_0 : ResolvedReference joinedCorpus := {
 
 def joined_ref_M2I0057_0 : ResolvedReference joinedCorpus := {
   occurrence := "M2I0057",
-  source := ⟨1029, by decide⟩,
-  target := ⟨1026, by decide⟩,
+  source := ⟨1148, by decide⟩,
+  target := ⟨889, by decide⟩,
+  sourceKey := "CA1871/5",
+  sourceLanguage := .en,
+  targetKey := "ManitobaAct1870/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Manitoba",
+  quote := "Manitoba Act, 1870",
+  startOffset := 206,
+  endOffset := 224,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0058_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0058",
+  source := ⟨1149, by decide⟩,
+  target := ⟨1146, by decide⟩,
   sourceKey := "CA1871/6",
   sourceLanguage := .en,
   targetKey := "CA1871/3",
@@ -161,10 +359,32 @@ def joined_ref_M2I0057_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0058_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0058",
-  source := ⟨1095, by decide⟩,
-  target := ⟨1092, by decide⟩,
+def joined_ref_M2I0059_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0059",
+  source := ⟨1149, by decide⟩,
+  target := ⟨889, by decide⟩,
+  sourceKey := "CA1871/6",
+  sourceLanguage := .en,
+  targetKey := "ManitobaAct1870/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Manitoba",
+  quote := "the last-mentioned Act of the said Parliament",
+  startOffset := 135,
+  endOffset := 180,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0060_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0060",
+  source := ⟨1215, by decide⟩,
+  target := ⟨1212, by decide⟩,
   sourceKey := "CA1886/2",
   sourceLanguage := .en,
   targetKey := "CA1886/act",
@@ -183,10 +403,10 @@ def joined_ref_M2I0058_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0059_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0059",
-  source := ⟨1095, by decide⟩,
-  target := ⟨1092, by decide⟩,
+def joined_ref_M2I0061_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0061",
+  source := ⟨1215, by decide⟩,
+  target := ⟨1212, by decide⟩,
   sourceKey := "CA1886/2",
   sourceLanguage := .en,
   targetKey := "CA1886/act",
@@ -205,10 +425,10 @@ def joined_ref_M2I0059_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0060_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0060",
-  source := ⟨1095, by decide⟩,
-  target := ⟨1092, by decide⟩,
+def joined_ref_M2I0062_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0062",
+  source := ⟨1215, by decide⟩,
+  target := ⟨1212, by decide⟩,
   sourceKey := "CA1886/2",
   sourceLanguage := .en,
   targetKey := "CA1886/act",
@@ -227,10 +447,10 @@ def joined_ref_M2I0060_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0061_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0061",
-  source := ⟨1095, by decide⟩,
-  target := ⟨1092, by decide⟩,
+def joined_ref_M2I0063_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0063",
+  source := ⟨1215, by decide⟩,
+  target := ⟨1212, by decide⟩,
   sourceKey := "CA1886/2",
   sourceLanguage := .en,
   targetKey := "CA1886/act",
@@ -249,10 +469,10 @@ def joined_ref_M2I0061_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0062_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0062",
-  source := ⟨1095, by decide⟩,
-  target := ⟨1022, by decide⟩,
+def joined_ref_M2I0064_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0064",
+  source := ⟨1215, by decide⟩,
+  target := ⟨1142, by decide⟩,
   sourceKey := "CA1886/2",
   sourceLanguage := .en,
   targetKey := "CA1871/act",
@@ -271,9 +491,9 @@ def joined_ref_M2I0062_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0063_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0063",
-  source := ⟨1095, by decide⟩,
+def joined_ref_M2I0065_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0065",
+  source := ⟨1215, by decide⟩,
   target := ⟨0, by decide⟩,
   sourceKey := "CA1886/2",
   sourceLanguage := .en,
@@ -293,9 +513,9 @@ def joined_ref_M2I0063_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0064_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0064",
-  source := ⟨1095, by decide⟩,
+def joined_ref_M2I0066_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0066",
+  source := ⟨1215, by decide⟩,
   target := ⟨0, by decide⟩,
   sourceKey := "CA1886/2",
   sourceLanguage := .en,
@@ -315,10 +535,10 @@ def joined_ref_M2I0064_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0065_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0065",
-  source := ⟨1096, by decide⟩,
-  target := ⟨1092, by decide⟩,
+def joined_ref_M2I0067_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0067",
+  source := ⟨1216, by decide⟩,
+  target := ⟨1212, by decide⟩,
   sourceKey := "CA1886/3",
   sourceLanguage := .en,
   targetKey := "CA1886/act",
@@ -337,10 +557,10 @@ def joined_ref_M2I0065_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0066_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0066",
-  source := ⟨1096, by decide⟩,
-  target := ⟨1092, by decide⟩,
+def joined_ref_M2I0068_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0068",
+  source := ⟨1216, by decide⟩,
+  target := ⟨1212, by decide⟩,
   sourceKey := "CA1886/3",
   sourceLanguage := .en,
   targetKey := "CA1886/act",
@@ -359,10 +579,10 @@ def joined_ref_M2I0066_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0067_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0067",
-  source := ⟨1395, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0069_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0069",
+  source := ⟨1515, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/1/1",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -381,10 +601,10 @@ def joined_ref_M2I0067_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0068_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0068",
-  source := ⟨1397, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0070_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0070",
+  source := ⟨1517, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/1/1/b",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -403,10 +623,10 @@ def joined_ref_M2I0068_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0069_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0069",
-  source := ⟨1398, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0071_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0071",
+  source := ⟨1518, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/1/2",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -425,10 +645,76 @@ def joined_ref_M2I0069_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0070_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0070",
-  source := ⟨1400, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0072_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0072",
+  source := ⟨1519, by decide⟩,
+  target := ⟨889, by decide⟩,
+  sourceKey := "CA1907/1/3",
+  sourceLanguage := .en,
+  targetKey := "ManitobaAct1870/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Manitoba",
+  quote := "the Acts establishing those provinces",
+  startOffset := 228,
+  endOffset := 265,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0072_1 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0072",
+  source := ⟨1519, by decide⟩,
+  target := ⟨1374, by decide⟩,
+  sourceKey := "CA1907/1/3",
+  sourceLanguage := .en,
+  targetKey := "SaskatchewanAct1905/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Saskatchewan",
+  quote := "the Acts establishing those provinces",
+  startOffset := 228,
+  endOffset := 265,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0072_2 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0072",
+  source := ⟨1519, by decide⟩,
+  target := ⟨1236, by decide⟩,
+  sourceKey := "CA1907/1/3",
+  sourceLanguage := .en,
+  targetKey := "AlbertaAct1905/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Alberta",
+  quote := "the Acts establishing those provinces",
+  startOffset := 228,
+  endOffset := 265,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0073_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0073",
+  source := ⟨1520, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/1/4",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -447,10 +733,10 @@ def joined_ref_M2I0070_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0071_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0071",
-  source := ⟨1401, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0074_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0074",
+  source := ⟨1521, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/1/5",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -469,10 +755,10 @@ def joined_ref_M2I0071_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0072_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0072",
-  source := ⟨1401, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0075_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0075",
+  source := ⟨1521, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/1/5",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -491,10 +777,10 @@ def joined_ref_M2I0072_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0073_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0073",
-  source := ⟨1401, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0076_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0076",
+  source := ⟨1521, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/1/5",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -513,9 +799,9 @@ def joined_ref_M2I0073_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0074_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0074",
-  source := ⟨1401, by decide⟩,
+def joined_ref_M2I0077_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0077",
+  source := ⟨1521, by decide⟩,
   target := ⟨236, by decide⟩,
   sourceKey := "CA1907/1/5",
   sourceLanguage := .en,
@@ -535,10 +821,10 @@ def joined_ref_M2I0074_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0075_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0075",
-  source := ⟨1402, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0078_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0078",
+  source := ⟨1522, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/1/6",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -557,10 +843,10 @@ def joined_ref_M2I0075_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0076_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0076",
-  source := ⟨1403, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0079_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0079",
+  source := ⟨1523, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/1/7",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -579,10 +865,10 @@ def joined_ref_M2I0076_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0077_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0077",
-  source := ⟨1403, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0080_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0080",
+  source := ⟨1523, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/1/7",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -601,10 +887,10 @@ def joined_ref_M2I0077_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0078_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0078",
-  source := ⟨1404, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0081_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0081",
+  source := ⟨1524, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/1/8",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -623,10 +909,10 @@ def joined_ref_M2I0078_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0079_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0079",
-  source := ⟨1404, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0082_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0082",
+  source := ⟨1524, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/1/8",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -645,10 +931,10 @@ def joined_ref_M2I0079_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0080_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0080",
-  source := ⟨1405, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0083_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0083",
+  source := ⟨1525, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/2",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -667,10 +953,10 @@ def joined_ref_M2I0080_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0081_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0081",
-  source := ⟨1405, by decide⟩,
-  target := ⟨1392, by decide⟩,
+def joined_ref_M2I0084_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0084",
+  source := ⟨1525, by decide⟩,
+  target := ⟨1512, by decide⟩,
   sourceKey := "CA1907/2",
   sourceLanguage := .en,
   targetKey := "CA1907/act",
@@ -689,10 +975,10 @@ def joined_ref_M2I0081_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0082_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0082",
-  source := ⟨1393, by decide⟩,
-  target := ⟨1406, by decide⟩,
+def joined_ref_M2I0085_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0085",
+  source := ⟨1513, by decide⟩,
+  target := ⟨1526, by decide⟩,
   sourceKey := "CA1907/preamble",
   sourceLanguage := .en,
   targetKey := "CA1907/schedule",
@@ -711,9 +997,9 @@ def joined_ref_M2I0082_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0083_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0083",
-  source := ⟨1406, by decide⟩,
+def joined_ref_M2I0086_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0086",
+  source := ⟨1526, by decide⟩,
   target := ⟨236, by decide⟩,
   sourceKey := "CA1907/schedule",
   sourceLanguage := .en,
@@ -733,9 +1019,9 @@ def joined_ref_M2I0083_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0084_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0084",
-  source := ⟨1406, by decide⟩,
+def joined_ref_M2I0087_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0087",
+  source := ⟨1526, by decide⟩,
   target := ⟨0, by decide⟩,
   sourceKey := "CA1907/schedule",
   sourceLanguage := .en,
@@ -755,9 +1041,9 @@ def joined_ref_M2I0084_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0085_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0085",
-  source := ⟨1417, by decide⟩,
+def joined_ref_M2I0088_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0088",
+  source := ⟨1537, by decide⟩,
   target := ⟨236, by decide⟩,
   sourceKey := "CA1907/schedule/conclusion",
   sourceLanguage := .en,
@@ -777,9 +1063,9 @@ def joined_ref_M2I0085_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0086_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0086",
-  source := ⟨1417, by decide⟩,
+def joined_ref_M2I0089_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0089",
+  source := ⟨1537, by decide⟩,
   target := ⟨0, by decide⟩,
   sourceKey := "CA1907/schedule/conclusion",
   sourceLanguage := .en,
@@ -799,9 +1085,9 @@ def joined_ref_M2I0086_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0087_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0087",
-  source := ⟨1417, by decide⟩,
+def joined_ref_M2I0090_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0090",
+  source := ⟨1537, by decide⟩,
   target := ⟨0, by decide⟩,
   sourceKey := "CA1907/schedule/conclusion",
   sourceLanguage := .en,
@@ -821,9 +1107,9 @@ def joined_ref_M2I0087_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0088_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0088",
-  source := ⟨1423, by decide⟩,
+def joined_ref_M2I0091_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0091",
+  source := ⟨1543, by decide⟩,
   target := ⟨0, by decide⟩,
   sourceKey := "CA1915/1/1",
   sourceLanguage := .en,
@@ -843,9 +1129,9 @@ def joined_ref_M2I0088_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0089_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0089",
-  source := ⟨1424, by decide⟩,
+def joined_ref_M2I0092_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0092",
+  source := ⟨1544, by decide⟩,
   target := ⟨26, by decide⟩,
   sourceKey := "CA1915/1/1/i",
   sourceLanguage := .en,
@@ -865,9 +1151,9 @@ def joined_ref_M2I0089_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0090_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0090",
-  source := ⟨1425, by decide⟩,
+def joined_ref_M2I0093_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0093",
+  source := ⟨1545, by decide⟩,
   target := ⟨27, by decide⟩,
   sourceKey := "CA1915/1/1/ii",
   sourceLanguage := .en,
@@ -887,9 +1173,9 @@ def joined_ref_M2I0090_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0091_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0091",
-  source := ⟨1425, by decide⟩,
+def joined_ref_M2I0094_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0094",
+  source := ⟨1545, by decide⟩,
   target := ⟨0, by decide⟩,
   sourceKey := "CA1915/1/1/ii",
   sourceLanguage := .en,
@@ -909,10 +1195,10 @@ def joined_ref_M2I0091_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0092_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0092",
-  source := ⟨1425, by decide⟩,
-  target := ⟨1420, by decide⟩,
+def joined_ref_M2I0095_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0095",
+  source := ⟨1545, by decide⟩,
+  target := ⟨1540, by decide⟩,
   sourceKey := "CA1915/1/1/ii",
   sourceLanguage := .en,
   targetKey := "CA1915/act",
@@ -931,9 +1217,9 @@ def joined_ref_M2I0092_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0093_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0093",
-  source := ⟨1426, by decide⟩,
+def joined_ref_M2I0096_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0096",
+  source := ⟨1546, by decide⟩,
   target := ⟨41, by decide⟩,
   sourceKey := "CA1915/1/1/iii",
   sourceLanguage := .en,
@@ -953,9 +1239,9 @@ def joined_ref_M2I0093_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0094_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0094",
-  source := ⟨1429, by decide⟩,
+def joined_ref_M2I0097_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0097",
+  source := ⟨1549, by decide⟩,
   target := ⟨269, by decide⟩,
   sourceKey := "CA1915/1/1/vi",
   sourceLanguage := .en,
@@ -975,9 +1261,9 @@ def joined_ref_M2I0094_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0095_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0095",
-  source := ⟨1429, by decide⟩,
+def joined_ref_M2I0098_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0098",
+  source := ⟨1549, by decide⟩,
   target := ⟨0, by decide⟩,
   sourceKey := "CA1915/1/1/vi",
   sourceLanguage := .en,
@@ -997,10 +1283,10 @@ def joined_ref_M2I0095_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0096_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0096",
-  source := ⟨1429, by decide⟩,
-  target := ⟨1420, by decide⟩,
+def joined_ref_M2I0099_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0099",
+  source := ⟨1549, by decide⟩,
+  target := ⟨1540, by decide⟩,
   sourceKey := "CA1915/1/1/vi",
   sourceLanguage := .en,
   targetKey := "CA1915/act",
@@ -1019,10 +1305,10 @@ def joined_ref_M2I0096_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0097_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0097",
-  source := ⟨1430, by decide⟩,
-  target := ⟨1092, by decide⟩,
+def joined_ref_M2I0100_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0100",
+  source := ⟨1550, by decide⟩,
+  target := ⟨1212, by decide⟩,
   sourceKey := "CA1915/1/1/vii",
   sourceLanguage := .en,
   targetKey := "CA1886/act",
@@ -1041,9 +1327,9 @@ def joined_ref_M2I0097_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0098_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0098",
-  source := ⟨1432, by decide⟩,
+def joined_ref_M2I0101_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0101",
+  source := ⟨1552, by decide⟩,
   target := ⟨0, by decide⟩,
   sourceKey := "CA1915/2",
   sourceLanguage := .en,
@@ -1063,9 +1349,9 @@ def joined_ref_M2I0098_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0099_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0099",
-  source := ⟨1432, by decide⟩,
+def joined_ref_M2I0102_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0102",
+  source := ⟨1552, by decide⟩,
   target := ⟨89, by decide⟩,
   sourceKey := "CA1915/2",
   sourceLanguage := .en,
@@ -1085,9 +1371,9 @@ def joined_ref_M2I0099_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0100_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0100",
-  source := ⟨1432, by decide⟩,
+def joined_ref_M2I0103_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0103",
+  source := ⟨1552, by decide⟩,
   target := ⟨77, by decide⟩,
   sourceKey := "CA1915/2",
   sourceLanguage := .en,
@@ -1107,9 +1393,9 @@ def joined_ref_M2I0100_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0101_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0101",
-  source := ⟨1432, by decide⟩,
+def joined_ref_M2I0104_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0104",
+  source := ⟨1552, by decide⟩,
   target := ⟨0, by decide⟩,
   sourceKey := "CA1915/2",
   sourceLanguage := .en,
@@ -1121,292 +1407,6 @@ def joined_ref_M2I0101_0 : ResolvedReference joinedCorpus := {
   startOffset := 166,
   endOffset := 174,
   form := "act",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0102_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0102",
-  source := ⟨1433, by decide⟩,
-  target := ⟨1420, by decide⟩,
-  sourceKey := "CA1915/3",
-  sourceLanguage := .en,
-  targetKey := "CA1915/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical operation and quoted amendments retain their original temporal setting.",
-  quote := "This Act",
-  startOffset := 0,
-  endOffset := 8,
-  form := "act",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0103_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0103",
-  source := ⟨1433, by decide⟩,
-  target := ⟨1420, by decide⟩,
-  sourceKey := "CA1915/3",
-  sourceLanguage := .en,
-  targetKey := "CA1915/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical operation and quoted amendments retain their original temporal setting.",
-  quote := "Constitution Act, 1915",
-  startOffset := 29,
-  endOffset := 51,
-  form := "namedAct",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0104_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0104",
-  source := ⟨1420, by decide⟩,
-  target := ⟨0, by decide⟩,
-  sourceKey := "CA1915/act",
-  sourceLanguage := .en,
-  targetKey := "CA1867/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "",
-  quote := "Constitution Act, 1867",
-  startOffset := 43,
-  endOffset := 65,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0105_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0105",
-  source := ⟨1439, by decide⟩,
-  target := ⟨1444, by decide⟩,
-  sourceKey := "CA1930/1",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
-  quote := "the Schedule to this Act",
-  startOffset := 26,
-  endOffset := 50,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0106_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0106",
-  source := ⟨1439, by decide⟩,
-  target := ⟨0, by decide⟩,
-  sourceKey := "CA1930/1",
-  sourceLanguage := .en,
-  targetKey := "CA1867/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "",
-  quote := "Constitution Act, 1867",
-  startOffset := 136,
-  endOffset := 158,
-  form := "namedAct",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0107_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0107",
-  source := ⟨1440, by decide⟩,
-  target := ⟨1436, by decide⟩,
-  sourceKey := "CA1930/2",
-  sourceLanguage := .en,
-  targetKey := "CA1930/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
-  quote := "this Act",
-  startOffset := 72,
-  endOffset := 80,
-  form := "act",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0108_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0108",
-  source := ⟨1440, by decide⟩,
-  target := ⟨1436, by decide⟩,
-  sourceKey := "CA1930/2",
-  sourceLanguage := .en,
-  targetKey := "CA1930/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
-  quote := "this Act",
-  startOffset := 641,
-  endOffset := 649,
-  form := "act",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0109_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0109",
-  source := ⟨1441, by decide⟩,
-  target := ⟨1436, by decide⟩,
-  sourceKey := "CA1930/3",
-  sourceLanguage := .en,
-  targetKey := "CA1930/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
-  quote := "This Act",
-  startOffset := 0,
-  endOffset := 8,
-  form := "act",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0110_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0110",
-  source := ⟨1438, by decide⟩,
-  target := ⟨1444, by decide⟩,
-  sourceKey := "CA1930/preamble",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
-  quote := "the Schedule to this Act",
-  startOffset := 34,
-  endOffset := 58,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0111_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0111",
-  source := ⟨1460, by decide⟩,
-  target := ⟨227, by decide⟩,
-  sourceKey := "CA1930/schedule/1/1",
-  sourceLanguage := .en,
-  targetKey := "CA1867/109",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "",
-  quote := "section one hundred and nine of the British North America Act, 1867",
-  startOffset := 115,
-  endOffset := 182,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0112_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0112",
-  source := ⟨1478, by decide⟩,
-  target := ⟨1477, by decide⟩,
-  sourceKey := "CA1930/schedule/1/12",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule/1/11",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
-  quote := "the last preceding clause",
-  startOffset := 498,
-  endOffset := 523,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0113_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0113",
-  source := ⟨1483, by decide⟩,
-  target := ⟨1465, by decide⟩,
-  sourceKey := "CA1930/schedule/1/15",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule/1/3",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
-  quote := "paragraph three of this agreement",
-  startOffset := 942,
-  endOffset := 975,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0114_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0114",
-  source := ⟨1503, by decide⟩,
-  target := ⟨1460, by decide⟩,
-  sourceKey := "CA1930/schedule/1/24",
-  sourceLanguage := .en,
-  targetKey := "CA1930/schedule/1/1",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Agreement-specific: Manitoba(1), Alberta(2), Saskatchewan(3), British Columbia(4). Unrepealed agreement wording; independent later land dispositions, parks legislation, supplemental arrangements and present ownership are not inferred from this census.",
-  quote := "The foregoing provisions of this agreement",
-  startOffset := 0,
-  endOffset := 42,
-  form := "annotated",
   source_key_checked := rfl,
   source_language_checked := rfl,
   target_key_checked := rfl,

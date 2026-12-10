@@ -10,6 +10,9 @@ from the 1906 text.
 Generated evidence: `data/m2e/continuity.md` (full collation and verdict),
 `data/m2e/continuity.json`, `data/m2e/transcription-checks.json`.
 
+**Manitoba Act, 1870: closed.** With the gap closed, row 2 is admitted as a
+DERIVED consolidation of 120 nodes; see [Integration](#integration-manitoba-act-1870-closed).
+
 ## Sources
 
 All raw files are pinned under `sources/m2e/` with URL, final URL, retrieval
@@ -141,10 +144,89 @@ rewrite or delete constitutional s. 32: CA 1871 ss. 5–6, the 1886 revision
 Act's s. 5(2) competence limit, and the 1906 table's dispositions support
 qualified constitutional retention (`data/m2c/revision-chain.md`).
 
+## Integration: Manitoba Act, 1870 closed
+
+`tools/m2e_manitoba.py` turns the M2c research ledger into formal nodes. It
+refuses to run unless `data/m2e/continuity.json` records the ss. 19–20 wording
+as established. It then applies `data/m2e/manitoba-decisions.json` and fails if
+any M2c coordinate is undecided, if an M2c status other than pending would
+change, or if the English and French structures differ. Its output,
+`data/m2e/manitoba.json`, replaces the pending M2c package for row 2 through the
+`m2e` stage in `tools/scheduled_packages.py`; no other document changes, and the
+1,624 earlier M2 nodes are byte-identical.
+
+**Nodes.** Each language has 60: the Act root, the long title, the preamble,
+36 sections and the 21 numbered clauses of ss. 17, 22, 26 and 32. A section with
+clauses keeps its lead-in; each clause is a child node with its label dropped,
+and the first-election proviso stays with s. 17(4). Marginal notes come from the
+M2c census table (50 pairs). No text is typed by hand:
+
+- The preamble and sections come from the M2c reviewed transcription of the
+  official bilingual RSC 1985 Appendix II No. 8.
+- **s. 1** keeps the 1870 words that create and name the Province, through "be
+  bounded as follows: that is to say," / "et bornée comme suit, savoir:", and
+  then gives the 1877 c. 6 description verbatim. S.C. 1877, c. 6, s. 1 repeals
+  only "that portion of section one ... setting forth ... the boundaries", without
+  quoting it, so the cut is an editorial determination recorded at the node
+  (M2E-F004). The 1870 text is kept as `historical_text`.
+- **Long title and s. 20** are read from the M1 nodes for CA1982 Schedule
+  item 2 in each language: the substituted words "Manitoba Act, 1870." /
+  "Loi de 1870 sur le Manitoba.", and the repeal sentence "Section 20 is
+  repealed." / "L’article 20 est abrogé.".
+- **ss. 35 and 36** carry "Repealed." / "Abrogé.", because their repeals (1875
+  c. 49 s. 76; 1886 c. 4 s. 5(2)) work through schedules and have no
+  section-specific sentence (M2E-F006). Their repeal dates are 1876-10-07 and
+  1887-03-01. The proclamation of 24 January 1887 bringing the 1886 revision
+  into force is pinned in
+  `sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf`,
+  PDF pp. 210–211 (printed pp. 190–191).
+
+**The 1877 description** was transcribed from the official English (pp. 32–33)
+and French (pp. 33–35) annual statutes pinned in M2c. The English was checked
+against a local OCR: 10 replace, 0 delete and 10 insert disagreements, every one
+OCR noise confirmed on the image. No French OCR model is installed, so the French
+is checked against the English instead: both descriptions name the same 134
+numerals, ordinals and compass directions in the same order. Both checks run in
+`tools/m2e_transcription_checks.py`.
+
+**Statuses** (per language: 49 inForce, 8 spent, 3 repealed). The M2c status
+principle is applied unchanged (`data/m2c/provincial-chain.md`):
+
+| Status | Sections | Basis |
+|---|---|---|
+| repealed | 20, 35, 36 | CA1982 Sch. item 2(2); 1875 c. 49 s. 76 and Sch. A; 1886 c. 4 s. 5(2) and Sch. A |
+| spent | 10–13 | Legislative Council abolished, 39 Vict. c. 28 (Man.), s. II |
+| spent | 16, 17(4), 18, 27 | own limit exhausted: six months; first election; until the Legislature provides; three years |
+| inForce | all others | unrepealed text; superseding law named where it applies (for example ss. 3, 5, 9, 14, 15, 17, 19, 21, 24, 25, 30, 31, 32, 33) |
+
+M2c's seven spent and three repealed coordinates keep their statuses. The only
+new non-inForce status is s. 27 (M2E-F005). Superseded but unconditional text
+stays inForce with the named law (M2E-F007). Section 32's statutory successors,
+including RSC 1927 c. 124 ss. 19–20, are recorded as provenance; their 1992
+repeal does not repeal s. 32, and no present title or entitlement is asserted.
+
+**References.** Reviewed rules in the decisions file resolve the explicit
+references the common grammar does not: CA1867 ss. 146 and 51, the Rupert's
+Land and North-Western Territory Order (s. 16), the Hudson's Bay Company's
+surrender conditions (ss. 30 and 34, as for Alberta Act s. 23), "the said Act"
+(s. 2), "this fourth sub-section" (s. 17(4)) and the French anaphora of s. 22(3).
+Ordinary uses of "part" and "class" are excluded with reasons. Closing row 2
+resolves CA1871 ss. 5–6, CA1907 s. 1(3), the CA1930 recital of "section thirty
+of the Manitoba Act", the eight M1 mentions in CA1982 Schedule item 2 (four
+per language) and all 13 retained Manitoba-related mentions.
+
+**Coverage.** With no pending row, `tools/generate_m2_lean.py` emits
+`CanadianLaw.ScheduledCoverage.section52_ab_full_document_coverage`. It states
+that the schedule rows are exactly 1–30, that the s. 52(2)(a) roots and every
+scheduled root are present, that every joined node belongs to those documents,
+and that the pending list is empty.
+
 ## Reproduce
 
 ```
 python3 tools/m2e_transcription_checks.py
 python3 tools/m2e_continuity.py        # exits non-zero unless ss. 19-20 are established
+python3 tools/m2e_manitoba.py          # refuses to run unless they are
 python3 tools/source_manifest.py
+python3 tools/verify.py                # full release gate: regenerates everything, clean build, axioms, paper
 ```

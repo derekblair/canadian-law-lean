@@ -1,39 +1,35 @@
 {
-  "stage": "M2c final release PDF verified",
-  "pages": 9,
-  "render_dpi": 110,
-  "author_team_review": {
-    "root": [
-      1,
-      2,
-      3,
-      5,
-      6,
-      7
-    ],
-    "federal_amendments": [
-      4
-    ],
-    "provincial_chain": [
-      8,
-      9
-    ]
-  },
-  "layout_result": "PASS: all pages visually inspected; no clipping, overlap, missing glyphs or unreadable tables. Counts and exact-subset disclaimer checked.",
-  "layout_adjustment": "Shortened the PEI translation sentence without changing its meaning to remove a single-word page continuation; root re-inspected changed pages 5\u20137.",
-  "page_png_sha256": {
-    "1": "78cc51f95b74a5a8dabd0f67a07e84f3e375b3a8188d314dddd6a5319ec66636",
-    "2": "e937bd013cceb76dbb126653c4293540e156066bd3d0d1d75ebee5e7495d4712",
-    "3": "6b3d1b17b582e2d7a640705613df56762b325d5234aaf43899921dd184bbc862",
-    "4": "d630a04c5a18e90813881128a29e5999edeb77e281db60d6d7b0a63d66915aab",
-    "5": "fa5cbfe83163bc776e70becc7fe9ece18fd3d6c1697e32b4b4a9c199fce49aa7",
-    "6": "a8434a68c706472ddd993d65dabbf3aa3b367a922f36f446889795c2a36d28f2",
-    "7": "bb0c97eb1219b2017c78867a4ffcc073f428b2c2fd2b7ac78b7bea270cb87e66",
-    "8": "8709696d24b4ace02b004093db2cc01799592c4b30a2f26495dae1d4b4d7caf2",
-    "9": "1a979831f4eefe780f4c8c70d7f684c391bf8780db378a122647a88ac24da0e3"
-  },
-  "pdf_sha256_at_inspection": "8fd5593a4a9851c46bfed9acd2fb0a7c954c3c785e7525d9f1204ce80c18acd2",
-  "verified_utc": "2026-12-10T01:55:03.222492+00:00",
-  "final_pdf_sha256": "4ede7fad2c9e97ff10b9577493827296d6f638eb89beaedaaa2fc03fd591990b",
-  "final_render_identical_to_inspected": true
+ "stage": "M2e final release PDF verified",
+ "pages": 9,
+ "render_dpi": 110,
+ "author_team_review": {
+  "integrating_author": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "layout_result": "PASS: all pages visually inspected; no clipping, overlap, missing glyphs or unreadable tables. Abstract, scope table (new M2e row), Manitoba paragraphs, coverage-theorem description, fault counts and the two new references checked.",
+ "layout_adjustment": "None needed.",
+ "page_png_sha256": {
+  "1": "1b9964ac69ccdcc24daf087062426421417330b6a6bed8d398584b9c742ca1a4",
+  "2": "3c95e1677357b858fb277375a003bbc7aad209e2a469c060bc82cc1273330b53",
+  "3": "651210b49c0ad13d92132b97aef6e205b0e5b2a57fd95ac81796899acaa665fd",
+  "4": "11517144a09ed865e0dfff5db8b30fe80ed99c13e2033640c216f3d314d3584f",
+  "5": "7011cfa87cb21de4fec4b92a3955fcebff39f86d70f12a76546f7b1de3bb6125",
+  "6": "5349be8b4d713819033cdd1a3f6adce1b28cd73deec2d170298e6003a3cf380f",
+  "7": "5c3dd20b63cf66dab69ff0a1d19b725da56a26534798f2539c9e68d19b06ff93",
+  "8": "b0266cfdcd72449577e89d1f9b7734eb991ccc60e8cf03a48ea06fa25c96e4d2",
+  "9": "bd42e87c4af435a1ec62d67fbd9029f5943f05eccf9d0d1842e88fe2e7cbb8e3"
+ },
+ "pdf_sha256_at_inspection": "7a646b185a38b57d252f51abb77dc5658d11f07346a49c1774d6012a53326c9f",
+ "verified_utc": "2026-12-10T09:06:15.355159+00:00",
+ "final_pdf_sha256": "7a646b185a38b57d252f51abb77dc5658d11f07346a49c1774d6012a53326c9f",
+ "final_render_identical_to_inspected": true
 }

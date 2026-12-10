@@ -7,10 +7,846 @@ set_option maxHeartbeats 0
 
 namespace CanadianLaw
 
-def joined_ref_M2I0309_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0309",
-  source := ⟨902, by decide⟩,
-  target := ⟨901, by decide⟩,
+def joined_ref_M2I0320_11 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0320",
+  source := ⟨1193, by decide⟩,
+  target := ⟨1187, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/legislative-council",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/12",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 767,
+  endOffset := 880,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0320_12 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0320",
+  source := ⟨1193, by decide⟩,
+  target := ⟨1188, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/legislative-council",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/13",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 767,
+  endOffset := 880,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0320_13 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0320",
+  source := ⟨1193, by decide⟩,
+  target := ⟨1189, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/legislative-council",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/14",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 767,
+  endOffset := 880,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0320_14 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0320",
+  source := ⟨1193, by decide⟩,
+  target := ⟨1190, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/legislative-council",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/15",
+  targetLanguage := .en,
+  targetStatus := .spent,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 767,
+  endOffset := 880,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0320_15 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0320",
+  source := ⟨1193, by decide⟩,
+  target := ⟨1179, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/legislative-council",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/fixed-crossing",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 767,
+  endOffset := 880,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0320_16 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0320",
+  source := ⟨1193, by decide⟩,
+  target := ⟨1180, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/legislative-council",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/tolls",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 767,
+  endOffset := 880,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1160, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/1",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_1 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1161, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/2",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_2 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1162, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/3",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_3 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1163, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/4",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_4 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1164, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/5",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_5 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1165, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/6",
+  targetLanguage := .en,
+  targetStatus := .spent,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_6 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1166, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/7",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_7 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1183, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/8",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_8 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1184, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/9",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_9 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1185, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/10",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_10 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1186, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/11",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_11 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1187, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/12",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_12 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1188, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/13",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_13 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1189, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/14",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_14 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1190, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/15",
+  targetLanguage := .en,
+  targetStatus := .spent,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_15 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1179, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/fixed-crossing",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0321_16 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0321",
+  source := ⟨1192, by decide⟩,
+  target := ⟨1180, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/tolls",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "[Here follows a statement of the conditions of Union as set forth in the Address of the House of Commons, supra.]",
+  startOffset := 698,
+  endOffset := 811,
+  form := "editorialRepetitionPointer",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0322_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0322",
+  source := ⟨1192, by decide⟩,
+  target := ⟨268, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "CA1867/146",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "the one hundred and forty-sixth section of the \"British North America Act, 1867\" (Constitution Act, 1867)",
+  startOffset := 1072,
+  endOffset := 1177,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0323_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0323",
+  source := ⟨1192, by decide⟩,
+  target := ⟨268, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/senate",
+  sourceLanguage := .en,
+  targetKey := "CA1867/146",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "the one hundred and forty-sixth section of the \"British North America Act, 1867\" (Constitution Act, 1867)",
+  startOffset := 1585,
+  endOffset := 1690,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0324_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0324",
+  source := ⟨1187, by decide⟩,
+  target := ⟨0, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/terms/12",
+  sourceLanguage := .en,
+  targetKey := "CA1867/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "British North America Act, 1867",
+  startOffset := 285,
+  endOffset := 316,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0325_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0325",
+  source := ⟨1187, by decide⟩,
+  target := ⟨0, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/terms/12",
+  sourceLanguage := .en,
+  targetKey := "CA1867/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "Constitution Act, 1867",
+  startOffset := 319,
+  endOffset := 341,
+  form := "namedAct",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0326_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0326",
+  source := ⟨1188, by decide⟩,
+  target := ⟨0, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/terms/13",
+  sourceLanguage := .en,
+  targetKey := "CA1867/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "British North America Act, 1867",
+  startOffset := 138,
+  endOffset := 169,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0327_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0327",
+  source := ⟨1188, by decide⟩,
+  target := ⟨0, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/terms/13",
+  sourceLanguage := .en,
+  targetKey := "CA1867/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "Constitution Act, 1867",
+  startOffset := 172,
+  endOffset := 194,
+  form := "namedAct",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0328_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0328",
+  source := ⟨1189, by decide⟩,
+  target := ⟨0, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/terms/14",
+  sourceLanguage := .en,
+  targetKey := "CA1867/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "British North America Act, 1867",
+  startOffset := 28,
+  endOffset := 59,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0329_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0329",
+  source := ⟨1189, by decide⟩,
+  target := ⟨0, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/terms/14",
+  sourceLanguage := .en,
+  targetKey := "CA1867/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "Constitution Act, 1867",
+  startOffset := 62,
+  endOffset := 84,
+  form := "namedAct",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0330_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0330",
+  source := ⟨1190, by decide⟩,
+  target := ⟨268, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/terms/15",
+  sourceLanguage := .en,
+  targetKey := "CA1867/146",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "the one hundred and forty-sixth section of the \"British North America Act, 1867\" (Constitution Act, 1867)",
+  startOffset := 231,
+  endOffset := 336,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0331_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0331",
+  source := ⟨1162, by decide⟩,
+  target := ⟨1161, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/terms/3",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule/terms/2",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "the next preceding Resolution",
+  startOffset := 82,
+  endOffset := 111,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0332_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0332",
+  source := ⟨1178, by decide⟩,
+  target := ⟨0, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/terms/7/12",
+  sourceLanguage := .en,
+  targetKey := "CA1867/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "British North America Act, 1867",
+  startOffset := 93,
+  endOffset := 124,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0333_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0333",
+  source := ⟨1178, by decide⟩,
+  target := ⟨0, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/terms/7/12",
+  sourceLanguage := .en,
+  targetKey := "CA1867/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "Constitution Act, 1867",
+  startOffset := 127,
+  endOffset := 149,
+  form := "namedAct",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0334_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0334",
+  source := ⟨1180, by decide⟩,
+  target := ⟨1158, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/schedule/tolls",
+  sourceLanguage := .en,
+  targetKey := "PrinceEdwardIslandTerms1873/schedule",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; Prince Edward Island terms, with historical descriptions retained subject to later constitutional rules.",
+  quote := "this Schedule",
+  startOffset := 40,
+  endOffset := 53,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0335_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0335",
+  source := ⟨1153, by decide⟩,
+  target := ⟨435, by decide⟩,
+  sourceKey := "PrinceEdwardIslandTerms1873/title-note",
+  sourceLanguage := .en,
+  targetKey := "CA1982/act",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "",
+  quote := "Constitution Act, 1982",
+  startOffset := 84,
+  endOffset := 106,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0336_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0336",
+  source := ⟨1018, by decide⟩,
+  target := ⟨1082, by decide⟩,
+  sourceKey := "RupertLandOrder1870/2",
+  sourceLanguage := .en,
+  targetKey := "RupertLandOrder1870/schedule/C/table",
+  targetLanguage := .en,
+  targetStatus := .inForce,
+  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
+  quote := "the Schedule of the aforesaid Deed of Surrender",
+  startOffset := 431,
+  endOffset := 478,
+  form := "annotated",
+  source_key_checked := rfl,
+  source_language_checked := rfl,
+  target_key_checked := rfl,
+  target_language_checked := rfl,
+  target_status_checked := rfl,
+  target_qualification_checked := rfl
+ }
+
+def joined_ref_M2I0337_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0337",
+  source := ⟨1022, by decide⟩,
+  target := ⟨1021, by decide⟩,
   sourceKey := "RupertLandOrder1870/6",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/5",
@@ -29,10 +865,10 @@ def joined_ref_M2I0309_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0310_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0310",
-  source := ⟨903, by decide⟩,
-  target := ⟨903, by decide⟩,
+def joined_ref_M2I0338_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0338",
+  source := ⟨1023, by decide⟩,
+  target := ⟨1023, by decide⟩,
   sourceKey := "RupertLandOrder1870/7",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/7",
@@ -51,10 +887,10 @@ def joined_ref_M2I0310_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0311_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0311",
-  source := ⟨905, by decide⟩,
-  target := ⟨904, by decide⟩,
+def joined_ref_M2I0339_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0339",
+  source := ⟨1025, by decide⟩,
+  target := ⟨1024, by decide⟩,
   sourceKey := "RupertLandOrder1870/9",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/8",
@@ -73,9 +909,9 @@ def joined_ref_M2I0311_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0312_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0312",
-  source := ⟨891, by decide⟩,
+def joined_ref_M2I0340_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0340",
+  source := ⟨1011, by decide⟩,
   target := ⟨0, by decide⟩,
   sourceKey := "RupertLandOrder1870/preamble",
   sourceLanguage := .en,
@@ -95,10 +931,10 @@ def joined_ref_M2I0312_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0313_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0313",
-  source := ⟨891, by decide⟩,
-  target := ⟨914, by decide⟩,
+def joined_ref_M2I0341_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0341",
+  source := ⟨1011, by decide⟩,
+  target := ⟨1034, by decide⟩,
   sourceKey := "RupertLandOrder1870/preamble",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/schedule/A",
@@ -117,9 +953,9 @@ def joined_ref_M2I0313_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0314_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0314",
-  source := ⟨891, by decide⟩,
+def joined_ref_M2I0342_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0342",
+  source := ⟨1011, by decide⟩,
   target := ⟨268, by decide⟩,
   sourceKey := "RupertLandOrder1870/preamble",
   sourceLanguage := .en,
@@ -139,10 +975,10 @@ def joined_ref_M2I0314_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0315_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0315",
-  source := ⟨891, by decide⟩,
-  target := ⟨915, by decide⟩,
+def joined_ref_M2I0343_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0343",
+  source := ⟨1011, by decide⟩,
+  target := ⟨1035, by decide⟩,
   sourceKey := "RupertLandOrder1870/preamble",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/schedule/B",
@@ -161,10 +997,10 @@ def joined_ref_M2I0315_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0316_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0316",
-  source := ⟨895, by decide⟩,
-  target := ⟨916, by decide⟩,
+def joined_ref_M2I0344_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0344",
+  source := ⟨1015, by decide⟩,
+  target := ⟨1036, by decide⟩,
   sourceKey := "RupertLandOrder1870/preamble/surrender",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/schedule/C",
@@ -183,9 +1019,9 @@ def joined_ref_M2I0316_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0317_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0317",
-  source := ⟨917, by decide⟩,
+def joined_ref_M2I0345_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0345",
+  source := ⟨1037, by decide⟩,
   target := ⟨0, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/A/address",
   sourceLanguage := .en,
@@ -205,9 +1041,9 @@ def joined_ref_M2I0317_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0318_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0318",
-  source := ⟨917, by decide⟩,
+def joined_ref_M2I0346_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0346",
+  source := ⟨1037, by decide⟩,
   target := ⟨0, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/A/address",
   sourceLanguage := .en,
@@ -227,9 +1063,9 @@ def joined_ref_M2I0318_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0319_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0319",
-  source := ⟨917, by decide⟩,
+def joined_ref_M2I0347_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0347",
+  source := ⟨1037, by decide⟩,
   target := ⟨268, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/A/address",
   sourceLanguage := .en,
@@ -249,9 +1085,9 @@ def joined_ref_M2I0319_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0320_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0320",
-  source := ⟨944, by decide⟩,
+def joined_ref_M2I0348_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0348",
+  source := ⟨1064, by decide⟩,
   target := ⟨268, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/1/conclusion",
   sourceLanguage := .en,
@@ -271,10 +1107,10 @@ def joined_ref_M2I0320_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0321_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0321",
-  source := ⟨943, by decide⟩,
-  target := ⟨943, by decide⟩,
+def joined_ref_M2I0349_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0349",
+  source := ⟨1063, by decide⟩,
+  target := ⟨1063, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/1/further-memorandum",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/schedule/B/1/further-memorandum",
@@ -293,10 +1129,10 @@ def joined_ref_M2I0321_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0322_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0322",
-  source := ⟨935, by decide⟩,
-  target := ⟨923, by decide⟩,
+def joined_ref_M2I0350_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0350",
+  source := ⟨1055, by decide⟩,
+  target := ⟨1043, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/1/memorandum/2",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/schedule/B/1/terms/3",
@@ -315,10 +1151,10 @@ def joined_ref_M2I0322_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0323_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0323",
-  source := ⟨938, by decide⟩,
-  target := ⟨925, by decide⟩,
+def joined_ref_M2I0351_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0351",
+  source := ⟨1058, by decide⟩,
+  target := ⟨1045, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/1/memorandum/5",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/schedule/B/1/terms/5",
@@ -337,10 +1173,10 @@ def joined_ref_M2I0323_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0324_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0324",
-  source := ⟨940, by decide⟩,
-  target := ⟨926, by decide⟩,
+def joined_ref_M2I0352_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0352",
+  source := ⟨1060, by decide⟩,
+  target := ⟨1046, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/1/memorandum/7",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/schedule/B/1/terms/6",
@@ -359,9 +1195,9 @@ def joined_ref_M2I0324_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0325_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0325",
-  source := ⟨919, by decide⟩,
+def joined_ref_M2I0353_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0353",
+  source := ⟨1039, by decide⟩,
   target := ⟨268, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/1/opening",
   sourceLanguage := .en,
@@ -381,9 +1217,9 @@ def joined_ref_M2I0325_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0326_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0326",
-  source := ⟨919, by decide⟩,
+def joined_ref_M2I0354_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0354",
+  source := ⟨1039, by decide⟩,
   target := ⟨436, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/1/opening",
   sourceLanguage := .en,
@@ -403,10 +1239,10 @@ def joined_ref_M2I0326_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0327_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0327",
-  source := ⟨932, by decide⟩,
-  target := ⟨924, by decide⟩,
+def joined_ref_M2I0355_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0355",
+  source := ⟨1052, by decide⟩,
+  target := ⟨1044, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/1/terms/12",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/schedule/B/1/terms/4",
@@ -425,10 +1261,10 @@ def joined_ref_M2I0327_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0327_1 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0327",
-  source := ⟨932, by decide⟩,
-  target := ⟨926, by decide⟩,
+def joined_ref_M2I0355_1 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0355",
+  source := ⟨1052, by decide⟩,
+  target := ⟨1046, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/1/terms/12",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/schedule/B/1/terms/6",
@@ -447,10 +1283,10 @@ def joined_ref_M2I0327_1 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0328_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0328",
-  source := ⟨923, by decide⟩,
-  target := ⟨921, by decide⟩,
+def joined_ref_M2I0356_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0356",
+  source := ⟨1043, by decide⟩,
+  target := ⟨1041, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/1/terms/3",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/schedule/B/1/terms/1",
@@ -469,9 +1305,9 @@ def joined_ref_M2I0328_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0329_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0329",
-  source := ⟨945, by decide⟩,
+def joined_ref_M2I0357_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0357",
+  source := ⟨1065, by decide⟩,
   target := ⟨268, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/2",
   sourceLanguage := .en,
@@ -491,9 +1327,9 @@ def joined_ref_M2I0329_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0330_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0330",
-  source := ⟨945, by decide⟩,
+def joined_ref_M2I0358_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0358",
+  source := ⟨1065, by decide⟩,
   target := ⟨436, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/2",
   sourceLanguage := .en,
@@ -513,10 +1349,10 @@ def joined_ref_M2I0330_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0331_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0331",
-  source := ⟨945, by decide⟩,
-  target := ⟨920, by decide⟩,
+def joined_ref_M2I0359_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0359",
+  source := ⟨1065, by decide⟩,
+  target := ⟨1040, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/2",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/schedule/B/1/terms",
@@ -535,10 +1371,10 @@ def joined_ref_M2I0331_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0332_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0332",
-  source := ⟨945, by decide⟩,
-  target := ⟨920, by decide⟩,
+def joined_ref_M2I0360_0 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0360",
+  source := ⟨1065, by decide⟩,
+  target := ⟨1040, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/2",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/schedule/B/1/terms",
@@ -557,10 +1393,10 @@ def joined_ref_M2I0332_0 : ResolvedReference joinedCorpus := {
   target_qualification_checked := rfl
  }
 
-def joined_ref_M2I0332_1 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0332",
-  source := ⟨945, by decide⟩,
-  target := ⟨933, by decide⟩,
+def joined_ref_M2I0360_1 : ResolvedReference joinedCorpus := {
+  occurrence := "M2I0360",
+  source := ⟨1065, by decide⟩,
+  target := ⟨1053, by decide⟩,
   sourceKey := "RupertLandOrder1870/schedule/B/2",
   sourceLanguage := .en,
   targetKey := "RupertLandOrder1870/schedule/B/1/memorandum",
@@ -571,842 +1407,6 @@ def joined_ref_M2I0332_1 : ResolvedReference joinedCorpus := {
   startOffset := 4326,
   endOffset := 4415,
   form := "editorialRepetitionPointer",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0332_2 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0332",
-  source := ⟨945, by decide⟩,
-  target := ⟨943, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/B/2",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/B/1/further-memorandum",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "[Here follow the terms as set out in the Resolutions in the first part of this schedule.]",
-  startOffset := 4326,
-  endOffset := 4415,
-  form := "editorialRepetitionPointer",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0333_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0333",
-  source := ⟨945, by decide⟩,
-  target := ⟨920, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/B/2",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/B/1/terms",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "[Here follows the memorandum as set out in the Resolutions in the first part of this schedule.]",
-  startOffset := 4552,
-  endOffset := 4647,
-  form := "editorialRepetitionPointer",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0333_1 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0333",
-  source := ⟨945, by decide⟩,
-  target := ⟨933, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/B/2",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/B/1/memorandum",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "[Here follows the memorandum as set out in the Resolutions in the first part of this schedule.]",
-  startOffset := 4552,
-  endOffset := 4647,
-  form := "editorialRepetitionPointer",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0333_2 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0333",
-  source := ⟨945, by decide⟩,
-  target := ⟨943, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/B/2",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/B/1/further-memorandum",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "[Here follows the memorandum as set out in the Resolutions in the first part of this schedule.]",
-  startOffset := 4552,
-  endOffset := 4647,
-  form := "editorialRepetitionPointer",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0334_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0334",
-  source := ⟨945, by decide⟩,
-  target := ⟨920, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/B/2",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/B/1/terms",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "[Here follows the memorandum as set out in the Resolutions in the first part of this schedule.]",
-  startOffset := 4739,
-  endOffset := 4834,
-  form := "editorialRepetitionPointer",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0334_1 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0334",
-  source := ⟨945, by decide⟩,
-  target := ⟨933, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/B/2",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/B/1/memorandum",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "[Here follows the memorandum as set out in the Resolutions in the first part of this schedule.]",
-  startOffset := 4739,
-  endOffset := 4834,
-  form := "editorialRepetitionPointer",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0334_2 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0334",
-  source := ⟨945, by decide⟩,
-  target := ⟨943, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/B/2",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/B/1/further-memorandum",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "[Here follows the memorandum as set out in the Resolutions in the first part of this schedule.]",
-  startOffset := 4739,
-  endOffset := 4834,
-  form := "editorialRepetitionPointer",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0335_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0335",
-  source := ⟨945, by decide⟩,
-  target := ⟨268, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/B/2",
-  sourceLanguage := .en,
-  targetKey := "CA1867/146",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "",
-  quote := "the 146th clause of \"The British North America Act, 1867\" (Constitution Act, 1867)",
-  startOffset := 5816,
-  endOffset := 5898,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0336_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0336",
-  source := ⟨948, by decide⟩,
-  target := ⟨962, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/2",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/table",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the annexed Schedule",
-  startOffset := 570,
-  endOffset := 590,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0337_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0337",
-  source := ⟨952, by decide⟩,
-  target := ⟨951, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/6",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/5",
-  targetLanguage := .en,
-  targetStatus := .spent,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the last Article",
-  startOffset := 19,
-  endOffset := 35,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0338_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0338",
-  source := ⟨953, by decide⟩,
-  target := ⟨953, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/7",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/7",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "this article",
-  startOffset := 198,
-  endOffset := 210,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0339_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0339",
-  source := ⟨955, by decide⟩,
-  target := ⟨954, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/9",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/8",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the last preceding clause",
-  startOffset := 85,
-  endOffset := 110,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0340_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0340",
-  source := ⟨946, by decide⟩,
-  target := ⟨0, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "CA1867/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "",
-  quote := "the British North America Act, 1867",
-  startOffset := 2390,
-  endOffset := 2425,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0341_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0341",
-  source := ⟨946, by decide⟩,
-  target := ⟨0, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "CA1867/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "",
-  quote := "Constitution Act, 1867",
-  startOffset := 2427,
-  endOffset := 2449,
-  form := "namedAct",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0342_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0342",
-  source := ⟨946, by decide⟩,
-  target := ⟨268, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "CA1867/146",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "",
-  quote := "the 146th Section of the British North America Act, 1867 (Constitution Act, 1867)",
-  startOffset := 4075,
-  endOffset := 4156,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨947, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/1",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_1 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨948, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/2",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_2 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨949, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/3",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_3 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨950, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/4",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_4 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨951, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/5",
-  targetLanguage := .en,
-  targetStatus := .spent,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_5 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨952, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/6",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_6 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨953, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/7",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_7 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨954, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/8",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_8 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨955, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/9",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_9 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨956, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/10",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_10 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨957, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/11",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_11 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨958, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/12",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_12 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨959, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/13",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0343_13 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0343",
-  source := ⟨946, by decide⟩,
-  target := ⟨960, by decide⟩,
-  sourceKey := "RupertLandOrder1870/schedule/C/deed",
-  sourceLanguage := .en,
-  targetKey := "RupertLandOrder1870/schedule/C/14",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; historical territorial and institutional descriptions retained, subject to later constitutional instruments.",
-  quote := "the following Articles",
-  startOffset := 5914,
-  endOffset := 5936,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0344_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0344",
-  source := ⟨890, by decide⟩,
-  target := ⟨435, by decide⟩,
-  sourceKey := "RupertLandOrder1870/title-note",
-  sourceLanguage := .en,
-  targetKey := "CA1982/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "",
-  quote := "Constitution Act, 1982",
-  startOffset := 84,
-  endOffset := 106,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0345_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0345",
-  source := ⟨1257, by decide⟩,
-  target := ⟨1254, by decide⟩,
-  sourceKey := "SaskatchewanAct1905/1",
-  sourceLanguage := .en,
-  targetKey := "SaskatchewanAct1905/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; Saskatchewan",
-  quote := "This Act",
-  startOffset := 0,
-  endOffset := 8,
-  form := "act",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0346_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0346",
-  source := ⟨1257, by decide⟩,
-  target := ⟨1254, by decide⟩,
-  sourceKey := "SaskatchewanAct1905/1",
-  sourceLanguage := .en,
-  targetKey := "SaskatchewanAct1905/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; Saskatchewan",
-  quote := "Saskatchewan Act",
-  startOffset := 29,
-  endOffset := 45,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0347_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0347",
-  source := ⟨1268, by decide⟩,
-  target := ⟨1254, by decide⟩,
-  sourceKey := "SaskatchewanAct1905/10",
-  sourceLanguage := .en,
-  targetKey := "SaskatchewanAct1905/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; Saskatchewan",
-  quote := "this Act",
-  startOffset := 95,
-  endOffset := 103,
-  form := "act",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0348_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0348",
-  source := ⟨1268, by decide⟩,
-  target := ⟨1254, by decide⟩,
-  sourceKey := "SaskatchewanAct1905/10",
-  sourceLanguage := .en,
-  targetKey := "SaskatchewanAct1905/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; Saskatchewan",
-  quote := "this Act",
-  startOffset := 478,
-  endOffset := 486,
-  form := "act",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0349_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0349",
-  source := ⟨1269, by decide⟩,
-  target := ⟨1254, by decide⟩,
-  sourceKey := "SaskatchewanAct1905/11",
-  sourceLanguage := .en,
-  targetKey := "SaskatchewanAct1905/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; Saskatchewan",
-  quote := "this Act",
-  startOffset := 66,
-  endOffset := 74,
-  form := "act",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0350_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0350",
-  source := ⟨1271, by decide⟩,
-  target := ⟨1297, by decide⟩,
-  sourceKey := "SaskatchewanAct1905/13",
-  sourceLanguage := .en,
-  targetKey := "SaskatchewanAct1905/schedule",
-  targetLanguage := .en,
-  targetStatus := .spent,
-  targetTerritorialQualification := "Canada; Saskatchewan",
-  quote := "the schedule to this Act",
-  startOffset := 176,
-  endOffset := 200,
-  form := "annotated",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0351_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0351",
-  source := ⟨1273, by decide⟩,
-  target := ⟨1254, by decide⟩,
-  sourceKey := "SaskatchewanAct1905/15",
-  sourceLanguage := .en,
-  targetKey := "SaskatchewanAct1905/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; Saskatchewan",
-  quote := "this Act",
-  startOffset := 184,
-  endOffset := 192,
-  form := "act",
-  source_key_checked := rfl,
-  source_language_checked := rfl,
-  target_key_checked := rfl,
-  target_language_checked := rfl,
-  target_status_checked := rfl,
-  target_qualification_checked := rfl
- }
-
-def joined_ref_M2I0352_0 : ResolvedReference joinedCorpus := {
-  occurrence := "M2I0352",
-  source := ⟨1275, by decide⟩,
-  target := ⟨1254, by decide⟩,
-  sourceKey := "SaskatchewanAct1905/16/1",
-  sourceLanguage := .en,
-  targetKey := "SaskatchewanAct1905/act",
-  targetLanguage := .en,
-  targetStatus := .inForce,
-  targetTerritorialQualification := "Canada; Saskatchewan",
-  quote := "this Act",
-  startOffset := 120,
-  endOffset := 128,
-  form := "act",
   source_key_checked := rfl,
   source_language_checked := rfl,
   target_key_checked := rfl,

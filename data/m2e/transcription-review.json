@@ -42,6 +42,30 @@
         {"section": "21", "page": "191", "point": "source note", "reading": "R.S., c. 99, s. 23. (OCR dropped it)"},
         {"section": "34", "page": "193", "point": "source note", "reading": "R.S., c. 99, s. 36. (OCR aligned it with the editor's commentary)"}
       ]
+    },
+    {
+      "witness_file": "data/m2e/text/1877-c6-s1-en.json",
+      "ocr": "data/m2e/ocr/1877-c6-en.txt",
+      "ocr_lines": [6, 117],
+      "role": "Local OCR (tesseract 5.5.5, eng, --psm 4) of the pinned 1877 c. 6 pages 32 and 33, concatenated in page order, against the English transcription of s. 1",
+      "reviewed_counts": {"replace": 10, "delete": 0, "insert": 10},
+      "adjudication": "Every replace is an OCR misreading. Three words divided at a line end kept an OCR hyphen (Manitoba, intersection, township); three word pairs were run together where the OCR read a raised spacing dot at a line end as a hyphen and joined the next line (nine and, to the, township number); four disagreements have misread letters (westerly limit; limit respectively, whose second word also kept a hyphen; easterly; said). Every insert is OCR text with no counterpart in the transcribed string: the marginal note and margin specks beside the lead-in, raised spacing dots read as stops, and the p. 33 running head with the catchword tion from the foot of p. 32. The page images agree with the transcription at every disagreement.",
+      "image_confirmations": [
+        {"section": "1", "page": "32", "point": "line end after nine", "reading": "townships seven, eight, nine | and ten, to the southerly limit (the mark after nine is a raised spacing dot like those after the, latter, to and township on nearby lines, not a hyphen)"},
+        {"section": "1", "page": "32", "point": "foot of page", "reading": "to its intersec- | catchword tion; p. 33 opens tion with the southerly limit"}
+      ]
+    }
+  ],
+  "bilingual_sequence_checks": [
+    {
+      "witnesses": {"en": "data/m2e/text/1877-c6-s1-en.json", "fr": "data/m2e/text/1877-c6-s1-fr.json"},
+      "scope": "The substituted boundary description: from each witness's substitution_marker to the end of section 1.",
+      "purpose": "No French OCR model is installed on this machine (tesseract lists eng and osd only), so the French transcription has no OCR cross-check. Instead the French and English descriptions must name the same numerals, ordinals and compass directions in the same order, which checks every township, range, correction line and turn of the boundary.",
+      "vocabulary": {
+        "en": {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8", "nine": "9", "ten": "10", "eleven": "11", "twelve": "12", "thirteen": "13", "fourteen": "14", "fifteen": "15", "sixteen": "16", "seventeen": "17", "eighteen": "18", "first": "1st", "second": "2nd", "third": "3rd", "fourth": "4th", "tenth": "10th", "twelfth": "12th", "forty-ninth": "49th", "north": "N", "northerly": "N", "south": "S", "southerly": "S", "east": "E", "easterly": "E", "west": "W", "westerly": "W"},
+        "fr": {"un": "1", "deux": "2", "trois": "3", "quatre": "4", "cinq": "5", "six": "6", "sept": "7", "huit": "8", "neuf": "9", "dix": "10", "onze": "11", "douze": "12", "treize": "13", "quatorze": "14", "quinze": "15", "seize": "16", "dix-sept": "17", "dix-huit": "18", "première": "1st", "seconde": "2nd", "troisième": "3rd", "quatrième": "4th", "dixième": "10th", "douzième": "12th", "quarante-neuvième": "49th", "nord": "N", "sud": "S", "est": "E", "ouest": "W", "occidentale": "W"}
+      },
+      "reviewed_tokens": 134
     }
   ],
   "edition_1948": {

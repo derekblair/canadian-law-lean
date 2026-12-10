@@ -1,9 +1,9 @@
 # M2 new-reference audit
 
-`python tools/extract_m2_new_references.py` scans 1624 nodes from 28
+`python tools/extract_m2_new_references.py` scans 1744 nodes from 29
 closed scheduled documents in the shared package registry. M1 extraction remains unchanged.
-It records 562 internal occurrences, 982
-occurrence-target pairs, 274 typed external occurrences, zero missing
+It records 616 internal occurrences, 1038
+occurrence-target pairs, 270 typed external occurrences, zero missing
 internal targets and zero unclassified subdivision-keyword candidates.
 
 Each reference retains its exact normalized-text quotation and character span.
@@ -38,7 +38,7 @@ possible-referent sets of sections2–6. The model does not assert that a partic
 Dominion adopted every member. Geographic “part”, and generic rules/regulations,
 were reviewed individually; exclusion spans and reasons remain in the register.
 
-There are 45 status-fault candidate pairs in the current extraction.
+There are 49 status-fault candidate pairs in the current extraction.
 Every pair is retained in the machine-readable status-fault register.
 Westminster4's repeal
 is expressly Canada-only; its Australian/other-Dominion references are not
