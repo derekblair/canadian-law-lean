@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/12888/index.do",
+    "retrieved_utc": "2026-12-10T01:23:42.741365+00:00",
+    "status": 200,
+    "final_url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/12888/index.do",
+    "content_type": "text/html",
+    "file": "scc2013-judgment-en.html",
+    "bytes": 35349,
+    "sha256": "803867faccc97eb46ac455d508de73d220449c7f7a34b800160269a8d87480ac"
+  },
+  {
+    "url": "https://scc-csc.ca/cases-dossiers/search-recherche/33880/",
+    "retrieved_utc": "2026-12-10T01:23:42.741953+00:00",
+    "status": 200,
+    "final_url": "https://scc-csc.ca/cases-dossiers/search-recherche/33880/",
+    "content_type": "text/html",
+    "file": "scc2013-docket.html",
+    "bytes": 134892,
+    "sha256": "25bda97afd1a8274d6e7c90f4a701e019f20065a6c473e145a0a2117c8a6a810"
+  },
+  {
+    "url": "https://docs2.cer-rec.gc.ca/ll-eng/llisapi.dll/960602/D72-94-13_-_Tab_13-Manitoba_Metis_Federation_Inc._v._Canada_%28At_-_A3I1T0.pdf?func=doc.Fetch&nodeid=960602",
+    "retrieved_utc": "2026-12-10T01:23:42.742309+00:00",
+    "status": 200,
+    "final_url": "https://docs2.cer-rec.gc.ca/ll-eng/llisapi.dll/fetch/2000/90464/90552/384192/620327/624910/701018/960986/D72%2D94%2D13_%2D_Tab_13%2DManitoba_Metis_Federation_Inc%2E_v._Canada_%28At_%2D_A3I1T0.pdf?nodeid=960602&vernum=-2",
+    "content_type": "application/pdf",
+    "file": "scc2013-judgment-regulator-record.pdf",
+    "bytes": 182008,
+    "sha256": "9234c9a1be651f6aa1148b944d97b22badbf47f0f4661ee34b047a7416dafdef"
+  },
+  {
+    "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/12888/index.do?iframe=true",
+    "retrieved_utc": "2026-12-10T01:24:19.635350+00:00",
+    "status": 200,
+    "final_url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/12888/index.do?iframe=true",
+    "content_type": "text/html",
+    "file": "scc2013-reasons-en.html",
+    "bytes": 371224,
+    "sha256": "ff415030007fa14e61b554e3476c36639c2572100cc7d858acc182e7c96b1dce"
+  },
+  {
+    "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/item/12888/index.do?iframe=true",
+    "retrieved_utc": "2026-12-10T01:24:19.635924+00:00",
+    "status": 200,
+    "final_url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/item/12888/index.do?iframe=true",
+    "content_type": "text/html",
+    "file": "scc2013-reasons-fr.html",
+    "bytes": 429751,
+    "sha256": "72904be4caf277c03588646834748a76409b4dc1cef88be34d1ee47f77497b9d"
+  },
+  {
+    "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/12888/1/document.do",
+    "retrieved_utc": "2026-12-10T01:24:48.876251+00:00",
+    "status": 200,
+    "final_url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/12888/1/document.do",
+    "content_type": "application/pdf",
+    "file": "scc2013-reasons-bilingual.pdf",
+    "bytes": 787961,
+    "sha256": "0ca7d7aa5e76728508a99d232dc6d4f9a17a5332cdd89103b90e2380de614167"
+  }
+]
