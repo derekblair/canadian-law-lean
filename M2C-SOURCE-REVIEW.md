@@ -23,7 +23,7 @@ claim that Manitoba has no surviving constitutional law.
 |1886revision| Actual c12s1,c47s3,c48s2 and ScheduleA Manitoba row pinned in English and French. Qualified repeal and savings are read with CA1871ss5–6. |
 |1906revision| Actual c99ss21–22 pinned. The disposal table expressly distinguishes Imperial legislation and provisions beyond Parliament's competence. Constitutional deletion is not inferred from ordinary revision omission. |
 |1927mapping| Primary contemporary disposal and concordance tables pinned; exact transfer identities established; actual former19–20wording still missing. |
-|1992endpoint| Bilingual current successor repeal markers and the original1992repeal source are pinned. Repeal of ordinary statutory successors is not automatically repeal of constitutional32. |
+|1992endpoint| The official bilingual successor XML pins the1992repeal identity and marker; no separate original annual1992scan is claimed. Repeal of ordinary statutory successors is not automatically repeal of constitutional32. |
 |1875federal| Exact bilingual s76, ScheduleA entry for Manitoba35, s78 and official annual commencement notice; effective1876-10-07 with the expiry qualifier and savings preserved. |
 |1877federal| Exact bilingual partial boundary-description substitution in1; whole-section repeal is not asserted. Printed French geographic/marginal anomalies catalogued. |
 |1876provincial| Authentic French Queen's Printer chapter recovered and compared with English. Unicameral override, Council abolition and Assembly-law continuation are distinguished. Current bilingual provincial successors supply named qualifications. |

@@ -108,7 +108,7 @@
       "kind": "section",
       "subject": "Commons representation",
       "legal_status": "pending",
-      "disposition": "Justice Table M reports: omitted from and repealed by R.S.C. 1886. Exact disposition and constitutional scope require reconciliation; not yet a current-status assignment.",
+      "disposition": "1886ScheduleA lists this section, but the enablingActs5(2) andCA1871ss5–6 qualify constitutional repeal. The original first-instance four-member arrangement and reference to CA1867s51 are historical constitutional text; M1 supplies the current host representation rules. The repeal listing alone is not a current-status assignment.",
       "evidence": [
         {
           "source": "sources/m2/rsc-appendices-1985.pdf",
@@ -117,6 +117,18 @@
         {
           "source": "sources/m2b/prairies/public-statutes-m.html",
           "locator": "Manitoba Act,1870: s4"
+        },
+        {
+          "source": "sources/m2c/revisions/rsc1886-en-v2-p2280.jpg",
+          "locator": "ScheduleA,33Victc3,s4"
+        },
+        {
+          "source": "sources/m2b/manitoba-followup/revision-authorities-1981-official.pdf",
+          "locator": "1886revisionActs5(2),ss6–7"
+        },
+        {
+          "source": "sources/semantics/61997ed1.html",
+          "locator": "CA1867s51"
         }
       ]
     },
@@ -322,7 +334,7 @@
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
-          "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+          "locator": "ss3–4 (Assembly composition/duration); subject-specific successors separately identified below"
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
@@ -343,7 +355,7 @@
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
-          "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+          "locator": "ss3–4 (Assembly composition/duration); subject-specific successors separately identified below"
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
@@ -364,7 +376,7 @@
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
-          "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+          "locator": "ss3–4 (Assembly composition/duration); subject-specific successors separately identified below"
         },
         {
           "source": "sources/m2c/provincial/manitoba-electoral-divisions-current.pdf",
@@ -385,7 +397,7 @@
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
-          "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+          "locator": "ss3–4 (Assembly composition/duration); subject-specific successors separately identified below"
         },
         {
           "source": "sources/m2c/provincial/manitoba-elections-current.pdf",
@@ -406,7 +418,7 @@
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
-          "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+          "locator": "ss3–4 (Assembly composition/duration); subject-specific successors separately identified below"
         },
         {
           "source": "sources/m2c/provincial/manitoba-elections-current.pdf",
@@ -427,7 +439,7 @@
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
-          "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+          "locator": "ss3–4 (Assembly composition/duration); subject-specific successors separately identified below"
         },
         {
           "source": "sources/m2c/provincial/manitoba-elections-current.pdf",
@@ -448,7 +460,7 @@
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
-          "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+          "locator": "ss3–4 (Assembly composition/duration); subject-specific successors separately identified below"
         },
         {
           "source": "sources/m2c/provincial/manitoba-elections-current.pdf",
@@ -469,7 +481,7 @@
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
-          "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+          "locator": "ss3–4 (Assembly composition/duration); subject-specific successors separately identified below"
         },
         {
           "source": "sources/m2c/provincial/manitoba-elections-current.pdf",
@@ -490,7 +502,7 @@
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
-          "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+          "locator": "ss3–4 (Assembly composition/duration); subject-specific successors separately identified below"
         },
         {
           "source": "sources/m2c/provincial/manitoba-elections-current.pdf",
@@ -511,7 +523,7 @@
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
-          "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+          "locator": "ss3–4 (Assembly composition/duration); subject-specific successors separately identified below"
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
@@ -557,7 +569,7 @@
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
-          "locator": "ss3–4 (Assembly composition/duration); exact subject-specific successor comparison pending"
+          "locator": "ss3–4 (Assembly composition/duration); subject-specific successors separately identified below"
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",
@@ -1416,7 +1428,7 @@
         },
         {
           "source": "sources/m2c/federal/1875-c49-fr-p294.jpg",
-          "locator": "s76 ands78;annexeA p295"
+          "locator": "s76; s78 and annexeA onp295"
         },
         {
           "source": "sources/m2c/federal/1877-proclamation-candidate-liv.jpg",

@@ -1,7 +1,7 @@
 # Fault and qualification catalogue
 
 The original M1 catalogue has **21 numbered findings (F001–F021)**; M2 adds
-16 findings and M2b adds the separately labelled findings below. These counts include
+16 findings, M2b adds13 and M2c adds5:55 catalogue findings in total. These counts include
 source inconsistencies, retained historical references, translation
 differences, false proposed generalizations, and engineering/provenance
 limitations. It is **not** a count of invalid laws or judicial conclusions.
@@ -481,6 +481,11 @@ the Manitoba-specific disposition clauses and constitutional reconciliation
 remain incomplete. Exact missing links are in the live inventory and
 `data/m2b/manitoba-followup.md`. This is a source-closure finding, not a ruling
 on constitutional validity.
+
+M2c follow-up: primary Manitoba-specific1886/1906 entries and the authentic
+1876French witness are now obtained. Qualified constitutional retention is
+recorded; the remaining exact documentary gap is the pre-repeal wording of
+1927c124ss19–20. See M2C-F001 and M2C-F005 below.
 
 ## M2B-F002 — A current approval-Act display may omit a separate agreement change
 

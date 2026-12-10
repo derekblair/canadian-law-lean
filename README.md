@@ -12,7 +12,7 @@ M2b closes **eight of the nine previously pending documents**. The current corpu
 contains **2,513 provision/version and structural nodes across 31 document
 identities**: 889 unchanged M1 nodes and 1,624 nodes from 28 additional scheduled
 documents. All 30 schedule rows are inventoried; **Manitoba Act, 1870 remains
-pending**, with its precise source and constitutional-reconciliation gaps recorded.
+pending**, with its remaining successor-text gap recorded.
 
 Texts added after M1 are labelled **DERIVED consolidations**, with pinned sources,
 amendment chains, language authority and editorial status qualifications. They

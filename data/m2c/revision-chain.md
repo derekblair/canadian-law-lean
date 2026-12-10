@@ -43,7 +43,7 @@ Original ss. 1, 4–5, 25 and 33 also occur in the 1886 repeal row. Their treatm
 
 ## Remaining 1927 successor source gap
 
-The current bilingual Justice successor XML pinned during M2b authenticates RSC 1927 c. 124 and repeal of Parts II and III by 1992 c. 1 s. 146, Schedule IX item 35. The annual 1992 enactment is a separately pinned primary source in M2c. Current XML supplies a repeal marker for ss. 19–34, **not their pre-repeal text**. The official 1978 compilation in M2b includes c. 124 ss. 5–17 only. None of these proves the actual wording of former ss. 19–20.
+The current bilingual Justice successor XML pinned during M2b authenticates RSC 1927 c. 124 and repeal of Parts II and III by 1992 c. 1 s. 146, Schedule IX item 35. The endpoint evidence is the official bilingual successor XML; no separately pinned original annual1992enactment is claimed. Current XML supplies a repeal marker for ss. 19–34, **not their pre-repeal text**. The official 1978 compilation in M2b includes c. 124 ss. 5–17 only. None of these proves the actual wording of former ss. 19–20.
 
 As of this report, a primary scan of **RSC 1927 c. 124 ss. 19–20 before their 1992 repeal remains unpinned**. The modern official table and the newly pinned **contemporaneous 1927 concordance at p. 4370** establish the exact link from 1906 ss. 21–22. The 1927 disposal table at p. 4308 confirms consolidation, with exceptions for other sections. These close the transfer mapping but do not substitute for comparison of the actual successor wording. This is an exact documentary gap in the requested successor-chain audit, not a claim that every constitutional retention question requires a new court ruling.
 

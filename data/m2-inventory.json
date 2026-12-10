@@ -182,7 +182,8 @@
         "sources/m2c/revisions/rsc1927-v5-page4370.json",
         "sources/m2c/revisions/rsc1927-v5-page4371.json",
         "sources/m2c/revisions/rsc1927-v5-page4372.json",
-        "sources/m2c/revisions/rsc1927-v5-search-manitoba.html"
+        "sources/m2c/revisions/rsc1927-v5-search-manitoba.html",
+        "sources/m2b/boundary-resources-newfoundland/ontario1912-official-compilation.pdf"
       ],
       "schedule_name_en": "An Act to amend and continue the Act 32-33 Victoria chapter 3; and to establish and provide for the Government of the Province of Manitoba, 1870, 33 Vict., c. 3 (Can.)",
       "base_census": {
@@ -233,7 +234,7 @@
           "source": "sources/m2b/manitoba-followup/manitoba-supplementary-eng.xml",
           "parallel_source": "sources/m2b/manitoba-followup/manitoba-supplementary-fra.xml",
           "provision": "Manitoba Supplementary Provisions Act,RSC1927c124,ss19–34 current repeal marker",
-          "effect": "Official bilingual repository independently confirms ordinary successor repeal1992c1s146ScheduleIXitem35. Pre-repealss19–20 and resulting constitutional-host effect remain unresolved."
+          "effect": "Official bilingual repository independently confirms ordinary successor repeal1992c1s146ScheduleIXitem35. Actual pre-repealss19–20 wording remains unpinned. M2c records the qualified constitutional-retention rationale; ordinary successor repeal is not inferred to delete original32."
         },
         {
           "source": "sources/m2b/manitoba-followup/manitoba-legislative-assembly-current.pdf",

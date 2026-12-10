@@ -1,0 +1,33 @@
+{
+  "reason": "Final source-review prose/locator corrections after release-gate regeneration; no admitted Lean code or corpus changed.",
+  "reproducibility": "PASS",
+  "generated_lean_equal_to_clean_build_inputs": [
+    {
+      "file": "CanadianLaw/JoinedCorpus.lean",
+      "sha256": "6bd631cf00d875dca60c0a77f97ee6444ccb36d7e91e931c95b1d5ccf754f002"
+    },
+    {
+      "file": "CanadianLaw/JoinedUniqueness.lean",
+      "sha256": "5642a20b90c714282caf621fc43ccf5ec430145aebba722b2ff62a76bd5c59d6"
+    },
+    {
+      "file": "CanadianLaw/ScheduleInventory.lean",
+      "sha256": "cf02288b57c88037382473cd59d8f30dbab333fb02e84be531123511e15e6c01"
+    },
+    {
+      "file": "CanadianLaw/ScheduledData.lean",
+      "sha256": "9081b8df69e623d62532afd34fc971be72f461bad5098a47fdaade167bfa518a"
+    },
+    {
+      "file": "CanadianLaw/ScheduledParents.lean",
+      "sha256": "c1a8190acb79de32e658d9d43c66e0e646fe1746162efe8e473108bf2efa1660"
+    }
+  ],
+  "source_outputs": {
+    "data/m2-inventory.json": "b8a555061c06f59e659b9780375ae7dfd1cdc181a3940d1756b5481798ff653e",
+    "PIN-MANIFEST-M2.md": "636709ec4b50e82cbc0561241d6d616840fed8f0df8a0aa706a74abd5bb41917",
+    "data/m2c/manitoba-base-census.json": "3b63ac0b1be053cd8a7c2ca0f08876b4b06c44dbae0557df0bcf0e1a05f4fe12",
+    "data/m2c/manitoba-reviewed-base.json": "7f74bca9eec10b89c4553ced58fd39fa610f10f6d34f936d58d77ebd2eba71e8",
+    "M2C-PROVISION-INVENTORY.md": "a4622c5de21e0b1d0e5d2d6fed75cd7ca1dea1966669ce9afd173f8a89b48dd7"
+  }
+}
