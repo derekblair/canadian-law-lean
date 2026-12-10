@@ -1,0 +1,17 @@
+{
+  "file": "C-46-eng.xml",
+  "url": "https://laws-lois.justice.gc.ca/eng/XML/C-46.xml",
+  "final_url": "https://laws-lois.justice.gc.ca/eng/XML/C-46.xml",
+  "requested_urls": [
+    "https://laws-lois.justice.gc.ca/eng/XML/C-46.xml",
+    "https://laws.justice.gc.ca/eng/XML/C-46.xml"
+  ],
+  "retrieved_utc": "2026-12-10T07:13:06.845523+00:00",
+  "retrieval_date": "2026-12-10",
+  "status": 200,
+  "content_type": "text/xml",
+  "bytes": 5786751,
+  "sha256": "b66ca89ff640b400f77d38fae60b43b380d32abc7b03992efa94c1296b6e6fc2",
+  "role": "Primary structured English consolidation (Justice Laws XML)",
+  "publisher": "Department of Justice Canada, Justice Laws Website"
+}

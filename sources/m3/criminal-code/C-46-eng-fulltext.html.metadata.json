@@ -1,0 +1,17 @@
+{
+  "file": "C-46-eng-fulltext.html",
+  "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html",
+  "final_url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html",
+  "requested_urls": [
+    "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html",
+    "https://laws.justice.gc.ca/eng/acts/C-46/FullText.html"
+  ],
+  "retrieved_utc": "2026-12-10T07:18:45.783786+00:00",
+  "retrieval_date": "2026-12-10",
+  "status": 200,
+  "content_type": "text/html",
+  "bytes": 4985488,
+  "sha256": "801d5f4d472155088d3d1c557ee954f71591faf5378dd130fbaaea6b88897b22",
+  "role": "English full-text HTML rendering; independent inventory witness",
+  "publisher": "Department of Justice Canada, Justice Laws Website"
+}

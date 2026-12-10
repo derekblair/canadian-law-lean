@@ -1,5 +1,5 @@
 {
-  "status": "M1 and M2 pinned source evidence; M2 derived consolidations authorized 2026-12-09",
+  "status": "M1 and M2 pinned source evidence; M2 derived consolidations authorized 2026-12-09; M3 Criminal Code consolidation pinned 2026-12-10 (UTC)",
   "sources": [
     {
       "file": "sources/justice/fra-fulltext.html",
@@ -2296,6 +2296,27 @@
       "retrieved_utc": "2026-12-10T02:49:08.037318+00:00",
       "sha256": "1f61885e925dd7c2ad7aab9331b46b84f8ae40336fe08757d333af4d296696a9",
       "bytes": 8439
+    },
+    {
+      "file": "sources/m3/criminal-code/C-46-eng-fulltext.html",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html",
+      "retrieved_utc": "2026-12-10T07:18:45.783786+00:00",
+      "sha256": "801d5f4d472155088d3d1c557ee954f71591faf5378dd130fbaaea6b88897b22",
+      "bytes": 4985488
+    },
+    {
+      "file": "sources/m3/criminal-code/C-46-eng.xml",
+      "url": "https://laws-lois.justice.gc.ca/eng/XML/C-46.xml",
+      "retrieved_utc": "2026-12-10T07:13:06.845523+00:00",
+      "sha256": "b66ca89ff640b400f77d38fae60b43b380d32abc7b03992efa94c1296b6e6fc2",
+      "bytes": 5786751
+    },
+    {
+      "file": "sources/m3/criminal-code/C-46-fra.xml",
+      "url": "https://laws-lois.justice.gc.ca/fra/XML/C-46.xml",
+      "retrieved_utc": "2026-12-10T07:16:03.136663+00:00",
+      "sha256": "f797cf28a86b0e214ec95115f029933cd5e8e2e7b293a0a51304d100cf67c7f2",
+      "bytes": 5999016
     },
     {
       "file": "sources/secondary/canlii-blog.html",

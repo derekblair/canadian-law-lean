@@ -1,0 +1,40 @@
+{
+  "status": "M3 tranche plan for the Criminal Code, RSC 1985, c C-46. Every level-1 division of the pinned consolidation is assigned to exactly one tranche, in Code order. Divisions are the consolidation's own level-1 headings: Short Title, Interpretation and Parts I to XXVIII including decimal Parts.",
+  "schedule_rules": {
+    "comment": "Schedules follow the Part they are attached to; forms follow Part XXVIII (s. 849); editorial apparatus is provenance, not enacted Code text.",
+    "SCHEDULE TO PART XX.1": "XX.1",
+    "SCHEDULE TO PART XXII.1": "XXII.1",
+    "SCHEDULE [to Part XXV]": "XXV",
+    "SCHEDULE [to Part XXVII]": "XXVII",
+    "ANNEXE DE LA PARTIE XX.1": "XX.1",
+    "ANNEXE DE LA PARTIE XXII.1": "XXII.1",
+    "ANNEXE [de la partie XXV]": "XXV",
+    "ANNEXE [de la partie XXVII]": "XXVII",
+    "FORM": "XXVIII",
+    "FORMULE": "XXVIII"
+  },
+  "tranches": [
+    {"number": 1, "title": "General: short title, interpretation and Part I", "category": "general",
+     "divisions": ["ShortTitle", "Interpretation", "I"]},
+    {"number": 2, "title": "Offences against public order, terrorism, weapons and the administration of justice", "category": "offences",
+     "divisions": ["II", "II.1", "III", "IV"]},
+    {"number": 3, "title": "Sexual offences, public morals, invasion of privacy, gaming and betting", "category": "offences",
+     "divisions": ["V", "VI", "VII"]},
+    {"number": 4, "title": "Offences against the person and reputation; conveyances", "category": "offences",
+     "divisions": ["VIII", "VIII.1"]},
+    {"number": 5, "title": "Property, fraud, wilful damage, currency, proceeds of crime; attempts, conspiracies and accessories", "category": "offences",
+     "divisions": ["IX", "X", "XI", "XII", "XII.1", "XII.2", "XIII"]},
+    {"number": 6, "title": "Jurisdiction, special procedure and powers, unreasonable delay", "category": "procedure",
+     "divisions": ["XIV", "XV", "XV.1"]},
+    {"number": 7, "title": "Appearance and release, language of accused, preliminary inquiry, case management, trial without jury, Nunavut", "category": "procedure",
+     "divisions": ["XVI", "XVII", "XVIII", "XVIII.1", "XIX", "XIX.1"]},
+    {"number": 8, "title": "Jury trials and general provisions; mental disorder", "category": "procedure",
+     "divisions": ["XX", "XX.1"]},
+    {"number": 9, "title": "Appeals, miscarriage-of-justice review, attendance, remediation and alternative measures", "category": "procedure",
+     "divisions": ["XXI", "XXI.1", "XXI.2", "XXII", "XXII.01", "XXII.1", "XXII.2"]},
+    {"number": 10, "title": "Sentencing; dangerous and long-term offenders; penalty extraction across the Code", "category": "sentencing",
+     "divisions": ["XXIII", "XXIV"]},
+    {"number": 11, "title": "Undertakings and recognizances, extraordinary remedies, summary convictions, miscellaneous and forms", "category": "procedure",
+     "divisions": ["XXV", "XXVI", "XXVII", "XXVIII"]}
+  ]
+}

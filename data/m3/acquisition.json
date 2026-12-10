@@ -1,0 +1,182 @@
+[
+  {
+    "file": "C-46-eng.xml",
+    "url": "https://laws-lois.justice.gc.ca/eng/XML/C-46.xml",
+    "attempted_utc": "2026-12-10T07:13:03.569684+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-eng.xml",
+    "url": "https://laws-lois.justice.gc.ca/eng/XML/C-46.xml",
+    "attempted_utc": "2026-12-10T07:13:06.845523+00:00",
+    "status": 200,
+    "final_url": "https://laws-lois.justice.gc.ca/eng/XML/C-46.xml",
+    "content_type": "text/xml",
+    "outcome": "pinned",
+    "bytes": 5786751,
+    "sha256": "b66ca89ff640b400f77d38fae60b43b380d32abc7b03992efa94c1296b6e6fc2"
+  },
+  {
+    "file": "C-46-fra.xml",
+    "url": "https://laws-lois.justice.gc.ca/fra/XML/C-46.xml",
+    "attempted_utc": "2026-12-10T07:13:12.446558+00:00",
+    "outcome": "failed",
+    "error": "ConnectionResetError: [Errno 104] Connection reset by peer"
+  },
+  {
+    "file": "C-46-fra.xml",
+    "url": "https://laws-lois.justice.gc.ca/fra/XML/C-46.xml",
+    "attempted_utc": "2026-12-10T07:13:19.712882+00:00",
+    "outcome": "failed",
+    "error": "ConnectionResetError: [Errno 104] Connection reset by peer"
+  },
+  {
+    "file": "C-46-fra.xml",
+    "url": "https://laws-lois.justice.gc.ca/fra/XML/C-46.xml",
+    "attempted_utc": "2026-12-10T07:13:32.382913+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-fra.xml",
+    "url": "https://laws-lois.justice.gc.ca/fra/XML/C-46.xml",
+    "attempted_utc": "2026-12-10T07:13:47.565894+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-fra.xml",
+    "url": "https://laws-lois.justice.gc.ca/fra/XML/C-46.xml",
+    "attempted_utc": "2026-12-10T07:14:17.758125+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-fra.xml",
+    "url": "https://laws-lois.justice.gc.ca/fra/XML/C-46.xml",
+    "attempted_utc": "2026-12-10T07:15:02.940957+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-fra.xml",
+    "url": "https://laws-lois.justice.gc.ca/fra/XML/C-46.xml",
+    "attempted_utc": "2026-12-10T07:16:03.136663+00:00",
+    "status": 200,
+    "final_url": "https://laws-lois.justice.gc.ca/fra/XML/C-46.xml",
+    "content_type": "text/xml",
+    "outcome": "pinned",
+    "bytes": 5999016,
+    "sha256": "f797cf28a86b0e214ec95115f029933cd5e8e2e7b293a0a51304d100cf67c7f2"
+  },
+  {
+    "file": "C-46-eng-fulltext.html",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html",
+    "attempted_utc": "2026-12-10T07:18:19.179890+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-eng-fulltext.html",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html",
+    "attempted_utc": "2026-12-10T07:18:22.407253+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-eng-fulltext.html",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html",
+    "attempted_utc": "2026-12-10T07:18:30.600175+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-eng-fulltext.html",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html",
+    "attempted_utc": "2026-12-10T07:18:45.783786+00:00",
+    "status": 200,
+    "final_url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/FullText.html",
+    "content_type": "text/html",
+    "outcome": "pinned",
+    "bytes": 4985488,
+    "sha256": "801d5f4d472155088d3d1c557ee954f71591faf5378dd130fbaaea6b88897b22"
+  },
+  {
+    "file": "C-46-fra-textecomplet.html",
+    "url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/TexteComplet.html",
+    "attempted_utc": "2026-12-10T07:25:37.237119+00:00",
+    "outcome": "failed",
+    "error": "ConnectionResetError: [Errno 104] Connection reset by peer"
+  },
+  {
+    "file": "C-46-fra-textecomplet.html",
+    "url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/TexteComplet.html",
+    "attempted_utc": "2026-12-10T07:25:44.515478+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-fra-textecomplet.html",
+    "url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/TexteComplet.html",
+    "attempted_utc": "2026-12-10T07:25:52.698522+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-fra-textecomplet.html",
+    "url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/TexteComplet.html",
+    "attempted_utc": "2026-12-10T07:26:07.895593+00:00",
+    "outcome": "failed",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "file": "C-46-fra-textecomplet.html",
+    "url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/TexteComplet.html",
+    "attempted_utc": "2026-12-10T07:28:12.496771+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-fra-textecomplet.html",
+    "url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/TexteComplet.html",
+    "attempted_utc": "2026-12-10T07:28:57.681726+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-fra-textecomplet.html",
+    "url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/TexteComplet.html",
+    "attempted_utc": "2026-12-10T07:29:57.884542+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-fra-textecomplet.html",
+    "url": "https://laws-lois.justice.gc.ca/fra/lois/C-46/TexteComplet.html",
+    "attempted_utc": "2026-12-10T07:31:28.084263+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-fra-textecomplet.html",
+    "url": "https://lois.justice.gc.ca/fra/lois/C-46/TexteComplet.html",
+    "attempted_utc": "2026-12-10T07:31:28.299701+00:00",
+    "outcome": "failed",
+    "error": "ConnectionResetError: [Errno 104] Connection reset by peer"
+  },
+  {
+    "file": "C-46-fra-textecomplet.html",
+    "url": "https://lois.justice.gc.ca/fra/lois/C-46/TexteComplet.html",
+    "attempted_utc": "2026-12-10T07:31:35.968546+00:00",
+    "outcome": "failed",
+    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+    "file": "C-46-fra-textecomplet.html",
+    "url": "https://lois.justice.gc.ca/fra/lois/C-46/TexteComplet.html",
+    "attempted_utc": "2026-12-10T07:31:44.151557+00:00",
+    "outcome": "failed",
+    "error": "TimeoutError: The read operation timed out"
+  }
+]
