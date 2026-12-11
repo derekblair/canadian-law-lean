@@ -1,5 +1,14 @@
 # Canadian constitutional law in Lean 4
 
+The constitutional corpus is complete. Every document named in the schedule to
+the Constitution Act, 1982 — section 52(2)(a) and (b), all 30 schedule rows —
+is present in English and French and traced to its root, and the headline
+theorem `section52_ab_full_document_coverage` proves no row is pending.
+2,633 provision nodes, 1,715 checked reference edges, bilingual pairing
+theorems, standard axioms only, fully machine-checked with no gaps.
+The Criminal Code is now being built the same way, Part by Part; Part I
+(ss. 1–45) has landed with its definition graph kernel-resolved.
+
 M3 begins the **Criminal Code** (R.S.C. 1985, c. C-46), built in tranches by Part
 ([PIN-MANIFEST-M3.md](PIN-MANIFEST-M3.md)). Tranche 1 pins the English and French
 Justice Laws consolidation, current to 2026-07-18: the XML, the full-text HTML and
