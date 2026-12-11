@@ -6,6 +6,15 @@ is present in English and French and traced to its root, and the headline
 theorem `section52_ab_full_document_coverage` proves no row is pending.
 2,633 provision nodes, 1,715 checked reference edges, bilingual pairing
 theorems, standard axioms only, fully machine-checked with no gaps.
+
+What is proved is the structural and reference layer: which provisions exist,
+in which language, with what status, and where every cross-reference points —
+plus a bounded semantic slice (division of powers classes, amendment
+thresholds, Senate and Commons arithmetic). The legal meaning of the
+provisions is not formalized, and no theorem here says what the law requires.
+Using Lean is not the same as formally verifying the law; the exact trust
+boundary is stated in [What is checked](#what-is-checked) below.
+
 The Criminal Code is now being built the same way, Part by Part; Part I
 (ss. 1–45) has landed with its definition graph kernel-resolved.
 
