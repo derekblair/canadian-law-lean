@@ -1867,7 +1867,28 @@
      "lims_id": "1487945",
      "inforce_start_date": "2024-09-01",
      "enacted_date": "2023-12-15",
-     "last_amended_date": "2024-09-01"
+     "last_amended_date": "2024-09-01",
+     "terms": [
+      "ammunition",
+      "antique firearm",
+      "automatic firearm",
+      "cartridge magazine",
+      "cross-bow",
+      "firearm part",
+      "handgun",
+      "imitation firearm",
+      "prohibited ammunition",
+      "prohibited device",
+      "prohibited firearm",
+      "prohibited weapon",
+      "replica firearm",
+      "restricted firearm",
+      "restricted weapon",
+      "authorization",
+      "licence",
+      "registration certificate"
+     ],
+     "equivalents": []
     },
     {
      "label": "2.2",
@@ -2309,7 +2330,11 @@
       {
        "path": "6/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "enactment"
+       ],
+       "equivalents": []
       },
       {
        "path": "6/3/a",
@@ -2417,7 +2442,11 @@
       {
        "path": "7/2.02",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "Convention"
+       ],
+       "equivalents": []
       },
       {
        "path": "7/2.1",
@@ -3231,7 +3260,11 @@
       {
        "path": "7/8",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "flight"
+       ],
+       "equivalents": []
       },
       {
        "path": "7/8/a",
@@ -3706,7 +3739,11 @@
       {
        "path": "22/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "counsel"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -4695,7 +4732,11 @@
       {
        "path": "33.1/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "extreme intoxication"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -5330,7 +5371,11 @@
       {
        "path": "52/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "prohibited act"
+       ],
+       "equivalents": []
       },
       {
        "path": "52/2/a",
@@ -5415,7 +5460,11 @@
       {
        "path": "52.1/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "essential infrastructure"
+       ],
+       "equivalents": []
       },
       {
        "path": "52.1/2/a",
@@ -5539,7 +5588,11 @@
       {
        "path": "52.2/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "device"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -5706,7 +5759,11 @@
       {
        "path": "56.1/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "identity document"
+       ],
+       "equivalents": []
       },
       {
        "path": "56.1/4",
@@ -6051,7 +6108,11 @@
       {
        "path": "62/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "member of a force"
+       ],
+       "equivalents": []
       },
       {
        "path": "62/2/a",
@@ -6652,7 +6713,11 @@
       {
        "path": "78/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "civil aircraft"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -6963,7 +7028,11 @@
      "pending_amendments": [],
      "lims_id": "116296",
      "inforce_start_date": "2013-11-01",
-     "last_amended_date": "2013-11-01"
+     "last_amended_date": "2013-11-01",
+     "terms": [
+      "device"
+     ],
+     "equivalents": []
     },
     {
      "label": "82.3",
@@ -7082,7 +7151,11 @@
       {
        "path": "83/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "prize fight"
+       ],
+       "equivalents": []
       },
       {
        "path": "83/2/a",
@@ -7403,7 +7476,11 @@
       {
        "path": "83.031/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "Public Safety Minister"
+       ],
+       "equivalents": []
       },
       {
        "path": "83.031/2",
@@ -7959,7 +8036,11 @@
       {
        "path": "83.039/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "judge"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -8241,7 +8322,11 @@
       {
        "path": "83.05/11",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "judge"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -11667,7 +11752,12 @@
       {
        "path": "98/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "break",
+        "place"
+       ],
+       "equivalents": []
       },
       {
        "path": "98/3",
@@ -11954,7 +12044,12 @@
       {
        "path": "102.1/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "computer data",
+        "computer system"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -12251,7 +12346,12 @@
       {
        "path": "107/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "report",
+        "statement"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -12412,7 +12512,11 @@
       {
        "path": "109/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "release from imprisonment"
+       ],
+       "equivalents": []
       },
       {
        "path": "109/5",
@@ -12490,7 +12594,11 @@
       {
        "path": "110/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "release from imprisonment"
+       ],
+       "equivalents": []
       },
       {
        "path": "110/5",
@@ -12590,7 +12698,11 @@
       {
        "path": "110.1/10",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "provincial court judge"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -12952,7 +13064,11 @@
       {
        "path": "113/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "competent authority"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -13832,7 +13948,11 @@
       {
        "path": "117.07/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "public officer"
+       ],
+       "equivalents": []
       },
       {
        "path": "117.07/2/a",
@@ -14769,7 +14889,11 @@
       {
        "path": "123/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "municipal official"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -15210,7 +15334,11 @@
       {
        "path": "136/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "evidence"
+       ],
+       "equivalents": []
       },
       {
        "path": "136/2.1",
@@ -15818,7 +15946,11 @@
       {
        "path": "149/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "escape"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -16138,7 +16270,11 @@
       {
        "path": "153/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "young person"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -16192,7 +16328,11 @@
       {
        "path": "153.1/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "consent"
+       ],
+       "equivalents": []
       },
       {
        "path": "153.1/2.1",
@@ -16338,7 +16478,12 @@
       {
        "path": "155/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "brother",
+        "sister"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -16502,7 +16647,11 @@
       {
        "path": "160/7",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "bestiality"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -16657,7 +16806,11 @@
       {
        "path": "162/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "visual recording"
+       ],
+       "equivalents": []
       },
       {
        "path": "162/3",
@@ -16766,7 +16919,11 @@
       {
        "path": "162.1/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "intimate image"
+       ],
+       "equivalents": []
       },
       {
        "path": "162.1/2/a",
@@ -16958,7 +17115,11 @@
       {
        "path": "163.1/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "child sexual abuse and exploitation material"
+       ],
+       "equivalents": []
       },
       {
        "path": "163.1/1/a",
@@ -17729,7 +17890,11 @@
       {
        "path": "169.1/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "young person"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -17832,7 +17997,11 @@
       {
        "path": "171.1/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "sexually explicit material"
+       ],
+       "equivalents": []
       },
       {
        "path": "171.1/5/a",
@@ -17907,7 +18076,11 @@
       {
        "path": "172/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "child"
+       ],
+       "equivalents": []
       },
       {
        "path": "172/4",
@@ -19778,7 +19951,11 @@
       {
        "path": "184.1/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "agent of the state"
+       ],
+       "equivalents": []
       },
       {
        "path": "184.1/4/a",
@@ -20540,7 +20717,11 @@
       {
        "path": "188/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "Chief Justice"
+       ],
+       "equivalents": []
       },
       {
        "path": "188/4/a",
@@ -22141,7 +22322,11 @@
       {
        "path": "204/11",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "association"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -22234,7 +22419,11 @@
       {
        "path": "206/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "three-card monte"
+       ],
+       "equivalents": []
       },
       {
        "path": "206/3",
@@ -22244,7 +22433,11 @@
       {
        "path": "206/3.1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "fair or exhibition"
+       ],
+       "equivalents": []
       },
       {
        "path": "206/4",
@@ -22403,7 +22596,11 @@
       {
        "path": "207/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "lottery scheme"
+       ],
+       "equivalents": []
       },
       {
        "path": "207/4/a",
@@ -22423,7 +22620,11 @@
       {
        "path": "207/4.01",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "slot machine"
+       ],
+       "equivalents": []
       },
       {
        "path": "207/4.01/a",
@@ -22729,7 +22930,11 @@
       {
        "path": "213/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "public place"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -23070,7 +23275,11 @@
       {
        "path": "219/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "duty"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -24910,7 +25119,11 @@
       {
        "path": "244.2/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "place"
+       ],
+       "equivalents": []
       },
       {
        "path": "244.2/3",
@@ -25997,7 +26210,11 @@
       {
        "path": "268.1/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "sterilization procedure"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -26357,7 +26574,11 @@
       {
        "path": "270.1/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "weapon"
+       ],
+       "equivalents": []
       },
       {
        "path": "270.1/3",
@@ -26617,7 +26838,11 @@
       {
        "path": "273.1/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "consent"
+       ],
+       "equivalents": []
       },
       {
        "path": "273.1/1.1",
@@ -26911,7 +27136,11 @@
       {
        "path": "276/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "sexual activity"
+       ],
+       "equivalents": []
       },
       {
        "path": "276/5",
@@ -27661,7 +27890,11 @@
       {
        "path": "278.11/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "third party"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -29989,7 +30222,11 @@
       {
        "path": "280/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "guardian"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -30283,7 +30520,12 @@
       {
        "path": "286.1/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "place",
+        "public place"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -30895,7 +31137,11 @@
      "pending_amendments": [],
      "lims_id": "121031",
      "inforce_start_date": "2003-01-01",
-     "last_amended_date": "2003-01-01"
+     "last_amended_date": "2003-01-01",
+     "terms": [
+      "newspaper"
+     ],
+     "equivalents": []
     },
     {
      "label": "298",
@@ -31551,7 +31797,11 @@
       {
        "path": "318/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "genocide"
+       ],
+       "equivalents": []
       },
       {
        "path": "318/2/a",
@@ -31571,7 +31821,11 @@
       {
        "path": "318/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "identifiable group"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -32098,7 +32352,11 @@
       {
        "path": "320.1001/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "hatred"
+       ],
+       "equivalents": []
       },
       {
        "path": "320.1001/3",
@@ -32197,7 +32455,11 @@
      "lims_id": "1336411",
      "inforce_start_date": "2022-01-07",
      "enacted_date": "2021-12-08",
-     "last_amended_date": "2022-01-07"
+     "last_amended_date": "2022-01-07",
+     "terms": [
+      "conversion therapy"
+     ],
+     "equivalents": []
     },
     {
      "label": "320.102",
@@ -34290,7 +34552,11 @@
       {
        "path": "327/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "device"
+       ],
+       "equivalents": []
       },
       {
        "path": "327/4/a",
@@ -35331,7 +35597,11 @@
       {
        "path": "342.2/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "device"
+       ],
+       "equivalents": []
       },
       {
        "path": "342.2/4/a",
@@ -35952,7 +36222,11 @@
       {
        "path": "348/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "place"
+       ],
+       "equivalents": []
       },
       {
        "path": "348/3/a",
@@ -36269,7 +36543,11 @@
       {
        "path": "353.1/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "vehicle identification number"
+       ],
+       "equivalents": []
       },
       {
        "path": "353.1/3",
@@ -36342,7 +36620,11 @@
       {
        "path": "354/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "vehicle identification number"
+       ],
+       "equivalents": []
       },
       {
        "path": "354/4",
@@ -36422,7 +36704,11 @@
      "pending_amendments": [],
      "lims_id": "122171",
      "inforce_start_date": "2011-04-29",
-     "last_amended_date": "2011-04-29"
+     "last_amended_date": "2011-04-29",
+     "terms": [
+      "traffic"
+     ],
+     "equivalents": []
     },
     {
      "label": "355.2",
@@ -36856,7 +37142,11 @@
       {
        "path": "362/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "cheque"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -36949,7 +37239,11 @@
       {
        "path": "364/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "cheque"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -37496,7 +37790,11 @@
       {
        "path": "377/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "election document"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -37557,7 +37855,11 @@
      "pending_amendments": [],
      "lims_id": "122420",
      "inforce_start_date": "2018-12-13",
-     "last_amended_date": "2018-12-13"
+     "last_amended_date": "2018-12-13",
+     "terms": [
+      "goods"
+     ],
+     "equivalents": []
     },
     {
      "label": "380",
@@ -37889,7 +38191,11 @@
       {
        "path": "382.1/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "inside information"
+       ],
+       "equivalents": []
       },
       {
        "path": "382.1/4/a",
@@ -38233,7 +38539,11 @@
       {
        "path": "391/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "trade secret"
+       ],
+       "equivalents": []
       },
       {
        "path": "391/5/a",
@@ -38758,7 +39068,11 @@
       {
        "path": "400/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "company"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -38828,7 +39142,11 @@
      "pending_amendments": [],
      "lims_id": "122703",
      "inforce_start_date": "2010-01-08",
-     "last_amended_date": "2010-01-08"
+     "last_amended_date": "2010-01-08",
+     "terms": [
+      "identity information"
+     ],
+     "equivalents": []
     },
     {
      "label": "402.2",
@@ -39392,7 +39710,11 @@
       {
        "path": "417/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "distinguishing mark"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -39730,7 +40052,11 @@
       {
        "path": "423.1/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "military justice system participant"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -39799,7 +40125,11 @@
       {
        "path": "423.2/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "health professional"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -40098,7 +40428,12 @@
       {
        "path": "426/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "agent",
+        "principal"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -40140,7 +40475,11 @@
      "pending_amendments": [],
      "lims_id": "122962",
      "inforce_start_date": "2003-01-01",
-     "last_amended_date": "2003-01-01"
+     "last_amended_date": "2003-01-01",
+     "terms": [
+      "property"
+     ],
+     "equivalents": []
     },
     {
      "label": "429",
@@ -40297,7 +40636,11 @@
       {
        "path": "430/4.101",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "property"
+       ],
+       "equivalents": []
       },
       {
        "path": "430/4.101/a",
@@ -41285,7 +41628,11 @@
       {
        "path": "445.2/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "cetacean"
+       ],
+       "equivalents": []
       },
       {
        "path": "445.2/2",
@@ -43275,7 +43622,11 @@
       {
        "path": "462.371/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "order"
+       ],
+       "equivalents": []
       },
       {
        "path": "462.371/2",
@@ -43731,7 +44082,11 @@
       {
        "path": "462.48/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "designated substance offence"
+       ],
+       "equivalents": []
       },
       {
        "path": "462.48/1/a",
@@ -43956,7 +44311,11 @@
       {
        "path": "462.48/17",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "police officer"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -44247,7 +44606,11 @@
       {
        "path": "467/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "trade combination"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -44908,7 +45271,11 @@
       {
        "path": "477/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "ship"
+       ],
+       "equivalents": []
       },
       {
        "path": "477/2",
@@ -45158,7 +45525,11 @@
       {
        "path": "478/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "newspaper"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -49774,7 +50145,11 @@
       {
        "path": "487.055/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "sexual offence"
+       ],
+       "equivalents": []
       },
       {
        "path": "487.055/3/a",
@@ -55330,7 +55705,11 @@
       {
        "path": "490.2/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "judge"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -56046,7 +56425,11 @@
       {
        "path": "491.2/8",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "photograph"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -58045,12 +58428,20 @@
       {
        "path": "507.1/10",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "designated justice"
+       ],
+       "equivalents": []
       },
       {
        "path": "507.1/11",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "Attorney General"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -64011,7 +64402,11 @@
       {
        "path": "579.001/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "Agreement"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -64981,7 +65376,11 @@
       {
        "path": "601/10",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "court"
+       ],
+       "equivalents": []
       },
       {
        "path": "601/11",
@@ -67151,7 +67550,11 @@
       {
        "path": "657.4/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "identity information"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -67497,7 +67900,11 @@
       {
        "path": "667/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "fingerprint examiner"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -68338,7 +68745,11 @@
       {
        "path": "672.21/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "protected statement"
+       ],
+       "equivalents": []
       },
       {
        "path": "672.21/2",
@@ -68804,7 +69215,11 @@
       {
        "path": "672.37/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "application for federal employment"
+       ],
+       "equivalents": []
       },
       {
        "path": "672.37/1/a",
@@ -69650,7 +70065,11 @@
       {
        "path": "672.51/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "disposition information"
+       ],
+       "equivalents": []
       },
       {
        "path": "672.51/2",
@@ -70351,7 +70770,11 @@
       {
        "path": "672.68/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "Minister"
+       ],
+       "equivalents": []
       },
       {
        "path": "672.68/2",
@@ -70862,7 +71285,11 @@
       {
        "path": "672.81/1.3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "serious personal injury offence"
+       ],
+       "equivalents": []
       },
       {
        "path": "672.81/1.3/a",
@@ -73184,7 +73611,11 @@
       {
        "path": "696.3/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "the court of appeal"
+       ],
+       "equivalents": []
       },
       {
        "path": "696.3/2",
@@ -75559,7 +75990,11 @@
       {
        "path": "715.25/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "participant"
+       ],
+       "equivalents": []
       },
       {
        "path": "715.25/2",
@@ -75688,7 +76123,11 @@
       {
        "path": "715.27/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "prospective juror"
+       ],
+       "equivalents": []
       },
       {
        "path": "715.27/2",
@@ -78803,7 +79242,11 @@
       {
        "path": "729/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "analyst"
+       ],
+       "equivalents": []
       },
       {
        "path": "729/3",
@@ -80146,7 +80589,11 @@
       {
        "path": "734.8/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "penalty"
+       ],
+       "equivalents": []
       },
       {
        "path": "734.8/1/a",
@@ -80355,7 +80802,11 @@
       {
        "path": "737/2.2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "undue hardship"
+       ],
+       "equivalents": []
       },
       {
        "path": "737/2.3",
@@ -84565,7 +85016,11 @@
       {
        "path": "773/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "Attorney General"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -85814,7 +86269,11 @@
       {
        "path": "809/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "costs"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -86053,7 +86512,11 @@
       {
        "path": "810.01/8",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "Attorney General"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -86172,7 +86635,11 @@
       {
        "path": "810.011/14",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "Attorney General"
+       ],
+       "equivalents": []
       },
       {
        "path": "810.011/15",
@@ -87005,7 +87472,11 @@
       {
        "path": "812/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "appeal court"
+       ],
+       "equivalents": []
       },
       {
        "path": "812/1/a",
@@ -87685,12 +88156,20 @@
       {
        "path": "829/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "appeal court"
+       ],
+       "equivalents": []
       },
       {
        "path": "829/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "appeal court"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -91362,7 +91841,28 @@
      "lims_id": "1476992",
      "inforce_start_date": "2024-09-01",
      "enacted_date": "2023-12-15",
-     "last_amended_date": "2024-09-01"
+     "last_amended_date": "2024-09-01",
+     "terms": [
+      "arbalète",
+      "arme à autorisation restreinte",
+      "arme à feu à autorisation restreinte",
+      "arme à feu historique",
+      "arme à feu prohibée",
+      "arme automatique",
+      "arme de poing",
+      "arme prohibée",
+      "chargeur",
+      "dispositif prohibé",
+      "fausse arme à feu",
+      "munitions",
+      "munitions prohibées",
+      "pièce d’arme à feu",
+      "réplique",
+      "autorisation",
+      "certificat d’enregistrement",
+      "permis"
+     ],
+     "equivalents": []
     },
     {
      "label": "2.2",
@@ -91804,7 +92304,11 @@
       {
        "path": "6/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "disposition"
+       ],
+       "equivalents": []
       },
       {
        "path": "6/3/a",
@@ -91912,7 +92416,11 @@
       {
        "path": "7/2.02",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "convention"
+       ],
+       "equivalents": []
       },
       {
        "path": "7/2.1",
@@ -92691,7 +93199,12 @@
       {
        "path": "7/8",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "vol",
+        "voler"
+       ],
+       "equivalents": []
       },
       {
        "path": "7/8/a",
@@ -93151,7 +93664,12 @@
       {
        "path": "22/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "conseiller",
+        "conseil"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -94130,7 +94648,11 @@
       {
        "path": "33.1/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "extrême"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -94765,7 +95287,11 @@
       {
        "path": "52/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "acte prohibé"
+       ],
+       "equivalents": []
       },
       {
        "path": "52/2/a",
@@ -94850,7 +95376,11 @@
       {
        "path": "52.1/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "infrastructure essentielle"
+       ],
+       "equivalents": []
       },
       {
        "path": "52.1/2/a",
@@ -94974,7 +95504,11 @@
       {
        "path": "52.2/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "dispositif"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -95141,7 +95675,11 @@
       {
        "path": "56.1/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "pièce d’identité"
+       ],
+       "equivalents": []
       },
       {
        "path": "56.1/4",
@@ -95308,7 +95846,12 @@
       {
        "path": "58/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "certificat de citoyenneté",
+        "certificat de naturalisation"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -95486,7 +96029,11 @@
       {
        "path": "62/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "membre d’une force"
+       ],
+       "equivalents": []
       },
       {
        "path": "62/2/a",
@@ -96071,7 +96618,11 @@
       {
        "path": "78/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "aéronef civil"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -96382,7 +96933,11 @@
      "pending_amendments": [],
      "lims_id": "113189",
      "inforce_start_date": "2013-11-01",
-     "last_amended_date": "2013-11-01"
+     "last_amended_date": "2013-11-01",
+     "terms": [
+      "engin"
+     ],
+     "equivalents": []
     },
     {
      "label": "82.3",
@@ -96501,7 +97056,11 @@
       {
        "path": "83/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "combat concerté"
+       ],
+       "equivalents": []
       },
       {
        "path": "83/2/a",
@@ -96822,7 +97381,11 @@
       {
        "path": "83.031/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "ministre"
+       ],
+       "equivalents": []
       },
       {
        "path": "83.031/2",
@@ -97378,7 +97941,11 @@
       {
        "path": "83.039/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "juge"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -97660,7 +98227,11 @@
       {
        "path": "83.05/11",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "juge"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -100892,7 +101463,12 @@
       {
        "path": "98/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "effraction",
+        "lieu"
+       ],
+       "equivalents": []
       },
       {
        "path": "98/3",
@@ -101159,7 +101735,12 @@
       {
        "path": "102.1/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "données informatiques",
+        "ordinateur"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -101446,7 +102027,11 @@
       {
        "path": "107/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "déclaration"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -101597,7 +102182,11 @@
       {
        "path": "109/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "libération"
+       ],
+       "equivalents": []
       },
       {
        "path": "109/5",
@@ -101675,7 +102264,11 @@
       {
        "path": "110/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "libération"
+       ],
+       "equivalents": []
       },
       {
        "path": "110/5",
@@ -101765,7 +102358,11 @@
       {
        "path": "110.1/10",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "juge de la cour provinciale"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -102127,7 +102724,11 @@
       {
        "path": "113/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "juridiction compétente"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -103874,7 +104475,11 @@
       {
        "path": "123/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "fonctionnaire municipal"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -104923,7 +105528,11 @@
       {
        "path": "149/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "évasion"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -105243,7 +105852,11 @@
       {
        "path": "153/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "adolescent"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -105443,7 +106056,12 @@
       {
        "path": "155/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "frère",
+        "soeur"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -105607,7 +106225,11 @@
       {
        "path": "160/7",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "bestialité"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -105752,7 +106374,11 @@
       {
        "path": "162/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "enregistrement visuel"
+       ],
+       "equivalents": []
       },
       {
        "path": "162/3",
@@ -105861,7 +106487,11 @@
       {
        "path": "162.1/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "image intime"
+       ],
+       "equivalents": []
       },
       {
        "path": "162.1/2/a",
@@ -106053,7 +106683,11 @@
       {
        "path": "163.1/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "matériel d’abus et d’exploitation pédosexuels"
+       ],
+       "equivalents": []
       },
       {
        "path": "163.1/1/a",
@@ -106498,7 +107132,15 @@
       {
        "path": "164.1/10",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "données informatiques",
+        "ordinateur",
+        "juge",
+        "matériel illicite",
+        "tribunal"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -106824,7 +107466,11 @@
       {
        "path": "169.1/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "jeune"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -106927,7 +107573,11 @@
       {
        "path": "171.1/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "matériel sexuellement explicite"
+       ],
+       "equivalents": []
       },
       {
        "path": "171.1/5/a",
@@ -107002,7 +107652,11 @@
       {
        "path": "172/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "enfant"
+       ],
+       "equivalents": []
       },
       {
        "path": "172/4",
@@ -108873,7 +109527,11 @@
       {
        "path": "184.1/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "agent de l’État"
+       ],
+       "equivalents": []
       },
       {
        "path": "184.1/4/a",
@@ -109635,7 +110293,11 @@
       {
        "path": "188/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "juge en chef"
+       ],
+       "equivalents": []
       },
       {
        "path": "188/4/a",
@@ -111236,7 +111898,11 @@
       {
        "path": "204/11",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "association"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -111329,7 +111995,11 @@
       {
        "path": "206/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "bonneteau"
+       ],
+       "equivalents": []
       },
       {
        "path": "206/3",
@@ -111339,7 +112009,11 @@
       {
        "path": "206/3.1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "foire ou exposition"
+       ],
+       "equivalents": []
       },
       {
        "path": "206/4",
@@ -111498,7 +112172,11 @@
       {
        "path": "207/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "loterie"
+       ],
+       "equivalents": []
       },
       {
        "path": "207/4/a",
@@ -111518,7 +112196,11 @@
       {
        "path": "207/4.01",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "appareil à sous"
+       ],
+       "equivalents": []
       },
       {
        "path": "207/4.01/a",
@@ -111824,7 +112506,11 @@
       {
        "path": "213/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "endroit public"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -112165,7 +112851,11 @@
       {
        "path": "219/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "devoir"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -112428,7 +113118,13 @@
       {
        "path": "227/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "aide médicale à mourir",
+        "infirmier praticien",
+        "médecin"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -113108,7 +113804,14 @@
       {
        "path": "241/7",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "aide médicale à mourir",
+        "infirmier praticien",
+        "médecin",
+        "pharmacien"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -114005,7 +114708,11 @@
       {
        "path": "244.2/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "lieu"
+       ],
+       "equivalents": []
       },
       {
        "path": "244.2/3",
@@ -114109,7 +114816,13 @@
       {
        "path": "245/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "aide médicale à mourir",
+        "infirmier praticien",
+        "médecin"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -115092,7 +115805,11 @@
       {
        "path": "268.1/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "acte de stérilisation"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -115452,7 +116169,11 @@
       {
        "path": "270.1/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "arme"
+       ],
+       "equivalents": []
       },
       {
        "path": "270.1/3",
@@ -116006,7 +116727,11 @@
       {
        "path": "276/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "activité sexuelle"
+       ],
+       "equivalents": []
       },
       {
        "path": "276/5",
@@ -116756,7 +117481,11 @@
       {
        "path": "278.11/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "tiers"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -119084,7 +119813,11 @@
       {
        "path": "280/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "tuteur"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -119378,7 +120111,12 @@
       {
        "path": "286.1/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "endroit",
+        "endroit public"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -119990,7 +120728,11 @@
      "pending_amendments": [],
      "lims_id": "117817",
      "inforce_start_date": "2003-01-01",
-     "last_amended_date": "2003-01-01"
+     "last_amended_date": "2003-01-01",
+     "terms": [
+      "journal"
+     ],
+     "equivalents": []
     },
     {
      "label": "298",
@@ -120646,7 +121388,11 @@
       {
        "path": "318/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "génocide"
+       ],
+       "equivalents": []
       },
       {
        "path": "318/2/a",
@@ -120666,7 +121412,11 @@
       {
        "path": "318/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "groupe identifiable"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -121193,7 +121943,11 @@
       {
        "path": "320.1001/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "haine"
+       ],
+       "equivalents": []
       },
       {
        "path": "320.1001/3",
@@ -121292,7 +122046,11 @@
      "lims_id": "1325470",
      "inforce_start_date": "2022-01-07",
      "enacted_date": "2021-12-08",
-     "last_amended_date": "2022-01-07"
+     "last_amended_date": "2022-01-07",
+     "terms": [
+      "thérapie de conversion"
+     ],
+     "equivalents": []
     },
     {
      "label": "320.102",
@@ -123385,7 +124143,11 @@
       {
        "path": "327/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "dispositif"
+       ],
+       "equivalents": []
       },
       {
        "path": "327/4/a",
@@ -124426,7 +125188,11 @@
       {
        "path": "342.2/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "dispositif"
+       ],
+       "equivalents": []
       },
       {
        "path": "342.2/4/a",
@@ -125047,7 +125813,11 @@
       {
        "path": "348/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "endroit"
+       ],
+       "equivalents": []
       },
       {
        "path": "348/3/a",
@@ -125364,7 +126134,11 @@
       {
        "path": "353.1/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "numéro d’identification"
+       ],
+       "equivalents": []
       },
       {
        "path": "353.1/3",
@@ -125437,7 +126211,11 @@
       {
        "path": "354/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "numéro d’identification"
+       ],
+       "equivalents": []
       },
       {
        "path": "354/4",
@@ -125517,7 +126295,11 @@
      "pending_amendments": [],
      "lims_id": "118954",
      "inforce_start_date": "2011-04-29",
-     "last_amended_date": "2011-04-29"
+     "last_amended_date": "2011-04-29",
+     "terms": [
+      "trafic"
+     ],
+     "equivalents": []
     },
     {
      "label": "355.2",
@@ -125808,7 +126590,12 @@
       {
        "path": "361/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "faux semblant",
+        "faux prétexte"
+       ],
+       "equivalents": []
       },
       {
        "path": "361/2",
@@ -126591,7 +127378,11 @@
       {
        "path": "377/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "document d’élection"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -126652,7 +127443,11 @@
      "pending_amendments": [],
      "lims_id": "119198",
      "inforce_start_date": "2018-12-13",
-     "last_amended_date": "2018-12-13"
+     "last_amended_date": "2018-12-13",
+     "terms": [
+      "marchandises"
+     ],
+     "equivalents": []
     },
     {
      "label": "380",
@@ -126984,7 +127779,11 @@
       {
        "path": "382.1/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "renseignements confidentiels"
+       ],
+       "equivalents": []
       },
       {
        "path": "382.1/4/a",
@@ -127328,7 +128127,11 @@
       {
        "path": "391/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "secret industriel"
+       ],
+       "equivalents": []
       },
       {
        "path": "391/5/a",
@@ -127853,7 +128656,11 @@
       {
        "path": "400/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "compagnie"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -127923,7 +128730,11 @@
      "pending_amendments": [],
      "lims_id": "119469",
      "inforce_start_date": "2010-01-08",
-     "last_amended_date": "2010-01-08"
+     "last_amended_date": "2010-01-08",
+     "terms": [
+      "renseignement identificateur"
+     ],
+     "equivalents": []
     },
     {
      "label": "402.2",
@@ -128484,7 +129295,11 @@
       {
        "path": "417/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "marque distinctive"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -128822,7 +129637,11 @@
       {
        "path": "423.1/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "personne associée au système de justice militaire"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -128891,7 +129710,11 @@
       {
        "path": "423.2/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "professionnel de la santé"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -129190,7 +130013,12 @@
       {
        "path": "426/4",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "agent",
+        "commettant"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -129232,7 +130060,11 @@
      "pending_amendments": [],
      "lims_id": "119726",
      "inforce_start_date": "2003-01-01",
-     "last_amended_date": "2003-01-01"
+     "last_amended_date": "2003-01-01",
+     "terms": [
+      "bien"
+     ],
+     "equivalents": []
     },
     {
      "label": "429",
@@ -129389,7 +130221,11 @@
       {
        "path": "430/4.101",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "bien"
+       ],
+       "equivalents": []
       },
       {
        "path": "430/4.101/a",
@@ -130377,7 +131213,11 @@
       {
        "path": "445.2/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "cétacé"
+       ],
+       "equivalents": []
       },
       {
        "path": "445.2/2",
@@ -132338,7 +133178,11 @@
       {
        "path": "462.371/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "ordonnance"
+       ],
+       "equivalents": []
       },
       {
        "path": "462.371/2",
@@ -132953,7 +133797,11 @@
       {
        "path": "462.48/17",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "policier"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -133244,7 +134092,12 @@
       {
        "path": "467/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "entente industrielle",
+        "coalition industrielle"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -133905,7 +134758,11 @@
       {
        "path": "477/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "navire"
+       ],
+       "equivalents": []
       },
       {
        "path": "477/2",
@@ -138690,7 +139547,11 @@
       {
        "path": "487.055/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "Infraction sexuelle"
+       ],
+       "equivalents": []
       },
       {
        "path": "487.055/3/a",
@@ -144084,7 +144945,11 @@
       {
        "path": "490.2/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "juge"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -146789,12 +147654,20 @@
       {
        "path": "507.1/10",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "juge de paix désigné"
+       ],
+       "equivalents": []
       },
       {
        "path": "507.1/11",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "procureur général"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -148856,7 +149729,11 @@
       {
        "path": "525/7",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "juge"
+       ],
+       "equivalents": []
       },
       {
        "path": "525/7/a",
@@ -152649,7 +153526,11 @@
       {
        "path": "579.001/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "Accord"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -153619,7 +154500,11 @@
       {
        "path": "601/10",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "tribunal"
+       ],
+       "equivalents": []
       },
       {
        "path": "601/11",
@@ -155764,7 +156649,11 @@
       {
        "path": "657.4/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "renseignement identificateur"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -156100,7 +156989,11 @@
       {
        "path": "667/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "préposé aux empreintes digitales"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -156912,7 +157805,11 @@
       {
        "path": "672.21/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "déclaration protégée"
+       ],
+       "equivalents": []
       },
       {
        "path": "672.21/2",
@@ -157357,7 +158254,11 @@
       {
        "path": "672.37/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "demande d’emploi relevant d’une autorité fédérale"
+       ],
+       "equivalents": []
       },
       {
        "path": "672.37/1/a",
@@ -158193,7 +159094,11 @@
       {
        "path": "672.51/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "renseignements décisionnels"
+       ],
+       "equivalents": []
       },
       {
        "path": "672.51/2",
@@ -158874,7 +159779,11 @@
       {
        "path": "672.68/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "ministre"
+       ],
+       "equivalents": []
       },
       {
        "path": "672.68/2",
@@ -159385,7 +160294,11 @@
       {
        "path": "672.81/1.3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "infraction grave contre la personne"
+       ],
+       "equivalents": []
       },
       {
        "path": "672.81/1.3/a",
@@ -161672,7 +162585,11 @@
       {
        "path": "696.3/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "cour d’appel"
+       ],
+       "equivalents": []
       },
       {
        "path": "696.3/2",
@@ -164031,7 +164948,11 @@
       {
        "path": "715.25/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "participant"
+       ],
+       "equivalents": []
       },
       {
        "path": "715.25/2",
@@ -164160,7 +165081,11 @@
       {
        "path": "715.27/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "candidat-juré"
+       ],
+       "equivalents": []
       },
       {
        "path": "715.27/2",
@@ -167274,7 +168199,11 @@
       {
        "path": "729/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "analyste"
+       ],
+       "equivalents": []
       },
       {
        "path": "729/3",
@@ -168572,7 +169501,11 @@
       {
        "path": "734.8/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "peine"
+       ],
+       "equivalents": []
       },
       {
        "path": "734.8/1/a",
@@ -168781,7 +169714,11 @@
       {
        "path": "737/2.2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "préjudice injustifié"
+       ],
+       "equivalents": []
       },
       {
        "path": "737/2.3",
@@ -170655,7 +171592,11 @@
       {
        "path": "745.6/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "juge en chef compétent"
+       ],
+       "equivalents": []
       },
       {
        "path": "745.6/3/a",
@@ -172920,7 +173861,11 @@
       {
        "path": "773/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "procureur général"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -174168,7 +175113,11 @@
       {
        "path": "809/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "frais"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -174397,7 +175346,11 @@
       {
        "path": "810.01/8",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "procureur général"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -174516,7 +175469,11 @@
       {
        "path": "810.011/14",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "procureur général"
+       ],
+       "equivalents": []
       },
       {
        "path": "810.011/15",
@@ -175349,7 +176306,11 @@
       {
        "path": "812/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "cour d’appel"
+       ],
+       "equivalents": []
       },
       {
        "path": "812/1/a",
@@ -176029,12 +176990,20 @@
       {
        "path": "829/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "cour d’appel"
+       ],
+       "equivalents": []
       },
       {
        "path": "829/2",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "cour d’appel"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [

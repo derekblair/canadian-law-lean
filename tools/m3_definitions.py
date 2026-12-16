@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""The tranche-1 definition graph of the pinned Criminal Code, offline.
+"""The definition graph of the pinned Criminal Code, offline, tranche by tranche.
 
-Inputs: the pinned XML (whole-Code text, both languages) and data/m3/{nodes,
-census,tranches}.json. Output: data/m3/definitions.json.
+Inputs: the pinned XML (whole-Code text, both languages) and the census, the
+tranche plan and the nodes of each built tranche (m3_tranches). Output:
+data/m3/definitions.json for tranche 1 and data/m3/tranche<n>/definitions.json
+for tranche n >= 2. Tranche 1's graph is the base; tranche n's file records
+only its new term nodes and surface forms (ids continue the joined lists),
+its use sites and its findings, so every earlier certificate stays valid.
 
 index     Every definition site in the whole Code, in both languages. A site is a
           Definition element, or an in-text definition marked by the source's own
@@ -12,14 +16,14 @@ index     Every definition site in the whole Code, in both languages. A site is 
           section and sections 27.1, 76 and 77"). The shared citation grammar parses
           that scope into roots: the Act, a Part, or census units.
 
-terms     Term nodes. These are the terms defined in tranche 1. They also include
-          later-tranche terms that reach tranche-1 text: by stated scope
-          (subsection 467.1(1) applies "in this Act"), by incorporation ("has the
-          same meaning as in subsection 83.01(1)"), or by an explicit pointer ("a
-          judge as defined in section 493"). Incorporation links say which term
-          node a definition adopts.
+terms     Term nodes. These are the terms defined in the built tranches. They
+          also include later-tranche terms that reach built text: by stated
+          scope (subsection 467.1(1) applies "in this Act"), by incorporation
+          ("has the same meaning as in subsection 83.01(1)"), or by an explicit
+          pointer ("a judge as defined in section 493"). Incorporation links say
+          which term node a definition adopts.
 
-uses      Every occurrence, in the English text of a tranche-1 provision, of a
+uses      Every occurrence, in the English text of a tranche-n provision, of a
           term-node surface form. Each is resolved:
             mention  the term named inside a definition citation ("paragraph (a)
                      of the definition Attorney General in section 2");
@@ -32,8 +36,8 @@ uses      Every occurrence, in the English text of a tranche-1 provision, of a
           Several governing term nodes with different meanings make a use
           ambiguous. That is reported, not decided.
 
-elsewhere Occurrences, in tranche-1 text, of terms the Code defines only for other
-          Parts. These are the used-but-undefined findings.
+elsewhere Occurrences, in tranche-n text, of terms the Code defines only for
+          later tranches. These are the used-but-undefined findings.
 
 Matching is textual. A term node's surface forms are the term as printed, the
 regular plural of its head noun, and the reviewed grammatical forms in FORMS
@@ -56,14 +60,13 @@ import json
 import re
 
 from m3_citations import EXTERNAL_ANAPHOR, SELF_PATTERN, CodeIndex, parse
-from m3_extract import LANGUAGES, definition_keys, definition_record, units, unit_text
+from m3_extract import LANGUAGES, REFERENCE_LEAD, definition_keys, definition_record, \
+    in_text_terms as _in_text_terms, units, unit_text
+from m3_tranches import BUILT, data_dir, nodes as tranche_nodes
 from m3_xml import ACT, ROOT, body_items, label_component, load, own_text
 
 DATA = ROOT / 'data' / 'm3'
 OWN = {'en': 'DefinedTermEn', 'fr': 'DefinedTermFr'}
-DEFINING = {'en': re.compile(r'\b(?:means|includes?|has the same meaning|have the same meaning)\b'),
-            'fr': re.compile(r'(?:s’entend|s’entendent|désigne|désignent|comprend|vise|se dit)\b')}
-REFERENCE_LEAD = {'en': re.compile(r'definition (?:of )?$'), 'fr': re.compile(r'définition (?:de |d’)$')}
 # An explicit pointer after a term: "a judge as defined in section 493".
 POINTER = re.compile(r',? (?:as defined in|within the meaning of|as those terms are defined in) ')
 # A definition adopting another's meaning ("has the same meaning as in subsection 467.1(1)").
@@ -183,11 +186,7 @@ def scope_roots(text, spans, language, path, index):
 
 def in_text_terms(u, language):
     """Own-language defined-term spans of a non-Definition unit that define (not cite) a term."""
-    own = [s for s in u['spans'] if s['tag'] == OWN[language]
-           and not REFERENCE_LEAD[language].search(u['text'][:s['start']])]
-    if not own or not DEFINING[language].search(u['text'], own[0]['end']):
-        return []
-    return own
+    return _in_text_terms(u['text'], u['spans'], language)
 
 
 def definition_index(root, language, keys, index):
@@ -314,16 +313,18 @@ class Graph:
         return out
 
     def pointed_sites(self, targets, term):
-        """English definition-site paths that a pointer's targets give for `term`."""
+        """English definition-site paths that a pointer's targets give for `term`:
+        the definition the cited unit lies in, or a definition at or under it
+        (the same containment rule as DefinitionGraph.lean's pointedGoverning)."""
         paths = []
         for t in targets:
             if t['scope'] not in ('internal', 'forward'):
                 continue
-            site = definition_site(t['address'])
-            candidates = [site] if site else [s['path'] for s in self.sites_defining(t['address'], term)]
-            for path in candidates:
-                if ('en', path) in self.sites and term in self.sites[('en', path)]['terms'] and path not in paths:
-                    paths.append(path)
+            address = t['address']
+            for s in self.index['en']:
+                if term in s['terms'] and (under(s['path'], address) or under(address, s['path'])) \
+                        and s['path'] not in paths:
+                    paths.append(s['path'])
         return paths
 
     def base(self, surface):
@@ -357,6 +358,26 @@ class Graph:
             return ('external', [], targets[0]['instrument'])
         return ('code', [t['address'] for t in targets if t['scope'] in ('internal', 'forward')], None)
 
+    def adoption_subjects(self, site):
+        """The definienda that are subjects of the site's 'has the same meaning'
+        clause, walked backwards from the clause over separator text. Empty when
+        the subject list carries intervening text (s. 2.1's condition); the
+        caller then treats every term of the site as a subject."""
+        unit = self.tables['en'][site['path']]
+        m = SAME_MEANING.search(unit['text'])
+        if not m:
+            return []
+        spans = sorted((s for s in unit['spans'] if s['tag'] == OWN['en'] and s['end'] <= m.start()),
+                       key=lambda s: s['start'])
+        covered, position = [], m.start()
+        for s in reversed(spans):
+            gap = unit['text'][s['end']:position]
+            if not re.fullmatch(r'[\s,]*(?:(?:and|or|et|ou)[\s,]*)?', gap):
+                break
+            covered.append(s['text'])
+            position = s['start']
+        return covered
+
     def french_confirms(self, site, containers):
         """Does the French text of the same site cite the same containers?"""
         unit = self.tables['fr'].get(site['path'])
@@ -371,7 +392,9 @@ def incorporated_paths(g, kind, containers, wanted):
     return containers if kind == 'alias' else [s['path'] for c in containers for s in g.sites_defining(c, wanted)]
 
 
-def build(nodes, census, plan):
+def build(nodes, census, plan, number=1, base=None):
+    """The graph of tranche `number`. `base` (tranche n >= 2) is the joined
+    graph through n-1: its terms and surface table are a prefix of this one's."""
     g = Graph(nodes, census, plan)
     tranche_of = g.code['en'].tranche
 
@@ -384,24 +407,29 @@ def build(nodes, census, plan):
             reasons[path] = reason
 
     for site in g.index['en']:
-        if site['tranche'] == 1:
-            choose(site['path'], 'located in tranche 1')
+        if site['tranche'] == number:
+            choose(site['path'], f'located in tranche {number}')
     for site in g.index['fr']:
-        if site['tranche'] == 1:
-            choose(site['path'], 'located in tranche 1 (French only)')
+        if site['tranche'] == number:
+            choose(site['path'], f'located in tranche {number} (French only)')
     for site in g.index['en']:
-        if site['tranche'] != 1 and any(
-                kind == 'act' or (kind == 'part' and tranche_of.get(value) == 1) or
-                (kind == 'unit' and tranche_of[g.code['en'].units[value]['division']] == 1)
+        if site['tranche'] != number and any(
+                kind == 'act' or (kind == 'part' and tranche_of.get(value) is not None
+                                  and tranche_of.get(value) <= number) or
+                (kind == 'unit' and tranche_of[g.code['en'].units[value]['division']] <= number)
                 for kind, value in site['scope']):
-            choose(site['path'], 'stated scope reaches tranche 1')
+            choose(site['path'], f'stated scope reaches tranche {number}')
     incorporations = {}
     for site in g.index['en']:
-        inc = g.incorporation(site) if site['tranche'] == 1 else None
+        inc = g.incorporation(site) if site['tranche'] == number else None
         if inc:
             incorporations[site['path']] = inc
             kind, containers, alias = inc
-            for term in site['terms']:
+            # Only the terms the adoption clause governs adopt its meaning
+            # (98(2): "break has the same meaning as in section 321, and place
+            # means …" — place states its own meaning).
+            subjects = g.adoption_subjects(site) or site['terms']
+            for term in subjects:
                 for target in incorporated_paths(g, kind, containers, alias or term):
                     choose(target, f'incorporated by {site["key"]}')
     for node in g.nodes:
@@ -417,12 +445,20 @@ def build(nodes, census, plan):
 
     # 2. term nodes, English then French --------------------------------------------
     terms, by_site = [], defaultdict(list)
+    base_keys = set()
+    if base is not None:
+        terms = list(base['terms'])
+        base_keys = {(t['language'], t['site_path'], t['term']) for t in terms}
+        for t in terms:
+            by_site[(t['language'], t['site_path'])].append(t)
     for language in LANGUAGES:
         for path in chosen:
             site = g.sites.get((language, path))
             if site is None:
                 continue
             for term in site['terms']:
+                if (language, path, term) in base_keys:
+                    continue
                 t = {'id': len(terms), 'language': language, 'term': term, 'site': site['key'], 'site_path': path,
                      'form': site['form'], 'status': site['status'], 'scope': site['scope'],
                      'tranche': site['tranche'], 'division': site['division'], 'section': site['section'],
@@ -434,7 +470,10 @@ def build(nodes, census, plan):
                 terms.append(t)
                 by_site[(language, path)].append(t)
     for path, (kind, containers, alias) in incorporations.items():
+        subjects = g.adoption_subjects(g.sites[('en', path)]) or g.sites[('en', path)]['terms']
         for t in by_site[('en', path)]:
+            if t['term'] not in subjects:
+                continue
             if kind == 'external':
                 t['incorporates_external'] = alias
                 continue
@@ -509,13 +548,13 @@ def code_counts(g, english_terms):
     return anywhere, in_scope
 
 
-def findings(g, terms, uses, elsewhere, incorporations):
+def findings(g, terms, uses, elsewhere, incorporations, number=1):
     english = [t for t in terms if t['language'] == 'en']
     used = Counter(i for u in uses for i in u['governing'])
     anywhere, in_scope = code_counts(g, english)
     unused = [{'id': t['id'], 'term': t['term'], 'site': t['site'], 'scope': t['scope'], 'status': t['status'],
                'code_occurrences': anywhere[t['id']], 'code_occurrences_in_scope': in_scope[t['id']]}
-              for t in english if t['tranche'] == 1 and not used[t['id']]]
+              for t in english if t['tranche'] == number and not used[t['id']]]
     by_surface = defaultdict(list)
     for e in elsewhere:
         by_surface[e['quote']].append(e)
@@ -529,14 +568,15 @@ def findings(g, terms, uses, elsewhere, incorporations):
             act_wide[t['term']].append(t)
     doubles = [{'term': term, 'sites': [t['site'] for t in ts],
                 'consistent': len({t['incorporates'] if t['incorporates'] is not None else t['id'] for t in ts}) == 1}
-               for term, ts in sorted(act_wide.items()) if len(ts) > 1]
+               for term, ts in sorted(act_wide.items())
+               if len(ts) > 1 and (number == 1 or any(t['tranche'] == number for t in ts))]
     incorporated = []
     for path, (kind, containers, alias) in sorted(incorporations.items()):
         site = g.sites[('en', path)]
         incorporated.append({'site': site['key'], 'kind': kind, 'containers': containers, 'alias': alias,
                              'terms': site['terms'],
                              'french_confirms': g.french_confirms(site, containers) if kind == 'code' else None})
-    count = Counter((t['language'], t['site_path']) for t in terms if t['tranche'] == 1)
+    count = Counter((t['language'], t['site_path']) for t in terms if t['tranche'] == number)
     bilingual = [{'site': f'{ACT}/{path}',
                   'english': [t['term'] for t in terms if t['language'] == 'en' and t['site_path'] == path],
                   'french': [t['term'] for t in terms if t['language'] == 'fr' and t['site_path'] == path]}
@@ -551,25 +591,38 @@ def findings(g, terms, uses, elsewhere, incorporations):
 
 
 def main():
-    nodes = load_json('nodes.json')
     census, plan = load_json('census.json'), load_json('tranches.json')
-    g, terms, uses, elsewhere, incorporations = build(nodes, census, plan)
-    found = findings(g, terms, uses, elsewhere, incorporations)
-    index = {language: [{k: v for k, v in s.items() if k != 'definienda'} for s in g.index[language]]
-             for language in LANGUAGES}
-    counts = {'index_sites': {l: len(index[l]) for l in LANGUAGES},
-              'unscoped_index_sites': {l: sum(not s['scope'] for s in index[l]) for l in LANGUAGES},
-              'term_nodes': dict(sorted(Counter(f'{t["language"]}-tranche-{t["tranche"]}' for t in terms).items())),
-              'uses': len(uses), 'modes': dict(sorted(Counter(u['mode'] for u in uses).items())),
-              'elsewhere': len(elsewhere)}
-    out = {'counts': counts, 'surfaces': sorted({s for t in terms for s in t['surfaces']}), 'terms': terms,
-           'uses': uses, 'elsewhere': elsewhere, 'findings': found, 'index': index}
-    (DATA / 'definitions.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n')
-    print(f'Definition graph: {counts["index_sites"]} Code-wide definition sites; term nodes {counts["term_nodes"]}; '
-          f'{counts["uses"]} tranche-1 uses {counts["modes"]}; {len(found["ungoverned_uses"])} ungoverned, '
-          f'{len(found["ambiguous_uses"])} ambiguous, {len(found["unmatched_pointers"])} unmatched pointers, '
-          f'{len(found["self_uses"])} self-uses; {len(found["defined_but_unused"])} defined-but-unused; '
-          f'{len(found["used_but_undefined"])} terms defined only elsewhere ({counts["elsewhere"]} occurrences).')
+    base = None
+    for number in BUILT:
+        nodes = tranche_nodes(number)
+        g, terms, uses, elsewhere, incorporations = build(nodes, census, plan, number, base)
+        found = findings(g, terms, uses, elsewhere, incorporations, number)
+        surface_table = sorted({s for t in terms for s in t['surfaces']})
+        counts = {'term_nodes': dict(sorted(Counter(f'{t["language"]}-tranche-{t["tranche"]}'
+                                                    for t in terms[base and len(base['terms']) or 0:]).items())),
+                  'uses': len(uses), 'modes': dict(sorted(Counter(u['mode'] for u in uses).items())),
+                  'elsewhere': len(elsewhere)}
+        if number == 1:
+            index = {language: [{k: v for k, v in s.items() if k != 'definienda'} for s in g.index[language]]
+                     for language in LANGUAGES}
+            counts = {'index_sites': {l: len(index[l]) for l in LANGUAGES},
+                      'unscoped_index_sites': {l: sum(not s['scope'] for s in index[l]) for l in index},
+                      **counts}
+            out = {'counts': counts, 'surfaces': surface_table, 'terms': terms,
+                   'uses': uses, 'elsewhere': elsewhere, 'findings': found, 'index': index}
+        else:
+            new_terms = terms[len(base['terms']):]
+            new_surfaces = sorted(set(surface_table) - set(base['surfaces']))
+            out = {'counts': counts, 'base_terms': len(base['terms']), 'base_surfaces': len(base['surfaces']),
+                   'surfaces': new_surfaces, 'terms': new_terms,
+                   'uses': uses, 'elsewhere': elsewhere, 'findings': found}
+        (data_dir(number) / 'definitions.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n')
+        base = {'terms': terms, 'surfaces': surface_table}
+        print(f'Tranche-{number} definition graph: term nodes {counts["term_nodes"]}; '
+              f'{counts["uses"]} uses {counts["modes"]}; {len(found["ungoverned_uses"])} ungoverned, '
+              f'{len(found["ambiguous_uses"])} ambiguous, {len(found["unmatched_pointers"])} unmatched pointers, '
+              f'{len(found["self_uses"])} self-uses; {len(found["defined_but_unused"])} defined-but-unused; '
+              f'{len(found["used_but_undefined"])} terms defined only elsewhere ({counts["elsewhere"]} occurrences).')
 
 
 if __name__ == '__main__':

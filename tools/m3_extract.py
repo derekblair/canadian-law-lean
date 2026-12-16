@@ -7,6 +7,8 @@ Outputs:
                        whole Code in both languages, with status and provenance,
                        plus the schedules/forms and the not-in-force apparatus
   data/m3/nodes.json   tranche-1 nodes (Short Title, Interpretation, Part I)
+  data/m3/tranche<n>/nodes.json
+                       the nodes of each later built tranche (m3_tranches.BUILT)
 
 Nodes use the shared Provision shape (Act-qualified key, path, kind, part,
 marginal note, status, normalized local text, SHA-256, source, parent) plus
@@ -29,6 +31,7 @@ import hashlib
 import json
 import re
 
+from m3_tranches import BUILT, data_dir, divisions as tranche_divisions
 from m3_xml import (ACT, CONTINUED, KINDS, ROOT, XML, body_items, citation_key, heading_title,
                     label_component, lims, load, marginal, marker_status, norm, own_text, render,
                     slug)
@@ -41,10 +44,22 @@ EMBEDDED = {'Oath': 'oath', 'Provision': 'provision', 'Note': 'note'}
 OWN_TERM = {'en': 'DefinedTermEn', 'fr': 'DefinedTermFr'}
 OTHER_TERM = {'en': 'DefinedTermFr', 'fr': 'DefinedTermEn'}
 
+# In-text definitions: a unit that is not a Definition element but defines a
+# term in its own text ("In this section, essential infrastructure means …").
+# The source marks the definiendum with its own defined-term markup; a lead-in
+# citing another definition ("the definition of …") is not a definition site.
+REFERENCE_LEAD = {'en': re.compile(r'definition (?:of )?$'), 'fr': re.compile(r'définition (?:de |d’)$')}
+DEFINING = {'en': re.compile(r'\b(?:means|includes?|has the same meaning|have the same meaning)\b'),
+            'fr': re.compile(r'(?:s’entend|s’entendent|désigne|désignent|comprend|vise|se dit)\b')}
 
-def tranche_divisions(number):
-    plan = json.loads((OUT / 'tranches.json').read_text())
-    return next(t['divisions'] for t in plan['tranches'] if t['number'] == number)
+
+def in_text_terms(text, spans, language):
+    """Own-language defined-term spans of a non-Definition unit that define (not cite) a term."""
+    own = [s for s in spans if s['tag'] == OWN_TERM[language]
+           and not REFERENCE_LEAD[language].search(text[:s['start']])]
+    if not own or not DEFINING[language].search(text, own[0]['end']):
+        return []
+    return own
 
 
 # --- definitions -----------------------------------------------------------
@@ -317,6 +332,11 @@ def census(root, language, keys, pending):
             if kind == 'definition':
                 record = definition_record(element, language)
                 row.update(terms=record['terms'], equivalents=record['equivalents'])
+            else:
+                terms = in_text_terms(utext, uspans, language)
+                if terms:
+                    row.update(terms=[s['text'] for s in terms],
+                               equivalents=[s['text'] for s in uspans if s['tag'] == OTHER_TERM[language]])
             rows.append(row)
         paths = [r['path'] for r in rows]
         assert len(paths) == len(set(paths)), ('duplicate unit path', language, label)
@@ -327,6 +347,12 @@ def census(root, language, keys, pending):
             'pending_amendments': [p['citation'] for p in by_section.get(label, [])],
             **provenance(item),
         })
+        # A section may define terms in its own text, without a subsection
+        # ("In this section, device means …", 82.2).
+        section_terms = in_text_terms(text, spans, language)
+        if section_terms:
+            sections[-1].update(terms=[s['text'] for s in section_terms],
+                                equivalents=[s['text'] for s in spans if s['tag'] == OTHER_TERM[language]])
     labels = [s['label'] for s in sections]
     assert len(labels) == len(set(labels)), ('duplicate section label', language)
     schedules = [schedule_record(schedule) for schedule in root.findall('Schedule')]
@@ -334,7 +360,7 @@ def census(root, language, keys, pending):
             'anomalies': anomalies, 'pending_amendments': pending}
 
 
-# --- tranche-1 nodes ----------------------------------------------------------
+# --- tranche nodes ------------------------------------------------------------
 
 class Builder:
     """Accumulates Provision-shaped nodes for one language, rejecting duplicate keys."""
@@ -366,12 +392,24 @@ class Builder:
         return node
 
 
-def tranche_nodes(root, language, keys, pending, divisions):
+def tranche_nodes(root, language, keys, pending, divisions, anomalies, act_level):
+    """Provision-shaped nodes of the given divisions in one language, in document order.
+
+    `act_level` adds the Act's own nodes (short title, long title): they belong
+    to the first tranche, and later tranches' Part nodes name the Act node as
+    their parent. An encoding anomaly is accepted only if the census recorded it
+    for this language, section and unit, and is handled as the census handles
+    it: a Definition element without a leading defined term contributes no node
+    (it must have no text of its own) and its children attach to the enclosing
+    unit; a printed label repeated among siblings keeps the census's occurrence
+    suffix (`e#2`). Any other anomaly is an error.
+    """
     builder = Builder(language, lims(root, 'pit-date'))
-    identification = root.find('Identification')
-    short, long_title = render(identification.find('ShortTitle')), render(identification.find('LongTitle'))
-    builder.add(['act'], 'act', *short, None, '', **provenance(root))
-    builder.add(['longTitle'], 'unnumbered', *long_title, ACT + '/act', '')
+    if act_level:
+        identification = root.find('Identification')
+        short, long_title = render(identification.find('ShortTitle')), render(identification.find('LongTitle'))
+        builder.add(['act'], 'act', *short, None, '', **provenance(root))
+        builder.add(['longTitle'], 'unnumbered', *long_title, ACT + '/act', '')
     items = [(d, i) for d, i in body_items(root) if d in divisions]
     division_key = None
     by_section = pending_by_section(pending)
@@ -400,7 +438,12 @@ def tranche_nodes(root, language, keys, pending, divisions):
         parents = {label: section['key']}
         for element, kind, path, parent_path in units(item, [label], keys):
             if kind == 'transparent' or '#' in path[-1]:
-                raise ValueError(f'Encoding anomaly in tranche section {label}: {kind} {path}')
+                if (label, '/'.join(path)) not in anomalies:
+                    raise ValueError(f'Encoding anomaly in tranche section {label}: {kind} {path}')
+                if kind == 'transparent':
+                    if element.find('Text') is not None:
+                        raise ValueError(f'Transparent definition with text of its own: {label} {path}')
+                    continue
             utext, uspans = unit_text(element, kind)
             extra = provenance(element)
             if kind == 'definition':
@@ -439,20 +482,29 @@ def main():
             'languages': {l: census(roots[l], l, keys, pending[l]) for l in LANGUAGES}}
     (OUT / 'census.json').write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n')
 
-    divisions = tranche_divisions(1)
-    nodes = [n for l in LANGUAGES for n in tranche_nodes(roots[l], l, keys, pending[l], divisions)]
-    present = {(n['language'], n['key']) for n in nodes}
-    for n in nodes:
-        assert n['parent'] is None or (n['language'], n['parent']) in present, (n['key'], n['parent'])
-        assert n['key'] == ACT + '/' + '/'.join(n['path'])
-    (OUT / 'nodes.json').write_text(json.dumps(nodes, ensure_ascii=False, indent=1) + '\n')
-
     for language in LANGUAGES:
         sections = data['languages'][language]['sections']
         print(language, 'census sections', len(sections), Counter(s['status'] for s in sections),
               'units', sum(len(s['units']) for s in sections))
-    print('tranche-1 nodes', Counter(n['language'] for n in nodes))
-    print(sorted(Counter((n['language'], n['kind'], n['status']) for n in nodes).items()))
+
+    # Each built tranche extends the joined catalogue: parents resolve in it, keys stay distinct.
+    present = set()
+    anomalies = {l: {(a['section'], a['unit']) for a in data['languages'][l]['anomalies']} for l in LANGUAGES}
+    for number in BUILT:
+        nodes = [n for l in LANGUAGES for n in tranche_nodes(roots[l], l, keys, pending[l],
+                                                              tranche_divisions(number), anomalies[l],
+                                                              act_level=number == 1)]
+        before = len(present)
+        present |= {(n['language'], n['key']) for n in nodes}
+        assert len(present) == before + len(nodes), f'tranche {number} repeats a coordinate'
+        for n in nodes:
+            assert n['parent'] is None or (n['language'], n['parent']) in present, (n['key'], n['parent'])
+            assert n['key'] == ACT + '/' + '/'.join(n['path'])
+        folder = data_dir(number)
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / 'nodes.json').write_text(json.dumps(nodes, ensure_ascii=False, indent=1) + '\n')
+        print(f'tranche-{number} nodes', Counter(n['language'] for n in nodes))
+        print(sorted(Counter((n['language'], n['kind'], n['status']) for n in nodes).items()))
 
 
 if __name__ == '__main__':
