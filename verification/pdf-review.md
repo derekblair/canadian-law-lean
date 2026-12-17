@@ -1,31 +1,52 @@
-# M3 tranche-1 final PDF review
+# M3 tranche-2 PDF review
 
-The final cached-only Tectonic compilation, built by `tools/verify.py` after
-main (M2e) was merged in, contains **11 pages**. All pages were rendered at
-110 DPI and visually inspected by the integrating author. The inspected PDF is
-the released one: its SHA-256 equals the value recorded in
-`verification/result.json`.
+The cached-only Tectonic compilation of this branch (draft PR #8) contains
+**13 pages**; tranche 1's had 11.
 
-Checked on the renders:
-- the abstract's M2e sentences, followed by its M3 sentence;
-- the section 5 heading, now "M2: scheduled documents and full document coverage";
-- the M2e scope table, with 0 pending, and the Manitoba paragraphs;
-- section 6 (M3 tranche 1) with its cross-reference and definition-graph lists;
-- the fault summary: the M1–M2e total is 62, and M3 adds 34;
-- the trust-boundary statement for all 1,308 named theorems;
-- the references, including the two Criminal Code snapshots.
+## Crossed review (PR #8, head `1589489`)
 
-No clipping, overlap, missing glyphs or unreadable tables were found, and no
-layout adjustment was needed. The TeX log has no overfull, underfull,
-undefined-reference or missing-character warnings. Existing system Fontconfig
-warnings did not affect compilation or rendering.
+The crossed reviewer, who did not author the tranche, changed one paragraph of
+the paper and rebuilt the PDF: section 9, first paragraph, again states the
+release gate as a result (the form it has on `main`), where the author lane had
+stated it as a requirement because the gate had not been run. No other text
+changed (`pdftotext` differs from the PR-head PDF in those sentences only).
 
-One style observation is left as is: section 6 and references [3]–[4] write
-dates in ISO form (2026-12-10), while the rest of the paper uses day–month–year.
+- Both PDFs were rendered at 110 DPI. Pages 1–11 and 13 are byte-identical
+  renders; only page 12 changed.
+- Page 12 was inspected on its render: the edited paragraph is set without
+  clipping, overlap or missing glyphs, and the references that follow it are
+  unchanged.
+- The PR-head PDF (SHA-256 `568758ba…`, rebuilt by the gate run on bakkie)
+  renders identically on all 13 pages to the PDF the author lane inspected
+  (SHA-256 `3846f998…`), so the author's page-by-page inspection stands for the
+  unchanged pages.
+- The TeX log has no overfull, underfull, undefined-reference or
+  missing-character warnings.
 
-This is author-team review, not external legal certification. The M2e review of
-the previous 9-page PDF is in this file's history.
+Built with `bash tools/build_paper.sh` (Tectonic 0.17.0, `--only-cached`), not
+by `tools/verify.py`. The PDF embeds its creation time, so every rebuild of the
+same text has a new SHA-256; the page renders identify the content, and a gate
+run records its own build's SHA-256 in `verification/result.json`.
 
-Final PDF SHA-256: `cb8075a1dbd12b490731bcee38c30c01bb87ec59eb9e7ed0874976a1bc4c6eb6`.
-Verified UTC: 2026-12-10T10:11:18.566464+00:00.
+`verification/result.json` is still the tranche-1 gate's: the gate script
+could not run to completion at the PR head (see
+`REVIEW-criminal-code-tranche2.md`); the repair is committed and the gate is to
+be run once more where `lake build` may use the machine.
+
+This is author-team review plus crossed review, not external legal
+certification. Earlier inspections are in this file's history.
+
+Final PDF SHA-256: `1942bb49687d9462b4f407ec4f5335f594ef50e7520aaa6b1791056d361e1bee`.
+Inspected UTC: 2026-12-17T20:36:00+00:00.
 Per-page render hashes: `verification/pdf-review.json`.
+
+## Author-lane inspection (PDF `3846f998…`, before the crossed review)
+
+The lane author inspected all 13 pages at 110 DPI: the abstract's tranche-2
+sentences; section 7 with its cross-reference and definition-graph lists; the
+fault summary (tranche 1 adds 34 findings, tranche 2 adds 120, the M3 series is
+154); and section 9, then a requirement over 4,406 named theorems. After that
+inspection the section 9 sentences were changed to a requirement, and page 12
+was re-rendered and re-inspected. No layout adjustment was needed. The lane
+sandbox redirects `XDG_CACHE_HOME`; the existing Tectonic bundle cache (46 MB)
+was copied into it, and nothing was downloaded.

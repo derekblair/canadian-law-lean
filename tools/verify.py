@@ -7,9 +7,15 @@ import json
 import re
 import subprocess
 
+# Each built tranche's FAULTS.md block is located by the generator's own markers,
+# never retyped here.
+from m3_faults import BEGIN as TRANCHE1_BEGIN, END as TRANCHE1_END
+from m3_faults import TWO_BEGIN as TRANCHE2_BEGIN, TWO_END as TRANCHE2_END
+
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'verification'
 OUT.mkdir(exist_ok=True)
+TRANCHE_BLOCK_MARKERS={'tranche1':(TRANCHE1_BEGIN,TRANCHE1_END),'tranche2':(TRANCHE2_BEGIN,TRANCHE2_END)}
 
 
 def run(args,log=None):
@@ -102,11 +108,27 @@ def main():
     run(['pdfinfo',str(pdf)],'pdfinfo.log')
     corpus=json.loads((ROOT/'data/corpus.json').read_text())
     refs=json.loads((ROOT/'data/references.json').read_text())
-    faults=len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+|M2B-[\w-]+|M2C-[\w-]+|M2E-[\w-]+|M3-F\d{3})',(ROOT/'FAULTS.md').read_text(),re.M))
-    m3_faults=len(re.findall(r'^## M3-F\d{3}',(ROOT/'FAULTS.md').read_text(),re.M))
+    FAULTS_text=(ROOT/'FAULTS.md').read_text()
+    faults=len(re.findall(r'^## (?:F\d{3}|M2-[\w-]+|M2B-[\w-]+|M2C-[\w-]+|M2E-[\w-]+|M3-F\d{3})',FAULTS_text,re.M))
+    one_begin,one_end=TRANCHE_BLOCK_MARKERS['tranche1']
+    m3_faults=len(re.findall(r'^## M3-F\d{3}',FAULTS_text.split(one_begin)[1].split(one_end)[0],re.M))
     m3_nodes=json.loads((ROOT/'data/m3/nodes.json').read_text())
     m3_refs=json.loads((ROOT/'data/m3/references.json').read_text())['counts']
     m3_graph=json.loads((ROOT/'data/m3/definitions.json').read_text())
+    # M3 tranche 2 and later: every built tranche's own data layer over the joined catalogue
+    m3_tranches={}
+    folders=sorted(p for p in (ROOT/'data/m3').glob('tranche*') if p.is_dir())
+    for folder in folders:
+        t_nodes=json.loads((folder/'nodes.json').read_text())
+        t_refs=json.loads((folder/'references.json').read_text())['counts']
+        t_graph=json.loads((folder/'definitions.json').read_text())
+        begin,end=TRANCHE_BLOCK_MARKERS[folder.name]
+        block=FAULTS_text.split(begin)[1].split(end)[0]
+        m3_tranches[folder.name]=dict(nodes={l:sum(n['language']==l for n in t_nodes) for l in ('en','fr')},
+            joined_nodes=len(m3_nodes)+sum(len(json.loads((f/"nodes.json").read_text())) for f in folders[:folders.index(folder)+1]),
+            references=t_refs,definition_graph=t_graph['counts'],
+            definition_findings={k:len(v) for k,v in t_graph['findings'].items()},
+            fault_catalogue_entries=len(re.findall(r'^## M3-F\d{3}',block,re.M)))
     scheduled=json.loads((ROOT/'data/m2-corpus.json').read_text())
     inventory=json.loads((ROOT/'data/m2-inventory.json').read_text())
     joined_refs=json.loads((ROOT/'data/m2-references.json').read_text())
@@ -126,6 +148,7 @@ def main():
         m3_tranche1=dict(nodes={l:sum(n['language']==l for n in m3_nodes) for l in ('en','fr')},
             references=m3_refs,definition_graph=m3_graph['counts'],
             definition_findings={k:len(v) for k,v in m3_graph['findings'].items()},fault_catalogue_entries=m3_faults),
+        m3_tranches=m3_tranches,
         pdf_sha256=hashlib.sha256(pdf.read_bytes()).hexdigest(),reproducibility='PASS')
     (OUT/'result.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({k:v for k,v in result.items() if k!='axiom_dependencies'},indent=2))

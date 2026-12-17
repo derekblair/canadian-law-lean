@@ -1,9 +1,9 @@
 {
- "stage": "M3 tranche-1 release PDF verified after merging main (M2e)",
- "pages": 11,
+ "stage": "M3 tranche-2 PDF after the crossed review of draft PR #8: section 9 states the release gate as a result. The gate's reporting step is repaired in tools/verify.py and awaits one run on a machine that can hold the M2 layer",
+ "pages": 13,
  "render_dpi": 110,
- "author_team_review": {
-  "integrating_author": [
+ "lane_author_review": {
+  "pages_inspected": [
    1,
    2,
    3,
@@ -14,26 +14,80 @@
    8,
    9,
    10,
-   11
-  ]
+   11,
+   12,
+   13
+  ],
+  "page_reinspected_after_edit": [
+   12
+  ],
+  "pages_identical_before_and_after_edit": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   13
+  ],
+  "note": "Author-lane record (PDF 3846f998..., section 9 then a requirement); its 13 page renders are identical to the PR-head PDF and to this PDF on pages 1-11 and 13."
  },
- "layout_result": "PASS: all pages visually inspected; no clipping, overlap, missing glyphs or unreadable tables. Checked: the abstract M2e and M3 sentences, the section 5 heading (full document coverage), the M2e scope table and Manitoba paragraphs, the M3 section and its lists, the fault summary (M1-M2e total 62; M3 adds 34), the 1,308-theorem audit statement and the two Criminal Code references.",
+ "layout_result": "PASS: crossed review re-rendered all 13 pages at 110 DPI; pages 1-11 and 13 are identical to the author-inspected renders; page 12 (section 9, the edited paragraph) was inspected on its render: no clipping, overlap or missing glyphs. The author-lane inspection of the other pages stands (see lane_author_review).",
  "layout_adjustment": "None needed.",
  "page_png_sha256": {
-  "1": "9f2aa1da8185b65eb3192b9aca56eddf57d2bf8e7c6f9b45072766270d887107",
-  "2": "0aba276d74c404109823045336077b6ad5bd3b42a9581b6d81353da0e22e130c",
-  "3": "bd04abc33486a46065f2253a85aedc367d5f458de8d87a6b1f16cbb75a2ae2c7",
+  "1": "c96da788317cc58947139adeeb9a40924f76eac0ec018be57e55c897616692a6",
+  "2": "49a1997386f83a2246dc7614cada25cd68b9cad385c77a5145c73ce37307fc7a",
+  "3": "11033fbfc27c1302f2a6c0e42af31d8a4a6902d825212ca33e85403fd69d0d93",
   "4": "a6fe9c17f105c34c1a0c21da1ae53fb3b8d6655e77b29f5ba7d0cc7ef5b2deeb",
   "5": "d399995578abaf2d4b79b7ea1d5658c94a69e9bd2d00d0e7f81c386c0f8dceb2",
   "6": "9f880115895c5b004ff29de6b94562cd4fce5003462dcc609afef53e689afaa9",
   "7": "232d4f9d54ce39b97cd33ec39560fa6be11d9b3d2c67b2120813e751c238201d",
   "8": "d371d69612b554730909ce8e9a71657f3fd7ad0d73462a58f480b5c32d33238a",
-  "9": "1a0cedf1906def8bc84bff0b05dfa6573459fee8a346cb0c08578b72b668566f",
-  "10": "0c8b1cef9c293bd1b68e33cfa049341ffad41aa98f629127c5b39db87eeed7ac",
-  "11": "4bf7f88266e4b503fe8230d0b44634cc9cf3d76a8376797c9d27c1e0ca86216e"
+  "9": "f507e29adc628f44b9a644dd361251024376c5b60c23595c608a0ab5c068e85f",
+  "10": "d6f92acd722a159d14fe1f41dbbb9339c5ef5800ff9e61c38f3ecdca9b4aa2a4",
+  "11": "bedd0f7f08dd2d47ba99b3d213ed36c908d1276d8853f6e881653b25f764c664",
+  "12": "8e3e1647b20014f7c06959054de38456dcac826b78e87adac087907f6beffd64",
+  "13": "e3e4bbbf3fcfeb306e05f6c7ef3b7f74e2820b313400089ef4b0db95a7f6d3cd"
  },
- "pdf_sha256_at_inspection": "cb8075a1dbd12b490731bcee38c30c01bb87ec59eb9e7ed0874976a1bc4c6eb6",
- "verified_utc": "2026-12-10T10:11:18.566464+00:00",
- "final_pdf_sha256": "cb8075a1dbd12b490731bcee38c30c01bb87ec59eb9e7ed0874976a1bc4c6eb6",
- "final_render_identical_to_inspected": true
+ "pdf_sha256_at_inspection": "1942bb49687d9462b4f407ec4f5335f594ef50e7520aaa6b1791056d361e1bee",
+ "final_pdf_sha256": "1942bb49687d9462b4f407ec4f5335f594ef50e7520aaa6b1791056d361e1bee",
+ "final_render_identical_to_inspected": true,
+ "inspected_utc": "2026-12-17T20:36:00+00:00",
+ "pdf_built_by": "bash tools/build_paper.sh (Tectonic 0.17.0, --only-cached), in the crossed-review lane; not by tools/verify.py",
+ "sandbox_note": "The lane sandbox redirects XDG_CACHE_HOME; the existing Tectonic bundle cache (46 MB) was already in the sandbox cache. Nothing was downloaded. verification/result.json is still the tranche-1 gate's until the gate is re-run (see REVIEW-criminal-code-tranche2.md).",
+ "crossed_review": {
+  "reviewed_pr_head": "15894895c73773d237f75fce00951258fe3c9add",
+  "by": "crossed reviewer (lane criminal-code-review on nibbles); not the tranche author",
+  "change": "Section 9, paragraph 1: the two sentences that stated the gate as a requirement (\"It passes only if ... is found.\") are restored to the result form of main (\"The #print axioms read-back reports only subsets ... No additional axiom, proof placeholder or forbidden proof escape was found.\"). No other text changed.",
+  "pages_identical_to_pr_head_pdf_renders": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   13
+  ],
+  "pages_changed": [
+   12
+  ],
+  "pr_head_pdf_sha256": "568758ba0fac517638cc21d0ec4a96bee73bb94c2f954cdac4dd064fa7ba2ce9",
+  "author_inspected_pdf_sha256": "3846f9982515884ad596334bbb71907819ade590e7fe3338916db81882184436",
+  "pr_head_pdf_renders_identical_to_author_inspection": true,
+  "pdftotext_diff_vs_pr_head": "section 9 sentences only",
+  "tex_log_warnings": 0,
+  "page_12_inspected": true,
+  "result": "PASS: no clipping, overlap, missing glyphs or layout change; page 12 inspected on the render, pages 1-11 and 13 byte-identical renders",
+  "note": "The PDF embeds its creation time, so each rebuild of identical text has a new SHA-256; the page renders identify the content. tools/verify.py rebuilds the PDF on every gate run and records that build's SHA-256 in verification/result.json."
+ }
 }

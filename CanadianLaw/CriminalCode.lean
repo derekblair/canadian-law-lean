@@ -7,3 +7,4 @@ import CanadianLaw.CriminalCode.Bilingual
 import CanadianLaw.CriminalCode.Census
 import CanadianLaw.CriminalCode.References
 import CanadianLaw.CriminalCode.Definitions
+import CanadianLaw.CriminalCode.Tranche2
