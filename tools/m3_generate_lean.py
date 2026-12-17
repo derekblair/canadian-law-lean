@@ -18,7 +18,10 @@ vocabulary these use is hand-written (Support.lean, DefinitionGraph.lean).
 Tranche n >= 2 (m3_tranches.BUILT) is rendered under CriminalCode/Tranche<n>/ in
 namespace CanadianLaw.CriminalCode.Tranche<n>, over the joined catalogue: its
 nodes append to tranche 1's, every tranche-1 certificate is reused, and large
-kernel certificates are chunked. Tranche-1 output stays byte-identical.
+kernel certificates are chunked. A certificate that indexes the joined catalogue
+(edge, use-site and forward-source checks) first rewrites each index into the
+block access of Tranche<n>/Corpus.lean (`joinedBlocks`, `joined_get`), so the
+kernel never walks the catalogue. Tranche-1 output stays byte-identical.
 
 Generation asserts the data invariants first; the kernel re-checks every claim.
 """
@@ -767,6 +770,22 @@ def chunked_all(lines, name, expr, pred, total, chunk=CHUNK):
     return names
 
 
+BLOCK = 64
+
+
+def indexed_proof(list_name, unfold):
+    """Tactic block for a chunk certificate over the literal list `list_name` whose
+    predicate, `unfold` (with its sub-functions), indexes the joined catalogue. The
+    chunk and the predicate are unfolded, every `joined[i]` becomes the block access
+    `joined_get` gives, and the kernel decides what remains."""
+    return [f'  simp only [{list_name}, List.all_cons, List.all_nil, {unfold}, joined_size, joined_get]',
+            '  decide +kernel']
+
+
+def decide_proof(cname, stmt):
+    return ['  decide +kernel']
+
+
 def chunk_splits(lines, name, expr, total, chunk=CHUNK):
     """`{name}NN`: from offset NN·chunk on, `expr` is its next chunk followed by the rest.
     The splits of one list are shared by every filter-map certificate over it."""
@@ -823,9 +842,19 @@ def render_data2(english, french, out, ns):
     write_module(out, 'Data', lines)
 
 
-def render_corpus2(english, french, divisions, joined_size, out, ns):
+def render_corpus2(english, french, divisions, joined, out, ns):
     nodes = english + french
     base = 'CanadianLaw.CriminalCode'
+    joined_size = len(joined)
+    # the joined catalogue, named node by node: tranche 1's Generated namespace, then this one's
+    earlier_en = [n for n in joined[:len(joined) - len(nodes)] if n['language'] == 'en']
+    earlier_fr = [n for n in joined[:len(joined) - len(nodes)] if n['language'] == 'fr']
+    names = ([f'{base}.Generated.en{i:04d}' for i in range(len(earlier_en))] +
+             [f'{base}.Generated.fr{i:04d}' for i in range(len(earlier_fr))] +
+             [f'{ns}.Generated.en{i:04d}' for i in range(len(english))] +
+             [f'{ns}.Generated.fr{i:04d}' for i in range(len(french))])
+    assert [n['key'] for n in earlier_en + earlier_fr + english + french] == [n['key'] for n in joined]
+    block_rows = [lean_list(names[off:off + BLOCK]) for off in range(0, joined_size, BLOCK)]
     en, fr, cp = 'english.toList', 'french.toList', 'corpus.toList'
     source_pred = (f'fun p => ((p.language == .en && p.source == {q(XML["en"])}) || '
                    f'(p.language == .fr && p.source == {q(XML["fr"])})) && p.sha256 != ""')
@@ -844,6 +873,18 @@ def render_corpus2(english, french, divisions, joined_size, out, ns):
         'def corpus : Array Provision := (english.toList ++ french.toList).toArray', '',
         '/-- The joined catalogue through tranche 2: tranche 1 is an exact prefix. -/',
         f'def joined : Array Provision := ({base}.corpus.toList ++ corpus.toList).toArray', '',
+        '/-- The joined catalogue as blocks of 64 nodes, in order; `joined` is their concatenation. -/',
+        f'def joinedBlocks : List (List Provision) := {lean_list(block_rows)}',
+        '/-- The node `blockGet` returns outside the catalogue; no certificate reaches it. -/',
+        f'def catalogFallback : Provision := {names[0]}', '',
+        'theorem joined_size : joined.size = ' + f'{joined_size} := by rfl',
+        'theorem joined_flat : joined.toList = joinedBlocks.flatMap id := by rfl', '',
+        '/-- Every node of the joined catalogue is reached by block arithmetic. -/',
+        'theorem joined_get (i : Nat) (h : i < joined.size) :',
+        f'    joined[i] = blockGet {BLOCK} joinedBlocks catalogFallback i := by',
+        '  have e : joined[i] = joined.toList[i]\'(h : i < joined.toList.length) := rfl',
+        '  rw [e, List.getElem_eq_getD, joined_flat]',
+        f'  exact getD_flatMap_eq_blockGet (by decide) catalogFallback _ i (by decide) (by decide)', '',
         'def coordinates : Array (Language × String) := (joined.toList.map Provision.coordinate).toArray', '',
         f'theorem corpus_sizes : english.size = {len(english)} ∧ french.size = {len(french)} ∧ '
         f'corpus.size = {len(nodes)} ∧ joined.size = {joined_size} := by decide', '',
@@ -1144,7 +1185,7 @@ def render_census2(english, french, divisions, out, ns):
         composed(lines, f'{lang}_section_views',
                  f'/-- The `{lang}` section nodes of tranche 2, as census rows. -/',
                  f'({lang}.toList.filter (·.kind == "section")).map sectionView = {lang}SectionViews',
-                 [f'{lang[:2]}Split{index:02}' for index, _ in slices(len(rows))], chunks,
+                 [f'{lang}Split{index:02}' for index, _ in slices(len(rows))], chunks,
                  'List.filter_append, List.map_append')
     lines += [
         '/-- Tranche-2 coverage: the section nodes of each language are exactly the census sections',
@@ -1178,7 +1219,8 @@ def render_references2(refs, census, plan, joined, out, ns):
         name = f'internalEdges{offset // INDEX_CHUNK:02}'
         chunks.append(name)
         lines += [f'def {name} : List EdgeRecord := {lean_list([edge_record(e) for e in edges[offset:offset + INDEX_CHUNK]])}',
-                  f'theorem {name}_checked : {name}.all (·.check joined) = true := by decide +kernel', '']
+                  f'theorem {name}_checked : {name}.all (·.check joined) = true := by'] + \
+                 indexed_proof(name, 'EdgeRecord.check') + ['']
     lines += [
         f'def internalEdges : List EdgeRecord := {" ++ ".join(chunks)}', '',
         'theorem internal_edges_checked : internalEdges.all (·.check joined) = true := by',
@@ -1210,7 +1252,8 @@ def render_references2(refs, census, plan, joined, out, ns):
         name = f'promotedEdges{offset // INDEX_CHUNK:02}'
         pchunks.append(name)
         lines += [f'def {name} : List EdgeRecord := {lean_list([edge_record(e) for e in promoted[offset:offset + INDEX_CHUNK]])}',
-                  f'theorem {name}_checked : {name}.all (·.check joined) = true := by decide +kernel', '']
+                  f'theorem {name}_checked : {name}.all (·.check joined) = true := by'] + \
+                 indexed_proof(name, 'EdgeRecord.check') + ['']
     lines += [
         f'def promotedEdges : List EdgeRecord := {" ++ ".join(pchunks)}', '',
         'theorem promoted_edges_checked : promotedEdges.all (·.check joined) = true := by',
@@ -1271,8 +1314,8 @@ def render_references2(refs, census, plan, joined, out, ns):
             f'def {name} : List ForwardEdge := {lean_list([forward_record(e) for e in forward[offset:offset + INDEX_CHUNK]])}',
             f'theorem {name}_checked : {name}.all (fun e => e.sourceCheck joined &&',
             f'    e.targetCheck {base}.tranches ({base}.censusFor e.language) (unitsFor e.language)',
-            f'      ({base}.formsFor e.language)) = true := by',
-            '  decide +kernel', '']
+            f'      ({base}.formsFor e.language)) = true := by'] + \
+            indexed_proof(name, 'ForwardEdge.sourceCheck') + ['']
     repealed = [e for e in forward if e['status'] == 'repealed']
     by_tranche = Counter(e['tranche'] for e in forward)
     lines += [
@@ -1436,7 +1479,8 @@ def render_definitions2(graph, base_graph, census, joined, out, ns):
         name = f'uses{offset // INDEX_CHUNK:02}'
         use_chunks.append(name)
         lines += [f'def {name} : List UseSite := {lean_list([use_literal(u) for u in uses[offset:offset + INDEX_CHUNK]])}',
-                  f'theorem {name}_checked : {name}.all (·.check joined terms) = true := by decide +kernel', '']
+                  f'theorem {name}_checked : {name}.all (·.check joined terms) = true := by'] + \
+                 indexed_proof(name, 'UseSite.check') + ['']
     lines += [
         '/-- Every occurrence of a term-node surface in the English text of a tranche-2 provision. -/',
         f'def uses : List UseSite := {" ++ ".join(use_chunks)}', '',
@@ -1513,7 +1557,7 @@ def render_tranche(number, census, plan):
     divisions = next(t['divisions'] for t in plan['tranches'] if t['number'] == number)
     check_nodes(nodes, divisions)
     render_data2(english, french, out, ns)
-    render_corpus2(english, french, divisions, len(joined), out, ns)
+    render_corpus2(english, french, divisions, joined, out, ns)
     render_uniqueness2(joined, out, ns)
     render_parents2(joined, out, ns)
     english_only, french_only = render_bilingual2(english, french, out, ns)

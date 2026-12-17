@@ -77,7 +77,7 @@ def englishSectionViews : List CensusSection := [⟨"46", "II", .inForce⟩, ⟨
 
 /-- The `english` section nodes of tranche 2, as census rows. -/
 theorem english_section_views : (english.toList.filter (·.kind == "section")).map sectionView = englishSectionViews := by
-  rw [enSplit00, enSplit01, enSplit02, enSplit03, enSplit04, enSplit05, enSplit06, enSplit07, enSplit08, enSplit09, enSplit10, enSplit11, enSplit12, enSplit13, enSplit14, enSplit15, enSplit16, enSplit17, enSplit18, enSplit19, enSplit20, enSplit21, enSplit22, enSplit23, enSplit24, enSplit25]
+  rw [englishSplit00, englishSplit01, englishSplit02, englishSplit03, englishSplit04, englishSplit05, englishSplit06, englishSplit07, englishSplit08, englishSplit09, englishSplit10, englishSplit11, englishSplit12, englishSplit13, englishSplit14, englishSplit15, englishSplit16, englishSplit17, englishSplit18, englishSplit19, englishSplit20, englishSplit21, englishSplit22, englishSplit23, englishSplit24, englishSplit25]
   simp only [List.filter_append, List.map_append]
   rw [englishSectionView00, englishSectionView01, englishSectionView02, englishSectionView03, englishSectionView04, englishSectionView05, englishSectionView06, englishSectionView07, englishSectionView08, englishSectionView09, englishSectionView10, englishSectionView11, englishSectionView12, englishSectionView13, englishSectionView14, englishSectionView15, englishSectionView16, englishSectionView17, englishSectionView18, englishSectionView19, englishSectionView20, englishSectionView21, englishSectionView22, englishSectionView23, englishSectionView24, englishSectionView25]
   rfl
@@ -137,7 +137,7 @@ def frenchSectionViews : List CensusSection := [⟨"46", "II", .inForce⟩, ⟨"
 
 /-- The `french` section nodes of tranche 2, as census rows. -/
 theorem french_section_views : (french.toList.filter (·.kind == "section")).map sectionView = frenchSectionViews := by
-  rw [frSplit00, frSplit01, frSplit02, frSplit03, frSplit04, frSplit05, frSplit06, frSplit07, frSplit08, frSplit09, frSplit10, frSplit11, frSplit12, frSplit13, frSplit14, frSplit15, frSplit16, frSplit17, frSplit18, frSplit19, frSplit20, frSplit21, frSplit22, frSplit23, frSplit24]
+  rw [frenchSplit00, frenchSplit01, frenchSplit02, frenchSplit03, frenchSplit04, frenchSplit05, frenchSplit06, frenchSplit07, frenchSplit08, frenchSplit09, frenchSplit10, frenchSplit11, frenchSplit12, frenchSplit13, frenchSplit14, frenchSplit15, frenchSplit16, frenchSplit17, frenchSplit18, frenchSplit19, frenchSplit20, frenchSplit21, frenchSplit22, frenchSplit23, frenchSplit24]
   simp only [List.filter_append, List.map_append]
   rw [frenchSectionView00, frenchSectionView01, frenchSectionView02, frenchSectionView03, frenchSectionView04, frenchSectionView05, frenchSectionView06, frenchSectionView07, frenchSectionView08, frenchSectionView09, frenchSectionView10, frenchSectionView11, frenchSectionView12, frenchSectionView13, frenchSectionView14, frenchSectionView15, frenchSectionView16, frenchSectionView17, frenchSectionView18, frenchSectionView19, frenchSectionView20, frenchSectionView21, frenchSectionView22, frenchSectionView23, frenchSectionView24]
   rfl
