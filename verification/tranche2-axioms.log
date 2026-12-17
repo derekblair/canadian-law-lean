@@ -4738,3 +4738,11 @@ exit=0
 -- Tranche 1 (609 theorems): 298 use no axiom, 42 propext, 7 propext and Quot.sound, 262 all three.
 -- Tranche 2 (3,098 theorems): 1,265 use no axiom, 1,057 propext, 392 propext and Quot.sound, 384 all three.
 -- No theorem depends on any other axiom.
+
+-- Notes on this log (lane evidence). It is the axiom audit of every named theorem of the Criminal Code layer,
+-- tranche 1 and tranche 2 (3,707 theorems in 16 modules), produced by `lake env lean` on an audit file that
+-- imports those modules only. The library-wide audit is verification/axioms.log, written by tools/verify.py from
+-- CanadianLaw/Audit.lean, and needs the M2 modules built; see DONE-canadian-law-m3t2.md.
+-- Tranche 1 (609 theorems): 298 use no axiom, 42 propext, 7 propext and Quot.sound, 262 all three.
+-- Tranche 2 (3,098 theorems): 1,265 use no axiom, 1,057 propext, 392 propext and Quot.sound, 384 all three.
+-- No theorem depends on any other axiom.

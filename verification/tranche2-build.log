@@ -26,3 +26,11 @@ real	3m48.599s
 user	3m0.778s
 sys	0m48.654s
 exit=0
+
+-- Notes on this log (lane evidence; the library-wide clean build is verification/build.log, written by tools/verify.py).
+-- Above: LEAN_NUM_THREADS=1 lake build CanadianLaw.CriminalCode.Tranche2, two invocations on the committed sources.
+--   04:36-04:51: Support, Corpus, Uniqueness, Parents, Bilingual, Census and References built; Definitions stopped on a
+--              false statement (english_sites_paired), which was replaced by the exact list english_only_sites_exact.
+--   08:16-08:20: Definitions and the tranche-2 umbrella built: "Build completed successfully (23 jobs)".
+-- Every tranche-2 module above was compiled from its committed source in this lane. The tranche-1 Criminal Code
+-- modules were compiled in the same worktree from the committed sources (22:29-22:47 and 03:52-03:56).
