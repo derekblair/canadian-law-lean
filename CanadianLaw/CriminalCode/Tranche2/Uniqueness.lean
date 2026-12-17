@@ -2,8 +2,8 @@
 import CanadianLaw.CriminalCode.Tranche2.Corpus
 import CanadianLaw.UniquenessSupport
 
--- Elaborated synchronously: each chunk certificate is a small kernel decision,
--- and async elaboration would give every one of them a thread of its own.
+-- Elaborated synchronously: the certificates below are many small kernel decisions,
+-- and async elaboration would give each of them a thread of its own.
 set_option Elab.async false
 
 set_option maxRecDepth 100000

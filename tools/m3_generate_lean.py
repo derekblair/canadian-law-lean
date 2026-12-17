@@ -52,8 +52,8 @@ def tranche_header(*imports):
     return lines[:at] + ASYNC_NOTE + lines[at:]
 
 
-ASYNC_NOTE = ['', '-- Elaborated synchronously: each chunk certificate is a small kernel decision,',
-              '-- and async elaboration would give every one of them a thread of its own.',
+ASYNC_NOTE = ['', '-- Elaborated synchronously: the certificates below are many small kernel decisions,',
+              '-- and async elaboration would give each of them a thread of its own.',
               'set_option Elab.async false']
 
 
@@ -724,6 +724,9 @@ def load_tranche(number, name):
 
 
 CHUNK = 64
+# A certificate whose predicate indexes a long list (a node's position in the joined
+# catalogue) pays for the walk to that position at every element, so it gets narrow chunks.
+INDEX_CHUNK = 16
 
 
 def slices(total, chunk=CHUNK):
@@ -731,9 +734,21 @@ def slices(total, chunk=CHUNK):
     return list(enumerate(range(0, total, chunk)))
 
 
+def atom(expr):
+    """`expr` with parentheses around it when it is not a dotted name, so that a
+    following projection binds to the whole expression."""
+    return f'({expr})' if ' ' in expr else expr
+
+
 def sliced(expr, offset, chunk=CHUNK):
     """The chunk of `expr` at `offset`: `(expr.take n)`, then `((expr.drop off).take n)`."""
-    return f'({expr}.take {chunk})' if offset == 0 else f'(({expr}.drop {offset}).take {chunk})'
+    base = atom(expr)
+    return f'({base}.take {chunk})' if offset == 0 else f'(({base}.drop {offset}).take {chunk})'
+
+
+def rows_per_chunk(rows, chunk=CHUNK):
+    """The rows of each chunk of `rows`."""
+    return [rows[off:off + chunk] for _, off in slices(len(rows), chunk)]
 
 
 def chunked_all(lines, name, expr, pred, total, chunk=CHUNK):
@@ -748,7 +763,7 @@ def chunked_all(lines, name, expr, pred, total, chunk=CHUNK):
     proof = 'by rfl'
     for cname in reversed(names):
         proof = f'all_of_take_drop {cname} ({proof})'
-    lines += [f'theorem {name}_checked : {expr}.all ({pred}) = true :=', f'  {proof}', '']
+    lines += [f'theorem {name}_checked : {atom(expr)}.all ({pred}) = true :=', f'  {proof}', '']
     return names
 
 
@@ -756,25 +771,31 @@ def chunk_splits(lines, name, expr, total, chunk=CHUNK):
     """`{name}NN`: from offset NN·chunk on, `expr` is its next chunk followed by the rest.
     The splits of one list are shared by every filter-map certificate over it."""
     for index, offset in slices(total, chunk):
-        head = expr if offset == 0 else f'{expr}.drop {offset}'
+        head = atom(expr) if offset == 0 else f'{atom(expr)}.drop {offset}'
         proof = '(List.take_append_drop _ _).symm' if offset == 0 else f'tail_split _ {offset} {chunk}'
         lines += [f'theorem {name}{index:02} : {head} = {sliced(expr, offset, chunk)} ++ '
-                  f'{expr}.drop {offset + chunk} := {proof}', '']
+                  f'{atom(expr)}.drop {offset + chunk} := {proof}', '']
     return [f'{name}{index:02}' for index, _ in slices(total, chunk)]
 
 
-def chunk_filter_map(lines, name, expr, filt, fmap, per_chunk, chunk=CHUNK):
-    """`{name}NN` certificates: the elements `fmap` picks from the chunk's rows that pass
-    `filt` (all rows when `filt` is None), one kernel decision per chunk. `per_chunk[i]`
-    lists the expected Lean literals."""
+def chunk_applies(lines, name, expr, apply, per_chunk, chunk=CHUNK):
+    """`{name}NN` certificates: `apply` applied to each chunk of `expr` equals the
+    expected list, one kernel decision per chunk. `per_chunk[i]` lists the expected
+    Lean literals of chunk `i`."""
     names = []
     for index, expected in enumerate(per_chunk):
         cname = f'{name}{index:02}'
         names.append(cname)
-        part = sliced(expr, index * chunk, chunk)
-        selected = f'({part}.filter ({filt})).map' if filt else f'{part}.map'
-        lines += [f'theorem {cname} : {selected} {fmap} = {lean_list(expected)} := by decide +kernel', '']
+        lines += [f'theorem {cname} : {apply(sliced(expr, index * chunk, chunk))} = {lean_list(expected)}'
+                  ' := by decide +kernel', '']
     return names
+
+
+def chunk_filter_map(lines, name, expr, filt, fmap, per_chunk, chunk=CHUNK):
+    """`{name}NN` certificates: the elements `fmap` picks from the chunk's rows that pass
+    `filt` (all rows when `filt` is None), one kernel decision per chunk."""
+    apply = (lambda part: f'({part}.filter ({filt})).map {fmap}') if filt else (lambda part: f'{part}.map {fmap}')
+    return chunk_applies(lines, name, expr, apply, per_chunk, chunk)
 
 
 def composed(lines, theorem, doc, statement, split_names, chunk_names, distribute):
@@ -1020,6 +1041,23 @@ def render_bilingual2(english, french, out, ns):
                 '(fun q => englishOnly.all (fun k => q.key != k))', len(french))
     chunked_all(lines, 'englishNoFrenchOnly', 'english.toList',
                 '(fun q => frenchOnly.all (fun k => q.key != k))', len(english))
+    english_pairs = '(List.range englishPartner.length).zip englishPartner'
+    french_pairs = '(List.range frenchPartner.length).zip frenchPartner'
+    english_inverse = '(fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)'
+    french_inverse = '(fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)'
+    chunked_all(lines, 'englishInverse', english_pairs, english_inverse, len(english), chunk=INDEX_CHUNK)
+    chunked_all(lines, 'frenchInverse', french_pairs, french_inverse, len(french), chunk=INDEX_CHUNK)
+    unpaired = '(fun e => if e.2.isNone then some e.1.key else none)'
+    for lang, rows, partner, partners, only in (('english', english, 'englishPartner', en_partner, 'englishOnly'),
+                                                ('french', french, 'frenchPartner', fr_partner, 'frenchOnly')):
+        zipped = f'{lang}.toList.zip {partner}'
+        unpaired_chunks = chunk_applies(
+            lines, f'{lang}Unpaired', zipped, lambda part: f'{part}.filterMap {unpaired}',
+            [[q(p['key']) for p, j in list(zip(rows, partners))[off:off + CHUNK] if j is None]
+             for _, off in slices(len(rows))])
+        composed(lines, f'{lang}_unpaired_list', f'/-- The {lang} nodes without a partner, in document order. -/',
+                 f'{atom(zipped)}.filterMap {unpaired} = {only}',
+                 chunk_splits(lines, f'{lang}PairSplit', zipped, len(rows)), unpaired_chunks, 'List.filterMap_append')
     lines += [
         'theorem english_partner_certificate :',
         '    english.toList.length = englishPartner.length ∧',
@@ -1031,20 +1069,21 @@ def render_bilingual2(english, french, out, ns):
         '    (french.toList.zip frenchPartner).all',
         f'      (witnessed english.toList {base}.sameShape (fun p => frenchOnly.contains p.key)) = true := by',
         '  exact ⟨by decide, frenchPartnerChunk_checked⟩', '',
-        '/-- Partners are mutually inverse: the pairing is a bijection between paired nodes. -/',
+        '/-- Partners are mutually inverse: the pairing is a bijection between paired nodes. Every',
+        'lookup walks the other language\'s partner list, so the check is chunked in narrow pieces. -/',
         'theorem partners_inverse :',
         '    ((List.range englishPartner.length).zip englishPartner).all (fun e => match e.2 with',
         '      | some j => frenchPartner[j]? == some (some e.1) | none => true) = true ∧',
         '    ((List.range frenchPartner.length).zip frenchPartner).all (fun e => match e.2 with',
-        '      | some i => englishPartner[i]? == some (some e.1) | none => true) = true := by',
-        '  decide +kernel', '',
+        '      | some i => englishPartner[i]? == some (some e.1) | none => true) = true :=',
+        '  ⟨englishInverse_checked, frenchInverse_checked⟩', '',
         '/-- The exception lists are exactly the unpaired nodes, in document order … -/',
         'theorem one_language_lists_exact :',
         '    (english.toList.zip englishPartner).filterMap',
         '      (fun e => if e.2.isNone then some e.1.key else none) = englishOnly ∧',
         '    (french.toList.zip frenchPartner).filterMap',
-        '      (fun e => if e.2.isNone then some e.1.key else none) = frenchOnly := by',
-        '  decide +kernel', '',
+        '      (fun e => if e.2.isNone then some e.1.key else none) = frenchOnly :=',
+        '  ⟨english_unpaired_list, french_unpaired_list⟩', '',
         '/-- … and genuinely unmatched: no node of the other language has the key. The check is '
         'chunked over the other language\'s list, in the order `all_all_comm` gives. -/',
         'theorem one_language_nodes_unmatched :',
@@ -1135,10 +1174,10 @@ def render_references2(refs, census, plan, joined, out, ns):
         '/-! Internal edges: citations from a tranche-2 node to a built node (tranche 1 or 2) of the',
         'same language, resolved in the joined catalogue. -/', '']
     chunks = []
-    for offset in range(0, len(edges), EDGE_CHUNK):
-        name = f'internalEdges{offset // EDGE_CHUNK:02}'
+    for offset in range(0, len(edges), INDEX_CHUNK):
+        name = f'internalEdges{offset // INDEX_CHUNK:02}'
         chunks.append(name)
-        lines += [f'def {name} : List EdgeRecord := {lean_list([edge_record(e) for e in edges[offset:offset + EDGE_CHUNK]])}',
+        lines += [f'def {name} : List EdgeRecord := {lean_list([edge_record(e) for e in edges[offset:offset + INDEX_CHUNK]])}',
                   f'theorem {name}_checked : {name}.all (·.check joined) = true := by decide +kernel', '']
     lines += [
         f'def internalEdges : List EdgeRecord := {" ++ ".join(chunks)}', '',
@@ -1167,10 +1206,10 @@ def render_references2(refs, census, plan, joined, out, ns):
     pchunks = []
     lines += ['/-! Promoted edges: tranche 1\'s forward edges into tranche 2, now resolved to nodes of',
               'the joined catalogue. They keep their tranche-1 occurrence ids and citing positions. -/', '']
-    for offset in range(0, len(promoted), EDGE_CHUNK):
-        name = f'promotedEdges{offset // EDGE_CHUNK:02}'
+    for offset in range(0, len(promoted), INDEX_CHUNK):
+        name = f'promotedEdges{offset // INDEX_CHUNK:02}'
         pchunks.append(name)
-        lines += [f'def {name} : List EdgeRecord := {lean_list([edge_record(e) for e in promoted[offset:offset + EDGE_CHUNK]])}',
+        lines += [f'def {name} : List EdgeRecord := {lean_list([edge_record(e) for e in promoted[offset:offset + INDEX_CHUNK]])}',
                   f'theorem {name}_checked : {name}.all (·.check joined) = true := by decide +kernel', '']
     lines += [
         f'def promotedEdges : List EdgeRecord := {" ++ ".join(pchunks)}', '',
@@ -1212,7 +1251,9 @@ def render_references2(refs, census, plan, joined, out, ns):
                 f'{q(e["form"])}⟩')
     def unit_literal(row):
         return f'⟨{q(row[0])}, {q(row[1])}, {q(row[2])}, .{row[3]}⟩'
-    lines += ['/-! Forward edges: citations of Parts and provisions built by later tranches (4–11). -/', '']
+    later = sorted({e['tranche'] for e in forward})
+    lines += [f'/-! Forward edges: citations of Parts and provisions built by later tranches '
+              f'({later[0]}–{later[-1]}). -/', '']
     for language, suffix in (('en', 'English'), ('fr', 'French')):
         units, _ = tables[language]
         lines += [
@@ -1223,11 +1264,11 @@ def render_references2(refs, census, plan, joined, out, ns):
         'def unitsFor : Language → List CensusUnit | .en => censusUnitsEnglish | .fr => censusUnitsFrench', '',
     ]
     fchunks = []
-    for offset in range(0, len(forward), EDGE_CHUNK):
-        name = f'forwardEdges{offset // EDGE_CHUNK:02}'
+    for offset in range(0, len(forward), INDEX_CHUNK):
+        name = f'forwardEdges{offset // INDEX_CHUNK:02}'
         fchunks.append(name)
         lines += [
-            f'def {name} : List ForwardEdge := {lean_list([forward_record(e) for e in forward[offset:offset + EDGE_CHUNK]])}',
+            f'def {name} : List ForwardEdge := {lean_list([forward_record(e) for e in forward[offset:offset + INDEX_CHUNK]])}',
             f'theorem {name}_checked : {name}.all (fun e => e.sourceCheck joined &&',
             f'    e.targetCheck {base}.tranches ({base}.censusFor e.language) (unitsFor e.language)',
             f'      ({base}.formsFor e.language)) = true := by',
@@ -1365,10 +1406,10 @@ def render_definitions2(graph, base_graph, census, joined, out, ns):
     lines += ['def definitionsFor : Language → List CensusDefinition',
               '  | .en => censusDefinitionsEnglish | .fr => censusDefinitionsFrench', '']
     term_chunks = []
-    for offset in range(0, len(new_terms), TERM_CHUNK):
-        name = f'newTerms{offset // TERM_CHUNK:02}'
+    for offset in range(0, len(new_terms), INDEX_CHUNK):
+        name = f'newTerms{offset // INDEX_CHUNK:02}'
         term_chunks.append(name)
-        lines += [f'def {name} : List DefinedTerm := {lean_list([term_literal(t) for t in new_terms[offset:offset + TERM_CHUNK]])}',
+        lines += [f'def {name} : List DefinedTerm := {lean_list([term_literal(t) for t in new_terms[offset:offset + INDEX_CHUNK]])}',
                   f'theorem {name}_sites : {name}.all',
                   f'    (·.siteCheck joined {base}.tranches {base}.censusFor definitionsFor) = true := by',
                   '  decide +kernel', '']
@@ -1376,19 +1417,25 @@ def render_definitions2(graph, base_graph, census, joined, out, ns):
         f'def newTerms : List DefinedTerm := {" ++ ".join(term_chunks)}', '',
         '/-- The term nodes through tranche 2: tranche 1\'s (unchanged), then the new ones. -/',
         f'def terms : List DefinedTerm := {base}.terms ++ newTerms', '',
+    ]
+    # Tranche 1's term sites, re-checked against the joined catalogue (an exact prefix)
+    chunked_all(lines, 'baseTermSites', f'{base}.terms',
+                f'(·.siteCheck joined {base}.tranches {base}.censusFor definitionsFor)', len(base_terms),
+                chunk=INDEX_CHUNK)
+    lines += [
         '/-- Tranche 1\'s term sites re-checked against the joined catalogue (an exact prefix). -/',
         f'theorem base_terms_sites : {base}.terms.all',
-        f'    (·.siteCheck joined {base}.tranches {base}.censusFor definitionsFor) = true := by',
-        '  decide +kernel', '',
+        f'    (·.siteCheck joined {base}.tranches {base}.censusFor definitionsFor) = true :=',
+        '  baseTermSites_checked', '',
         'theorem term_sites_checked : terms.all',
         f'    (·.siteCheck joined {base}.tranches {base}.censusFor definitionsFor) = true := by',
         f'  simp only [terms, newTerms, List.all_append, base_terms_sites, '
         f'{", ".join(c + "_sites" for c in term_chunks)}, Bool.and_self]', '']
     use_chunks = []
-    for offset in range(0, len(uses), USE_CHUNK):
-        name = f'uses{offset // USE_CHUNK:02}'
+    for offset in range(0, len(uses), INDEX_CHUNK):
+        name = f'uses{offset // INDEX_CHUNK:02}'
         use_chunks.append(name)
-        lines += [f'def {name} : List UseSite := {lean_list([use_literal(u) for u in uses[offset:offset + USE_CHUNK]])}',
+        lines += [f'def {name} : List UseSite := {lean_list([use_literal(u) for u in uses[offset:offset + INDEX_CHUNK]])}',
                   f'theorem {name}_checked : {name}.all (·.check joined terms) = true := by decide +kernel', '']
     lines += [
         '/-- Every occurrence of a term-node surface in the English text of a tranche-2 provision. -/',
@@ -1405,12 +1452,12 @@ def render_definitions2(graph, base_graph, census, joined, out, ns):
                      ('self', '(·.selfUse)', found['self_uses'])]
     for fname, pred, ids in finding_preds:
         idset = set(ids)
-        for offset in range(0, len(uses), USE_CHUNK):
-            name = f'uses{offset // USE_CHUNK:02}'
-            chunk_ids = [u['id'] for u in uses[offset:offset + USE_CHUNK] if u['id'] in idset]
+        for offset in range(0, len(uses), INDEX_CHUNK):
+            name = f'uses{offset // INDEX_CHUNK:02}'
+            chunk_ids = [u['id'] for u in uses[offset:offset + INDEX_CHUNK] if u['id'] in idset]
             lines += [f'theorem {name}_{fname} : ({name}.filter {pred}).map (·.id) =',
                       f'    {lean_list([str(i) for i in chunk_ids])} := by decide +kernel', '']
-        names = [f'uses{offset // USE_CHUNK:02}_{fname}' for offset in range(0, len(uses), USE_CHUNK)]
+        names = [f'uses{offset // INDEX_CHUNK:02}_{fname}' for offset in range(0, len(uses), INDEX_CHUNK)]
         lines += [f'theorem {fname}_uses_exact : (uses.filter {pred}).map (·.id) =',
                   f'    {lean_list([str(i) for i in ids])} := by',
                   f'  simp only [uses, List.filter_append, List.map_append, {", ".join(names)}]', '  rfl', '']

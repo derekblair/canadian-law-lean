@@ -52,7 +52,11 @@ tranche pins the bilingual consolidation and builds Part~I as
 \MthreePartOneEnglish{} English and \MthreePartOneFrench{} French
 provision nodes. It adds kernel-checked cross-references within and
 beyond Part~I, and a definition graph that resolves \MthreeUses{} Part~I
-use sites to their governing definitions. The
+use sites to their governing definitions. Tranche~2 adds Parts~II, II.1,
+III and IV as \MthreePartTwoEnglish{} English and \MthreePartTwoFrench{}
+French nodes over the joined catalogue, with \MthreePartTwoInternalEdges{}
+resolved internal references, and resolves \MthreePartTwoUses{} further use
+sites. The
 formalization separates source extraction, provision identity, reference
 resolution, bilingual structural correspondence, and selected semantic
 models. It uses Lean 4.35.0 without Mathlib. The M1 source is the Department
@@ -532,6 +536,124 @@ occurrence carries the defined sense is interpretation. As in M1 and M2,
 the kernel checks structure, references and the stated resolution rule;
 interpretation remains human.
 
+\section{M3 tranche 2: Parts II, II.1, III and IV}
+
+Tranche~2 is the second tranche of the plan: Part~II (offences against
+public order), Part~II.1 (terrorism), Part~III (firearms and other
+weapons) and Part~IV (administration of justice), sections
+\MthreePartTwoFirstSection{} to \MthreePartTwoLastSection{}. Its source,
+census and tranche map are tranche~1's; nothing is re-pinned. The tranche
+is a layer over the joined catalogue. Its nodes are appended to
+tranche~1's, so every earlier node keeps its position and every tranche~1
+certificate stays valid and is reused, never re-checked. The joined
+catalogue has \MthreeJoinedNodes{} nodes: \MthreePartTwoEnglish{} English
+and \MthreePartTwoFrench{} French nodes are new, in
+\MthreePartTwoSections{} sections per language. The kernel checks that the
+new section nodes are exactly the census sections of the tranche-2
+divisions (\texttt{tranche\_two\_sections\_complete}), that no two joined
+nodes share a coordinate, and that every parent resolves
+(\texttt{no\_coordinate\_collisions}, \texttt{every\_parent\_resolves}).
+
+Pairing is by key, as in tranche~1: \MthreePartTwoPairs{} pairs.
+\MthreePartTwoEnglishOnly{} English keys and \MthreePartTwoFrenchOnly{}
+French keys have no partner. Every one-language unit is English: continued
+text, and paragraph and subparagraph splits that the French prints run-in.
+They fall at \MthreePartTwoStructureAsymmetries{} places, each a catalogue
+finding. Pair completeness and the exact exception lists are proved as in
+tranche~1 (\texttt{bilingual\_pair\_completeness},
+\texttt{one\_language\_lists\_exact}).
+
+\paragraph{Cross-references.} The citation grammar finds
+\MthreePartTwoOccurrencesEnglish{} English and
+\MthreePartTwoOccurrencesFrench{} French citation occurrences in
+tranche-2 text. Every occurrence is classified.
+\begin{itemize}
+\item Internal: \MthreePartTwoInternalEnglish{} English and
+\MthreePartTwoInternalFrench{} French edges go to a built node of the same
+language, in tranche~1 or tranche~2. The kernel builds them as M1
+\texttt{ResolvedReference} values over the joined catalogue, from chunked
+certificates (\texttt{internal\_edges\_checked}).
+\item Promoted: \MthreePartTwoPromoted{} of tranche~1's forward edges
+pointed into tranche~2. They are now resolved to joined-catalogue nodes
+and keep their occurrence ids (\texttt{promoted\_occurrences\_exact}).
+\item Forward: \MthreePartTwoForwardEnglish{} edges per language are typed
+forward references into tranches 4--11, each checked against a census row
+of the same language (\texttt{forward\_edges\_checked}).
+\item External: \MthreePartTwoExternalEnglish{} English and
+\MthreePartTwoExternalFrench{} French occurrences cite other instruments.
+\item Unresolved: one French citation. Paragraph 83.31(3)(b)(i) cites
+``alin\'ea 83.3(5)b)'', but the French consolidation prints subsection
+83.3(5) as one unit without paragraphs; the English parallel resolves to
+paragraph 83.3(5)(b). It is recorded with its reason and is never given a
+witness.
+\end{itemize}
+In each language, \MthreePartTwoRepealedTargets{} edges from
+\MthreePartTwoRepealedSources{} in-force provisions target text the
+consolidation marks repealed: \MthreePartTwoRepealedTargetsList{}. Section
+117.11 still lists the repealed section~97; \MthreePartTwoRepealedRangeSources{}
+provisions cite ranges that span repealed sections. They are fault-reported, not dropped, and
+the exact lists are proved (\texttt{internal\_repealed\_targets\_exact},
+\texttt{forward\_repealed\_targets\_exact}). At
+\MthreePartTwoCitationAsymmetries{} sections the two versions do not cite
+the same targets. Every one-language citation is listed with its
+quotation.
+
+\paragraph{Definition graph.} The graph grows to
+\MthreeJoinedTermNodes{} term nodes. The \MthreePartTwoTermNodesEnglish{}
+new English term nodes divide as tranche~1's did:
+\begin{itemize}
+\item \MthreePartTwoTermNodesDefined{} are defined in tranche~2: the local
+definitions of Parts~II--IV, such as ``prohibited act'' in section~52
+and ``essential infrastructure'' in section~52.1.
+\item \MthreePartTwoTermNodesLater{} are later-tranche definitions that
+reach tranche~2 by incorporation (subsection 83.222(8) gives ``judge'' the
+meaning of subsection 320(8)) or by an explicit pointer (``the definition
+false document in section 321'', in paragraph 57(4)(b)).
+\end{itemize}
+Tranche~1's term sites are re-checked against the joined catalogue, and
+every new site against its corpus node or census row
+(\texttt{term\_sites\_checked}). Every occurrence of a term-node surface
+form in tranche-2 English text is a use site. There are
+\MthreePartTwoUses{}:
+\begin{itemize}
+\item \MthreePartTwoScopeUses{} resolve by stated scope, where a narrower
+scope displaces the Act-wide one;
+\item \MthreePartTwoMentionUses{} are named inside a definition citation;
+\item \MthreePartTwoPointerUses{} resolve through an explicit pointer;
+\item \MthreePartTwoExternalUses{} are followed by a pointer to another
+instrument.
+\end{itemize}
+For every use, the kernel recomputes the governing term nodes from the
+stated scopes and the joined catalogue node's path and Part, in chunks
+(\texttt{uses\_checked}).
+
+The findings are exact lists:
+\begin{itemize}
+\item \MthreePartTwoUngoverned{} uses of \MthreePartTwoUngovernedTerms{}
+terms fall outside every definition's scope. Most are ``judge'',
+``place'', ``court'' and ``report'', which the Code defines for named
+Parts or sections only.
+\item \MthreePartTwoAmbiguous{} uses of ``counsel'' resolve both to the
+section~2 noun and to the subsection~22(3) verb.
+\item \MthreePartTwoConditional{} uses depend only on section~2.1's
+conditional definition.
+\item \MthreePartTwoSelfUses{} uses lie inside a definition of the term
+that governs them.
+\item \MthreePartTwoUnused{} tranche-2 definitions govern no tranche-2
+use.
+\item \MthreePartTwoElsewhereSurfaces{} terms that the Code defines only
+for other Parts occur \MthreePartTwoElsewhereOccurrences{} times in
+tranche~2.
+\end{itemize}
+As in tranche~1, these are catalogue observations: matching is textual,
+and whether an occurrence carries the defined sense is interpretation.
+
+Every kernel certificate of the tranche is chunked: no single decision
+walks the joined catalogue, and the whole-list theorems compose the chunk
+certificates. The layer is generated under
+\path{CanadianLaw/CriminalCode/Tranche2/}, and the tranche-1 modules are
+unchanged.
+
 \section{Faults and limits}
 
 The original 21-entry M1 fault catalogue distinguishes legislative or editorial anomalies,
@@ -582,7 +704,10 @@ and stated consequences; interpretation remains human. M3 tranche~1
 adds \MthreeFaults{} generated findings in the M3-F series. They cover
 source-metadata and markup observations, bilingual structure and citation
 asymmetries, the citation of repealed text, and the definition-graph
-catalogue.
+catalogue. Tranche~2 adds \MthreePartTwoFaults{} more, numbered on from
+the last: the one unresolved French citation, citations of repealed text,
+bilingual citation and structure asymmetries, and the tranche-2
+definition-graph catalogue. The M3 series is \MthreeFaultsAll{} findings.
 
 \section{Reproducibility and trust boundary}
 

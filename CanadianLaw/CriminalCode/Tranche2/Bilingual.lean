@@ -3,8 +3,8 @@ import CanadianLaw.CriminalCode.Tranche2.Support
 import CanadianLaw.CriminalCode.Tranche2.Corpus
 import CanadianLaw.CriminalCode.Bilingual
 
--- Elaborated synchronously: each chunk certificate is a small kernel decision,
--- and async elaboration would give every one of them a thread of its own.
+-- Elaborated synchronously: the certificates below are many small kernel decisions,
+-- and async elaboration would give each of them a thread of its own.
 set_option Elab.async false
 
 set_option maxRecDepth 100000
@@ -20,112 +20,112 @@ def frenchPartner : List (Option Nat) := [some 0, some 1, some 2, some 3, some 4
 def englishOnly : List String := ["CriminalCode/53/continued", "CriminalCode/56/continued", "CriminalCode/57/1/continued", "CriminalCode/57/7/continued", "CriminalCode/61/continued", "CriminalCode/67/a", "CriminalCode/67/b", "CriminalCode/67/c", "CriminalCode/67/continued", "CriminalCode/76/continued", "CriminalCode/77/continued", "CriminalCode/78/1/continued", "CriminalCode/78.1/2/continued", "CriminalCode/83/1/continued", "CriminalCode/83.18/3/c/i", "CriminalCode/83.18/3/c/ii", "CriminalCode/83.18/3/e/i", "CriminalCode/83.18/3/e/ii", "CriminalCode/83.3/4/a/i", "CriminalCode/83.3/4/a/ii", "CriminalCode/83.3/5/a", "CriminalCode/83.3/5/b", "CriminalCode/83.3/11/a", "CriminalCode/83.3/11/b", "CriminalCode/84/1/def/antique-firearm/a", "CriminalCode/84/1/def/antique-firearm/b", "CriminalCode/84/1/def/prescribed", "CriminalCode/84/1/def/prohibited-firearm/a/i", "CriminalCode/84/1/def/prohibited-firearm/a/ii", "CriminalCode/84/1/def/prohibited-firearm/a/continued", "CriminalCode/84/1/def/prohibited-firearm/b/i", "CriminalCode/84/1/def/prohibited-firearm/b/ii", "CriminalCode/84/1/def/restricted-firearm/b/i", "CriminalCode/84/1/def/restricted-firearm/b/ii", "CriminalCode/84/1/def/restricted-firearm/b/iii", "CriminalCode/84/3/b/i", "CriminalCode/84/3/b/ii", "CriminalCode/84/3/c/i", "CriminalCode/84/3/c/ii", "CriminalCode/84/3/d/i", "CriminalCode/84/3/d/ii", "CriminalCode/84/4/b/i", "CriminalCode/84/4/b/ii", "CriminalCode/85/2/continued", "CriminalCode/91/4/b/i", "CriminalCode/91/4/b/ii", "CriminalCode/92/4/b/i", "CriminalCode/92/4/b/ii", "CriminalCode/94/1/a/i/A", "CriminalCode/94/1/a/i/B", "CriminalCode/94/1/a/ii/A", "CriminalCode/94/1/a/ii/B", "CriminalCode/94/1/b/ii/A", "CriminalCode/94/1/b/ii/B", "CriminalCode/99/1/a", "CriminalCode/99/1/b", "CriminalCode/99/1/continued", "CriminalCode/100/1/a", "CriminalCode/100/1/b", "CriminalCode/100/1/continued", "CriminalCode/103/1/continued", "CriminalCode/104/1/continued", "CriminalCode/106/1/a", "CriminalCode/106/1/b", "CriminalCode/106/1/continued", "CriminalCode/109/1/continued", "CriminalCode/109/2/a/i", "CriminalCode/109/2/a/ii", "CriminalCode/110/1/continued", "CriminalCode/110.1/7/a", "CriminalCode/110.1/7/b", "CriminalCode/113/1/continued", "CriminalCode/117/continued", "CriminalCode/117.0101/8/a", "CriminalCode/117.0101/8/b", "CriminalCode/117.011/1/a", "CriminalCode/117.011/1/b", "CriminalCode/117.02/1/a", "CriminalCode/117.02/1/b", "CriminalCode/117.02/1/continued", "CriminalCode/117.03/1/a", "CriminalCode/117.03/1/b", "CriminalCode/117.03/1/continued", "CriminalCode/117.03/2/a", "CriminalCode/117.03/2/b", "CriminalCode/117.03/2/continued", "CriminalCode/117.04/3/a", "CriminalCode/117.04/3/b", "CriminalCode/117.07/2/e/i", "CriminalCode/117.07/2/e/ii", "CriminalCode/117.08/continued"]
 def frenchOnly : List String := []
 
-theorem englishPartnerChunk00 : (english.toList.zip englishPartner.take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk00 : ((english.toList.zip englishPartner).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk01 : ((english.toList.zip englishPartner.drop 64).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk01 : (((english.toList.zip englishPartner).drop 64).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk02 : ((english.toList.zip englishPartner.drop 128).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk02 : (((english.toList.zip englishPartner).drop 128).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk03 : ((english.toList.zip englishPartner.drop 192).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk03 : (((english.toList.zip englishPartner).drop 192).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk04 : ((english.toList.zip englishPartner.drop 256).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk04 : (((english.toList.zip englishPartner).drop 256).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk05 : ((english.toList.zip englishPartner.drop 320).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk05 : (((english.toList.zip englishPartner).drop 320).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk06 : ((english.toList.zip englishPartner.drop 384).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk06 : (((english.toList.zip englishPartner).drop 384).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk07 : ((english.toList.zip englishPartner.drop 448).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk07 : (((english.toList.zip englishPartner).drop 448).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk08 : ((english.toList.zip englishPartner.drop 512).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk08 : (((english.toList.zip englishPartner).drop 512).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk09 : ((english.toList.zip englishPartner.drop 576).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk09 : (((english.toList.zip englishPartner).drop 576).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk10 : ((english.toList.zip englishPartner.drop 640).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk10 : (((english.toList.zip englishPartner).drop 640).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk11 : ((english.toList.zip englishPartner.drop 704).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk11 : (((english.toList.zip englishPartner).drop 704).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk12 : ((english.toList.zip englishPartner.drop 768).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk12 : (((english.toList.zip englishPartner).drop 768).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk13 : ((english.toList.zip englishPartner.drop 832).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk13 : (((english.toList.zip englishPartner).drop 832).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk14 : ((english.toList.zip englishPartner.drop 896).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk14 : (((english.toList.zip englishPartner).drop 896).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk15 : ((english.toList.zip englishPartner.drop 960).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk15 : (((english.toList.zip englishPartner).drop 960).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk16 : ((english.toList.zip englishPartner.drop 1024).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk16 : (((english.toList.zip englishPartner).drop 1024).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk17 : ((english.toList.zip englishPartner.drop 1088).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk17 : (((english.toList.zip englishPartner).drop 1088).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk18 : ((english.toList.zip englishPartner.drop 1152).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk18 : (((english.toList.zip englishPartner).drop 1152).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk19 : ((english.toList.zip englishPartner.drop 1216).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk19 : (((english.toList.zip englishPartner).drop 1216).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk20 : ((english.toList.zip englishPartner.drop 1280).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk20 : (((english.toList.zip englishPartner).drop 1280).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk21 : ((english.toList.zip englishPartner.drop 1344).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk21 : (((english.toList.zip englishPartner).drop 1344).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk22 : ((english.toList.zip englishPartner.drop 1408).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk22 : (((english.toList.zip englishPartner).drop 1408).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk23 : ((english.toList.zip englishPartner.drop 1472).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk23 : (((english.toList.zip englishPartner).drop 1472).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk24 : ((english.toList.zip englishPartner.drop 1536).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk24 : (((english.toList.zip englishPartner).drop 1536).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk25 : ((english.toList.zip englishPartner.drop 1600).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
+theorem englishPartnerChunk25 : (((english.toList.zip englishPartner).drop 1600).take 64).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true := by decide +kernel
 
-theorem englishPartnerChunk_checked : english.toList.zip englishPartner.all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true :=
+theorem englishPartnerChunk_checked : (english.toList.zip englishPartner).all ((witnessed french.toList CanadianLaw.CriminalCode.sameShape (fun p => englishOnly.contains p.key))) = true :=
   all_of_take_drop englishPartnerChunk00 (all_of_take_drop englishPartnerChunk01 (all_of_take_drop englishPartnerChunk02 (all_of_take_drop englishPartnerChunk03 (all_of_take_drop englishPartnerChunk04 (all_of_take_drop englishPartnerChunk05 (all_of_take_drop englishPartnerChunk06 (all_of_take_drop englishPartnerChunk07 (all_of_take_drop englishPartnerChunk08 (all_of_take_drop englishPartnerChunk09 (all_of_take_drop englishPartnerChunk10 (all_of_take_drop englishPartnerChunk11 (all_of_take_drop englishPartnerChunk12 (all_of_take_drop englishPartnerChunk13 (all_of_take_drop englishPartnerChunk14 (all_of_take_drop englishPartnerChunk15 (all_of_take_drop englishPartnerChunk16 (all_of_take_drop englishPartnerChunk17 (all_of_take_drop englishPartnerChunk18 (all_of_take_drop englishPartnerChunk19 (all_of_take_drop englishPartnerChunk20 (all_of_take_drop englishPartnerChunk21 (all_of_take_drop englishPartnerChunk22 (all_of_take_drop englishPartnerChunk23 (all_of_take_drop englishPartnerChunk24 (all_of_take_drop englishPartnerChunk25 (by rfl))))))))))))))))))))))))))
 
-theorem frenchPartnerChunk00 : (french.toList.zip frenchPartner.take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk00 : ((french.toList.zip frenchPartner).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk01 : ((french.toList.zip frenchPartner.drop 64).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk01 : (((french.toList.zip frenchPartner).drop 64).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk02 : ((french.toList.zip frenchPartner.drop 128).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk02 : (((french.toList.zip frenchPartner).drop 128).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk03 : ((french.toList.zip frenchPartner.drop 192).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk03 : (((french.toList.zip frenchPartner).drop 192).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk04 : ((french.toList.zip frenchPartner.drop 256).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk04 : (((french.toList.zip frenchPartner).drop 256).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk05 : ((french.toList.zip frenchPartner.drop 320).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk05 : (((french.toList.zip frenchPartner).drop 320).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk06 : ((french.toList.zip frenchPartner.drop 384).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk06 : (((french.toList.zip frenchPartner).drop 384).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk07 : ((french.toList.zip frenchPartner.drop 448).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk07 : (((french.toList.zip frenchPartner).drop 448).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk08 : ((french.toList.zip frenchPartner.drop 512).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk08 : (((french.toList.zip frenchPartner).drop 512).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk09 : ((french.toList.zip frenchPartner.drop 576).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk09 : (((french.toList.zip frenchPartner).drop 576).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk10 : ((french.toList.zip frenchPartner.drop 640).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk10 : (((french.toList.zip frenchPartner).drop 640).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk11 : ((french.toList.zip frenchPartner.drop 704).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk11 : (((french.toList.zip frenchPartner).drop 704).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk12 : ((french.toList.zip frenchPartner.drop 768).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk12 : (((french.toList.zip frenchPartner).drop 768).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk13 : ((french.toList.zip frenchPartner.drop 832).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk13 : (((french.toList.zip frenchPartner).drop 832).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk14 : ((french.toList.zip frenchPartner.drop 896).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk14 : (((french.toList.zip frenchPartner).drop 896).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk15 : ((french.toList.zip frenchPartner.drop 960).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk15 : (((french.toList.zip frenchPartner).drop 960).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk16 : ((french.toList.zip frenchPartner.drop 1024).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk16 : (((french.toList.zip frenchPartner).drop 1024).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk17 : ((french.toList.zip frenchPartner.drop 1088).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk17 : (((french.toList.zip frenchPartner).drop 1088).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk18 : ((french.toList.zip frenchPartner.drop 1152).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk18 : (((french.toList.zip frenchPartner).drop 1152).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk19 : ((french.toList.zip frenchPartner.drop 1216).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk19 : (((french.toList.zip frenchPartner).drop 1216).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk20 : ((french.toList.zip frenchPartner.drop 1280).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk20 : (((french.toList.zip frenchPartner).drop 1280).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk21 : ((french.toList.zip frenchPartner.drop 1344).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk21 : (((french.toList.zip frenchPartner).drop 1344).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk22 : ((french.toList.zip frenchPartner.drop 1408).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk22 : (((french.toList.zip frenchPartner).drop 1408).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk23 : ((french.toList.zip frenchPartner.drop 1472).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk23 : (((french.toList.zip frenchPartner).drop 1472).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk24 : ((french.toList.zip frenchPartner.drop 1536).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
+theorem frenchPartnerChunk24 : (((french.toList.zip frenchPartner).drop 1536).take 64).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true := by decide +kernel
 
-theorem frenchPartnerChunk_checked : french.toList.zip frenchPartner.all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true :=
+theorem frenchPartnerChunk_checked : (french.toList.zip frenchPartner).all ((witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key))) = true :=
   all_of_take_drop frenchPartnerChunk00 (all_of_take_drop frenchPartnerChunk01 (all_of_take_drop frenchPartnerChunk02 (all_of_take_drop frenchPartnerChunk03 (all_of_take_drop frenchPartnerChunk04 (all_of_take_drop frenchPartnerChunk05 (all_of_take_drop frenchPartnerChunk06 (all_of_take_drop frenchPartnerChunk07 (all_of_take_drop frenchPartnerChunk08 (all_of_take_drop frenchPartnerChunk09 (all_of_take_drop frenchPartnerChunk10 (all_of_take_drop frenchPartnerChunk11 (all_of_take_drop frenchPartnerChunk12 (all_of_take_drop frenchPartnerChunk13 (all_of_take_drop frenchPartnerChunk14 (all_of_take_drop frenchPartnerChunk15 (all_of_take_drop frenchPartnerChunk16 (all_of_take_drop frenchPartnerChunk17 (all_of_take_drop frenchPartnerChunk18 (all_of_take_drop frenchPartnerChunk19 (all_of_take_drop frenchPartnerChunk20 (all_of_take_drop frenchPartnerChunk21 (all_of_take_drop frenchPartnerChunk22 (all_of_take_drop frenchPartnerChunk23 (all_of_take_drop frenchPartnerChunk24 (by rfl)))))))))))))))))))))))))
 
 theorem frenchNoEnglishOnly00 : (french.toList.take 64).all ((fun q => englishOnly.all (fun k => q.key != k))) = true := by decide +kernel
@@ -236,6 +236,630 @@ theorem englishNoFrenchOnly25 : ((english.toList.drop 1600).take 64).all ((fun q
 theorem englishNoFrenchOnly_checked : english.toList.all ((fun q => frenchOnly.all (fun k => q.key != k))) = true :=
   all_of_take_drop englishNoFrenchOnly00 (all_of_take_drop englishNoFrenchOnly01 (all_of_take_drop englishNoFrenchOnly02 (all_of_take_drop englishNoFrenchOnly03 (all_of_take_drop englishNoFrenchOnly04 (all_of_take_drop englishNoFrenchOnly05 (all_of_take_drop englishNoFrenchOnly06 (all_of_take_drop englishNoFrenchOnly07 (all_of_take_drop englishNoFrenchOnly08 (all_of_take_drop englishNoFrenchOnly09 (all_of_take_drop englishNoFrenchOnly10 (all_of_take_drop englishNoFrenchOnly11 (all_of_take_drop englishNoFrenchOnly12 (all_of_take_drop englishNoFrenchOnly13 (all_of_take_drop englishNoFrenchOnly14 (all_of_take_drop englishNoFrenchOnly15 (all_of_take_drop englishNoFrenchOnly16 (all_of_take_drop englishNoFrenchOnly17 (all_of_take_drop englishNoFrenchOnly18 (all_of_take_drop englishNoFrenchOnly19 (all_of_take_drop englishNoFrenchOnly20 (all_of_take_drop englishNoFrenchOnly21 (all_of_take_drop englishNoFrenchOnly22 (all_of_take_drop englishNoFrenchOnly23 (all_of_take_drop englishNoFrenchOnly24 (all_of_take_drop englishNoFrenchOnly25 (by rfl))))))))))))))))))))))))))
 
+theorem englishInverse00 : (((List.range englishPartner.length).zip englishPartner).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse01 : ((((List.range englishPartner.length).zip englishPartner).drop 16).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse02 : ((((List.range englishPartner.length).zip englishPartner).drop 32).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse03 : ((((List.range englishPartner.length).zip englishPartner).drop 48).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse04 : ((((List.range englishPartner.length).zip englishPartner).drop 64).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse05 : ((((List.range englishPartner.length).zip englishPartner).drop 80).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse06 : ((((List.range englishPartner.length).zip englishPartner).drop 96).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse07 : ((((List.range englishPartner.length).zip englishPartner).drop 112).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse08 : ((((List.range englishPartner.length).zip englishPartner).drop 128).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse09 : ((((List.range englishPartner.length).zip englishPartner).drop 144).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse10 : ((((List.range englishPartner.length).zip englishPartner).drop 160).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse11 : ((((List.range englishPartner.length).zip englishPartner).drop 176).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse12 : ((((List.range englishPartner.length).zip englishPartner).drop 192).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse13 : ((((List.range englishPartner.length).zip englishPartner).drop 208).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse14 : ((((List.range englishPartner.length).zip englishPartner).drop 224).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse15 : ((((List.range englishPartner.length).zip englishPartner).drop 240).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse16 : ((((List.range englishPartner.length).zip englishPartner).drop 256).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse17 : ((((List.range englishPartner.length).zip englishPartner).drop 272).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse18 : ((((List.range englishPartner.length).zip englishPartner).drop 288).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse19 : ((((List.range englishPartner.length).zip englishPartner).drop 304).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse20 : ((((List.range englishPartner.length).zip englishPartner).drop 320).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse21 : ((((List.range englishPartner.length).zip englishPartner).drop 336).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse22 : ((((List.range englishPartner.length).zip englishPartner).drop 352).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse23 : ((((List.range englishPartner.length).zip englishPartner).drop 368).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse24 : ((((List.range englishPartner.length).zip englishPartner).drop 384).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse25 : ((((List.range englishPartner.length).zip englishPartner).drop 400).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse26 : ((((List.range englishPartner.length).zip englishPartner).drop 416).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse27 : ((((List.range englishPartner.length).zip englishPartner).drop 432).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse28 : ((((List.range englishPartner.length).zip englishPartner).drop 448).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse29 : ((((List.range englishPartner.length).zip englishPartner).drop 464).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse30 : ((((List.range englishPartner.length).zip englishPartner).drop 480).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse31 : ((((List.range englishPartner.length).zip englishPartner).drop 496).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse32 : ((((List.range englishPartner.length).zip englishPartner).drop 512).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse33 : ((((List.range englishPartner.length).zip englishPartner).drop 528).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse34 : ((((List.range englishPartner.length).zip englishPartner).drop 544).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse35 : ((((List.range englishPartner.length).zip englishPartner).drop 560).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse36 : ((((List.range englishPartner.length).zip englishPartner).drop 576).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse37 : ((((List.range englishPartner.length).zip englishPartner).drop 592).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse38 : ((((List.range englishPartner.length).zip englishPartner).drop 608).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse39 : ((((List.range englishPartner.length).zip englishPartner).drop 624).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse40 : ((((List.range englishPartner.length).zip englishPartner).drop 640).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse41 : ((((List.range englishPartner.length).zip englishPartner).drop 656).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse42 : ((((List.range englishPartner.length).zip englishPartner).drop 672).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse43 : ((((List.range englishPartner.length).zip englishPartner).drop 688).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse44 : ((((List.range englishPartner.length).zip englishPartner).drop 704).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse45 : ((((List.range englishPartner.length).zip englishPartner).drop 720).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse46 : ((((List.range englishPartner.length).zip englishPartner).drop 736).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse47 : ((((List.range englishPartner.length).zip englishPartner).drop 752).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse48 : ((((List.range englishPartner.length).zip englishPartner).drop 768).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse49 : ((((List.range englishPartner.length).zip englishPartner).drop 784).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse50 : ((((List.range englishPartner.length).zip englishPartner).drop 800).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse51 : ((((List.range englishPartner.length).zip englishPartner).drop 816).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse52 : ((((List.range englishPartner.length).zip englishPartner).drop 832).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse53 : ((((List.range englishPartner.length).zip englishPartner).drop 848).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse54 : ((((List.range englishPartner.length).zip englishPartner).drop 864).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse55 : ((((List.range englishPartner.length).zip englishPartner).drop 880).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse56 : ((((List.range englishPartner.length).zip englishPartner).drop 896).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse57 : ((((List.range englishPartner.length).zip englishPartner).drop 912).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse58 : ((((List.range englishPartner.length).zip englishPartner).drop 928).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse59 : ((((List.range englishPartner.length).zip englishPartner).drop 944).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse60 : ((((List.range englishPartner.length).zip englishPartner).drop 960).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse61 : ((((List.range englishPartner.length).zip englishPartner).drop 976).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse62 : ((((List.range englishPartner.length).zip englishPartner).drop 992).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse63 : ((((List.range englishPartner.length).zip englishPartner).drop 1008).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse64 : ((((List.range englishPartner.length).zip englishPartner).drop 1024).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse65 : ((((List.range englishPartner.length).zip englishPartner).drop 1040).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse66 : ((((List.range englishPartner.length).zip englishPartner).drop 1056).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse67 : ((((List.range englishPartner.length).zip englishPartner).drop 1072).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse68 : ((((List.range englishPartner.length).zip englishPartner).drop 1088).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse69 : ((((List.range englishPartner.length).zip englishPartner).drop 1104).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse70 : ((((List.range englishPartner.length).zip englishPartner).drop 1120).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse71 : ((((List.range englishPartner.length).zip englishPartner).drop 1136).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse72 : ((((List.range englishPartner.length).zip englishPartner).drop 1152).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse73 : ((((List.range englishPartner.length).zip englishPartner).drop 1168).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse74 : ((((List.range englishPartner.length).zip englishPartner).drop 1184).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse75 : ((((List.range englishPartner.length).zip englishPartner).drop 1200).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse76 : ((((List.range englishPartner.length).zip englishPartner).drop 1216).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse77 : ((((List.range englishPartner.length).zip englishPartner).drop 1232).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse78 : ((((List.range englishPartner.length).zip englishPartner).drop 1248).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse79 : ((((List.range englishPartner.length).zip englishPartner).drop 1264).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse80 : ((((List.range englishPartner.length).zip englishPartner).drop 1280).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse81 : ((((List.range englishPartner.length).zip englishPartner).drop 1296).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse82 : ((((List.range englishPartner.length).zip englishPartner).drop 1312).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse83 : ((((List.range englishPartner.length).zip englishPartner).drop 1328).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse84 : ((((List.range englishPartner.length).zip englishPartner).drop 1344).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse85 : ((((List.range englishPartner.length).zip englishPartner).drop 1360).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse86 : ((((List.range englishPartner.length).zip englishPartner).drop 1376).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse87 : ((((List.range englishPartner.length).zip englishPartner).drop 1392).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse88 : ((((List.range englishPartner.length).zip englishPartner).drop 1408).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse89 : ((((List.range englishPartner.length).zip englishPartner).drop 1424).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse90 : ((((List.range englishPartner.length).zip englishPartner).drop 1440).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse91 : ((((List.range englishPartner.length).zip englishPartner).drop 1456).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse92 : ((((List.range englishPartner.length).zip englishPartner).drop 1472).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse93 : ((((List.range englishPartner.length).zip englishPartner).drop 1488).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse94 : ((((List.range englishPartner.length).zip englishPartner).drop 1504).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse95 : ((((List.range englishPartner.length).zip englishPartner).drop 1520).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse96 : ((((List.range englishPartner.length).zip englishPartner).drop 1536).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse97 : ((((List.range englishPartner.length).zip englishPartner).drop 1552).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse98 : ((((List.range englishPartner.length).zip englishPartner).drop 1568).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse99 : ((((List.range englishPartner.length).zip englishPartner).drop 1584).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse100 : ((((List.range englishPartner.length).zip englishPartner).drop 1600).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse101 : ((((List.range englishPartner.length).zip englishPartner).drop 1616).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse102 : ((((List.range englishPartner.length).zip englishPartner).drop 1632).take 16).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem englishInverse_checked : ((List.range englishPartner.length).zip englishPartner).all ((fun e => match e.2 with | some j => frenchPartner[j]? == some (some e.1) | none => true)) = true :=
+  all_of_take_drop englishInverse00 (all_of_take_drop englishInverse01 (all_of_take_drop englishInverse02 (all_of_take_drop englishInverse03 (all_of_take_drop englishInverse04 (all_of_take_drop englishInverse05 (all_of_take_drop englishInverse06 (all_of_take_drop englishInverse07 (all_of_take_drop englishInverse08 (all_of_take_drop englishInverse09 (all_of_take_drop englishInverse10 (all_of_take_drop englishInverse11 (all_of_take_drop englishInverse12 (all_of_take_drop englishInverse13 (all_of_take_drop englishInverse14 (all_of_take_drop englishInverse15 (all_of_take_drop englishInverse16 (all_of_take_drop englishInverse17 (all_of_take_drop englishInverse18 (all_of_take_drop englishInverse19 (all_of_take_drop englishInverse20 (all_of_take_drop englishInverse21 (all_of_take_drop englishInverse22 (all_of_take_drop englishInverse23 (all_of_take_drop englishInverse24 (all_of_take_drop englishInverse25 (all_of_take_drop englishInverse26 (all_of_take_drop englishInverse27 (all_of_take_drop englishInverse28 (all_of_take_drop englishInverse29 (all_of_take_drop englishInverse30 (all_of_take_drop englishInverse31 (all_of_take_drop englishInverse32 (all_of_take_drop englishInverse33 (all_of_take_drop englishInverse34 (all_of_take_drop englishInverse35 (all_of_take_drop englishInverse36 (all_of_take_drop englishInverse37 (all_of_take_drop englishInverse38 (all_of_take_drop englishInverse39 (all_of_take_drop englishInverse40 (all_of_take_drop englishInverse41 (all_of_take_drop englishInverse42 (all_of_take_drop englishInverse43 (all_of_take_drop englishInverse44 (all_of_take_drop englishInverse45 (all_of_take_drop englishInverse46 (all_of_take_drop englishInverse47 (all_of_take_drop englishInverse48 (all_of_take_drop englishInverse49 (all_of_take_drop englishInverse50 (all_of_take_drop englishInverse51 (all_of_take_drop englishInverse52 (all_of_take_drop englishInverse53 (all_of_take_drop englishInverse54 (all_of_take_drop englishInverse55 (all_of_take_drop englishInverse56 (all_of_take_drop englishInverse57 (all_of_take_drop englishInverse58 (all_of_take_drop englishInverse59 (all_of_take_drop englishInverse60 (all_of_take_drop englishInverse61 (all_of_take_drop englishInverse62 (all_of_take_drop englishInverse63 (all_of_take_drop englishInverse64 (all_of_take_drop englishInverse65 (all_of_take_drop englishInverse66 (all_of_take_drop englishInverse67 (all_of_take_drop englishInverse68 (all_of_take_drop englishInverse69 (all_of_take_drop englishInverse70 (all_of_take_drop englishInverse71 (all_of_take_drop englishInverse72 (all_of_take_drop englishInverse73 (all_of_take_drop englishInverse74 (all_of_take_drop englishInverse75 (all_of_take_drop englishInverse76 (all_of_take_drop englishInverse77 (all_of_take_drop englishInverse78 (all_of_take_drop englishInverse79 (all_of_take_drop englishInverse80 (all_of_take_drop englishInverse81 (all_of_take_drop englishInverse82 (all_of_take_drop englishInverse83 (all_of_take_drop englishInverse84 (all_of_take_drop englishInverse85 (all_of_take_drop englishInverse86 (all_of_take_drop englishInverse87 (all_of_take_drop englishInverse88 (all_of_take_drop englishInverse89 (all_of_take_drop englishInverse90 (all_of_take_drop englishInverse91 (all_of_take_drop englishInverse92 (all_of_take_drop englishInverse93 (all_of_take_drop englishInverse94 (all_of_take_drop englishInverse95 (all_of_take_drop englishInverse96 (all_of_take_drop englishInverse97 (all_of_take_drop englishInverse98 (all_of_take_drop englishInverse99 (all_of_take_drop englishInverse100 (all_of_take_drop englishInverse101 (all_of_take_drop englishInverse102 (by rfl)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+
+theorem frenchInverse00 : (((List.range frenchPartner.length).zip frenchPartner).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse01 : ((((List.range frenchPartner.length).zip frenchPartner).drop 16).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse02 : ((((List.range frenchPartner.length).zip frenchPartner).drop 32).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse03 : ((((List.range frenchPartner.length).zip frenchPartner).drop 48).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse04 : ((((List.range frenchPartner.length).zip frenchPartner).drop 64).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse05 : ((((List.range frenchPartner.length).zip frenchPartner).drop 80).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse06 : ((((List.range frenchPartner.length).zip frenchPartner).drop 96).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse07 : ((((List.range frenchPartner.length).zip frenchPartner).drop 112).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse08 : ((((List.range frenchPartner.length).zip frenchPartner).drop 128).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse09 : ((((List.range frenchPartner.length).zip frenchPartner).drop 144).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse10 : ((((List.range frenchPartner.length).zip frenchPartner).drop 160).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse11 : ((((List.range frenchPartner.length).zip frenchPartner).drop 176).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse12 : ((((List.range frenchPartner.length).zip frenchPartner).drop 192).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse13 : ((((List.range frenchPartner.length).zip frenchPartner).drop 208).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse14 : ((((List.range frenchPartner.length).zip frenchPartner).drop 224).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse15 : ((((List.range frenchPartner.length).zip frenchPartner).drop 240).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse16 : ((((List.range frenchPartner.length).zip frenchPartner).drop 256).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse17 : ((((List.range frenchPartner.length).zip frenchPartner).drop 272).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse18 : ((((List.range frenchPartner.length).zip frenchPartner).drop 288).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse19 : ((((List.range frenchPartner.length).zip frenchPartner).drop 304).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse20 : ((((List.range frenchPartner.length).zip frenchPartner).drop 320).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse21 : ((((List.range frenchPartner.length).zip frenchPartner).drop 336).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse22 : ((((List.range frenchPartner.length).zip frenchPartner).drop 352).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse23 : ((((List.range frenchPartner.length).zip frenchPartner).drop 368).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse24 : ((((List.range frenchPartner.length).zip frenchPartner).drop 384).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse25 : ((((List.range frenchPartner.length).zip frenchPartner).drop 400).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse26 : ((((List.range frenchPartner.length).zip frenchPartner).drop 416).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse27 : ((((List.range frenchPartner.length).zip frenchPartner).drop 432).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse28 : ((((List.range frenchPartner.length).zip frenchPartner).drop 448).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse29 : ((((List.range frenchPartner.length).zip frenchPartner).drop 464).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse30 : ((((List.range frenchPartner.length).zip frenchPartner).drop 480).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse31 : ((((List.range frenchPartner.length).zip frenchPartner).drop 496).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse32 : ((((List.range frenchPartner.length).zip frenchPartner).drop 512).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse33 : ((((List.range frenchPartner.length).zip frenchPartner).drop 528).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse34 : ((((List.range frenchPartner.length).zip frenchPartner).drop 544).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse35 : ((((List.range frenchPartner.length).zip frenchPartner).drop 560).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse36 : ((((List.range frenchPartner.length).zip frenchPartner).drop 576).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse37 : ((((List.range frenchPartner.length).zip frenchPartner).drop 592).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse38 : ((((List.range frenchPartner.length).zip frenchPartner).drop 608).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse39 : ((((List.range frenchPartner.length).zip frenchPartner).drop 624).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse40 : ((((List.range frenchPartner.length).zip frenchPartner).drop 640).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse41 : ((((List.range frenchPartner.length).zip frenchPartner).drop 656).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse42 : ((((List.range frenchPartner.length).zip frenchPartner).drop 672).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse43 : ((((List.range frenchPartner.length).zip frenchPartner).drop 688).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse44 : ((((List.range frenchPartner.length).zip frenchPartner).drop 704).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse45 : ((((List.range frenchPartner.length).zip frenchPartner).drop 720).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse46 : ((((List.range frenchPartner.length).zip frenchPartner).drop 736).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse47 : ((((List.range frenchPartner.length).zip frenchPartner).drop 752).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse48 : ((((List.range frenchPartner.length).zip frenchPartner).drop 768).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse49 : ((((List.range frenchPartner.length).zip frenchPartner).drop 784).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse50 : ((((List.range frenchPartner.length).zip frenchPartner).drop 800).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse51 : ((((List.range frenchPartner.length).zip frenchPartner).drop 816).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse52 : ((((List.range frenchPartner.length).zip frenchPartner).drop 832).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse53 : ((((List.range frenchPartner.length).zip frenchPartner).drop 848).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse54 : ((((List.range frenchPartner.length).zip frenchPartner).drop 864).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse55 : ((((List.range frenchPartner.length).zip frenchPartner).drop 880).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse56 : ((((List.range frenchPartner.length).zip frenchPartner).drop 896).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse57 : ((((List.range frenchPartner.length).zip frenchPartner).drop 912).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse58 : ((((List.range frenchPartner.length).zip frenchPartner).drop 928).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse59 : ((((List.range frenchPartner.length).zip frenchPartner).drop 944).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse60 : ((((List.range frenchPartner.length).zip frenchPartner).drop 960).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse61 : ((((List.range frenchPartner.length).zip frenchPartner).drop 976).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse62 : ((((List.range frenchPartner.length).zip frenchPartner).drop 992).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse63 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1008).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse64 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1024).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse65 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1040).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse66 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1056).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse67 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1072).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse68 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1088).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse69 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1104).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse70 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1120).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse71 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1136).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse72 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1152).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse73 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1168).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse74 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1184).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse75 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1200).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse76 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1216).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse77 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1232).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse78 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1248).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse79 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1264).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse80 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1280).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse81 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1296).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse82 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1312).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse83 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1328).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse84 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1344).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse85 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1360).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse86 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1376).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse87 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1392).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse88 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1408).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse89 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1424).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse90 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1440).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse91 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1456).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse92 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1472).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse93 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1488).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse94 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1504).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse95 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1520).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse96 : ((((List.range frenchPartner.length).zip frenchPartner).drop 1536).take 16).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true := by decide +kernel
+
+theorem frenchInverse_checked : ((List.range frenchPartner.length).zip frenchPartner).all ((fun e => match e.2 with | some i => englishPartner[i]? == some (some e.1) | none => true)) = true :=
+  all_of_take_drop frenchInverse00 (all_of_take_drop frenchInverse01 (all_of_take_drop frenchInverse02 (all_of_take_drop frenchInverse03 (all_of_take_drop frenchInverse04 (all_of_take_drop frenchInverse05 (all_of_take_drop frenchInverse06 (all_of_take_drop frenchInverse07 (all_of_take_drop frenchInverse08 (all_of_take_drop frenchInverse09 (all_of_take_drop frenchInverse10 (all_of_take_drop frenchInverse11 (all_of_take_drop frenchInverse12 (all_of_take_drop frenchInverse13 (all_of_take_drop frenchInverse14 (all_of_take_drop frenchInverse15 (all_of_take_drop frenchInverse16 (all_of_take_drop frenchInverse17 (all_of_take_drop frenchInverse18 (all_of_take_drop frenchInverse19 (all_of_take_drop frenchInverse20 (all_of_take_drop frenchInverse21 (all_of_take_drop frenchInverse22 (all_of_take_drop frenchInverse23 (all_of_take_drop frenchInverse24 (all_of_take_drop frenchInverse25 (all_of_take_drop frenchInverse26 (all_of_take_drop frenchInverse27 (all_of_take_drop frenchInverse28 (all_of_take_drop frenchInverse29 (all_of_take_drop frenchInverse30 (all_of_take_drop frenchInverse31 (all_of_take_drop frenchInverse32 (all_of_take_drop frenchInverse33 (all_of_take_drop frenchInverse34 (all_of_take_drop frenchInverse35 (all_of_take_drop frenchInverse36 (all_of_take_drop frenchInverse37 (all_of_take_drop frenchInverse38 (all_of_take_drop frenchInverse39 (all_of_take_drop frenchInverse40 (all_of_take_drop frenchInverse41 (all_of_take_drop frenchInverse42 (all_of_take_drop frenchInverse43 (all_of_take_drop frenchInverse44 (all_of_take_drop frenchInverse45 (all_of_take_drop frenchInverse46 (all_of_take_drop frenchInverse47 (all_of_take_drop frenchInverse48 (all_of_take_drop frenchInverse49 (all_of_take_drop frenchInverse50 (all_of_take_drop frenchInverse51 (all_of_take_drop frenchInverse52 (all_of_take_drop frenchInverse53 (all_of_take_drop frenchInverse54 (all_of_take_drop frenchInverse55 (all_of_take_drop frenchInverse56 (all_of_take_drop frenchInverse57 (all_of_take_drop frenchInverse58 (all_of_take_drop frenchInverse59 (all_of_take_drop frenchInverse60 (all_of_take_drop frenchInverse61 (all_of_take_drop frenchInverse62 (all_of_take_drop frenchInverse63 (all_of_take_drop frenchInverse64 (all_of_take_drop frenchInverse65 (all_of_take_drop frenchInverse66 (all_of_take_drop frenchInverse67 (all_of_take_drop frenchInverse68 (all_of_take_drop frenchInverse69 (all_of_take_drop frenchInverse70 (all_of_take_drop frenchInverse71 (all_of_take_drop frenchInverse72 (all_of_take_drop frenchInverse73 (all_of_take_drop frenchInverse74 (all_of_take_drop frenchInverse75 (all_of_take_drop frenchInverse76 (all_of_take_drop frenchInverse77 (all_of_take_drop frenchInverse78 (all_of_take_drop frenchInverse79 (all_of_take_drop frenchInverse80 (all_of_take_drop frenchInverse81 (all_of_take_drop frenchInverse82 (all_of_take_drop frenchInverse83 (all_of_take_drop frenchInverse84 (all_of_take_drop frenchInverse85 (all_of_take_drop frenchInverse86 (all_of_take_drop frenchInverse87 (all_of_take_drop frenchInverse88 (all_of_take_drop frenchInverse89 (all_of_take_drop frenchInverse90 (all_of_take_drop frenchInverse91 (all_of_take_drop frenchInverse92 (all_of_take_drop frenchInverse93 (all_of_take_drop frenchInverse94 (all_of_take_drop frenchInverse95 (all_of_take_drop frenchInverse96 (by rfl)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+
+theorem englishUnpaired00 : ((english.toList.zip englishPartner).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem englishUnpaired01 : (((english.toList.zip englishPartner).drop 64).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/53/continued", "CriminalCode/56/continued", "CriminalCode/57/1/continued", "CriminalCode/57/7/continued"] := by decide +kernel
+
+theorem englishUnpaired02 : (((english.toList.zip englishPartner).drop 128).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/61/continued", "CriminalCode/67/a", "CriminalCode/67/b", "CriminalCode/67/c", "CriminalCode/67/continued"] := by decide +kernel
+
+theorem englishUnpaired03 : (((english.toList.zip englishPartner).drop 192).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/76/continued", "CriminalCode/77/continued", "CriminalCode/78/1/continued"] := by decide +kernel
+
+theorem englishUnpaired04 : (((english.toList.zip englishPartner).drop 256).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/78.1/2/continued", "CriminalCode/83/1/continued"] := by decide +kernel
+
+theorem englishUnpaired05 : (((english.toList.zip englishPartner).drop 320).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem englishUnpaired06 : (((english.toList.zip englishPartner).drop 384).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem englishUnpaired07 : (((english.toList.zip englishPartner).drop 448).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem englishUnpaired08 : (((english.toList.zip englishPartner).drop 512).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem englishUnpaired09 : (((english.toList.zip englishPartner).drop 576).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/83.18/3/c/i", "CriminalCode/83.18/3/c/ii", "CriminalCode/83.18/3/e/i", "CriminalCode/83.18/3/e/ii"] := by decide +kernel
+
+theorem englishUnpaired10 : (((english.toList.zip englishPartner).drop 640).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem englishUnpaired11 : (((english.toList.zip englishPartner).drop 704).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/83.3/4/a/i", "CriminalCode/83.3/4/a/ii", "CriminalCode/83.3/5/a", "CriminalCode/83.3/5/b", "CriminalCode/83.3/11/a", "CriminalCode/83.3/11/b"] := by decide +kernel
+
+theorem englishUnpaired12 : (((english.toList.zip englishPartner).drop 768).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/84/1/def/antique-firearm/a", "CriminalCode/84/1/def/antique-firearm/b", "CriminalCode/84/1/def/prescribed", "CriminalCode/84/1/def/prohibited-firearm/a/i", "CriminalCode/84/1/def/prohibited-firearm/a/ii", "CriminalCode/84/1/def/prohibited-firearm/a/continued", "CriminalCode/84/1/def/prohibited-firearm/b/i"] := by decide +kernel
+
+theorem englishUnpaired13 : (((english.toList.zip englishPartner).drop 832).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/84/1/def/prohibited-firearm/b/ii", "CriminalCode/84/1/def/restricted-firearm/b/i", "CriminalCode/84/1/def/restricted-firearm/b/ii", "CriminalCode/84/1/def/restricted-firearm/b/iii", "CriminalCode/84/3/b/i", "CriminalCode/84/3/b/ii", "CriminalCode/84/3/c/i", "CriminalCode/84/3/c/ii", "CriminalCode/84/3/d/i", "CriminalCode/84/3/d/ii", "CriminalCode/84/4/b/i", "CriminalCode/84/4/b/ii"] := by decide +kernel
+
+theorem englishUnpaired14 : (((english.toList.zip englishPartner).drop 896).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/85/2/continued", "CriminalCode/91/4/b/i", "CriminalCode/91/4/b/ii", "CriminalCode/92/4/b/i", "CriminalCode/92/4/b/ii"] := by decide +kernel
+
+theorem englishUnpaired15 : (((english.toList.zip englishPartner).drop 960).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/94/1/a/i/A", "CriminalCode/94/1/a/i/B", "CriminalCode/94/1/a/ii/A", "CriminalCode/94/1/a/ii/B", "CriminalCode/94/1/b/ii/A", "CriminalCode/94/1/b/ii/B", "CriminalCode/99/1/a", "CriminalCode/99/1/b", "CriminalCode/99/1/continued"] := by decide +kernel
+
+theorem englishUnpaired16 : (((english.toList.zip englishPartner).drop 1024).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/100/1/a", "CriminalCode/100/1/b", "CriminalCode/100/1/continued", "CriminalCode/103/1/continued", "CriminalCode/104/1/continued"] := by decide +kernel
+
+theorem englishUnpaired17 : (((english.toList.zip englishPartner).drop 1088).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/106/1/a", "CriminalCode/106/1/b", "CriminalCode/106/1/continued", "CriminalCode/109/1/continued", "CriminalCode/109/2/a/i", "CriminalCode/109/2/a/ii", "CriminalCode/110/1/continued"] := by decide +kernel
+
+theorem englishUnpaired18 : (((english.toList.zip englishPartner).drop 1152).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/110.1/7/a", "CriminalCode/110.1/7/b", "CriminalCode/113/1/continued"] := by decide +kernel
+
+theorem englishUnpaired19 : (((english.toList.zip englishPartner).drop 1216).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/117/continued", "CriminalCode/117.0101/8/a", "CriminalCode/117.0101/8/b"] := by decide +kernel
+
+theorem englishUnpaired20 : (((english.toList.zip englishPartner).drop 1280).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/117.011/1/a", "CriminalCode/117.011/1/b", "CriminalCode/117.02/1/a", "CriminalCode/117.02/1/b", "CriminalCode/117.02/1/continued", "CriminalCode/117.03/1/a", "CriminalCode/117.03/1/b", "CriminalCode/117.03/1/continued", "CriminalCode/117.03/2/a", "CriminalCode/117.03/2/b", "CriminalCode/117.03/2/continued", "CriminalCode/117.04/3/a", "CriminalCode/117.04/3/b"] := by decide +kernel
+
+theorem englishUnpaired21 : (((english.toList.zip englishPartner).drop 1344).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = ["CriminalCode/117.07/2/e/i", "CriminalCode/117.07/2/e/ii", "CriminalCode/117.08/continued"] := by decide +kernel
+
+theorem englishUnpaired22 : (((english.toList.zip englishPartner).drop 1408).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem englishUnpaired23 : (((english.toList.zip englishPartner).drop 1472).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem englishUnpaired24 : (((english.toList.zip englishPartner).drop 1536).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem englishUnpaired25 : (((english.toList.zip englishPartner).drop 1600).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem englishPairSplit00 : (english.toList.zip englishPartner) = ((english.toList.zip englishPartner).take 64) ++ (english.toList.zip englishPartner).drop 64 := (List.take_append_drop _ _).symm
+
+theorem englishPairSplit01 : (english.toList.zip englishPartner).drop 64 = (((english.toList.zip englishPartner).drop 64).take 64) ++ (english.toList.zip englishPartner).drop 128 := tail_split _ 64 64
+
+theorem englishPairSplit02 : (english.toList.zip englishPartner).drop 128 = (((english.toList.zip englishPartner).drop 128).take 64) ++ (english.toList.zip englishPartner).drop 192 := tail_split _ 128 64
+
+theorem englishPairSplit03 : (english.toList.zip englishPartner).drop 192 = (((english.toList.zip englishPartner).drop 192).take 64) ++ (english.toList.zip englishPartner).drop 256 := tail_split _ 192 64
+
+theorem englishPairSplit04 : (english.toList.zip englishPartner).drop 256 = (((english.toList.zip englishPartner).drop 256).take 64) ++ (english.toList.zip englishPartner).drop 320 := tail_split _ 256 64
+
+theorem englishPairSplit05 : (english.toList.zip englishPartner).drop 320 = (((english.toList.zip englishPartner).drop 320).take 64) ++ (english.toList.zip englishPartner).drop 384 := tail_split _ 320 64
+
+theorem englishPairSplit06 : (english.toList.zip englishPartner).drop 384 = (((english.toList.zip englishPartner).drop 384).take 64) ++ (english.toList.zip englishPartner).drop 448 := tail_split _ 384 64
+
+theorem englishPairSplit07 : (english.toList.zip englishPartner).drop 448 = (((english.toList.zip englishPartner).drop 448).take 64) ++ (english.toList.zip englishPartner).drop 512 := tail_split _ 448 64
+
+theorem englishPairSplit08 : (english.toList.zip englishPartner).drop 512 = (((english.toList.zip englishPartner).drop 512).take 64) ++ (english.toList.zip englishPartner).drop 576 := tail_split _ 512 64
+
+theorem englishPairSplit09 : (english.toList.zip englishPartner).drop 576 = (((english.toList.zip englishPartner).drop 576).take 64) ++ (english.toList.zip englishPartner).drop 640 := tail_split _ 576 64
+
+theorem englishPairSplit10 : (english.toList.zip englishPartner).drop 640 = (((english.toList.zip englishPartner).drop 640).take 64) ++ (english.toList.zip englishPartner).drop 704 := tail_split _ 640 64
+
+theorem englishPairSplit11 : (english.toList.zip englishPartner).drop 704 = (((english.toList.zip englishPartner).drop 704).take 64) ++ (english.toList.zip englishPartner).drop 768 := tail_split _ 704 64
+
+theorem englishPairSplit12 : (english.toList.zip englishPartner).drop 768 = (((english.toList.zip englishPartner).drop 768).take 64) ++ (english.toList.zip englishPartner).drop 832 := tail_split _ 768 64
+
+theorem englishPairSplit13 : (english.toList.zip englishPartner).drop 832 = (((english.toList.zip englishPartner).drop 832).take 64) ++ (english.toList.zip englishPartner).drop 896 := tail_split _ 832 64
+
+theorem englishPairSplit14 : (english.toList.zip englishPartner).drop 896 = (((english.toList.zip englishPartner).drop 896).take 64) ++ (english.toList.zip englishPartner).drop 960 := tail_split _ 896 64
+
+theorem englishPairSplit15 : (english.toList.zip englishPartner).drop 960 = (((english.toList.zip englishPartner).drop 960).take 64) ++ (english.toList.zip englishPartner).drop 1024 := tail_split _ 960 64
+
+theorem englishPairSplit16 : (english.toList.zip englishPartner).drop 1024 = (((english.toList.zip englishPartner).drop 1024).take 64) ++ (english.toList.zip englishPartner).drop 1088 := tail_split _ 1024 64
+
+theorem englishPairSplit17 : (english.toList.zip englishPartner).drop 1088 = (((english.toList.zip englishPartner).drop 1088).take 64) ++ (english.toList.zip englishPartner).drop 1152 := tail_split _ 1088 64
+
+theorem englishPairSplit18 : (english.toList.zip englishPartner).drop 1152 = (((english.toList.zip englishPartner).drop 1152).take 64) ++ (english.toList.zip englishPartner).drop 1216 := tail_split _ 1152 64
+
+theorem englishPairSplit19 : (english.toList.zip englishPartner).drop 1216 = (((english.toList.zip englishPartner).drop 1216).take 64) ++ (english.toList.zip englishPartner).drop 1280 := tail_split _ 1216 64
+
+theorem englishPairSplit20 : (english.toList.zip englishPartner).drop 1280 = (((english.toList.zip englishPartner).drop 1280).take 64) ++ (english.toList.zip englishPartner).drop 1344 := tail_split _ 1280 64
+
+theorem englishPairSplit21 : (english.toList.zip englishPartner).drop 1344 = (((english.toList.zip englishPartner).drop 1344).take 64) ++ (english.toList.zip englishPartner).drop 1408 := tail_split _ 1344 64
+
+theorem englishPairSplit22 : (english.toList.zip englishPartner).drop 1408 = (((english.toList.zip englishPartner).drop 1408).take 64) ++ (english.toList.zip englishPartner).drop 1472 := tail_split _ 1408 64
+
+theorem englishPairSplit23 : (english.toList.zip englishPartner).drop 1472 = (((english.toList.zip englishPartner).drop 1472).take 64) ++ (english.toList.zip englishPartner).drop 1536 := tail_split _ 1472 64
+
+theorem englishPairSplit24 : (english.toList.zip englishPartner).drop 1536 = (((english.toList.zip englishPartner).drop 1536).take 64) ++ (english.toList.zip englishPartner).drop 1600 := tail_split _ 1536 64
+
+theorem englishPairSplit25 : (english.toList.zip englishPartner).drop 1600 = (((english.toList.zip englishPartner).drop 1600).take 64) ++ (english.toList.zip englishPartner).drop 1664 := tail_split _ 1600 64
+
+/-- The english nodes without a partner, in document order. -/
+theorem english_unpaired_list : (english.toList.zip englishPartner).filterMap (fun e => if e.2.isNone then some e.1.key else none) = englishOnly := by
+  rw [englishPairSplit00, englishPairSplit01, englishPairSplit02, englishPairSplit03, englishPairSplit04, englishPairSplit05, englishPairSplit06, englishPairSplit07, englishPairSplit08, englishPairSplit09, englishPairSplit10, englishPairSplit11, englishPairSplit12, englishPairSplit13, englishPairSplit14, englishPairSplit15, englishPairSplit16, englishPairSplit17, englishPairSplit18, englishPairSplit19, englishPairSplit20, englishPairSplit21, englishPairSplit22, englishPairSplit23, englishPairSplit24, englishPairSplit25]
+  simp only [List.filterMap_append]
+  rw [englishUnpaired00, englishUnpaired01, englishUnpaired02, englishUnpaired03, englishUnpaired04, englishUnpaired05, englishUnpaired06, englishUnpaired07, englishUnpaired08, englishUnpaired09, englishUnpaired10, englishUnpaired11, englishUnpaired12, englishUnpaired13, englishUnpaired14, englishUnpaired15, englishUnpaired16, englishUnpaired17, englishUnpaired18, englishUnpaired19, englishUnpaired20, englishUnpaired21, englishUnpaired22, englishUnpaired23, englishUnpaired24, englishUnpaired25]
+  rfl
+
+theorem frenchUnpaired00 : ((french.toList.zip frenchPartner).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired01 : (((french.toList.zip frenchPartner).drop 64).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired02 : (((french.toList.zip frenchPartner).drop 128).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired03 : (((french.toList.zip frenchPartner).drop 192).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired04 : (((french.toList.zip frenchPartner).drop 256).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired05 : (((french.toList.zip frenchPartner).drop 320).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired06 : (((french.toList.zip frenchPartner).drop 384).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired07 : (((french.toList.zip frenchPartner).drop 448).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired08 : (((french.toList.zip frenchPartner).drop 512).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired09 : (((french.toList.zip frenchPartner).drop 576).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired10 : (((french.toList.zip frenchPartner).drop 640).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired11 : (((french.toList.zip frenchPartner).drop 704).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired12 : (((french.toList.zip frenchPartner).drop 768).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired13 : (((french.toList.zip frenchPartner).drop 832).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired14 : (((french.toList.zip frenchPartner).drop 896).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired15 : (((french.toList.zip frenchPartner).drop 960).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired16 : (((french.toList.zip frenchPartner).drop 1024).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired17 : (((french.toList.zip frenchPartner).drop 1088).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired18 : (((french.toList.zip frenchPartner).drop 1152).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired19 : (((french.toList.zip frenchPartner).drop 1216).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired20 : (((french.toList.zip frenchPartner).drop 1280).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired21 : (((french.toList.zip frenchPartner).drop 1344).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired22 : (((french.toList.zip frenchPartner).drop 1408).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired23 : (((french.toList.zip frenchPartner).drop 1472).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchUnpaired24 : (((french.toList.zip frenchPartner).drop 1536).take 64).filterMap (fun e => if e.2.isNone then some e.1.key else none) = [] := by decide +kernel
+
+theorem frenchPairSplit00 : (french.toList.zip frenchPartner) = ((french.toList.zip frenchPartner).take 64) ++ (french.toList.zip frenchPartner).drop 64 := (List.take_append_drop _ _).symm
+
+theorem frenchPairSplit01 : (french.toList.zip frenchPartner).drop 64 = (((french.toList.zip frenchPartner).drop 64).take 64) ++ (french.toList.zip frenchPartner).drop 128 := tail_split _ 64 64
+
+theorem frenchPairSplit02 : (french.toList.zip frenchPartner).drop 128 = (((french.toList.zip frenchPartner).drop 128).take 64) ++ (french.toList.zip frenchPartner).drop 192 := tail_split _ 128 64
+
+theorem frenchPairSplit03 : (french.toList.zip frenchPartner).drop 192 = (((french.toList.zip frenchPartner).drop 192).take 64) ++ (french.toList.zip frenchPartner).drop 256 := tail_split _ 192 64
+
+theorem frenchPairSplit04 : (french.toList.zip frenchPartner).drop 256 = (((french.toList.zip frenchPartner).drop 256).take 64) ++ (french.toList.zip frenchPartner).drop 320 := tail_split _ 256 64
+
+theorem frenchPairSplit05 : (french.toList.zip frenchPartner).drop 320 = (((french.toList.zip frenchPartner).drop 320).take 64) ++ (french.toList.zip frenchPartner).drop 384 := tail_split _ 320 64
+
+theorem frenchPairSplit06 : (french.toList.zip frenchPartner).drop 384 = (((french.toList.zip frenchPartner).drop 384).take 64) ++ (french.toList.zip frenchPartner).drop 448 := tail_split _ 384 64
+
+theorem frenchPairSplit07 : (french.toList.zip frenchPartner).drop 448 = (((french.toList.zip frenchPartner).drop 448).take 64) ++ (french.toList.zip frenchPartner).drop 512 := tail_split _ 448 64
+
+theorem frenchPairSplit08 : (french.toList.zip frenchPartner).drop 512 = (((french.toList.zip frenchPartner).drop 512).take 64) ++ (french.toList.zip frenchPartner).drop 576 := tail_split _ 512 64
+
+theorem frenchPairSplit09 : (french.toList.zip frenchPartner).drop 576 = (((french.toList.zip frenchPartner).drop 576).take 64) ++ (french.toList.zip frenchPartner).drop 640 := tail_split _ 576 64
+
+theorem frenchPairSplit10 : (french.toList.zip frenchPartner).drop 640 = (((french.toList.zip frenchPartner).drop 640).take 64) ++ (french.toList.zip frenchPartner).drop 704 := tail_split _ 640 64
+
+theorem frenchPairSplit11 : (french.toList.zip frenchPartner).drop 704 = (((french.toList.zip frenchPartner).drop 704).take 64) ++ (french.toList.zip frenchPartner).drop 768 := tail_split _ 704 64
+
+theorem frenchPairSplit12 : (french.toList.zip frenchPartner).drop 768 = (((french.toList.zip frenchPartner).drop 768).take 64) ++ (french.toList.zip frenchPartner).drop 832 := tail_split _ 768 64
+
+theorem frenchPairSplit13 : (french.toList.zip frenchPartner).drop 832 = (((french.toList.zip frenchPartner).drop 832).take 64) ++ (french.toList.zip frenchPartner).drop 896 := tail_split _ 832 64
+
+theorem frenchPairSplit14 : (french.toList.zip frenchPartner).drop 896 = (((french.toList.zip frenchPartner).drop 896).take 64) ++ (french.toList.zip frenchPartner).drop 960 := tail_split _ 896 64
+
+theorem frenchPairSplit15 : (french.toList.zip frenchPartner).drop 960 = (((french.toList.zip frenchPartner).drop 960).take 64) ++ (french.toList.zip frenchPartner).drop 1024 := tail_split _ 960 64
+
+theorem frenchPairSplit16 : (french.toList.zip frenchPartner).drop 1024 = (((french.toList.zip frenchPartner).drop 1024).take 64) ++ (french.toList.zip frenchPartner).drop 1088 := tail_split _ 1024 64
+
+theorem frenchPairSplit17 : (french.toList.zip frenchPartner).drop 1088 = (((french.toList.zip frenchPartner).drop 1088).take 64) ++ (french.toList.zip frenchPartner).drop 1152 := tail_split _ 1088 64
+
+theorem frenchPairSplit18 : (french.toList.zip frenchPartner).drop 1152 = (((french.toList.zip frenchPartner).drop 1152).take 64) ++ (french.toList.zip frenchPartner).drop 1216 := tail_split _ 1152 64
+
+theorem frenchPairSplit19 : (french.toList.zip frenchPartner).drop 1216 = (((french.toList.zip frenchPartner).drop 1216).take 64) ++ (french.toList.zip frenchPartner).drop 1280 := tail_split _ 1216 64
+
+theorem frenchPairSplit20 : (french.toList.zip frenchPartner).drop 1280 = (((french.toList.zip frenchPartner).drop 1280).take 64) ++ (french.toList.zip frenchPartner).drop 1344 := tail_split _ 1280 64
+
+theorem frenchPairSplit21 : (french.toList.zip frenchPartner).drop 1344 = (((french.toList.zip frenchPartner).drop 1344).take 64) ++ (french.toList.zip frenchPartner).drop 1408 := tail_split _ 1344 64
+
+theorem frenchPairSplit22 : (french.toList.zip frenchPartner).drop 1408 = (((french.toList.zip frenchPartner).drop 1408).take 64) ++ (french.toList.zip frenchPartner).drop 1472 := tail_split _ 1408 64
+
+theorem frenchPairSplit23 : (french.toList.zip frenchPartner).drop 1472 = (((french.toList.zip frenchPartner).drop 1472).take 64) ++ (french.toList.zip frenchPartner).drop 1536 := tail_split _ 1472 64
+
+theorem frenchPairSplit24 : (french.toList.zip frenchPartner).drop 1536 = (((french.toList.zip frenchPartner).drop 1536).take 64) ++ (french.toList.zip frenchPartner).drop 1600 := tail_split _ 1536 64
+
+/-- The french nodes without a partner, in document order. -/
+theorem french_unpaired_list : (french.toList.zip frenchPartner).filterMap (fun e => if e.2.isNone then some e.1.key else none) = frenchOnly := by
+  rw [frenchPairSplit00, frenchPairSplit01, frenchPairSplit02, frenchPairSplit03, frenchPairSplit04, frenchPairSplit05, frenchPairSplit06, frenchPairSplit07, frenchPairSplit08, frenchPairSplit09, frenchPairSplit10, frenchPairSplit11, frenchPairSplit12, frenchPairSplit13, frenchPairSplit14, frenchPairSplit15, frenchPairSplit16, frenchPairSplit17, frenchPairSplit18, frenchPairSplit19, frenchPairSplit20, frenchPairSplit21, frenchPairSplit22, frenchPairSplit23, frenchPairSplit24]
+  simp only [List.filterMap_append]
+  rw [frenchUnpaired00, frenchUnpaired01, frenchUnpaired02, frenchUnpaired03, frenchUnpaired04, frenchUnpaired05, frenchUnpaired06, frenchUnpaired07, frenchUnpaired08, frenchUnpaired09, frenchUnpaired10, frenchUnpaired11, frenchUnpaired12, frenchUnpaired13, frenchUnpaired14, frenchUnpaired15, frenchUnpaired16, frenchUnpaired17, frenchUnpaired18, frenchUnpaired19, frenchUnpaired20, frenchUnpaired21, frenchUnpaired22, frenchUnpaired23, frenchUnpaired24]
+  rfl
+
 theorem english_partner_certificate :
     english.toList.length = englishPartner.length ∧
     (english.toList.zip englishPartner).all
@@ -248,21 +872,22 @@ theorem french_partner_certificate :
       (witnessed english.toList CanadianLaw.CriminalCode.sameShape (fun p => frenchOnly.contains p.key)) = true := by
   exact ⟨by decide, frenchPartnerChunk_checked⟩
 
-/-- Partners are mutually inverse: the pairing is a bijection between paired nodes. -/
+/-- Partners are mutually inverse: the pairing is a bijection between paired nodes. Every
+lookup walks the other language's partner list, so the check is chunked in narrow pieces. -/
 theorem partners_inverse :
     ((List.range englishPartner.length).zip englishPartner).all (fun e => match e.2 with
       | some j => frenchPartner[j]? == some (some e.1) | none => true) = true ∧
     ((List.range frenchPartner.length).zip frenchPartner).all (fun e => match e.2 with
-      | some i => englishPartner[i]? == some (some e.1) | none => true) = true := by
-  decide +kernel
+      | some i => englishPartner[i]? == some (some e.1) | none => true) = true :=
+  ⟨englishInverse_checked, frenchInverse_checked⟩
 
 /-- The exception lists are exactly the unpaired nodes, in document order … -/
 theorem one_language_lists_exact :
     (english.toList.zip englishPartner).filterMap
       (fun e => if e.2.isNone then some e.1.key else none) = englishOnly ∧
     (french.toList.zip frenchPartner).filterMap
-      (fun e => if e.2.isNone then some e.1.key else none) = frenchOnly := by
-  decide +kernel
+      (fun e => if e.2.isNone then some e.1.key else none) = frenchOnly :=
+  ⟨english_unpaired_list, french_unpaired_list⟩
 
 /-- … and genuinely unmatched: no node of the other language has the key. The check is chunked over the other language's list, in the order `all_all_comm` gives. -/
 theorem one_language_nodes_unmatched :
