@@ -503,13 +503,51 @@ def bilingual_citation_findings(refs):
     return found
 
 
+def one_language_term_sites_findings(graph, nodes, index):
+    """Tranche-2 definition sites with a term node in one language only: each site,
+    and what the other version has there (guarded by the index and the node text)."""
+    terms = graph['terms']
+    rows = []
+    for language, other, label, other_label in (('en', 'fr', 'English', 'French'), ('fr', 'en', 'French', 'English')):
+        others = {t['site_path'] for t in terms if t['language'] == other}
+        seen = []
+        for t in terms:
+            path = t['site_path']
+            if t['language'] != language or t['tranche'] > 2 or path in others or path in seen:
+                continue
+            seen.append(path)
+            names = [x['term'] for x in terms if x['language'] == language and x['site_path'] == path]
+            key = f'{ACT}/{path}'
+            if (other, key) in nodes:
+                assert not [d for d in index[other] if d['path'] == path]
+                text = nodes[(other, key)]['text']
+                there = (f'the {other_label} unit exists, but the definition index records no terms for it '
+                         f'(“{text[:110]}{"…" if len(text) > 110 else ""}”)')
+            else:
+                there = f'the consolidation has no {other_label} unit at this path'
+                own = nodes[(language, key)]['text']
+                for marker in ('(Version anglaise seulement)', '(French version only)'):
+                    if marker in own:
+                        there += f'; the text is marked “{marker}”'
+            rows.append([f'`{path}`', label, ', '.join(f'“{n}”' for n in names) or '—', there])
+    if not rows:
+        return []
+    return [('Tranche-2 definition sites with a term node in one language only',
+             'bilingual definition asymmetry', f'{ACT}/{rows[0][0].strip("`")}',
+             'At these tranche-2 definition sites only one language has a term node. Where the other version '
+             'has the unit but the definition index does not recognize its lead-in, nothing is inferred: the '
+             'asymmetry is recorded, and term nodes stay per language.\n\n' +
+             table(['Site', 'Language', 'Terms', 'The other version'], rows))]
+
+
 def tranche_two_findings():
     nodes = {(n['language'], n['key']): n for n in load_tranche(2, 'nodes.json')}
     refs, graph, base = load_tranche(2, 'references.json'), load_tranche(2, 'definitions.json'), load('definitions.json')
     homonyms = [d for d in base['findings']['double_act_wide'] if not d['consistent']]
     return (unresolved_findings(refs, nodes) + repealed_target_findings(refs, nodes) +
             bilingual_citation_findings(refs) + structure_findings(nodes, kinds=True) +
-            definition_findings(graph, nodes, base['index'], base['terms'] + graph['terms'], homonyms, TRANCHE_TWO))
+            definition_findings(graph, nodes, base['index'], base['terms'] + graph['terms'], homonyms, TRANCHE_TWO) +
+            one_language_term_sites_findings(graph, nodes, base['index']))
 
 
 def findings():

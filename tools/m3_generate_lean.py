@@ -749,6 +749,12 @@ def sliced(expr, offset, chunk=CHUNK):
     return f'({base}.take {chunk})' if offset == 0 else f'(({base}.drop {offset}).take {chunk})'
 
 
+def erase_dups(items):
+    """`List.eraseDups` in Lean: the last occurrence of each element, in order."""
+    rest = erase_dups(items[1:]) if items else []
+    return rest if not items or items[0] in rest else [items[0]] + rest
+
+
 def rows_per_chunk(rows, chunk=CHUNK):
     """The rows of each chunk of `rows`."""
     return [rows[off:off + chunk] for _, off in slices(len(rows), chunk)]
@@ -1528,15 +1534,21 @@ def render_definitions2(graph, base_graph, census, joined, out, ns):
         '  decide +kernel', '',
         '/-- Every incorporation link names another term node of the same language. -/',
         'theorem incorporations_checked : terms.all (·.incorporationCheck terms) = true := by decide +kernel', '',
-        '/-- Every new English tranche-2 definition site has a French term node at the same site. -/',
-        'theorem english_sites_paired : (newTerms.filter fun t => t.language == .en && t.site.isNode).all',
-        '    (fun t => newTerms.any fun s => s.language == .fr && s.sitePath == t.sitePath) = true := by',
-        '  decide +kernel', '',
-        '/-- The new French tranche-2 definition sites without an English term node, exactly. -/',
-        'theorem french_only_sites_exact :',
-        '    ((newTerms.filter fun t => t.language == .fr && t.site.isNode &&',
-        '        !newTerms.any fun s => s.language == .en && s.sitePath == t.sitePath).map (·.sitePath)).eraseDups =',
-        f'      {lean_list([path_literal(p) for p in sorted({t["site_path"] for t in new_terms if t["language"] == "fr" and t["tranche"] == 2} - {t["site_path"] for t in new_terms if t["language"] == "en" and t["tranche"] == 2})])} := by decide +kernel', '',
+    ]
+    # definition sites with a term node in one language only, in document order
+    other_sites = {language: {t['site_path'] for t in new_terms if t['language'] == other}
+                   for language, other in (('en', 'fr'), ('fr', 'en'))}
+    one_language = {language: erase_dups([t['site_path'] for t in new_terms if t['language'] == language
+                                          and t['tranche'] <= 2 and t['site_path'] not in other_sites[language]])
+                    for language in ('en', 'fr')}
+    for language, suffix, this, other in (('english', 'English', '.en', '.fr'), ('french', 'French', '.fr', '.en')):
+        lines += [f'/-- The new {suffix} tranche-2 definition sites without a term node of the other '
+                  'language at the site, exactly. -/',
+                  f'theorem {language}_only_sites_exact :',
+                  f'    ((newTerms.filter fun t => t.language == {this} && t.site.isNode &&',
+                  f'        !newTerms.any fun s => s.language == {other} && s.sitePath == t.sitePath).map (·.sitePath)).eraseDups =',
+                  f'      {lean_list([path_literal(x) for x in one_language[language[:2]]])} := by decide +kernel', '']
+    lines += [
         f'end {ns}',
     ]
     write_module(out, 'Definitions', lines)

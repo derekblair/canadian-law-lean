@@ -557,9 +557,9 @@ nodes share a coordinate, and that every parent resolves
 Pairing is by key, as in tranche~1: \MthreePartTwoPairs{} pairs.
 \MthreePartTwoEnglishOnly{} English keys and \MthreePartTwoFrenchOnly{}
 French keys have no partner. Every one-language unit is English: continued
-text, and paragraph and subparagraph splits that the French prints run-in.
-They fall at \MthreePartTwoStructureAsymmetries{} places, each a catalogue
-finding. Pair completeness and the exact exception lists are proved as in
+text, and finer paragraph, subparagraph and clause divisions than the French
+prints. They fall at \MthreePartTwoStructureAsymmetries{} places, each a
+catalogue finding. Pair completeness and the exact exception lists are proved as in
 tranche~1 (\texttt{bilingual\_pair\_completeness},
 \texttt{one\_language\_lists\_exact}).
 
@@ -612,7 +612,14 @@ false document in section 321'', in paragraph 57(4)(b)).
 \end{itemize}
 Tranche~1's term sites are re-checked against the joined catalogue, and
 every new site against its corpus node or census row
-(\texttt{term\_sites\_checked}). Every occurrence of a term-node surface
+(\texttt{term\_sites\_checked}). \MthreePartTwoEnglishOnlyTermSites{}
+English and \MthreePartTwoFrenchOnlyTermSites{} French tranche-2 definition
+sites have no term node of the other language at the site
+(\texttt{english\_only\_sites\_exact},
+\texttt{french\_only\_sites\_exact}): the consolidation marks the
+definition of ``prescribed'' in subsection 84(1) as English only, and the
+French units of subsections 117.07(2) and 136(2) are not recognized as
+definitions by the index grammar. Every occurrence of a term-node surface
 form in tranche-2 English text is a use site. There are
 \MthreePartTwoUses{}:
 \begin{itemize}

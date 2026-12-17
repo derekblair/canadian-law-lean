@@ -1,0 +1,28 @@
+✔ [6/12] Built CanadianLaw.CriminalCode.Tranche2.Support (402ms)
+✔ [10/14] Built CanadianLaw.CriminalCode.Tranche2.Corpus (116s)
+✔ [11/16] Built CanadianLaw.CriminalCode.Tranche2.Uniqueness (179s)
+✔ [13/18] Built CanadianLaw.CriminalCode.Tranche2.Parents (109s)
+✔ [15/20] Built CanadianLaw.CriminalCode.Tranche2.Bilingual (273s)
+✔ [18/23] Built CanadianLaw.CriminalCode.Tranche2.Census (3.8s)
+✔ [20/23] Built CanadianLaw.CriminalCode.Tranche2.References (50s)
+✖ [22/23] Building CanadianLaw.CriminalCode.Tranche2.Definitions (207s)
+trace: .> LEAN_PATH=/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-tranche2/.lake/build/lib/lean /home/derekblair/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-tranche2/CanadianLaw/CriminalCode/Tranche2/Definitions.lean -o /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-tranche2/.lake/build/lib/lean/CanadianLaw/CriminalCode/Tranche2/Definitions.olean -i /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-tranche2/.lake/build/lib/lean/CanadianLaw/CriminalCode/Tranche2/Definitions.ilean -c /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-tranche2/.lake/build/ir/CanadianLaw/CriminalCode/Tranche2/Definitions.c --setup /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-tranche2/.lake/build/ir/CanadianLaw/CriminalCode/Tranche2/Definitions.setup.json --json
+error: CanadianLaw/CriminalCode/Tranche2/Definitions.lean:3605:2: Tactic `decide` proved that the proposition
+  ((List.filter (fun t => t.language == Language.en && t.site.isNode) newTerms).all fun t =>
+      newTerms.any fun s => s.language == Language.fr && s.sitePath == t.sitePath) =
+    true
+is false
+Some required targets logged failures:
+- CanadianLaw.CriminalCode.Tranche2.Definitions
+error: build failed
+
+real	15m41.079s
+user	13m24.412s
+sys	2m17.523s
+exit=1
+Build completed successfully (23 jobs).
+
+real	3m48.599s
+user	3m0.778s
+sys	0m48.654s
+exit=0

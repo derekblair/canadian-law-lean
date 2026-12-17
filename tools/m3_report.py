@@ -98,6 +98,12 @@ def part_two_macros(faults_text):
         MthreePartTwoElsewhereSurfaces=len(found['used_but_undefined']),
         MthreePartTwoElsewhereOccurrences=sum(len(x['occurrences']) for x in found['used_but_undefined']),
         MthreePartTwoFaults=len(findings),
+        MthreePartTwoEnglishOnlyTermSites=sum(
+            1 for path in dict.fromkeys(x['site_path'] for x in new_english if x['tranche'] <= 2)
+            if path not in {x['site_path'] for x in terms if x['language'] == 'fr'}),
+        MthreePartTwoFrenchOnlyTermSites=sum(
+            1 for path in dict.fromkeys(x['site_path'] for x in terms if x['language'] == 'fr' and x['tranche'] <= 2)
+            if path not in {x['site_path'] for x in terms if x['language'] == 'en'}),
         MthreePartTwoCitationAsymmetries=of('bilingual citation asymmetry'),
         MthreePartTwoStructureAsymmetries=of('bilingual structure asymmetry'),
     )

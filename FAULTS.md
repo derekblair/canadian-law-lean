@@ -1227,7 +1227,7 @@ At these tranche-1 definition sites the versions name different numbers of terms
 
 ## M3 tranche-2 findings (Criminal Code)
 
-M3 tranche 2 adds **119 findings** (M3-F035–M3-F153), generated from `data/m3/tranche2/`: the nodes, citations and definition graph of Parts II, II.1, III and IV over the joined catalogue. They are catalogue observations about the pinned consolidation and its encoding, not conclusions about the validity or meaning of any provision.
+M3 tranche 2 adds **120 findings** (M3-F035–M3-F154), generated from `data/m3/tranche2/`: the nodes, citations and definition graph of Parts II, II.1, III and IV over the joined catalogue. They are catalogue observations about the pinned consolidation and its encoding, not conclusions about the validity or meaning of any provision.
 
 ## M3-F035 — Section 83.31: the French designator “83.3(5)b)” is not in the consolidation
 
@@ -2461,5 +2461,19 @@ At these tranche-2 definition sites the versions name different numbers of terms
 | `136/2` | evidence | — |
 | `58/2` | — | certificat de citoyenneté, certificat de naturalisation |
 | `84/1/def/prescribed` | prescribed | — |
+
+## M3-F154 — Tranche-2 definition sites with a term node in one language only
+
+**Kind:** bilingual definition asymmetry.
+**Provision:** `CriminalCode/84/1/def/prescribed`.
+
+At these tranche-2 definition sites only one language has a term node. Where the other version has the unit but the definition index does not recognize its lead-in, nothing is inferred: the asymmetry is recorded, and term nodes stay per language.
+
+| Site | Language | Terms | The other version |
+|---|---|---|---|
+| `84/1/def/prescribed` | English | “prescribed” | the consolidation has no French unit at this path; the text is marked “(Version anglaise seulement)” |
+| `117.07/2` | English | “public officer” | the French unit exists, but the definition index records no terms for it (“Pour l’application du présent article, sont des fonctionnaires publics :”) |
+| `136/2` | English | “evidence” | the French unit exists, but the definition index records no terms for it (“Nonobstant la définition de témoignage ou déposition à l’article 118, les témoignages non substantiels ne sont…”) |
+| `58/2` | French | “certificat de citoyenneté”, “certificat de naturalisation” | the English unit exists, but the definition index records no terms for it (“In this section, certificate of citizenship and certificate of naturalization, respectively, mean a certificat…”) |
 
 <!-- end of generated M3 tranche-2 findings -->

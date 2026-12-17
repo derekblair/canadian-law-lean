@@ -16,7 +16,8 @@ Using Lean is not the same as formally verifying the law; the exact trust
 boundary is stated in [What is checked](#what-is-checked) below.
 
 The Criminal Code is now being built the same way, Part by Part; Part I
-(ss. 1–45) has landed with its definition graph kernel-resolved.
+(ss. 1–45) and Parts II–IV (ss. 46–149) have landed with their definition
+graphs kernel-resolved.
 
 M3 begins the **Criminal Code** (R.S.C. 1985, c. C-46), built in tranches by Part
 ([PIN-MANIFEST-M3.md](PIN-MANIFEST-M3.md)). Tranche 1 pins the English and French
@@ -34,6 +35,30 @@ nodes. For every use, the kernel recomputes the resolution from the definitions'
 stated scopes. The findings are M3-F001–M3-F034 in [FAULTS.md](FAULTS.md). They
 include terms defined but unused, terms used but undefined, homonyms,
 conditional definitions, and bilingual structure asymmetries.
+
+Tranche 2 adds **Parts II, II.1, III and IV (ss. 46–149)** as **1,640 English
+and 1,549 French provision nodes**, a layer over the joined catalogue of
+**4,578 nodes**: tranche 1's nodes keep their positions and every tranche-1
+certificate is reused, never re-checked. The kernel checks that the new
+section nodes are exactly the census sections of these Parts, that no two
+joined nodes share a coordinate, and that every parent resolves. Pairing
+gives 1,549 pairs; 91 keys are English-only (continued text and finer
+paragraph, subparagraph and clause divisions), none French-only.
+
+Its citation layer classifies 866 English and 810 French occurrences: 2,020
+internal edges, built as `ResolvedReference`s over the joined catalogue; 154
+of tranche 1's forward edges, now resolved; 600 typed forward edges into
+later Parts; 175 external; and **one unresolved** French citation (83.31(3)(b)(i)
+cites “alinéa 83.3(5)b)”, which the French consolidation does not print as a
+paragraph). In each language 21 edges target repealed text; they are kept,
+with the target status recorded.
+
+The definition graph grows to 441 term nodes and resolves **3,201 further use
+sites**. Every kernel certificate of the tranche is chunked, and the kernel
+reaches a catalogue node by block arithmetic instead of walking the list.
+The findings are M3-F035–M3-F154 in [FAULTS.md](FAULTS.md): the unresolved
+citation, citations of repealed text, bilingual citation and structure
+asymmetries, and the tranche-2 definition-graph catalogue.
 
 M2e closes the last pending schedule row. The Manitoba Act, 1870 (row 2) was
 held back by one link: the pre-repeal wording of RSC 1927 c. 124 ss. 19–20,

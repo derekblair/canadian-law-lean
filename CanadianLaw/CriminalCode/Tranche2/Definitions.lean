@@ -3599,12 +3599,13 @@ theorem every_use_governed_or_reported :
 /-- Every incorporation link names another term node of the same language. -/
 theorem incorporations_checked : terms.all (·.incorporationCheck terms) = true := by decide +kernel
 
-/-- Every new English tranche-2 definition site has a French term node at the same site. -/
-theorem english_sites_paired : (newTerms.filter fun t => t.language == .en && t.site.isNode).all
-    (fun t => newTerms.any fun s => s.language == .fr && s.sitePath == t.sitePath) = true := by
-  decide +kernel
+/-- The new English tranche-2 definition sites without a term node of the other language at the site, exactly. -/
+theorem english_only_sites_exact :
+    ((newTerms.filter fun t => t.language == .en && t.site.isNode &&
+        !newTerms.any fun s => s.language == .fr && s.sitePath == t.sitePath).map (·.sitePath)).eraseDups =
+      [["84", "1", "def", "prescribed"], ["117.07", "2"], ["136", "2"]] := by decide +kernel
 
-/-- The new French tranche-2 definition sites without an English term node, exactly. -/
+/-- The new French tranche-2 definition sites without a term node of the other language at the site, exactly. -/
 theorem french_only_sites_exact :
     ((newTerms.filter fun t => t.language == .fr && t.site.isNode &&
         !newTerms.any fun s => s.language == .en && s.sitePath == t.sitePath).map (·.sitePath)).eraseDups =
