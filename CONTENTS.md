@@ -127,3 +127,4 @@ every tranche-1 certificate is reused. The tranche join model is
 | [CriminalCode/Tranche2/Definitions](CanadianLaw/CriminalCode/Tranche2/Definitions.lean) | Term sites through tranche 2, 3,201 checked use sites, and the exact tranche-2 finding lists. |
 | [MILESTONE-26.md](MILESTONE-26.md) | Repairs to the predecessor's layer, the build constraints, what is verified and what is not. |
 | [DONE-canadian-law-m3t2.md](DONE-canadian-law-m3t2.md) | The tranche's DONE token: PARTIAL, with the open bar item. |
+| [REVIEW-criminal-code-tranche2.md](REVIEW-criminal-code-tranche2.md) | Crossed review of draft PR #8: every claim checked first-hand; verdict FAIL on one open item (the gate has not completed; `verification/result.json` is tranche 1's). |
