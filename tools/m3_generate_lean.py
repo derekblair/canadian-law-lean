@@ -755,11 +755,6 @@ def erase_dups(items):
     return rest if not items or items[0] in rest else [items[0]] + rest
 
 
-def rows_per_chunk(rows, chunk=CHUNK):
-    """The rows of each chunk of `rows`."""
-    return [rows[off:off + chunk] for _, off in slices(len(rows), chunk)]
-
-
 def chunked_all(lines, name, expr, pred, total, chunk=CHUNK):
     """Take/drop chunk certificates, one kernel decision per chunk, composing through
     `all_of_take_drop` to `{name}_checked : {expr}.all {pred} = true`. The remainder past
@@ -786,10 +781,6 @@ def indexed_proof(list_name, unfold):
     `joined_get` gives, and the kernel decides what remains."""
     return [f'  simp only [{list_name}, List.all_cons, List.all_nil, {unfold}, joined_size, joined_get]',
             '  decide +kernel']
-
-
-def decide_proof(cname, stmt):
-    return ['  decide +kernel']
 
 
 def chunk_splits(lines, name, expr, total, chunk=CHUNK):
