@@ -1,5 +1,5 @@
 {
- "stage": "M3 tranche-2 PDF on the branch (draft PR #8); library-wide release gate not yet run on this branch",
+ "stage": "M3 tranche-2 PDF after the crossed review of draft PR #8: section 9 states the release gate as a result. The gate's reporting step is repaired in tools/verify.py and awaits one run on a machine that can hold the M2 layer",
  "pages": 13,
  "render_dpi": 110,
  "lane_author_review": {
@@ -34,9 +34,10 @@
    10,
    11,
    13
-  ]
+  ],
+  "note": "Author-lane record (PDF 3846f998..., section 9 then a requirement); its 13 page renders are identical to the PR-head PDF and to this PDF on pages 1-11 and 13."
  },
- "layout_result": "PASS: all pages visually inspected; no clipping, overlap, missing glyphs or unreadable tables. Checked: the abstract's tranche-2 sentences; section 7 (M3 tranche 2) with its cross-reference and definition-graph lists; the fault summary (tranche 1 adds 34, tranche 2 adds 120; the M3 series is 154); section 9, which states the release gate as a requirement (4,406 named theorems) because the gate has not been run on this branch; the references.",
+ "layout_result": "PASS: crossed review re-rendered all 13 pages at 110 DPI; pages 1-11 and 13 are identical to the author-inspected renders; page 12 (section 9, the edited paragraph) was inspected on its render: no clipping, overlap or missing glyphs. The author-lane inspection of the other pages stands (see lane_author_review).",
  "layout_adjustment": "None needed.",
  "page_png_sha256": {
   "1": "c96da788317cc58947139adeeb9a40924f76eac0ec018be57e55c897616692a6",
@@ -50,13 +51,43 @@
   "9": "f507e29adc628f44b9a644dd361251024376c5b60c23595c608a0ab5c068e85f",
   "10": "d6f92acd722a159d14fe1f41dbbb9339c5ef5800ff9e61c38f3ecdca9b4aa2a4",
   "11": "bedd0f7f08dd2d47ba99b3d213ed36c908d1276d8853f6e881653b25f764c664",
-  "12": "8ef5e6d7ac57d0d178721fc80eb17d5d94031d4c12f627d36b0ee82869237f02",
+  "12": "8e3e1647b20014f7c06959054de38456dcac826b78e87adac087907f6beffd64",
   "13": "e3e4bbbf3fcfeb306e05f6c7ef3b7f74e2820b313400089ef4b0db95a7f6d3cd"
  },
- "pdf_sha256_at_inspection": "3846f9982515884ad596334bbb71907819ade590e7fe3338916db81882184436",
- "final_pdf_sha256": "3846f9982515884ad596334bbb71907819ade590e7fe3338916db81882184436",
+ "pdf_sha256_at_inspection": "1942bb49687d9462b4f407ec4f5335f594ef50e7520aaa6b1791056d361e1bee",
+ "final_pdf_sha256": "1942bb49687d9462b4f407ec4f5335f594ef50e7520aaa6b1791056d361e1bee",
  "final_render_identical_to_inspected": true,
- "inspected_utc": "2026-12-17T17:00:08.411600+00:00",
- "pdf_built_by": "bash tools/build_paper.sh (Tectonic 0.17.0, --only-cached), not by tools/verify.py",
- "sandbox_note": "The lane sandbox redirects XDG_CACHE_HOME; the existing Tectonic bundle cache (46 MB) was copied into it before the build. Nothing was downloaded."
+ "inspected_utc": "2026-12-17T20:36:00+00:00",
+ "pdf_built_by": "bash tools/build_paper.sh (Tectonic 0.17.0, --only-cached), in the crossed-review lane; not by tools/verify.py",
+ "sandbox_note": "The lane sandbox redirects XDG_CACHE_HOME; the existing Tectonic bundle cache (46 MB) was already in the sandbox cache. Nothing was downloaded. verification/result.json is still the tranche-1 gate's until the gate is re-run (see REVIEW-criminal-code-tranche2.md).",
+ "crossed_review": {
+  "reviewed_pr_head": "15894895c73773d237f75fce00951258fe3c9add",
+  "by": "crossed reviewer (lane criminal-code-review on nibbles); not the tranche author",
+  "change": "Section 9, paragraph 1: the two sentences that stated the gate as a requirement (\"It passes only if ... is found.\") are restored to the result form of main (\"The #print axioms read-back reports only subsets ... No additional axiom, proof placeholder or forbidden proof escape was found.\"). No other text changed.",
+  "pages_identical_to_pr_head_pdf_renders": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   13
+  ],
+  "pages_changed": [
+   12
+  ],
+  "pr_head_pdf_sha256": "568758ba0fac517638cc21d0ec4a96bee73bb94c2f954cdac4dd064fa7ba2ce9",
+  "author_inspected_pdf_sha256": "3846f9982515884ad596334bbb71907819ade590e7fe3338916db81882184436",
+  "pr_head_pdf_renders_identical_to_author_inspection": true,
+  "pdftotext_diff_vs_pr_head": "section 9 sentences only",
+  "tex_log_warnings": 0,
+  "page_12_inspected": true,
+  "result": "PASS: no clipping, overlap, missing glyphs or layout change; page 12 inspected on the render, pages 1-11 and 13 byte-identical renders",
+  "note": "The PDF embeds its creation time, so each rebuild of identical text has a new SHA-256; the page renders identify the content. tools/verify.py rebuilds the PDF on every gate run and records that build's SHA-256 in verification/result.json."
+ }
 }

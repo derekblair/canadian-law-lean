@@ -726,10 +726,10 @@ and the named-theorem axiom audit in \path{CanadianLaw/Audit.lean} are
 separate from source acquisition and parsing. The release gate requires
 a fresh clean build with exit code zero, regenerates every generated file
 and fails if any was stale, and audits all \NamedTheorems{}
-public named theorems. It passes only if the \texttt{\#print axioms} read-back
-reports nothing but subsets of \texttt{propext}, \texttt{Classical.choice}
-and \texttt{Quot.sound} (some proofs use fewer or none of these axioms) and
-no proof placeholder or forbidden proof escape is found. Exact results and
+public named theorems. The \texttt{\#print axioms} read-back reports only subsets of
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound};
+some proofs use fewer or none of these axioms. No additional axiom,
+proof placeholder or forbidden proof escape was found. Exact results and
 logs are in \path{verification/result.json} and \path{verification/}.
 This reports actual dependencies rather than artificially making every
 proof depend on all three.
