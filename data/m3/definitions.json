@@ -5,7 +5,7 @@
    "fr": 518
   },
   "unscoped_index_sites": {
-   "en": 2,
+   "en": 1,
    "fr": 3
   },
   "term_nodes": {
@@ -42150,7 +42150,12 @@
     "equivalents": [],
     "status": "inForce",
     "lead": "In paragraph 4(c), ",
-    "scope": []
+    "scope": [
+     [
+      "unit",
+      "207/4/c"
+     ]
+    ]
    },
    {
     "language": "en",
