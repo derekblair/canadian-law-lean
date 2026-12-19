@@ -10,12 +10,13 @@ import subprocess
 # Each built tranche's FAULTS.md block is located by the generator's own markers,
 # never retyped here.
 from m3_faults import BEGIN as TRANCHE1_BEGIN, END as TRANCHE1_END
-from m3_faults import TWO_BEGIN as TRANCHE2_BEGIN, TWO_END as TRANCHE2_END
+from m3_faults import TRANCHE_BLOCK_MARKERS as LATER_TRANCHE_BLOCK_MARKERS
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'verification'
 OUT.mkdir(exist_ok=True)
-TRANCHE_BLOCK_MARKERS={'tranche1':(TRANCHE1_BEGIN,TRANCHE1_END),'tranche2':(TRANCHE2_BEGIN,TRANCHE2_END)}
+TRANCHE_BLOCK_MARKERS={'tranche1':(TRANCHE1_BEGIN,TRANCHE1_END),
+    **{f'tranche{n}': markers for n, markers in sorted(LATER_TRANCHE_BLOCK_MARKERS.items())}}
 
 
 def run(args,log=None):

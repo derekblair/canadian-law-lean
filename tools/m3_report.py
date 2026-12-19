@@ -76,6 +76,7 @@ def tranche_macros(number, faults_text):
         name('FirstSection'): f'{numbers[0]:g}', name('LastSection'): f'{numbers[-1]:g}',
         name('English'): language['en'], name('French'): language['fr'],
         name('Nodes'): len(nodes), name('Sections'): len(english),
+        name('RepealedSections'): sum(n['status'] == 'repealed' for n in english),
         name('JoinedNodes'): len(joined_nodes(number)),
         name('JoinedTermNodes'): len(joined_terms(number)),
         name('Pairs'): len(keys['en'] & keys['fr']),
