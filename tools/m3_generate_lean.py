@@ -719,11 +719,60 @@ def render_definitions(graph, census, nodes):
 # chunks for edges/terms/uses), so no single kernel check walks the joined
 # catalogue. The tranche-1 modules above stay byte-identical.
 
-from m3_tranches import BUILT, data_dir, lean_dir, namespace, word
+from m3_tranches import BUILT, data_dir, joined_surfaces, joined_terms, lean_dir, namespace, title_word, word
 
 
 def load_tranche(number, name):
     return json.loads((data_dir(number) / name).read_text())
+
+
+ORDINALS = {2: 'second', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 7: 'seventh', 8: 'eighth',
+            9: 'ninth', 10: 'tenth', 11: 'eleventh'}
+
+
+def previous_namespace(number):
+    """The namespace that holds the joined catalogue and its certificates before tranche
+    `number`, whose `joined` is an exact prefix of this tranche's: tranche 1's for tranche 2
+    (it is the base namespace), tranche n-1's afterwards. Reusing its theorems never re-checks them."""
+    return 'CanadianLaw.CriminalCode' if number == 2 else namespace(number - 1)
+
+
+def earlier_text(number, one, many):
+    """`one` for tranche 2 (tranche 1 is the only earlier tranche), `many` formatted with the
+    tranches 1 to number-1 otherwise."""
+    return one if number == 2 else many.format(first=1, last=number - 1, n=number, last_cap=number - 1)
+
+
+def generated_names(number, english, french):
+    """The joined catalogue through `number`, named node by node: each tranche's Generated
+    namespace in turn (tranche 1's is the base namespace), English nodes then French. Returns
+    the names and the keys they must correspond to."""
+    names, keys = [], []
+    for n in range(1, number + 1):
+        owner = 'CanadianLaw.CriminalCode' if n == 1 else namespace(n)
+        rows = english + french if n == number else load_tranche(n, 'nodes.json')
+        en = [x for x in rows if x['language'] == 'en']
+        fr = [x for x in rows if x['language'] == 'fr']
+        names += ([f'{owner}.Generated.en{i:04d}' for i in range(len(en))] +
+                  [f'{owner}.Generated.fr{i:04d}' for i in range(len(fr))])
+        keys += [x['key'] for x in en + fr]
+    return names, keys
+
+
+def census_definition_rows(number, census):
+    """The census definition rows of `definitionsFor` before tranche `number`, per language, in
+    the order the earlier modules concatenate them: each tranche's own newly hosting sections,
+    sorted, for the term nodes it adds from later tranches. Also returns the sections hosted."""
+    rows, hosted = {'en': [], 'fr': []}, set()
+    for n in range(1, number):
+        terms = load_tranche(n, 'definitions.json')['terms']
+        hosting = sorted({t['section'] for t in terms if t['tranche'] > n} - hosted)
+        hosted |= set(hosting)
+        for language in ('en', 'fr'):
+            sections = census['languages'][language]['sections']
+            rows[language] += [(s['label'], u) for s in sections if s['label'] in hosting
+                               for u in s['units'] if u['kind'] == 'definition']
+    return rows, hosted
 
 
 CHUNK = 64
@@ -839,18 +888,16 @@ def render_data2(english, french, out, ns):
     write_module(out, 'Data', lines)
 
 
-def render_corpus2(english, french, divisions, joined, out, ns):
+def render_corpus2(english, french, divisions, joined, out, ns, number):
     nodes = english + french
-    base = 'CanadianLaw.CriminalCode'
+    base = 'CanadianLaw.CriminalCode'          # fixed vocabulary (tranche 1)
+    prev = previous_namespace(number)          # the joined catalogue so far and its certificates
+    W, w = title_word(number), word(number)    # 'Two', 'three'
+    parts = ', '.join(divisions[:-1]) + ' or ' + divisions[-1]
     joined_size = len(joined)
-    # the joined catalogue, named node by node: tranche 1's Generated namespace, then this one's
-    earlier_en = [n for n in joined[:len(joined) - len(nodes)] if n['language'] == 'en']
-    earlier_fr = [n for n in joined[:len(joined) - len(nodes)] if n['language'] == 'fr']
-    names = ([f'{base}.Generated.en{i:04d}' for i in range(len(earlier_en))] +
-             [f'{base}.Generated.fr{i:04d}' for i in range(len(earlier_fr))] +
-             [f'{ns}.Generated.en{i:04d}' for i in range(len(english))] +
-             [f'{ns}.Generated.fr{i:04d}' for i in range(len(french))])
-    assert [n['key'] for n in earlier_en + earlier_fr + english + french] == [n['key'] for n in joined]
+    # the joined catalogue, named node by node: each tranche's Generated namespace, in turn
+    names, keys = generated_names(number, english, french)
+    assert keys == [n['key'] for n in joined]
     block_rows = [lean_list(names[off:off + BLOCK]) for off in range(0, joined_size, BLOCK)]
     en, fr, cp = 'english.toList', 'french.toList', 'corpus.toList'
     source_pred = (f'fun p => ((p.language == .en && p.source == {q(XML["en"])}) || '
@@ -861,15 +908,17 @@ def render_corpus2(english, french, divisions, joined, out, ns):
              for lang, rows in (('en', english), ('fr', french))}
     pairs = lambda items: lean_list([f'({q(k)}, {n})' for k, n in items])
     scope = lean_list([q('')] + [q(d) for d in divisions])
-    lines = tranche_header(f'{ns}.Data', f'{ns}.Support', f'{base}.Corpus') + [
+    joined_doc = ('/-- The joined catalogue through tranche 2: tranche 1 is an exact prefix. -/' if number == 2
+                  else f'/-- The joined catalogue through tranche {number}: tranches 1 to {number - 1} are an exact prefix. -/')
+    lines = tranche_header(f'{ns}.Data', f'{ns}.Support', f'{prev}.Corpus') + [
         f'namespace {ns}', '',
-        '/-- Tranche-2 nodes (Parts II, II.1, III, IV) in document order. -/',
+        f'/-- Tranche-{number} nodes (Parts {", ".join(divisions)}) in document order. -/',
         'def english : Array Provision := Generated.english',
         'def french : Array Provision := Generated.french', '',
-        '/-- The tranche-2 catalogue: English nodes, then French parallel nodes. -/',
+        f'/-- The tranche-{number} catalogue: English nodes, then French parallel nodes. -/',
         'def corpus : Array Provision := (english.toList ++ french.toList).toArray', '',
-        '/-- The joined catalogue through tranche 2: tranche 1 is an exact prefix. -/',
-        f'def joined : Array Provision := ({base}.corpus.toList ++ corpus.toList).toArray', '',
+        joined_doc,
+        f'def joined : Array Provision := ({prev}.corpus.toList ++ corpus.toList).toArray', '',
         '/-- The joined catalogue as blocks of 64 nodes, in order; `joined` is their concatenation. -/',
         f'def joinedBlocks : List (List Provision) := {lean_list(block_rows)}',
         '/-- The node `blockGet` returns outside the catalogue; no certificate reaches it. -/',
@@ -891,8 +940,8 @@ def render_corpus2(english, french, divisions, joined, out, ns):
         'followed by the rest; the chunk certificates that follow decide one chunk each,',
         'and the whole-list theorems compose them. -/', '',
     ]
-    lines += ['/-- Tranche-2 scope: every node lies in Part II, II.1, III or IV (or is a Part heading). -/',
-              f'def trancheTwoParts : List String := {scope}', '']
+    lines += [f'/-- Tranche-{number} scope: every node lies in Part {parts} (or is a Part heading). -/',
+              f'def tranche{W}Parts : List String := {scope}', '']
     en_splits = chunk_splits(lines, 'englishSplit', en, len(english))
     fr_splits = chunk_splits(lines, 'frenchSplit', fr, len(french))
     cp_splits = chunk_splits(lines, 'corpusSplit', cp, len(nodes))
@@ -900,7 +949,7 @@ def render_corpus2(english, french, divisions, joined, out, ns):
     chunked_all(lines, 'frenchLanguage', fr, '(·.language == .fr)', len(french))
     chunked_all(lines, 'corpusQualified', cp, 'Provision.qualified', len(nodes))
     chunked_all(lines, 'corpusAct', cp, '(·.act == .criminalCode)', len(nodes))
-    chunked_all(lines, 'corpusScope', cp, '(fun p => trancheTwoParts.contains p.part)', len(nodes))
+    chunked_all(lines, 'corpusScope', cp, f'(fun p => tranche{W}Parts.contains p.part)', len(nodes))
     chunked_all(lines, 'corpusSource', cp, source_pred, len(nodes))
     chunked_all(lines, 'corpusStatus', cp, '(fun p => p.status == .inForce || p.status == .repealed)', len(nodes))
     repealed = per_chunk(nodes, lambda p: p['status'] == 'repealed', coordinate)
@@ -916,17 +965,17 @@ def render_corpus2(english, french, divisions, joined, out, ns):
         '    english.toList.all (·.language == .en) = true ∧ french.toList.all (·.language == .fr) = true := by',
         '  exact ⟨englishLanguage_checked, frenchLanguage_checked⟩', '',
         'theorem corpus_all_keys_qualified : corpus.toList.all Provision.qualified = true := corpusQualified_checked', '',
-        '/-- Every joined node has an Act-qualified key: tranche 1\'s certificate, then tranche 2\'s. -/',
+                f'/-- Every joined node has an Act-qualified key: {earlier_text(number, "tranche 1\'s certificate, then tranche 2\'s", "tranches 1 to {last}\'s certificates, then tranche {n}\'s")}. -/',
         'theorem all_keys_qualified : joined.toList.all Provision.qualified = true := by',
-        f'  change ({base}.corpus.toList ++ corpus.toList).all Provision.qualified = true',
-        f'  rw [List.all_append, {base}.all_keys_qualified, corpus_all_keys_qualified]',
+        f'  change ({prev}.corpus.toList ++ corpus.toList).all Provision.qualified = true',
+        f'  rw [List.all_append, {prev}.all_keys_qualified, corpus_all_keys_qualified]',
         '  rfl', '',
         'theorem corpus_single_act : corpus.toList.all (·.act == .criminalCode) = true := corpusAct_checked', '',
         'theorem single_act : joined.toList.all (·.act == .criminalCode) = true := by',
-        f'  change ({base}.corpus.toList ++ corpus.toList).all (·.act == .criminalCode) = true',
-        f'  rw [List.all_append, {base}.single_act, corpus_single_act]',
+        f'  change ({prev}.corpus.toList ++ corpus.toList).all (·.act == .criminalCode) = true',
+        f'  rw [List.all_append, {prev}.single_act, corpus_single_act]',
         '  rfl', '',
-        'theorem tranche_two_scope : corpus.toList.all (fun p => trancheTwoParts.contains p.part) = true :=',
+        f'theorem tranche_{w}_scope : corpus.toList.all (fun p => tranche{W}Parts.contains p.part) = true :=',
         '  corpusScope_checked', '',
         'theorem corpus_source_records :',
         '    corpus.toList.all (fun p =>',
@@ -938,30 +987,30 @@ def render_corpus2(english, french, divisions, joined, out, ns):
         f'    ((p.language == .en && p.source == {q(XML["en"])}) ||',
         f'     (p.language == .fr && p.source == {q(XML["fr"])})) &&',
         '      p.sha256 != "") = true := by',
-        f'  change ({base}.corpus.toList ++ corpus.toList).all _ = true',
-        f'  rw [List.all_append, {base}.source_records, corpus_source_records]',
+        f'  change ({prev}.corpus.toList ++ corpus.toList).all _ = true',
+        f'  rw [List.all_append, {prev}.source_records, corpus_source_records]',
         '  rfl', '',
         'theorem corpus_consolidation_statuses_only :',
         '    corpus.toList.all (fun p => p.status == .inForce || p.status == .repealed) = true := corpusStatus_checked', '',
         'theorem consolidation_statuses_only :',
         '    joined.toList.all (fun p => p.status == .inForce || p.status == .repealed) = true := by',
-        f'  change ({base}.corpus.toList ++ corpus.toList).all _ = true',
-        f'  rw [List.all_append, {base}.consolidation_statuses_only, corpus_consolidation_statuses_only]',
+        f'  change ({prev}.corpus.toList ++ corpus.toList).all _ = true',
+        f'  rw [List.all_append, {prev}.consolidation_statuses_only, corpus_consolidation_statuses_only]',
         '  rfl', '',
-        f'def trancheTwoRepealedCoordinates : List (Language × String) := '
+        f'def tranche{W}RepealedCoordinates : List (Language × String) := '
         f'{lean_list([coordinate(p) for p in nodes if p["status"] == "repealed"])}', '',
     ]
-    composed(lines, 'corpus_repealed_exact', '/-- The repealed nodes of the tranche-2 catalogue, exactly. -/',
-             '(corpus.toList.filter (·.status == .repealed)).map Provision.coordinate = trancheTwoRepealedCoordinates',
+    composed(lines, 'corpus_repealed_exact', f'/-- The repealed nodes of the tranche-{number} catalogue, exactly. -/',
+             f'(corpus.toList.filter (·.status == .repealed)).map Provision.coordinate = tranche{W}RepealedCoordinates',
              cp_splits, repealed_chunks, 'List.filter_append, List.map_append')
     lines += [
         f'def repealedCoordinates : List (Language × String) := '
-        f'{base}.repealedCoordinates ++ trancheTwoRepealedCoordinates', '',
+        f'{prev}.repealedCoordinates ++ tranche{W}RepealedCoordinates', '',
         '/-- The repealed nodes of the joined catalogue, exactly. -/',
         'theorem repealed_exact :',
         '    (joined.toList.filter (·.status == .repealed)).map Provision.coordinate = repealedCoordinates := by',
-        f'  change (({base}.corpus.toList ++ corpus.toList).filter (·.status == .repealed)).map Provision.coordinate = _',
-        f'  rw [List.filter_append, List.map_append, {base}.repealed_exact, corpus_repealed_exact]',
+        f'  change (({prev}.corpus.toList ++ corpus.toList).filter (·.status == .repealed)).map Provision.coordinate = _',
+        f'  rw [List.filter_append, List.map_append, {prev}.repealed_exact, corpus_repealed_exact]',
         '  rfl', '',
         f'def englishKinds : List String := {lean_list([q(p["kind"]) for p in english])}',
         f'def frenchKinds : List String := {lean_list([q(p["kind"]) for p in french])}',
@@ -969,7 +1018,7 @@ def render_corpus2(english, french, divisions, joined, out, ns):
         f'def frenchKindCounts : List (String × Nat) := {pairs(kinds["fr"])}', '',
     ]
     for lang in ('english', 'french'):
-        composed(lines, f'{lang}_kinds', f'/-- The kinds of the {lang} tranche-2 nodes, in document order. -/',
+        composed(lines, f'{lang}_kinds', f'/-- The kinds of the {lang} tranche-{number} nodes, in document order. -/',
                  f'{lang}.toList.map (·.kind) = {lang}Kinds',
                  en_splits if lang == 'english' else fr_splits, kind_chunks[lang], 'List.map_append')
     lines += [
@@ -1004,12 +1053,13 @@ def render_uniqueness2(nodes, out, ns):
     write_module(out, 'Uniqueness', lines)
 
 
-def render_parents2(nodes, out, ns):
+def render_parents2(nodes, out, ns, number):
     index = {(p['language'], p['key']): i for i, p in enumerate(nodes)}
     parents = [index[(p['language'], p['parent'])] if p['parent'] else None for p in nodes]
     for i, j in enumerate(parents):
         assert j is None or j < i, ('parent must precede child', nodes[i]['key'])
     base = 'CanadianLaw.CriminalCode'
+    prev = previous_namespace(number)
     pred = f'(witnessed joined.toList {base}.isParentOf (fun p => p.parent.isNone))'
     lines = tranche_header(f'{ns}.Support', f'{ns}.Corpus', f'{base}.Parents') + [
         f'namespace {ns}', '',
@@ -1036,8 +1086,8 @@ def render_parents2(nodes, out, ns):
         '/-- The roots of the joined catalogue are exactly tranche 1\'s (the Act nodes). -/',
         'theorem roots_exact :',
         '    (joined.toList.filter (·.parent.isNone)).map Provision.coordinate = rootCoordinates := by',
-        f'  change (({base}.corpus.toList ++ corpus.toList).filter (·.parent.isNone)).map Provision.coordinate = _',
-        f'  rw [List.filter_append, List.map_append, {base}.roots_exact, corpus_no_roots]',
+        f'  change (({prev}.corpus.toList ++ corpus.toList).filter (·.parent.isNone)).map Provision.coordinate = _',
+        f'  rw [List.filter_append, List.map_append, {prev}.roots_exact, corpus_no_roots]',
         '  rfl', '',
         '/-- Every joined node is a root or has its named parent in the joined catalogue. -/',
         'theorem every_parent_resolves :',
@@ -1048,7 +1098,7 @@ def render_parents2(nodes, out, ns):
     write_module(out, 'Parents', lines)
 
 
-def render_bilingual2(english, french, out, ns):
+def render_bilingual2(english, french, out, ns, number):
     en_index = {p['key']: i for i, p in enumerate(english)}
     fr_index = {p['key']: i for i, p in enumerate(french)}
     shape = lambda p: (p['key'], p['path'], p['part'], p['kind'], p['status'], p['parent'])
@@ -1132,7 +1182,7 @@ def render_bilingual2(english, french, out, ns):
         '    exact frenchNoEnglishOnly_checked',
         '  · rw [all_all_comm (fun k q => q.key != k) frenchOnly english.toList]',
         '    exact englishNoFrenchOnly_checked', '',
-        '/-- Pair completeness: every tranche-2 node has a same-shape partner, or is listed. -/',
+        f'/-- Pair completeness: every tranche-{number} node has a same-shape partner, or is listed. -/',
         'theorem bilingual_pair_completeness :',
         f'    (∀ p ∈ english.toList, (∃ q ∈ french.toList, p.shape = q.shape) ∨ p.key ∈ englishOnly) ∧',
         f'    (∀ q ∈ french.toList, (∃ p ∈ english.toList, q.shape = p.shape) ∨ q.key ∈ frenchOnly) := by',
@@ -1160,13 +1210,14 @@ def section_view(p):
     return f'⟨{q("/".join(p["path"]))}, {q(p["part"])}, .{status}⟩'
 
 
-def render_census2(english, french, divisions, out, ns):
+def render_census2(english, french, divisions, out, ns, number):
     base = 'CanadianLaw.CriminalCode'
+    W, w = title_word(number), word(number)
     lines = tranche_header(f'{ns}.Corpus', f'{base}.Census') + [
         f'namespace {ns}', '',
-        f'def trancheTwoDivisions : List String := {lean_list([q(d) for d in divisions])}', '',
-        'theorem tranche_two_is_second :',
-        f'    ({base}.tranches[1]?).map (·.divisions) = some trancheTwoDivisions := by',
+        f'def tranche{W}Divisions : List String := {lean_list([q(d) for d in divisions])}', '',
+        f'theorem tranche_{w}_is_{ORDINALS[number]} :',
+        f'    ({base}.tranches[{number - 1}]?).map (·.divisions) = some tranche{W}Divisions := by',
         '  decide', '',
         '/-! The section nodes of each language, as census rows, chunked like the corpus: the splits',
         'are those of `Corpus.lean`. -/', '',
@@ -1177,21 +1228,21 @@ def render_census2(english, french, divisions, out, ns):
                      for _, off in slices(len(rows))]
         chunks = chunk_filter_map(lines, f'{lang}SectionView', f'{lang}.toList', '(·.kind == "section")',
                                  'sectionView', per_chunk)
-        lines += [f'/-- The census view of every {suffix} section node of tranche 2, in document order. -/',
+        lines += [f'/-- The census view of every {suffix} section node of tranche {number}, in document order. -/',
                   f'def {lang}SectionViews : List CensusSection := {lean_list([section_view(p) for p in sections])}', '']
         composed(lines, f'{lang}_section_views',
-                 f'/-- The `{lang}` section nodes of tranche 2, as census rows. -/',
+                 f'/-- The `{lang}` section nodes of tranche {number}, as census rows. -/',
                  f'({lang}.toList.filter (·.kind == "section")).map sectionView = {lang}SectionViews',
                  [f'{lang}Split{index:02}' for index, _ in slices(len(rows))], chunks,
                  'List.filter_append, List.map_append')
     lines += [
-        '/-- Tranche-2 coverage: the section nodes of each language are exactly the census sections',
-        'of the tranche-2 divisions, in order, with the same division and status. -/',
-        'theorem tranche_two_sections_complete :',
+        f'/-- Tranche-{number} coverage: the section nodes of each language are exactly the census sections',
+        f'of the tranche-{number} divisions, in order, with the same division and status. -/',
+        f'theorem tranche_{w}_sections_complete :',
         '    (english.toList.filter (·.kind == "section")).map sectionView =',
-        f'      {base}.censusEnglish.filter (fun s => trancheTwoDivisions.contains s.division) ∧',
+        f'      {base}.censusEnglish.filter (fun s => tranche{W}Divisions.contains s.division) ∧',
         '    (french.toList.filter (·.kind == "section")).map sectionView =',
-        f'      {base}.censusFrench.filter (fun s => trancheTwoDivisions.contains s.division) := by',
+        f'      {base}.censusFrench.filter (fun s => tranche{W}Divisions.contains s.division) := by',
         '  refine ⟨?_, ?_⟩',
         '  · rw [english_section_views]',
         '    rfl',
@@ -1202,14 +1253,63 @@ def render_census2(english, french, divisions, out, ns):
     write_module(out, 'Census', lines)
 
 
-def render_references2(refs, census, plan, joined, out, ns):
+def internal_repealed_doc(edges, number):
+    """Doc comment of `internal_repealed_targets_exact`: tranche 2's reviewed sentence, then a
+    listing of the citing provisions and the repealed units they still cite."""
+    if number == 2:
+        return ['/-- The internal edges whose target the consolidation marks repealed, exactly: the in-force',
+                '117.11 still lists the repealed section 97. Every other internal target is in force. -/']
+    pairs = sorted({(e['source_key'][len('CriminalCode/'):], e['address']) for e in edges if e['status'] == 'repealed'})
+    if not pairs:
+        return ['/-- The internal edges whose target the consolidation marks repealed, exactly: none. -/']
+    listed = '; '.join(f'`{s}` still cites the repealed `{a}`' for s, a in pairs)
+    return [f'/-- The internal edges whose target the consolidation marks repealed, exactly: {listed}.',
+            'Every other internal target is in force. -/']
+
+
+def promoted_sources(number):
+    """The forward edges of tranches 1 to number-1 into tranche `number`, by occurrence, in the
+    order tools/m3_references.py promotes them (tranche 1 first)."""
+    owners = ['CanadianLaw.CriminalCode'] + [namespace(n) for n in range(2, number)]
+    return ' ++ '.join(f'({owner}.forwardEdges.filter (·.tranche == {number})).map (·.occurrence)' for owner in owners)
+
+
+def forward_repealed_doc(repealed, number):
+    """Doc comment of `forward_repealed_targets_exact`."""
+    if number == 2:
+        return ['/-- The forward edges whose target the consolidation marks repealed, exactly: members of',
+                'cited ranges that span repealed sections. -/']
+    if repealed and all(e['form'].endswith('-range') for e in repealed):
+        return ['/-- The forward edges whose target the consolidation marks repealed, exactly: members of',
+                'cited ranges that span repealed sections. -/']
+    return ['/-- The forward edges whose target the consolidation marks repealed, exactly. -/']
+
+
+def unresolved_doc(unresolved, number):
+    """Doc comment of `unresolvedCitations`."""
+    if number == 2:
+        return ['/-- The one citation the French census cannot resolve: 83.31(3)(b)(i) cites "l\'alinéa',
+                '83.3(5)b)", but the French consolidation prints 83.3(5) as run-in text with no paragraphs.',
+                'Recorded with its reason, never given a witness; fault-reported. -/']
+    if not unresolved:
+        return ['/-- No citation of this tranche is unresolved. -/']
+    units = sorted({u['label'] for u in unresolved})
+    return [f'/-- The {len(unresolved)} citations the census cannot resolve, exactly: the designators',
+            f'{", ".join(units)}, which the consolidation prints no unit for (their sections stand repealed',
+            'without units). Recorded with their reason, never given a witness; fault-reported. -/']
+
+
+def render_references2(refs, census, plan, joined, out, ns, number):
     base = 'CanadianLaw.CriminalCode'
+    prev = previous_namespace(number)
+    W, w = title_word(number), word(number)
     edges = refs['internal']
     for e in edges:
         assert joined[e['source_index']]['key'] == e['source_key'] and joined[e['target_index']]['key'] == e['key']
-    lines = tranche_header(f'{ns}.Census', f'{ns}.Support', f'{base}.References') + [
+    built = 'tranche 1 or 2' if number == 2 else f'tranche 1 to {number}'
+    lines = tranche_header(f'{ns}.Census', f'{ns}.Support', f'{prev}.References') + [
         f'namespace {ns}', '',
-        '/-! Internal edges: citations from a tranche-2 node to a built node (tranche 1 or 2) of the',
+        f'/-! Internal edges: citations from a tranche-{number} node to a built node ({built}) of the',
         'same language, resolved in the joined catalogue. -/', '']
     chunks = []
     for offset in range(0, len(edges), INDEX_CHUNK):
@@ -1222,7 +1322,7 @@ def render_references2(refs, census, plan, joined, out, ns):
         f'def internalEdges : List EdgeRecord := {" ++ ".join(chunks)}', '',
         'theorem internal_edges_checked : internalEdges.all (·.check joined) = true := by',
         f'  simp only [internalEdges, List.all_append, {", ".join(c + "_checked" for c in chunks)}, Bool.and_self]', '',
-        '/-- The tranche-2 internal edges as M1 `ResolvedReference` values over the joined catalogue. -/',
+        f'/-- The tranche-{number} internal edges as M1 `ResolvedReference` values over the joined catalogue. -/',
         'def internalReferences : List (ResolvedReference joined) :=',
         '  resolveAll joined internalEdges internal_edges_checked', '',
         f'theorem internal_reference_count : internalReferences.length = {len(edges)} := by',
@@ -1230,8 +1330,7 @@ def render_references2(refs, census, plan, joined, out, ns):
         'theorem every_internal_reference_resolves (r : ResolvedReference joined) (_h : r ∈ internalReferences) :',
         '    ∃ i : Fin joined.size, (joined[i]).key = r.targetKey ∧',
         '      (joined[i]).language = r.targetLanguage ∧ (joined[i]).status = r.targetStatus := r.resolves', '',
-        '/-- The internal edges whose target the consolidation marks repealed, exactly: the in-force',
-        '117.11 still lists the repealed section 97. Every other internal target is in force. -/',
+        *internal_repealed_doc(edges, number),
         'theorem internal_repealed_targets_exact :',
         '    (internalEdges.filter (·.targetStatus == .repealed)).map',
         '      (fun e => (e.language, e.sourceKey, e.targetKey)) =',
@@ -1243,8 +1342,13 @@ def render_references2(refs, census, plan, joined, out, ns):
     for e in promoted:
         assert joined[e['source_index']]['key'] == e['source_key'] and joined[e['target_index']]['key'] == e['key']
     pchunks = []
-    lines += ['/-! Promoted edges: tranche 1\'s forward edges into tranche 2, now resolved to nodes of',
-              'the joined catalogue. They keep their tranche-1 occurrence ids and citing positions. -/', '']
+    if number == 2:
+        promoted_doc = ['/-! Promoted edges: tranche 1\'s forward edges into tranche 2, now resolved to nodes of',
+                        'the joined catalogue. They keep their tranche-1 occurrence ids and citing positions. -/']
+    else:
+        promoted_doc = [f'/-! Promoted edges: tranches 1 to {number - 1}\'s forward edges into tranche {number}, now resolved to nodes of',
+                        'the joined catalogue. They keep their occurrence ids and citing positions. -/']
+    lines += [*promoted_doc, '']
     for offset in range(0, len(promoted), INDEX_CHUNK):
         name = f'promotedEdges{offset // INDEX_CHUNK:02}'
         pchunks.append(name)
@@ -1255,9 +1359,9 @@ def render_references2(refs, census, plan, joined, out, ns):
         f'def promotedEdges : List EdgeRecord := {" ++ ".join(pchunks)}', '',
         'theorem promoted_edges_checked : promotedEdges.all (·.check joined) = true := by',
         f'  simp only [promotedEdges, List.all_append, {", ".join(c + "_checked" for c in pchunks)}, Bool.and_self]', '',
-        '/-- The promoted edges are exactly tranche 1\'s forward edges into tranche 2, in order. -/',
+        f'/-- The promoted edges are exactly {earlier_text(number, "tranche 1\'s forward edges into tranche 2", "tranches 1 to {last}\'s forward edges into tranche {n}")}, in order. -/',
         'theorem promoted_occurrences_exact :',
-        f'    promotedEdges.map (·.occurrence) = ({base}.forwardEdges.filter (·.tranche == 2)).map (·.occurrence) := by',
+        f'    promotedEdges.map (·.occurrence) = {promoted_sources(number)} := by',
         '  decide +kernel', '',
         f'theorem promoted_count : promotedEdges.length = {len(promoted)} := by decide', '',
     ]
@@ -1271,15 +1375,16 @@ def render_references2(refs, census, plan, joined, out, ns):
                   and e['kind'] not in ('part', 'form', 'section')}
         units = census_unit_rows(c, labels)
         sections = [x['label'] for x in c['sections']]
-        tables[language] = (units, sections)
+        forms = [(sch['label'].split(' ', 1)[1], sch['status']) for sch in c['schedules'] if sch['role'] == 'form']
+        tables[language] = (units, sections, forms)
     def forward_record(e):
-        units, sections = tables[e['language']]
+        units, sections, forms = tables[e['language']]
         kind, address = e['kind'], e['address']
         section_label = '' if kind in ('part', 'form') else address.split('/')[0]
         if kind == 'part':
             witness, section_witness = plan_divisions.index(address), 0
         elif kind == 'form':
-            raise ValueError('tranche-2 forward edge cites a Form; formsFor wiring needed')
+            witness, section_witness = forms.index((address, e['status'])), 0
         elif kind == 'section':
             witness = sections.index(address); section_witness = witness
         else:
@@ -1295,7 +1400,7 @@ def render_references2(refs, census, plan, joined, out, ns):
     lines += [f'/-! Forward edges: citations of Parts and provisions built by later tranches '
               f'({later[0]}–{later[-1]}). -/', '']
     for language, suffix in (('en', 'English'), ('fr', 'French')):
-        units, _ = tables[language]
+        units = tables[language][0]
         lines += [
             f'/-- Every census unit of each section that a {suffix} forward edge cites below section level. -/',
             f'def censusUnits{suffix} : List CensusUnit := {lean_list([unit_literal(r) for r in units])}', '',
@@ -1329,14 +1434,13 @@ def render_references2(refs, census, plan, joined, out, ns):
         '  have h := List.all_eq_true.mp forward_edges_checked e he',
         '  simp only [Bool.and_eq_true] at h',
         '  exact ForwardEdge.later_of_targetCheck h.2', '',
-        '/-- Every tranche-2 forward target lies in a tranche later than 2. -/',
-        'theorem forward_edges_unbuilt : forwardEdges.all (·.tranche > 2) = true := by decide +kernel', '',
+        f'/-- Every tranche-{number} forward target lies in a tranche later than {number}. -/',
+        f'theorem forward_edges_unbuilt : forwardEdges.all (·.tranche > {number}) = true := by decide +kernel', '',
         f'theorem forward_edge_count : forwardEdges.length = {len(forward)} := by decide', '',
         'theorem forward_tranche_counts :',
         f'    {lean_list([f"({t}, {n})" for t, n in sorted(by_tranche.items())])}.all',
         '      (fun (t, n) => (forwardEdges.filter (·.tranche == t)).length == n) = true := by decide +kernel', '',
-        '/-- The forward edges whose target the consolidation marks repealed, exactly: members of',
-        'cited ranges that span repealed sections. -/',
+        *forward_repealed_doc(repealed, number),
         'theorem forward_repealed_targets_exact :',
         '    (forwardEdges.filter (·.status == .repealed)).map (fun e => (e.language, e.sourceKey, e.address)) =',
         f'      {lean_list([f"(.{e['language']}, {q(e['source_key'])}, {q(e['address'])})" for e in repealed])} := by',
@@ -1365,9 +1469,7 @@ def render_references2(refs, census, plan, joined, out, ns):
                 f'startOffset := {u["start"]}, endOffset := {u["end"]}, form := {q(u["form"])}, '
                 f'reason := {q(u["reason"])} }}')
     lines += [
-        '/-- The one citation the French census cannot resolve: 83.31(3)(b)(i) cites "l\'alinéa',
-        '83.3(5)b)", but the French consolidation prints 83.3(5) as run-in text with no paragraphs.',
-        'Recorded with its reason, never given a witness; fault-reported. -/',
+        *unresolved_doc(unresolved, number),
         f'def unresolvedCitations : List UnresolvedCitation := {lean_list([unresolved_literal(u) for u in unresolved])}', '',
         'theorem unresolved_sources_checked : unresolvedCitations.all (·.check joined) = true := by decide +kernel', '',
         f'theorem unresolved_count : unresolvedCitations.length = {len(unresolved)} := by decide', '',
@@ -1377,10 +1479,11 @@ def render_references2(refs, census, plan, joined, out, ns):
     return len(edges), len(promoted), len(forward), len(externals), len(unresolved)
 
 
-def render_definitions2(graph, base_graph, census, joined, out, ns):
+def render_definitions2(graph, prev_graph, census, joined, out, ns, number):
     base = 'CanadianLaw.CriminalCode'
+    prev = previous_namespace(number)
     new_terms, uses = graph['terms'], graph['uses']
-    base_terms, base_surfaces = base_graph['terms'], base_graph['surfaces']
+    base_terms, base_surfaces = prev_graph['terms'], prev_graph['surfaces']   # the term nodes and surfaces so far
     terms = base_terms + new_terms
     surface_table = base_surfaces + graph['surfaces']
     assert [t['id'] for t in terms] == list(range(len(terms)))
@@ -1388,20 +1491,19 @@ def render_definitions2(graph, base_graph, census, joined, out, ns):
     lean_semantics(terms, uses, joined)
     surface_id = {s: i for i, s in enumerate(surface_table)}
     position = {(n['language'], n['key']): i for i, n in enumerate(joined)}
-    # census definition tables: tranche 1's rows, then rows for newly hosting sections
-    base_hosting = sorted({t['section'] for t in base_terms if t['tranche'] > 1})
-    hosting = sorted({t['section'] for t in new_terms if t['tranche'] > 2} - set(base_hosting))
-    tables, section_row, base_tables = {}, {}, {}
+    # census definition tables: the earlier tranches' rows (census_definition_rows), then rows
+    # for the sections newly hosting a later-tranche term node in this one
+    base_tables, hosted = census_definition_rows(number, census)
+    hosting = sorted({t['section'] for t in new_terms if t['tranche'] > number} - hosted)
+    tables, section_row = {}, {}
     for language in ('en', 'fr'):
         sections = census['languages'][language]['sections']
         section_row[language] = {s['label']: i for i, s in enumerate(sections)}
-        base_tables[language] = [(s['label'], u) for s in sections if s['label'] in base_hosting
-                                 for u in s['units'] if u['kind'] == 'definition']
         tables[language] = [(s['label'], u) for s in sections if s['label'] in hosting
                             for u in s['units'] if u['kind'] == 'definition']
 
     def site(t):
-        if t['tranche'] <= 2:
+        if t['tranche'] <= number:
             return f'.node {position[(t["language"], t["site"])]} {q(t["site"])}'
         rows = [i for i, (_, u) in enumerate(base_tables[t['language']]) if u['path'] == t['site_path']]
         if rows:
@@ -1432,17 +1534,18 @@ def render_definitions2(graph, base_graph, census, joined, out, ns):
     def definition_row(label, u):
         return f'⟨{q(label)}, {path_literal(u["path"])}, .{u["status"]}, {lean_list([q(x) for x in u["terms"]])}⟩'
 
-    lines = tranche_header(f'{ns}.Census', f'{ns}.Support', f'{base}.Definitions') + [
+    earlier = 'tranche 1\'s table' if number == 2 else f'the table of tranches 1 to {number - 1}'
+    lines = tranche_header(f'{ns}.Census', f'{ns}.Support', f'{prev}.Definitions') + [
         f'namespace {ns}', '',
-        '/-- Surface forms searched in the English tranche-2 text: tranche 1\'s table, then the new',
+        f'/-- Surface forms searched in the English tranche-{number} text: {earlier}, then the new',
         'forms. Term nodes and uses name them by position in this joined table. -/',
-        f'def surfaceForms : List String := {base}.surfaceForms ++ {lean_list([q(s) for s in graph["surfaces"]])}', '']
+        f'def surfaceForms : List String := {prev}.surfaceForms ++ {lean_list([q(s) for s in graph["surfaces"]])}', '']
     for language, suffix in (('en', 'English'), ('fr', 'French')):
         lines += [f'/-- Census definition units of the {suffix} sections newly hosting a later-tranche term node. -/',
                   f'def newCensusDefinitions{suffix} : List CensusDefinition := '
                   f'{lean_list([definition_row(label, u) for label, u in tables[language]])}', '',
                   f'def censusDefinitions{suffix} : List CensusDefinition := '
-                  f'{base}.censusDefinitions{suffix} ++ newCensusDefinitions{suffix}', '']
+                  f'{prev}.censusDefinitions{suffix} ++ newCensusDefinitions{suffix}', '']
     lines += ['def definitionsFor : Language → List CensusDefinition',
               '  | .en => censusDefinitionsEnglish | .fr => censusDefinitionsFrench', '']
     term_chunks = []
@@ -1455,16 +1558,16 @@ def render_definitions2(graph, base_graph, census, joined, out, ns):
                   '  decide +kernel', '']
     lines += [
         f'def newTerms : List DefinedTerm := {" ++ ".join(term_chunks)}', '',
-        '/-- The term nodes through tranche 2: tranche 1\'s (unchanged), then the new ones. -/',
-        f'def terms : List DefinedTerm := {base}.terms ++ newTerms', '',
+        f'/-- The term nodes through tranche {number}: {earlier_text(number, "tranche 1\'s (unchanged)", "tranches 1 to {last}\'s (unchanged)")}, then the new ones. -/',
+        f'def terms : List DefinedTerm := {prev}.terms ++ newTerms', '',
     ]
-    # Tranche 1's term sites, re-checked against the joined catalogue (an exact prefix)
-    chunked_all(lines, 'baseTermSites', f'{base}.terms',
+    # The earlier tranches' term sites, re-checked against the joined catalogue (an exact prefix)
+    chunked_all(lines, 'baseTermSites', f'{prev}.terms',
                 f'(·.siteCheck joined {base}.tranches {base}.censusFor definitionsFor)', len(base_terms),
                 chunk=INDEX_CHUNK)
     lines += [
-        '/-- Tranche 1\'s term sites re-checked against the joined catalogue (an exact prefix). -/',
-        f'theorem base_terms_sites : {base}.terms.all',
+        f'/-- {earlier_text(number, "Tranche 1\'s term sites", "Tranches 1 to {last}\' term sites")} re-checked against the joined catalogue (an exact prefix). -/',
+        f'theorem base_terms_sites : {prev}.terms.all',
         f'    (·.siteCheck joined {base}.tranches {base}.censusFor definitionsFor) = true :=',
         '  baseTermSites_checked', '',
         'theorem term_sites_checked : terms.all',
@@ -1479,7 +1582,7 @@ def render_definitions2(graph, base_graph, census, joined, out, ns):
                   f'theorem {name}_checked : {name}.all (·.check joined terms) = true := by'] + \
                  indexed_proof(name, 'UseSite.check') + ['']
     lines += [
-        '/-- Every occurrence of a term-node surface in the English text of a tranche-2 provision. -/',
+        f'/-- Every occurrence of a term-node surface in the English text of a tranche-{number} provision. -/',
         f'def uses : List UseSite := {" ++ ".join(use_chunks)}', '',
         '/-- Every recorded resolution is the rule\'s: the kernel recomputes the governing term nodes',
         'of every use from the stated scopes and the joined corpus, or from the units its pointer cites. -/',
@@ -1511,12 +1614,12 @@ def render_definitions2(graph, base_graph, census, joined, out, ns):
         f'    (uses.filter (·.mode == .external)).length = {modes["external"]} := by decide +kernel', '',
         f'theorem term_counts : terms.length = {len(terms)} ∧ newTerms.length = {len(new_terms)} ∧',
         f'    (newTerms.filter fun t => t.language == .en && t.site.isNode).length = '
-        f'{sum(1 for t in new_terms if t["language"] == "en" and t["tranche"] == 2)} ∧',
+        f'{sum(1 for t in new_terms if t["language"] == "en" and t["tranche"] == number)} ∧',
         f'    (newTerms.filter fun t => t.language == .en && !t.site.isNode).length = '
-        f'{sum(1 for t in new_terms if t["language"] == "en" and t["tranche"] > 2)} ∧',
+        f'{sum(1 for t in new_terms if t["language"] == "en" and t["tranche"] > number)} ∧',
         f'    (newTerms.filter fun t => t.language == .fr && t.site.isNode).length = '
-        f'{sum(1 for t in new_terms if t["language"] == "fr" and t["tranche"] == 2)} := by decide +kernel', '',
-        '/-- Tranche-2 English definitions that govern no tranche-2 use (defined but unused). -/',
+        f'{sum(1 for t in new_terms if t["language"] == "fr" and t["tranche"] == number)} := by decide +kernel', '',
+        f'/-- Tranche-{number} English definitions that govern no tranche-{number} use (defined but unused). -/',
         'theorem defined_but_unused_exact :',
         f'    (unusedNewTerms newTerms uses {len(base_terms)}).filterMap (fun i => (terms[i]?).map (·.term)) =',
         f'      {lean_list([q(x["term"]) for x in found["defined_but_unused"]])} := by decide +kernel', '',
@@ -1530,10 +1633,10 @@ def render_definitions2(graph, base_graph, census, joined, out, ns):
     other_sites = {language: {t['site_path'] for t in new_terms if t['language'] == other}
                    for language, other in (('en', 'fr'), ('fr', 'en'))}
     one_language = {language: erase_dups([t['site_path'] for t in new_terms if t['language'] == language
-                                          and t['tranche'] <= 2 and t['site_path'] not in other_sites[language]])
+                                          and t['tranche'] <= number and t['site_path'] not in other_sites[language]])
                     for language in ('en', 'fr')}
     for language, suffix, this, other in (('english', 'English', '.en', '.fr'), ('french', 'French', '.fr', '.en')):
-        lines += [f'/-- The new {suffix} tranche-2 definition sites without a term node of the other '
+        lines += [f'/-- The new {suffix} tranche-{number} definition sites without a term node of the other '
                   'language at the site, exactly. -/',
                   f'theorem {language}_only_sites_exact :',
                   f'    ((newTerms.filter fun t => t.language == {this} && t.site.isNode &&',
@@ -1560,16 +1663,16 @@ def render_tranche(number, census, plan):
     divisions = next(t['divisions'] for t in plan['tranches'] if t['number'] == number)
     check_nodes(nodes, divisions)
     render_data2(english, french, out, ns)
-    render_corpus2(english, french, divisions, joined, out, ns)
+    render_corpus2(english, french, divisions, joined, out, ns, number)
     render_uniqueness2(joined, out, ns)
-    render_parents2(joined, out, ns)
-    english_only, french_only = render_bilingual2(english, french, out, ns)
-    render_census2(english, french, divisions, out, ns)
+    render_parents2(joined, out, ns, number)
+    english_only, french_only = render_bilingual2(english, french, out, ns, number)
+    render_census2(english, french, divisions, out, ns, number)
     refs = load_tranche(number, 'references.json')
-    counts = render_references2(refs, census, plan, joined, out, ns)
+    counts = render_references2(refs, census, plan, joined, out, ns, number)
     graph = load_tranche(number, 'definitions.json')
-    base_graph = load_tranche(1, 'definitions.json')
-    graph_counts = render_definitions2(graph, base_graph, census, joined, out, ns)
+    prev_graph = {'terms': joined_terms(number - 1), 'surfaces': joined_surfaces(number - 1)}
+    graph_counts = render_definitions2(graph, prev_graph, census, joined, out, ns, number)
     lines = [COMMENT, f'-- M3 tranche {number}: the Criminal Code, joined catalogue through tranche {number}.',
              f'import {ns}.Support', *(f'import {ns}.{name}' for name in MODULES)]
     (out.parent / f'Tranche{number}.lean').write_text('\n'.join(lines) + '\n')
