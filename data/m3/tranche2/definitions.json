@@ -1,19 +1,19 @@
 {
  "counts": {
   "term_nodes": {
-   "en-tranche-2": 58,
+   "en-tranche-2": 62,
    "en-tranche-4": 2,
    "en-tranche-5": 5,
    "fr-tranche-2": 58,
    "fr-tranche-4": 2,
    "fr-tranche-5": 5
   },
-  "uses": 3201,
+  "uses": 3206,
   "modes": {
    "external": 2,
    "mention": 6,
    "pointer": 3,
-   "scope": 3190
+   "scope": 3195
   },
   "elsewhere": 1298
  },
@@ -78,6 +78,8 @@
   "Offices",
   "Official",
   "Officials",
+  "Packaged",
+  "Packageds",
   "Place",
   "Places",
   "Prescribed",
@@ -90,6 +92,8 @@
   "Prohibition orders",
   "Public Safety Minister",
   "Public Safety Ministers",
+  "Raw leaf tobacco",
+  "Raw leaf tobaccos",
   "Registrar",
   "Registrars",
   "Release from imprisonment",
@@ -100,12 +104,16 @@
   "Semi-automatics",
   "Ship",
   "Ships",
+  "Stamped",
+  "Stampeds",
   "Statement",
   "Statements",
   "Superior court",
   "Superior courts",
   "Terrorist propaganda",
   "Terrorist propagandas",
+  "Tobacco product",
+  "Tobacco products",
   "Transfer",
   "Transfers",
   "Witness",
@@ -164,6 +172,8 @@
   "offices",
   "official",
   "officials",
+  "packaged",
+  "packageds",
   "place",
   "places",
   "prescribed",
@@ -174,6 +184,8 @@
   "prohibited acts",
   "prohibition order",
   "prohibition orders",
+  "raw leaf tobacco",
+  "raw leaf tobaccos",
   "release from imprisonment",
   "release from imprisonments",
   "report",
@@ -182,12 +194,16 @@
   "semi-automatics",
   "ship",
   "ships",
+  "stamped",
+  "stampeds",
   "statement",
   "statements",
   "superior court",
   "superior courts",
   "terrorist propaganda",
   "terrorist propagandas",
+  "tobacco product",
+  "tobacco products",
   "transfer",
   "transfers",
   "witness",
@@ -736,7 +752,7 @@
     "courts"
    ],
    "condition": null,
-   "incorporates": 369,
+   "incorporates": 373,
    "incorporates_external": null
   },
   {
@@ -767,7 +783,7 @@
     "judges"
    ],
    "condition": null,
-   "incorporates": 370,
+   "incorporates": 374,
    "incorporates_external": null
   },
   {
@@ -829,7 +845,7 @@
     "computer datas"
    ],
    "condition": null,
-   "incorporates": 371,
+   "incorporates": 375,
    "incorporates_external": null
   },
   {
@@ -860,7 +876,7 @@
     "computer systems"
    ],
    "condition": null,
-   "incorporates": 372,
+   "incorporates": 376,
    "incorporates_external": null
   },
   {
@@ -891,7 +907,7 @@
     "courts"
    ],
    "condition": null,
-   "incorporates": 369,
+   "incorporates": 373,
    "incorporates_external": null
   },
   {
@@ -951,7 +967,7 @@
     "judges"
    ],
    "condition": null,
-   "incorporates": 370,
+   "incorporates": 374,
    "incorporates_external": null
   },
   {
@@ -1377,7 +1393,7 @@
     "breaks"
    ],
    "condition": null,
-   "incorporates": 373,
+   "incorporates": 377,
    "incorporates_external": null
   },
   {
@@ -1435,7 +1451,7 @@
     "computer datas"
    ],
    "condition": null,
-   "incorporates": 371,
+   "incorporates": 375,
    "incorporates_external": null
   },
   {
@@ -1464,7 +1480,7 @@
     "computer systems"
    ],
    "condition": null,
-   "incorporates": 372,
+   "incorporates": 376,
    "incorporates_external": null
   },
   {
@@ -1923,6 +1939,102 @@
   {
    "id": 366,
    "language": "en",
+   "term": "tobacco product",
+   "site": "CriminalCode/121.1/1",
+   "site_path": "121.1/1",
+   "form": "in-text",
+   "status": "inForce",
+   "scope": [],
+   "tranche": 2,
+   "division": "IV",
+   "section": "121.1",
+   "reason": "located in tranche 2",
+   "equivalents": [],
+   "surfaces": [
+    "Tobacco product",
+    "Tobacco products",
+    "tobacco product",
+    "tobacco products"
+   ],
+   "condition": null,
+   "incorporates": null,
+   "incorporates_external": "Excise Act, 2001"
+  },
+  {
+   "id": 367,
+   "language": "en",
+   "term": "raw leaf tobacco",
+   "site": "CriminalCode/121.1/1",
+   "site_path": "121.1/1",
+   "form": "in-text",
+   "status": "inForce",
+   "scope": [],
+   "tranche": 2,
+   "division": "IV",
+   "section": "121.1",
+   "reason": "located in tranche 2",
+   "equivalents": [],
+   "surfaces": [
+    "Raw leaf tobacco",
+    "Raw leaf tobaccos",
+    "raw leaf tobacco",
+    "raw leaf tobaccos"
+   ],
+   "condition": null,
+   "incorporates": null,
+   "incorporates_external": "Excise Act, 2001"
+  },
+  {
+   "id": 368,
+   "language": "en",
+   "term": "packaged",
+   "site": "CriminalCode/121.1/1",
+   "site_path": "121.1/1",
+   "form": "in-text",
+   "status": "inForce",
+   "scope": [],
+   "tranche": 2,
+   "division": "IV",
+   "section": "121.1",
+   "reason": "located in tranche 2",
+   "equivalents": [],
+   "surfaces": [
+    "Packaged",
+    "Packageds",
+    "packaged",
+    "packageds"
+   ],
+   "condition": null,
+   "incorporates": null,
+   "incorporates_external": "Excise Act, 2001"
+  },
+  {
+   "id": 369,
+   "language": "en",
+   "term": "stamped",
+   "site": "CriminalCode/121.1/1",
+   "site_path": "121.1/1",
+   "form": "in-text",
+   "status": "inForce",
+   "scope": [],
+   "tranche": 2,
+   "division": "IV",
+   "section": "121.1",
+   "reason": "located in tranche 2",
+   "equivalents": [],
+   "surfaces": [
+    "Stamped",
+    "Stampeds",
+    "stamped",
+    "stampeds"
+   ],
+   "condition": null,
+   "incorporates": null,
+   "incorporates_external": "Excise Act, 2001"
+  },
+  {
+   "id": 370,
+   "language": "en",
    "term": "municipal official",
    "site": "CriminalCode/123/3",
    "site_path": "123/3",
@@ -1950,7 +2062,7 @@
    "incorporates_external": null
   },
   {
-   "id": 367,
+   "id": 371,
    "language": "en",
    "term": "evidence",
    "site": "CriminalCode/136/2",
@@ -1979,7 +2091,7 @@
    "incorporates_external": null
   },
   {
-   "id": 368,
+   "id": 372,
    "language": "en",
    "term": "escape",
    "site": "CriminalCode/149/2",
@@ -2008,7 +2120,7 @@
    "incorporates_external": null
   },
   {
-   "id": 369,
+   "id": 373,
    "language": "en",
    "term": "court",
    "site": "CriminalCode/320/8/def/court",
@@ -2039,7 +2151,7 @@
    "incorporates_external": null
   },
   {
-   "id": 370,
+   "id": 374,
    "language": "en",
    "term": "judge",
    "site": "CriminalCode/320/8/def/judge",
@@ -2070,7 +2182,7 @@
    "incorporates_external": null
   },
   {
-   "id": 371,
+   "id": 375,
    "language": "en",
    "term": "computer data",
    "site": "CriminalCode/342.1/2/def/computer-data",
@@ -2101,7 +2213,7 @@
    "incorporates_external": null
   },
   {
-   "id": 372,
+   "id": 376,
    "language": "en",
    "term": "computer system",
    "site": "CriminalCode/342.1/2/def/computer-system",
@@ -2132,7 +2244,7 @@
    "incorporates_external": null
   },
   {
-   "id": 373,
+   "id": 377,
    "language": "en",
    "term": "break",
    "site": "CriminalCode/321/def/break",
@@ -2163,7 +2275,7 @@
    "incorporates_external": null
   },
   {
-   "id": 374,
+   "id": 378,
    "language": "en",
    "term": "computer program",
    "site": "CriminalCode/342.1/2/def/computer-program",
@@ -2194,7 +2306,7 @@
    "incorporates_external": null
   },
   {
-   "id": 375,
+   "id": 379,
    "language": "en",
    "term": "false document",
    "site": "CriminalCode/321/def/false-document",
@@ -2225,7 +2337,7 @@
    "incorporates_external": null
   },
   {
-   "id": 376,
+   "id": 380,
    "language": "fr",
    "term": "acte prohibé",
    "site": "CriminalCode/52/2",
@@ -2249,7 +2361,7 @@
    "incorporates_external": null
   },
   {
-   "id": 377,
+   "id": 381,
    "language": "fr",
    "term": "infrastructure essentielle",
    "site": "CriminalCode/52.1/2",
@@ -2273,7 +2385,7 @@
    "incorporates_external": null
   },
   {
-   "id": 378,
+   "id": 382,
    "language": "fr",
    "term": "dispositif",
    "site": "CriminalCode/52.2/3",
@@ -2297,7 +2409,7 @@
    "incorporates_external": null
   },
   {
-   "id": 379,
+   "id": 383,
    "language": "fr",
    "term": "pièce d’identité",
    "site": "CriminalCode/56.1/3",
@@ -2321,7 +2433,7 @@
    "incorporates_external": null
   },
   {
-   "id": 380,
+   "id": 384,
    "language": "fr",
    "term": "membre d’une force",
    "site": "CriminalCode/62/2",
@@ -2345,7 +2457,7 @@
    "incorporates_external": null
   },
   {
-   "id": 381,
+   "id": 385,
    "language": "fr",
    "term": "aéronef civil",
    "site": "CriminalCode/78/2",
@@ -2369,7 +2481,7 @@
    "incorporates_external": null
   },
   {
-   "id": 382,
+   "id": 386,
    "language": "fr",
    "term": "plate-forme fixe",
    "site": "CriminalCode/78.1/5/def/fixed-platform",
@@ -2395,7 +2507,7 @@
    "incorporates_external": null
   },
   {
-   "id": 383,
+   "id": 387,
    "language": "fr",
    "term": "navire",
    "site": "CriminalCode/78.1/5/def/ship",
@@ -2421,7 +2533,7 @@
    "incorporates_external": null
   },
   {
-   "id": 384,
+   "id": 388,
    "language": "fr",
    "term": "engin",
    "site": "CriminalCode/82.2",
@@ -2453,7 +2565,7 @@
    "incorporates_external": null
   },
   {
-   "id": 385,
+   "id": 389,
    "language": "fr",
    "term": "combat concerté",
    "site": "CriminalCode/83/2",
@@ -2477,7 +2589,7 @@
    "incorporates_external": null
   },
   {
-   "id": 386,
+   "id": 390,
    "language": "fr",
    "term": "Canadien",
    "site": "CriminalCode/83.01/1/def/canadian",
@@ -2503,7 +2615,7 @@
    "incorporates_external": null
   },
   {
-   "id": 387,
+   "id": 391,
    "language": "fr",
    "term": "entité",
    "site": "CriminalCode/83.01/1/def/entity",
@@ -2529,7 +2641,7 @@
    "incorporates_external": null
   },
   {
-   "id": 388,
+   "id": 392,
    "language": "fr",
    "term": "entité inscrite",
    "site": "CriminalCode/83.01/1/def/listed-entity",
@@ -2555,7 +2667,7 @@
    "incorporates_external": null
   },
   {
-   "id": 389,
+   "id": 393,
    "language": "fr",
    "term": "ministre",
    "site": "CriminalCode/83.031/1",
@@ -2615,7 +2727,7 @@
    "incorporates_external": null
   },
   {
-   "id": 390,
+   "id": 394,
    "language": "fr",
    "term": "juge",
    "site": "CriminalCode/83.039/4",
@@ -2639,7 +2751,7 @@
    "incorporates_external": null
   },
   {
-   "id": 391,
+   "id": 395,
    "language": "fr",
    "term": "juge",
    "site": "CriminalCode/83.05/11",
@@ -2663,7 +2775,7 @@
    "incorporates_external": null
   },
   {
-   "id": 392,
+   "id": 396,
    "language": "fr",
    "term": "tribunal",
    "site": "CriminalCode/83.222/8/def/court",
@@ -2689,7 +2801,7 @@
    "incorporates_external": null
   },
   {
-   "id": 393,
+   "id": 397,
    "language": "fr",
    "term": "juge",
    "site": "CriminalCode/83.222/8/def/judge",
@@ -2715,7 +2827,7 @@
    "incorporates_external": null
   },
   {
-   "id": 394,
+   "id": 398,
    "language": "fr",
    "term": "propagande terroriste",
    "site": "CriminalCode/83.222/8/def/terrorist-propaganda",
@@ -2741,7 +2853,7 @@
    "incorporates_external": null
   },
   {
-   "id": 395,
+   "id": 399,
    "language": "fr",
    "term": "données informatiques",
    "site": "CriminalCode/83.223/11/def/computer-data",
@@ -2767,7 +2879,7 @@
    "incorporates_external": null
   },
   {
-   "id": 396,
+   "id": 400,
    "language": "fr",
    "term": "ordinateur",
    "site": "CriminalCode/83.223/11/def/computer-system",
@@ -2793,7 +2905,7 @@
    "incorporates_external": null
   },
   {
-   "id": 397,
+   "id": 401,
    "language": "fr",
    "term": "tribunal",
    "site": "CriminalCode/83.223/11/def/court",
@@ -2819,7 +2931,7 @@
    "incorporates_external": null
   },
   {
-   "id": 398,
+   "id": 402,
    "language": "fr",
    "term": "données",
    "site": "CriminalCode/83.223/11/def/data",
@@ -2843,7 +2955,7 @@
    "incorporates_external": null
   },
   {
-   "id": 399,
+   "id": 403,
    "language": "fr",
    "term": "juge",
    "site": "CriminalCode/83.223/11/def/judge",
@@ -2869,7 +2981,7 @@
    "incorporates_external": null
   },
   {
-   "id": 400,
+   "id": 404,
    "language": "fr",
    "term": "propagande terroriste",
    "site": "CriminalCode/83.223/11/def/terrorist-propaganda",
@@ -2895,7 +3007,7 @@
    "incorporates_external": null
   },
   {
-   "id": 401,
+   "id": 405,
    "language": "fr",
    "term": "contrôleur des armes à feu",
    "site": "CriminalCode/84/1/def/chief-firearms-officer",
@@ -2921,7 +3033,7 @@
    "incorporates_external": null
   },
   {
-   "id": 402,
+   "id": 406,
    "language": "fr",
    "term": "commissaire aux armes à feu",
    "site": "CriminalCode/84/1/def/commissioner-of-firearms",
@@ -2947,7 +3059,7 @@
    "incorporates_external": null
   },
   {
-   "id": 403,
+   "id": 407,
    "language": "fr",
    "term": "exporter",
    "site": "CriminalCode/84/1/def/export",
@@ -2973,7 +3085,7 @@
    "incorporates_external": null
   },
   {
-   "id": 404,
+   "id": 408,
    "language": "fr",
    "term": "préposé aux armes à feu",
    "site": "CriminalCode/84/1/def/firearms-officer",
@@ -2999,7 +3111,7 @@
    "incorporates_external": null
   },
   {
-   "id": 405,
+   "id": 409,
    "language": "fr",
    "term": "importer",
    "site": "CriminalCode/84/1/def/import",
@@ -3025,7 +3137,7 @@
    "incorporates_external": null
   },
   {
-   "id": 406,
+   "id": 410,
    "language": "fr",
    "term": "arme à feu sans restriction",
    "site": "CriminalCode/84/1/def/non-restricted-firearm",
@@ -3051,7 +3163,7 @@
    "incorporates_external": null
   },
   {
-   "id": 407,
+   "id": 411,
    "language": "fr",
    "term": "ordonnance d’interdiction",
    "site": "CriminalCode/84/1/def/prohibition-order",
@@ -3077,7 +3189,7 @@
    "incorporates_external": null
   },
   {
-   "id": 408,
+   "id": 412,
    "language": "fr",
    "term": "directeur",
    "site": "CriminalCode/84/1/def/registrar",
@@ -3103,7 +3215,7 @@
    "incorporates_external": null
   },
   {
-   "id": 409,
+   "id": 413,
    "language": "fr",
    "term": "semi-automatique",
    "site": "CriminalCode/84/1/def/semi-automatic",
@@ -3129,7 +3241,7 @@
    "incorporates_external": null
   },
   {
-   "id": 410,
+   "id": 414,
    "language": "fr",
    "term": "cour supérieure",
    "site": "CriminalCode/84/1/def/superior-court",
@@ -3155,7 +3267,7 @@
    "incorporates_external": null
   },
   {
-   "id": 411,
+   "id": 415,
    "language": "fr",
    "term": "cession",
    "site": "CriminalCode/84/1/def/transfer",
@@ -3181,7 +3293,7 @@
    "incorporates_external": null
   },
   {
-   "id": 412,
+   "id": 416,
    "language": "fr",
    "term": "effraction",
    "site": "CriminalCode/98/2",
@@ -3205,7 +3317,7 @@
    "incorporates_external": null
   },
   {
-   "id": 413,
+   "id": 417,
    "language": "fr",
    "term": "lieu",
    "site": "CriminalCode/98/2",
@@ -3229,7 +3341,7 @@
    "incorporates_external": null
   },
   {
-   "id": 414,
+   "id": 418,
    "language": "fr",
    "term": "données informatiques",
    "site": "CriminalCode/102.1/4",
@@ -3253,7 +3365,7 @@
    "incorporates_external": null
   },
   {
-   "id": 415,
+   "id": 419,
    "language": "fr",
    "term": "ordinateur",
    "site": "CriminalCode/102.1/4",
@@ -3277,7 +3389,7 @@
    "incorporates_external": null
   },
   {
-   "id": 416,
+   "id": 420,
    "language": "fr",
    "term": "déclaration",
    "site": "CriminalCode/107/3",
@@ -3301,7 +3413,7 @@
    "incorporates_external": null
   },
   {
-   "id": 417,
+   "id": 421,
    "language": "fr",
    "term": "libération",
    "site": "CriminalCode/109/4",
@@ -3325,7 +3437,7 @@
    "incorporates_external": null
   },
   {
-   "id": 418,
+   "id": 422,
    "language": "fr",
    "term": "libération",
    "site": "CriminalCode/110/4",
@@ -3349,7 +3461,7 @@
    "incorporates_external": null
   },
   {
-   "id": 419,
+   "id": 423,
    "language": "fr",
    "term": "juge de la cour provinciale",
    "site": "CriminalCode/110.1/10",
@@ -3401,7 +3513,7 @@
    "incorporates_external": null
   },
   {
-   "id": 420,
+   "id": 424,
    "language": "fr",
    "term": "juridiction compétente",
    "site": "CriminalCode/113/5",
@@ -3425,7 +3537,7 @@
    "incorporates_external": null
   },
   {
-   "id": 421,
+   "id": 425,
    "language": "fr",
    "term": "témoignage",
    "site": "CriminalCode/118/def/evidence",
@@ -3452,7 +3564,7 @@
    "incorporates_external": null
   },
   {
-   "id": 422,
+   "id": 426,
    "language": "fr",
    "term": "déposition",
    "site": "CriminalCode/118/def/evidence",
@@ -3479,7 +3591,7 @@
    "incorporates_external": null
   },
   {
-   "id": 423,
+   "id": 427,
    "language": "fr",
    "term": "déclaration",
    "site": "CriminalCode/118/def/evidence",
@@ -3506,7 +3618,7 @@
    "incorporates_external": null
   },
   {
-   "id": 424,
+   "id": 428,
    "language": "fr",
    "term": "gouvernement",
    "site": "CriminalCode/118/def/government",
@@ -3532,7 +3644,7 @@
    "incorporates_external": null
   },
   {
-   "id": 425,
+   "id": 429,
    "language": "fr",
    "term": "procédure judiciaire",
    "site": "CriminalCode/118/def/judicial-proceeding",
@@ -3558,7 +3670,7 @@
    "incorporates_external": null
   },
   {
-   "id": 426,
+   "id": 430,
    "language": "fr",
    "term": "charge",
    "site": "CriminalCode/118/def/office",
@@ -3584,7 +3696,7 @@
    "incorporates_external": null
   },
   {
-   "id": 427,
+   "id": 431,
    "language": "fr",
    "term": "emploi",
    "site": "CriminalCode/118/def/office",
@@ -3610,7 +3722,7 @@
    "incorporates_external": null
   },
   {
-   "id": 428,
+   "id": 432,
    "language": "fr",
    "term": "fonctionnaire",
    "site": "CriminalCode/118/def/official",
@@ -3636,7 +3748,7 @@
    "incorporates_external": null
   },
   {
-   "id": 429,
+   "id": 433,
    "language": "fr",
    "term": "témoin",
    "site": "CriminalCode/118/def/witness",
@@ -3662,7 +3774,7 @@
    "incorporates_external": null
   },
   {
-   "id": 430,
+   "id": 434,
    "language": "fr",
    "term": "fonctionnaire municipal",
    "site": "CriminalCode/123/3",
@@ -3686,7 +3798,7 @@
    "incorporates_external": null
   },
   {
-   "id": 431,
+   "id": 435,
    "language": "fr",
    "term": "évasion",
    "site": "CriminalCode/149/2",
@@ -3710,7 +3822,7 @@
    "incorporates_external": null
   },
   {
-   "id": 432,
+   "id": 436,
    "language": "fr",
    "term": "certificat de citoyenneté",
    "site": "CriminalCode/58/2",
@@ -3734,7 +3846,7 @@
    "incorporates_external": null
   },
   {
-   "id": 433,
+   "id": 437,
    "language": "fr",
    "term": "certificat de naturalisation",
    "site": "CriminalCode/58/2",
@@ -3758,7 +3870,7 @@
    "incorporates_external": null
   },
   {
-   "id": 434,
+   "id": 438,
    "language": "fr",
    "term": "tribunal",
    "site": "CriminalCode/320/8/def/court",
@@ -3784,7 +3896,7 @@
    "incorporates_external": null
   },
   {
-   "id": 435,
+   "id": 439,
    "language": "fr",
    "term": "juge",
    "site": "CriminalCode/320/8/def/judge",
@@ -3810,7 +3922,7 @@
    "incorporates_external": null
   },
   {
-   "id": 436,
+   "id": 440,
    "language": "fr",
    "term": "données informatiques",
    "site": "CriminalCode/342.1/2/def/computer-data",
@@ -3836,7 +3948,7 @@
    "incorporates_external": null
   },
   {
-   "id": 437,
+   "id": 441,
    "language": "fr",
    "term": "ordinateur",
    "site": "CriminalCode/342.1/2/def/computer-system",
@@ -3862,7 +3974,7 @@
    "incorporates_external": null
   },
   {
-   "id": 438,
+   "id": 442,
    "language": "fr",
    "term": "effraction",
    "site": "CriminalCode/321/def/break",
@@ -3888,7 +4000,7 @@
    "incorporates_external": null
   },
   {
-   "id": 439,
+   "id": 443,
    "language": "fr",
    "term": "programme d’ordinateur",
    "site": "CriminalCode/342.1/2/def/computer-program",
@@ -3914,7 +4026,7 @@
    "incorporates_external": null
   },
   {
-   "id": 440,
+   "id": 444,
    "language": "fr",
    "term": "faux document",
    "site": "CriminalCode/321/def/false-document",
@@ -4959,7 +5071,7 @@
    "quote": "computer program",
    "mode": "pointer",
    "governing": [
-    374
+    378
    ],
    "pointer": "as defined in subsection 342.1(2)",
    "pointer_target": [
@@ -5693,7 +5805,7 @@
    "quote": "false document",
    "mode": "mention",
    "governing": [
-    375
+    379
    ],
    "pointer": "the definition false document in section 321",
    "pointer_target": [
@@ -55935,6 +56047,86 @@
   },
   {
    "id": 2920,
+   "source_key": "CriminalCode/121.1/1",
+   "path": "121.1/1",
+   "division": "IV",
+   "start": 123,
+   "end": 138,
+   "quote": "tobacco product",
+   "mode": "scope",
+   "governing": [],
+   "pointer": null,
+   "pointer_target": [],
+   "self_use": false,
+   "conditional": false,
+   "ambiguous": false
+  },
+  {
+   "id": 2921,
+   "source_key": "CriminalCode/121.1/1",
+   "path": "121.1/1",
+   "division": "IV",
+   "start": 143,
+   "end": 159,
+   "quote": "raw leaf tobacco",
+   "mode": "scope",
+   "governing": [],
+   "pointer": null,
+   "pointer_target": [],
+   "self_use": false,
+   "conditional": false,
+   "ambiguous": false
+  },
+  {
+   "id": 2922,
+   "source_key": "CriminalCode/121.1/1",
+   "path": "121.1/1",
+   "division": "IV",
+   "start": 172,
+   "end": 180,
+   "quote": "packaged",
+   "mode": "scope",
+   "governing": [],
+   "pointer": null,
+   "pointer_target": [],
+   "self_use": false,
+   "conditional": false,
+   "ambiguous": false
+  },
+  {
+   "id": 2923,
+   "source_key": "CriminalCode/121.1/1",
+   "path": "121.1/1",
+   "division": "IV",
+   "start": 195,
+   "end": 202,
+   "quote": "stamped",
+   "mode": "scope",
+   "governing": [],
+   "pointer": null,
+   "pointer_target": [],
+   "self_use": false,
+   "conditional": false,
+   "ambiguous": false
+  },
+  {
+   "id": 2924,
+   "source_key": "CriminalCode/121.1/3",
+   "path": "121.1/3",
+   "division": "IV",
+   "start": 102,
+   "end": 118,
+   "quote": "raw leaf tobacco",
+   "mode": "scope",
+   "governing": [],
+   "pointer": null,
+   "pointer_target": [],
+   "self_use": false,
+   "conditional": false,
+   "ambiguous": false
+  },
+  {
+   "id": 2925,
    "source_key": "CriminalCode/121.1/4",
    "path": "121.1/4",
    "division": "IV",
@@ -55952,7 +56144,7 @@
    "ambiguous": false
   },
   {
-   "id": 2921,
+   "id": 2926,
    "source_key": "CriminalCode/122",
    "path": "122",
    "division": "IV",
@@ -55970,7 +56162,7 @@
    "ambiguous": false
   },
   {
-   "id": 2922,
+   "id": 2927,
    "source_key": "CriminalCode/122",
    "path": "122",
    "division": "IV",
@@ -55988,7 +56180,7 @@
    "ambiguous": false
   },
   {
-   "id": 2923,
+   "id": 2928,
    "source_key": "CriminalCode/122",
    "path": "122",
    "division": "IV",
@@ -56006,7 +56198,7 @@
    "ambiguous": false
   },
   {
-   "id": 2924,
+   "id": 2929,
    "source_key": "CriminalCode/123/1",
    "path": "123/1",
    "division": "IV",
@@ -56024,7 +56216,7 @@
    "ambiguous": false
   },
   {
-   "id": 2925,
+   "id": 2930,
    "source_key": "CriminalCode/123/1",
    "path": "123/1",
    "division": "IV",
@@ -56033,7 +56225,7 @@
    "quote": "municipal official",
    "mode": "scope",
    "governing": [
-    366
+    370
    ],
    "pointer": null,
    "pointer_target": [],
@@ -56042,7 +56234,7 @@
    "ambiguous": false
   },
   {
-   "id": 2926,
+   "id": 2931,
    "source_key": "CriminalCode/123/1",
    "path": "123/1",
    "division": "IV",
@@ -56051,7 +56243,7 @@
    "quote": "municipal official",
    "mode": "scope",
    "governing": [
-    366
+    370
    ],
    "pointer": null,
    "pointer_target": [],
@@ -56060,7 +56252,7 @@
    "ambiguous": false
   },
   {
-   "id": 2927,
+   "id": 2932,
    "source_key": "CriminalCode/123/1",
    "path": "123/1",
    "division": "IV",
@@ -56069,7 +56261,7 @@
    "quote": "municipal official",
    "mode": "scope",
    "governing": [
-    366
+    370
    ],
    "pointer": null,
    "pointer_target": [],
@@ -56078,7 +56270,7 @@
    "ambiguous": false
   },
   {
-   "id": 2928,
+   "id": 2933,
    "source_key": "CriminalCode/123/1",
    "path": "123/1",
    "division": "IV",
@@ -56096,7 +56288,7 @@
    "ambiguous": false
   },
   {
-   "id": 2929,
+   "id": 2934,
    "source_key": "CriminalCode/123/1",
    "path": "123/1",
    "division": "IV",
@@ -56114,7 +56306,7 @@
    "ambiguous": false
   },
   {
-   "id": 2930,
+   "id": 2935,
    "source_key": "CriminalCode/123/1",
    "path": "123/1",
    "division": "IV",
@@ -56132,7 +56324,7 @@
    "ambiguous": false
   },
   {
-   "id": 2931,
+   "id": 2936,
    "source_key": "CriminalCode/123/1/d",
    "path": "123/1/d",
    "division": "IV",
@@ -56150,7 +56342,7 @@
    "ambiguous": false
   },
   {
-   "id": 2932,
+   "id": 2937,
    "source_key": "CriminalCode/123/2",
    "path": "123/2",
    "division": "IV",
@@ -56168,7 +56360,7 @@
    "ambiguous": false
   },
   {
-   "id": 2933,
+   "id": 2938,
    "source_key": "CriminalCode/123/2",
    "path": "123/2",
    "division": "IV",
@@ -56177,7 +56369,7 @@
    "quote": "municipal official",
    "mode": "scope",
    "governing": [
-    366
+    370
    ],
    "pointer": null,
    "pointer_target": [],
@@ -56186,7 +56378,7 @@
    "ambiguous": false
   },
   {
-   "id": 2934,
+   "id": 2939,
    "source_key": "CriminalCode/123/2/a",
    "path": "123/2/a",
    "division": "IV",
@@ -56204,7 +56396,7 @@
    "ambiguous": false
   },
   {
-   "id": 2935,
+   "id": 2940,
    "source_key": "CriminalCode/123/3",
    "path": "123/3",
    "division": "IV",
@@ -56222,7 +56414,7 @@
    "ambiguous": false
   },
   {
-   "id": 2936,
+   "id": 2941,
    "source_key": "CriminalCode/123/3",
    "path": "123/3",
    "division": "IV",
@@ -56240,7 +56432,7 @@
    "ambiguous": false
   },
   {
-   "id": 2937,
+   "id": 2942,
    "source_key": "CriminalCode/123/3",
    "path": "123/3",
    "division": "IV",
@@ -56258,7 +56450,7 @@
    "ambiguous": false
   },
   {
-   "id": 2938,
+   "id": 2943,
    "source_key": "CriminalCode/124",
    "path": "124",
    "division": "IV",
@@ -56276,7 +56468,7 @@
    "ambiguous": false
   },
   {
-   "id": 2939,
+   "id": 2944,
    "source_key": "CriminalCode/124/a",
    "path": "124/a",
    "division": "IV",
@@ -56294,7 +56486,7 @@
    "ambiguous": false
   },
   {
-   "id": 2940,
+   "id": 2945,
    "source_key": "CriminalCode/125",
    "path": "125",
    "division": "IV",
@@ -56312,7 +56504,7 @@
    "ambiguous": false
   },
   {
-   "id": 2941,
+   "id": 2946,
    "source_key": "CriminalCode/125/a",
    "path": "125/a",
    "division": "IV",
@@ -56330,7 +56522,7 @@
    "ambiguous": false
   },
   {
-   "id": 2942,
+   "id": 2947,
    "source_key": "CriminalCode/125/a",
    "path": "125/a",
    "division": "IV",
@@ -56348,7 +56540,7 @@
    "ambiguous": false
   },
   {
-   "id": 2943,
+   "id": 2948,
    "source_key": "CriminalCode/125/b",
    "path": "125/b",
    "division": "IV",
@@ -56366,7 +56558,7 @@
    "ambiguous": false
   },
   {
-   "id": 2944,
+   "id": 2949,
    "source_key": "CriminalCode/125/c",
    "path": "125/c",
    "division": "IV",
@@ -56382,7 +56574,7 @@
    "ambiguous": false
   },
   {
-   "id": 2945,
+   "id": 2950,
    "source_key": "CriminalCode/125/c/i",
    "path": "125/c/i",
    "division": "IV",
@@ -56400,7 +56592,7 @@
    "ambiguous": false
   },
   {
-   "id": 2946,
+   "id": 2951,
    "source_key": "CriminalCode/125/c/ii",
    "path": "125/c/ii",
    "division": "IV",
@@ -56418,7 +56610,7 @@
    "ambiguous": false
   },
   {
-   "id": 2947,
+   "id": 2952,
    "source_key": "CriminalCode/125/c/iii",
    "path": "125/c/iii",
    "division": "IV",
@@ -56436,7 +56628,7 @@
    "ambiguous": false
   },
   {
-   "id": 2948,
+   "id": 2953,
    "source_key": "CriminalCode/126/1",
    "path": "126/1",
    "division": "IV",
@@ -56454,7 +56646,7 @@
    "ambiguous": false
   },
   {
-   "id": 2949,
+   "id": 2954,
    "source_key": "CriminalCode/126/1",
    "path": "126/1",
    "division": "IV",
@@ -56472,7 +56664,7 @@
    "ambiguous": false
   },
   {
-   "id": 2950,
+   "id": 2955,
    "source_key": "CriminalCode/126/2",
    "path": "126/2",
    "division": "IV",
@@ -56490,7 +56682,7 @@
    "ambiguous": false
   },
   {
-   "id": 2951,
+   "id": 2956,
    "source_key": "CriminalCode/127/1",
    "path": "127/1",
    "division": "IV",
@@ -56508,7 +56700,7 @@
    "ambiguous": false
   },
   {
-   "id": 2952,
+   "id": 2957,
    "source_key": "CriminalCode/127/1",
    "path": "127/1",
    "division": "IV",
@@ -56524,7 +56716,7 @@
    "ambiguous": false
   },
   {
-   "id": 2953,
+   "id": 2958,
    "source_key": "CriminalCode/127/1",
    "path": "127/1",
    "division": "IV",
@@ -56542,7 +56734,7 @@
    "ambiguous": false
   },
   {
-   "id": 2954,
+   "id": 2959,
    "source_key": "CriminalCode/127/1",
    "path": "127/1",
    "division": "IV",
@@ -56560,7 +56752,7 @@
    "ambiguous": false
   },
   {
-   "id": 2955,
+   "id": 2960,
    "source_key": "CriminalCode/127/1",
    "path": "127/1",
    "division": "IV",
@@ -56578,7 +56770,7 @@
    "ambiguous": false
   },
   {
-   "id": 2956,
+   "id": 2961,
    "source_key": "CriminalCode/128",
    "path": "128",
    "division": "IV",
@@ -56596,7 +56788,7 @@
    "ambiguous": false
   },
   {
-   "id": 2957,
+   "id": 2962,
    "source_key": "CriminalCode/129",
    "path": "129",
    "division": "IV",
@@ -56614,7 +56806,7 @@
    "ambiguous": false
   },
   {
-   "id": 2958,
+   "id": 2963,
    "source_key": "CriminalCode/129/a",
    "path": "129/a",
    "division": "IV",
@@ -56632,7 +56824,7 @@
    "ambiguous": false
   },
   {
-   "id": 2959,
+   "id": 2964,
    "source_key": "CriminalCode/129/a",
    "path": "129/a",
    "division": "IV",
@@ -56650,7 +56842,7 @@
    "ambiguous": false
   },
   {
-   "id": 2960,
+   "id": 2965,
    "source_key": "CriminalCode/129/a",
    "path": "129/a",
    "division": "IV",
@@ -56668,7 +56860,7 @@
    "ambiguous": false
   },
   {
-   "id": 2961,
+   "id": 2966,
    "source_key": "CriminalCode/129/b",
    "path": "129/b",
    "division": "IV",
@@ -56686,7 +56878,7 @@
    "ambiguous": false
   },
   {
-   "id": 2962,
+   "id": 2967,
    "source_key": "CriminalCode/129/b",
    "path": "129/b",
    "division": "IV",
@@ -56704,7 +56896,7 @@
    "ambiguous": false
   },
   {
-   "id": 2963,
+   "id": 2968,
    "source_key": "CriminalCode/129/b",
    "path": "129/b",
    "division": "IV",
@@ -56722,7 +56914,7 @@
    "ambiguous": false
   },
   {
-   "id": 2964,
+   "id": 2969,
    "source_key": "CriminalCode/129/c",
    "path": "129/c",
    "division": "IV",
@@ -56740,7 +56932,7 @@
    "ambiguous": false
   },
   {
-   "id": 2965,
+   "id": 2970,
    "source_key": "CriminalCode/130/1",
    "path": "130/1",
    "division": "IV",
@@ -56758,7 +56950,7 @@
    "ambiguous": false
   },
   {
-   "id": 2966,
+   "id": 2971,
    "source_key": "CriminalCode/130/1/a",
    "path": "130/1/a",
    "division": "IV",
@@ -56776,7 +56968,7 @@
    "ambiguous": false
   },
   {
-   "id": 2967,
+   "id": 2972,
    "source_key": "CriminalCode/130/1/a",
    "path": "130/1/a",
    "division": "IV",
@@ -56794,7 +56986,7 @@
    "ambiguous": false
   },
   {
-   "id": 2968,
+   "id": 2973,
    "source_key": "CriminalCode/130/1/b",
    "path": "130/1/b",
    "division": "IV",
@@ -56812,7 +57004,7 @@
    "ambiguous": false
   },
   {
-   "id": 2969,
+   "id": 2974,
    "source_key": "CriminalCode/130/1/b",
    "path": "130/1/b",
    "division": "IV",
@@ -56830,7 +57022,7 @@
    "ambiguous": false
   },
   {
-   "id": 2970,
+   "id": 2975,
    "source_key": "CriminalCode/130/1/b",
    "path": "130/1/b",
    "division": "IV",
@@ -56848,7 +57040,7 @@
    "ambiguous": false
   },
   {
-   "id": 2971,
+   "id": 2976,
    "source_key": "CriminalCode/130/1/b",
    "path": "130/1/b",
    "division": "IV",
@@ -56866,7 +57058,7 @@
    "ambiguous": false
   },
   {
-   "id": 2972,
+   "id": 2977,
    "source_key": "CriminalCode/130/2",
    "path": "130/2",
    "division": "IV",
@@ -56884,7 +57076,7 @@
    "ambiguous": false
   },
   {
-   "id": 2973,
+   "id": 2978,
    "source_key": "CriminalCode/130.1",
    "path": "130.1",
    "division": "IV",
@@ -56902,7 +57094,7 @@
    "ambiguous": false
   },
   {
-   "id": 2974,
+   "id": 2979,
    "source_key": "CriminalCode/130.1",
    "path": "130.1",
    "division": "IV",
@@ -56918,7 +57110,7 @@
    "ambiguous": false
   },
   {
-   "id": 2975,
+   "id": 2980,
    "source_key": "CriminalCode/130.1",
    "path": "130.1",
    "division": "IV",
@@ -56936,7 +57128,7 @@
    "ambiguous": false
   },
   {
-   "id": 2976,
+   "id": 2981,
    "source_key": "CriminalCode/130.1",
    "path": "130.1",
    "division": "IV",
@@ -56954,7 +57146,7 @@
    "ambiguous": false
   },
   {
-   "id": 2977,
+   "id": 2982,
    "source_key": "CriminalCode/130.1",
    "path": "130.1",
    "division": "IV",
@@ -56972,7 +57164,7 @@
    "ambiguous": false
   },
   {
-   "id": 2978,
+   "id": 2983,
    "source_key": "CriminalCode/131/1",
    "path": "131/1",
    "division": "IV",
@@ -56990,7 +57182,7 @@
    "ambiguous": false
   },
   {
-   "id": 2979,
+   "id": 2984,
    "source_key": "CriminalCode/131/1",
    "path": "131/1",
    "division": "IV",
@@ -57008,7 +57200,7 @@
    "ambiguous": false
   },
   {
-   "id": 2980,
+   "id": 2985,
    "source_key": "CriminalCode/131/1",
    "path": "131/1",
    "division": "IV",
@@ -57026,7 +57218,7 @@
    "ambiguous": false
   },
   {
-   "id": 2981,
+   "id": 2986,
    "source_key": "CriminalCode/131/1",
    "path": "131/1",
    "division": "IV",
@@ -57044,7 +57236,7 @@
    "ambiguous": false
   },
   {
-   "id": 2982,
+   "id": 2987,
    "source_key": "CriminalCode/131/1.1",
    "path": "131/1.1",
    "division": "IV",
@@ -57062,7 +57254,7 @@
    "ambiguous": false
   },
   {
-   "id": 2983,
+   "id": 2988,
    "source_key": "CriminalCode/131/1.1",
    "path": "131/1.1",
    "division": "IV",
@@ -57080,7 +57272,7 @@
    "ambiguous": false
   },
   {
-   "id": 2984,
+   "id": 2989,
    "source_key": "CriminalCode/131/1.1",
    "path": "131/1.1",
    "division": "IV",
@@ -57098,7 +57290,7 @@
    "ambiguous": false
   },
   {
-   "id": 2985,
+   "id": 2990,
    "source_key": "CriminalCode/131/1.1",
    "path": "131/1.1",
    "division": "IV",
@@ -57116,7 +57308,7 @@
    "ambiguous": false
   },
   {
-   "id": 2986,
+   "id": 2991,
    "source_key": "CriminalCode/131/1.1",
    "path": "131/1.1",
    "division": "IV",
@@ -57134,7 +57326,7 @@
    "ambiguous": false
   },
   {
-   "id": 2987,
+   "id": 2992,
    "source_key": "CriminalCode/131/1.1",
    "path": "131/1.1",
    "division": "IV",
@@ -57152,7 +57344,7 @@
    "ambiguous": false
   },
   {
-   "id": 2988,
+   "id": 2993,
    "source_key": "CriminalCode/131/1.1",
    "path": "131/1.1",
    "division": "IV",
@@ -57170,7 +57362,7 @@
    "ambiguous": false
   },
   {
-   "id": 2989,
+   "id": 2994,
    "source_key": "CriminalCode/131/1.1",
    "path": "131/1.1",
    "division": "IV",
@@ -57186,7 +57378,7 @@
    "ambiguous": false
   },
   {
-   "id": 2990,
+   "id": 2995,
    "source_key": "CriminalCode/131/1.1",
    "path": "131/1.1",
    "division": "IV",
@@ -57204,7 +57396,7 @@
    "ambiguous": false
   },
   {
-   "id": 2991,
+   "id": 2996,
    "source_key": "CriminalCode/131/2",
    "path": "131/2",
    "division": "IV",
@@ -57222,7 +57414,7 @@
    "ambiguous": false
   },
   {
-   "id": 2992,
+   "id": 2997,
    "source_key": "CriminalCode/131/2",
    "path": "131/2",
    "division": "IV",
@@ -57240,7 +57432,7 @@
    "ambiguous": false
   },
   {
-   "id": 2993,
+   "id": 2998,
    "source_key": "CriminalCode/131/3",
    "path": "131/3",
    "division": "IV",
@@ -57258,7 +57450,7 @@
    "ambiguous": false
   },
   {
-   "id": 2994,
+   "id": 2999,
    "source_key": "CriminalCode/131/3",
    "path": "131/3",
    "division": "IV",
@@ -57276,7 +57468,7 @@
    "ambiguous": false
   },
   {
-   "id": 2995,
+   "id": 3000,
    "source_key": "CriminalCode/131/3",
    "path": "131/3",
    "division": "IV",
@@ -57294,7 +57486,7 @@
    "ambiguous": false
   },
   {
-   "id": 2996,
+   "id": 3001,
    "source_key": "CriminalCode/132",
    "path": "132",
    "division": "IV",
@@ -57312,7 +57504,7 @@
    "ambiguous": false
   },
   {
-   "id": 2997,
+   "id": 3002,
    "source_key": "CriminalCode/133",
    "path": "133",
    "division": "IV",
@@ -57330,7 +57522,7 @@
    "ambiguous": false
   },
   {
-   "id": 2998,
+   "id": 3003,
    "source_key": "CriminalCode/133",
    "path": "133",
    "division": "IV",
@@ -57348,7 +57540,7 @@
    "ambiguous": false
   },
   {
-   "id": 2999,
+   "id": 3004,
    "source_key": "CriminalCode/133",
    "path": "133",
    "division": "IV",
@@ -57366,7 +57558,7 @@
    "ambiguous": false
   },
   {
-   "id": 3000,
+   "id": 3005,
    "source_key": "CriminalCode/133",
    "path": "133",
    "division": "IV",
@@ -57384,7 +57576,7 @@
    "ambiguous": false
   },
   {
-   "id": 3001,
+   "id": 3006,
    "source_key": "CriminalCode/133",
    "path": "133",
    "division": "IV",
@@ -57402,7 +57594,7 @@
    "ambiguous": false
   },
   {
-   "id": 3002,
+   "id": 3007,
    "source_key": "CriminalCode/133",
    "path": "133",
    "division": "IV",
@@ -57420,7 +57612,7 @@
    "ambiguous": false
   },
   {
-   "id": 3003,
+   "id": 3008,
    "source_key": "CriminalCode/134/1",
    "path": "134/1",
    "division": "IV",
@@ -57438,7 +57630,7 @@
    "ambiguous": false
   },
   {
-   "id": 3004,
+   "id": 3009,
    "source_key": "CriminalCode/134/1",
    "path": "134/1",
    "division": "IV",
@@ -57456,7 +57648,7 @@
    "ambiguous": false
   },
   {
-   "id": 3005,
+   "id": 3010,
    "source_key": "CriminalCode/134/1",
    "path": "134/1",
    "division": "IV",
@@ -57474,7 +57666,7 @@
    "ambiguous": false
   },
   {
-   "id": 3006,
+   "id": 3011,
    "source_key": "CriminalCode/134/1",
    "path": "134/1",
    "division": "IV",
@@ -57492,7 +57684,7 @@
    "ambiguous": false
   },
   {
-   "id": 3007,
+   "id": 3012,
    "source_key": "CriminalCode/134/1",
    "path": "134/1",
    "division": "IV",
@@ -57510,7 +57702,7 @@
    "ambiguous": false
   },
   {
-   "id": 3008,
+   "id": 3013,
    "source_key": "CriminalCode/134/2",
    "path": "134/2",
    "division": "IV",
@@ -57528,7 +57720,7 @@
    "ambiguous": false
   },
   {
-   "id": 3009,
+   "id": 3014,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57546,7 +57738,7 @@
    "ambiguous": false
   },
   {
-   "id": 3010,
+   "id": 3015,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57564,7 +57756,7 @@
    "ambiguous": false
   },
   {
-   "id": 3011,
+   "id": 3016,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57582,7 +57774,7 @@
    "ambiguous": false
   },
   {
-   "id": 3012,
+   "id": 3017,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57600,7 +57792,7 @@
    "ambiguous": false
   },
   {
-   "id": 3013,
+   "id": 3018,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57618,7 +57810,7 @@
    "ambiguous": false
   },
   {
-   "id": 3014,
+   "id": 3019,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57636,7 +57828,7 @@
    "ambiguous": false
   },
   {
-   "id": 3015,
+   "id": 3020,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57654,7 +57846,7 @@
    "ambiguous": false
   },
   {
-   "id": 3016,
+   "id": 3021,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57672,7 +57864,7 @@
    "ambiguous": false
   },
   {
-   "id": 3017,
+   "id": 3022,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57690,7 +57882,7 @@
    "ambiguous": false
   },
   {
-   "id": 3018,
+   "id": 3023,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57706,7 +57898,7 @@
    "ambiguous": false
   },
   {
-   "id": 3019,
+   "id": 3024,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57722,7 +57914,7 @@
    "ambiguous": false
   },
   {
-   "id": 3020,
+   "id": 3025,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57740,7 +57932,7 @@
    "ambiguous": false
   },
   {
-   "id": 3021,
+   "id": 3026,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57758,7 +57950,7 @@
    "ambiguous": false
   },
   {
-   "id": 3022,
+   "id": 3027,
    "source_key": "CriminalCode/136/1",
    "path": "136/1",
    "division": "IV",
@@ -57776,7 +57968,7 @@
    "ambiguous": false
   },
   {
-   "id": 3023,
+   "id": 3028,
    "source_key": "CriminalCode/136/1.1",
    "path": "136/1.1",
    "division": "IV",
@@ -57794,7 +57986,7 @@
    "ambiguous": false
   },
   {
-   "id": 3024,
+   "id": 3029,
    "source_key": "CriminalCode/136/1.1",
    "path": "136/1.1",
    "division": "IV",
@@ -57812,7 +58004,7 @@
    "ambiguous": false
   },
   {
-   "id": 3025,
+   "id": 3030,
    "source_key": "CriminalCode/136/1.1",
    "path": "136/1.1",
    "division": "IV",
@@ -57830,7 +58022,7 @@
    "ambiguous": false
   },
   {
-   "id": 3026,
+   "id": 3031,
    "source_key": "CriminalCode/136/1.1",
    "path": "136/1.1",
    "division": "IV",
@@ -57848,7 +58040,7 @@
    "ambiguous": false
   },
   {
-   "id": 3027,
+   "id": 3032,
    "source_key": "CriminalCode/136/1.1",
    "path": "136/1.1",
    "division": "IV",
@@ -57866,7 +58058,7 @@
    "ambiguous": false
   },
   {
-   "id": 3028,
+   "id": 3033,
    "source_key": "CriminalCode/136/1.1",
    "path": "136/1.1",
    "division": "IV",
@@ -57884,7 +58076,7 @@
    "ambiguous": false
   },
   {
-   "id": 3029,
+   "id": 3034,
    "source_key": "CriminalCode/136/2",
    "path": "136/2",
    "division": "IV",
@@ -57904,7 +58096,7 @@
    "ambiguous": false
   },
   {
-   "id": 3030,
+   "id": 3035,
    "source_key": "CriminalCode/136/2",
    "path": "136/2",
    "division": "IV",
@@ -57922,7 +58114,7 @@
    "ambiguous": false
   },
   {
-   "id": 3031,
+   "id": 3036,
    "source_key": "CriminalCode/136/2.1",
    "path": "136/2.1",
    "division": "IV",
@@ -57940,7 +58132,7 @@
    "ambiguous": false
   },
   {
-   "id": 3032,
+   "id": 3037,
    "source_key": "CriminalCode/136/2.1",
    "path": "136/2.1",
    "division": "IV",
@@ -57958,7 +58150,7 @@
    "ambiguous": false
   },
   {
-   "id": 3033,
+   "id": 3038,
    "source_key": "CriminalCode/136/2.1",
    "path": "136/2.1",
    "division": "IV",
@@ -57976,7 +58168,7 @@
    "ambiguous": false
   },
   {
-   "id": 3034,
+   "id": 3039,
    "source_key": "CriminalCode/136/2.1",
    "path": "136/2.1",
    "division": "IV",
@@ -57994,7 +58186,7 @@
    "ambiguous": false
   },
   {
-   "id": 3035,
+   "id": 3040,
    "source_key": "CriminalCode/136/2.1",
    "path": "136/2.1",
    "division": "IV",
@@ -58012,7 +58204,7 @@
    "ambiguous": false
   },
   {
-   "id": 3036,
+   "id": 3041,
    "source_key": "CriminalCode/136/2.1",
    "path": "136/2.1",
    "division": "IV",
@@ -58030,7 +58222,7 @@
    "ambiguous": false
   },
   {
-   "id": 3037,
+   "id": 3042,
    "source_key": "CriminalCode/136/2.1",
    "path": "136/2.1",
    "division": "IV",
@@ -58048,7 +58240,7 @@
    "ambiguous": false
   },
   {
-   "id": 3038,
+   "id": 3043,
    "source_key": "CriminalCode/136/2.1",
    "path": "136/2.1",
    "division": "IV",
@@ -58066,7 +58258,7 @@
    "ambiguous": false
   },
   {
-   "id": 3039,
+   "id": 3044,
    "source_key": "CriminalCode/136/2.1",
    "path": "136/2.1",
    "division": "IV",
@@ -58084,7 +58276,7 @@
    "ambiguous": false
   },
   {
-   "id": 3040,
+   "id": 3045,
    "source_key": "CriminalCode/136/3",
    "path": "136/3",
    "division": "IV",
@@ -58102,7 +58294,7 @@
    "ambiguous": false
   },
   {
-   "id": 3041,
+   "id": 3046,
    "source_key": "CriminalCode/137",
    "path": "137",
    "division": "IV",
@@ -58120,7 +58312,7 @@
    "ambiguous": false
   },
   {
-   "id": 3042,
+   "id": 3047,
    "source_key": "CriminalCode/137",
    "path": "137",
    "division": "IV",
@@ -58138,7 +58330,7 @@
    "ambiguous": false
   },
   {
-   "id": 3043,
+   "id": 3048,
    "source_key": "CriminalCode/137",
    "path": "137",
    "division": "IV",
@@ -58156,7 +58348,7 @@
    "ambiguous": false
   },
   {
-   "id": 3044,
+   "id": 3049,
    "source_key": "CriminalCode/138",
    "path": "138",
    "division": "IV",
@@ -58174,7 +58366,7 @@
    "ambiguous": false
   },
   {
-   "id": 3045,
+   "id": 3050,
    "source_key": "CriminalCode/138/a",
    "path": "138/a",
    "division": "IV",
@@ -58192,7 +58384,7 @@
    "ambiguous": false
   },
   {
-   "id": 3046,
+   "id": 3051,
    "source_key": "CriminalCode/138/a",
    "path": "138/a",
    "division": "IV",
@@ -58210,7 +58402,7 @@
    "ambiguous": false
   },
   {
-   "id": 3047,
+   "id": 3052,
    "source_key": "CriminalCode/138/b",
    "path": "138/b",
    "division": "IV",
@@ -58228,7 +58420,7 @@
    "ambiguous": false
   },
   {
-   "id": 3048,
+   "id": 3053,
    "source_key": "CriminalCode/138/b",
    "path": "138/b",
    "division": "IV",
@@ -58246,7 +58438,7 @@
    "ambiguous": false
   },
   {
-   "id": 3049,
+   "id": 3054,
    "source_key": "CriminalCode/138/c",
    "path": "138/c",
    "division": "IV",
@@ -58264,7 +58456,7 @@
    "ambiguous": false
   },
   {
-   "id": 3050,
+   "id": 3055,
    "source_key": "CriminalCode/138/c",
    "path": "138/c",
    "division": "IV",
@@ -58282,7 +58474,7 @@
    "ambiguous": false
   },
   {
-   "id": 3051,
+   "id": 3056,
    "source_key": "CriminalCode/139/1",
    "path": "139/1",
    "division": "IV",
@@ -58300,7 +58492,7 @@
    "ambiguous": false
   },
   {
-   "id": 3052,
+   "id": 3057,
    "source_key": "CriminalCode/139/1",
    "path": "139/1",
    "division": "IV",
@@ -58318,7 +58510,7 @@
    "ambiguous": false
   },
   {
-   "id": 3053,
+   "id": 3058,
    "source_key": "CriminalCode/139/1",
    "path": "139/1",
    "division": "IV",
@@ -58336,7 +58528,7 @@
    "ambiguous": false
   },
   {
-   "id": 3054,
+   "id": 3059,
    "source_key": "CriminalCode/139/1/b",
    "path": "139/1/b",
    "division": "IV",
@@ -58354,7 +58546,7 @@
    "ambiguous": false
   },
   {
-   "id": 3055,
+   "id": 3060,
    "source_key": "CriminalCode/139/2",
    "path": "139/2",
    "division": "IV",
@@ -58372,7 +58564,7 @@
    "ambiguous": false
   },
   {
-   "id": 3056,
+   "id": 3061,
    "source_key": "CriminalCode/139/2",
    "path": "139/2",
    "division": "IV",
@@ -58390,7 +58582,7 @@
    "ambiguous": false
   },
   {
-   "id": 3057,
+   "id": 3062,
    "source_key": "CriminalCode/139/3",
    "path": "139/3",
    "division": "IV",
@@ -58408,7 +58600,7 @@
    "ambiguous": false
   },
   {
-   "id": 3058,
+   "id": 3063,
    "source_key": "CriminalCode/139/3",
    "path": "139/3",
    "division": "IV",
@@ -58426,7 +58618,7 @@
    "ambiguous": false
   },
   {
-   "id": 3059,
+   "id": 3064,
    "source_key": "CriminalCode/139/3",
    "path": "139/3",
    "division": "IV",
@@ -58444,7 +58636,7 @@
    "ambiguous": false
   },
   {
-   "id": 3060,
+   "id": 3065,
    "source_key": "CriminalCode/139/3/a",
    "path": "139/3/a",
    "division": "IV",
@@ -58462,7 +58654,7 @@
    "ambiguous": false
   },
   {
-   "id": 3061,
+   "id": 3066,
    "source_key": "CriminalCode/139/3/a",
    "path": "139/3/a",
    "division": "IV",
@@ -58480,7 +58672,7 @@
    "ambiguous": false
   },
   {
-   "id": 3062,
+   "id": 3067,
    "source_key": "CriminalCode/139/3/b",
    "path": "139/3/b",
    "division": "IV",
@@ -58498,7 +58690,7 @@
    "ambiguous": false
   },
   {
-   "id": 3063,
+   "id": 3068,
    "source_key": "CriminalCode/139/3/c",
    "path": "139/3/c",
    "division": "IV",
@@ -58516,7 +58708,7 @@
    "ambiguous": false
   },
   {
-   "id": 3064,
+   "id": 3069,
    "source_key": "CriminalCode/140/1",
    "path": "140/1",
    "division": "IV",
@@ -58534,7 +58726,7 @@
    "ambiguous": false
   },
   {
-   "id": 3065,
+   "id": 3070,
    "source_key": "CriminalCode/140/1",
    "path": "140/1",
    "division": "IV",
@@ -58552,7 +58744,7 @@
    "ambiguous": false
   },
   {
-   "id": 3066,
+   "id": 3071,
    "source_key": "CriminalCode/140/1/a",
    "path": "140/1/a",
    "division": "IV",
@@ -58570,7 +58762,7 @@
    "ambiguous": false
   },
   {
-   "id": 3067,
+   "id": 3072,
    "source_key": "CriminalCode/140/1/a",
    "path": "140/1/a",
    "division": "IV",
@@ -58588,7 +58780,7 @@
    "ambiguous": false
   },
   {
-   "id": 3068,
+   "id": 3073,
    "source_key": "CriminalCode/140/1/b",
    "path": "140/1/b",
    "division": "IV",
@@ -58606,7 +58798,7 @@
    "ambiguous": false
   },
   {
-   "id": 3069,
+   "id": 3074,
    "source_key": "CriminalCode/140/1/b",
    "path": "140/1/b",
    "division": "IV",
@@ -58624,7 +58816,7 @@
    "ambiguous": false
   },
   {
-   "id": 3070,
+   "id": 3075,
    "source_key": "CriminalCode/140/1/d",
    "path": "140/1/d",
    "division": "IV",
@@ -58642,7 +58834,7 @@
    "ambiguous": false
   },
   {
-   "id": 3071,
+   "id": 3076,
    "source_key": "CriminalCode/140/1/d",
    "path": "140/1/d",
    "division": "IV",
@@ -58660,7 +58852,7 @@
    "ambiguous": false
   },
   {
-   "id": 3072,
+   "id": 3077,
    "source_key": "CriminalCode/140/2",
    "path": "140/2",
    "division": "IV",
@@ -58678,7 +58870,7 @@
    "ambiguous": false
   },
   {
-   "id": 3073,
+   "id": 3078,
    "source_key": "CriminalCode/141/1",
    "path": "141/1",
    "division": "IV",
@@ -58696,7 +58888,7 @@
    "ambiguous": false
   },
   {
-   "id": 3074,
+   "id": 3079,
    "source_key": "CriminalCode/141/1",
    "path": "141/1",
    "division": "IV",
@@ -58714,7 +58906,7 @@
    "ambiguous": false
   },
   {
-   "id": 3075,
+   "id": 3080,
    "source_key": "CriminalCode/141/2/a",
    "path": "141/2/a",
    "division": "IV",
@@ -58732,7 +58924,7 @@
    "ambiguous": false
   },
   {
-   "id": 3076,
+   "id": 3081,
    "source_key": "CriminalCode/141/2/b",
    "path": "141/2/b",
    "division": "IV",
@@ -58750,7 +58942,7 @@
    "ambiguous": false
   },
   {
-   "id": 3077,
+   "id": 3082,
    "source_key": "CriminalCode/142",
    "path": "142",
    "division": "IV",
@@ -58768,7 +58960,7 @@
    "ambiguous": false
   },
   {
-   "id": 3078,
+   "id": 3083,
    "source_key": "CriminalCode/142",
    "path": "142",
    "division": "IV",
@@ -58786,7 +58978,7 @@
    "ambiguous": false
   },
   {
-   "id": 3079,
+   "id": 3084,
    "source_key": "CriminalCode/144",
    "path": "144",
    "division": "IV",
@@ -58804,7 +58996,7 @@
    "ambiguous": false
   },
   {
-   "id": 3080,
+   "id": 3085,
    "source_key": "CriminalCode/144/a",
    "path": "144/a",
    "division": "IV",
@@ -58820,7 +59012,7 @@
    "ambiguous": false
   },
   {
-   "id": 3081,
+   "id": 3086,
    "source_key": "CriminalCode/144/a",
    "path": "144/a",
    "division": "IV",
@@ -58838,7 +59030,7 @@
    "ambiguous": false
   },
   {
-   "id": 3082,
+   "id": 3087,
    "source_key": "CriminalCode/144/a",
    "path": "144/a",
    "division": "IV",
@@ -58856,7 +59048,7 @@
    "ambiguous": false
   },
   {
-   "id": 3083,
+   "id": 3088,
    "source_key": "CriminalCode/144/b",
    "path": "144/b",
    "division": "IV",
@@ -58872,7 +59064,7 @@
    "ambiguous": false
   },
   {
-   "id": 3084,
+   "id": 3089,
    "source_key": "CriminalCode/144/b",
    "path": "144/b",
    "division": "IV",
@@ -58888,7 +59080,7 @@
    "ambiguous": false
   },
   {
-   "id": 3085,
+   "id": 3090,
    "source_key": "CriminalCode/144/b",
    "path": "144/b",
    "division": "IV",
@@ -58904,7 +59096,7 @@
    "ambiguous": false
   },
   {
-   "id": 3086,
+   "id": 3091,
    "source_key": "CriminalCode/144/b",
    "path": "144/b",
    "division": "IV",
@@ -58922,7 +59114,7 @@
    "ambiguous": false
   },
   {
-   "id": 3087,
+   "id": 3092,
    "source_key": "CriminalCode/145/1",
    "path": "145/1",
    "division": "IV",
@@ -58940,7 +59132,7 @@
    "ambiguous": false
   },
   {
-   "id": 3088,
+   "id": 3093,
    "source_key": "CriminalCode/145/1",
    "path": "145/1",
    "division": "IV",
@@ -58956,7 +59148,7 @@
    "ambiguous": false
   },
   {
-   "id": 3089,
+   "id": 3094,
    "source_key": "CriminalCode/145/2",
    "path": "145/2",
    "division": "IV",
@@ -58974,7 +59166,7 @@
    "ambiguous": false
   },
   {
-   "id": 3090,
+   "id": 3095,
    "source_key": "CriminalCode/145/2/a",
    "path": "145/2/a",
    "division": "IV",
@@ -58992,7 +59184,7 @@
    "ambiguous": false
   },
   {
-   "id": 3091,
+   "id": 3096,
    "source_key": "CriminalCode/145/2/a",
    "path": "145/2/a",
    "division": "IV",
@@ -59008,7 +59200,7 @@
    "ambiguous": false
   },
   {
-   "id": 3092,
+   "id": 3097,
    "source_key": "CriminalCode/145/2/a",
    "path": "145/2/a",
    "division": "IV",
@@ -59026,7 +59218,7 @@
    "ambiguous": false
   },
   {
-   "id": 3093,
+   "id": 3098,
    "source_key": "CriminalCode/145/2/b",
    "path": "145/2/b",
    "division": "IV",
@@ -59042,7 +59234,7 @@
    "ambiguous": false
   },
   {
-   "id": 3094,
+   "id": 3099,
    "source_key": "CriminalCode/145/2/b",
    "path": "145/2/b",
    "division": "IV",
@@ -59060,7 +59252,7 @@
    "ambiguous": false
   },
   {
-   "id": 3095,
+   "id": 3100,
    "source_key": "CriminalCode/145/2/b",
    "path": "145/2/b",
    "division": "IV",
@@ -59076,7 +59268,7 @@
    "ambiguous": false
   },
   {
-   "id": 3096,
+   "id": 3101,
    "source_key": "CriminalCode/145/2/b",
    "path": "145/2/b",
    "division": "IV",
@@ -59092,7 +59284,7 @@
    "ambiguous": false
   },
   {
-   "id": 3097,
+   "id": 3102,
    "source_key": "CriminalCode/145/2/b",
    "path": "145/2/b",
    "division": "IV",
@@ -59108,7 +59300,7 @@
    "ambiguous": false
   },
   {
-   "id": 3098,
+   "id": 3103,
    "source_key": "CriminalCode/145/2/b",
    "path": "145/2/b",
    "division": "IV",
@@ -59126,7 +59318,7 @@
    "ambiguous": false
   },
   {
-   "id": 3099,
+   "id": 3104,
    "source_key": "CriminalCode/145/2/b",
    "path": "145/2/b",
    "division": "IV",
@@ -59142,7 +59334,7 @@
    "ambiguous": false
   },
   {
-   "id": 3100,
+   "id": 3105,
    "source_key": "CriminalCode/145/2/c",
    "path": "145/2/c",
    "division": "IV",
@@ -59158,7 +59350,7 @@
    "ambiguous": false
   },
   {
-   "id": 3101,
+   "id": 3106,
    "source_key": "CriminalCode/145/2/c",
    "path": "145/2/c",
    "division": "IV",
@@ -59176,7 +59368,7 @@
    "ambiguous": false
   },
   {
-   "id": 3102,
+   "id": 3107,
    "source_key": "CriminalCode/145/2/c",
    "path": "145/2/c",
    "division": "IV",
@@ -59192,7 +59384,7 @@
    "ambiguous": false
   },
   {
-   "id": 3103,
+   "id": 3108,
    "source_key": "CriminalCode/145/3",
    "path": "145/3",
    "division": "IV",
@@ -59210,7 +59402,7 @@
    "ambiguous": false
   },
   {
-   "id": 3104,
+   "id": 3109,
    "source_key": "CriminalCode/145/3",
    "path": "145/3",
    "division": "IV",
@@ -59228,7 +59420,7 @@
    "ambiguous": false
   },
   {
-   "id": 3105,
+   "id": 3110,
    "source_key": "CriminalCode/145/3",
    "path": "145/3",
    "division": "IV",
@@ -59246,7 +59438,7 @@
    "ambiguous": false
   },
   {
-   "id": 3106,
+   "id": 3111,
    "source_key": "CriminalCode/145/3",
    "path": "145/3",
    "division": "IV",
@@ -59264,7 +59456,7 @@
    "ambiguous": false
   },
   {
-   "id": 3107,
+   "id": 3112,
    "source_key": "CriminalCode/145/3",
    "path": "145/3",
    "division": "IV",
@@ -59280,7 +59472,7 @@
    "ambiguous": false
   },
   {
-   "id": 3108,
+   "id": 3113,
    "source_key": "CriminalCode/145/3",
    "path": "145/3",
    "division": "IV",
@@ -59298,7 +59490,7 @@
    "ambiguous": false
   },
   {
-   "id": 3109,
+   "id": 3114,
    "source_key": "CriminalCode/145/3",
    "path": "145/3",
    "division": "IV",
@@ -59314,7 +59506,7 @@
    "ambiguous": false
   },
   {
-   "id": 3110,
+   "id": 3115,
    "source_key": "CriminalCode/145/3",
    "path": "145/3",
    "division": "IV",
@@ -59332,7 +59524,7 @@
    "ambiguous": false
   },
   {
-   "id": 3111,
+   "id": 3116,
    "source_key": "CriminalCode/145/4",
    "path": "145/4",
    "division": "IV",
@@ -59350,7 +59542,7 @@
    "ambiguous": false
   },
   {
-   "id": 3112,
+   "id": 3117,
    "source_key": "CriminalCode/145/4/a",
    "path": "145/4/a",
    "division": "IV",
@@ -59368,7 +59560,7 @@
    "ambiguous": false
   },
   {
-   "id": 3113,
+   "id": 3118,
    "source_key": "CriminalCode/145/4/a",
    "path": "145/4/a",
    "division": "IV",
@@ -59386,7 +59578,7 @@
    "ambiguous": false
   },
   {
-   "id": 3114,
+   "id": 3119,
    "source_key": "CriminalCode/145/4/b",
    "path": "145/4/b",
    "division": "IV",
@@ -59404,7 +59596,7 @@
    "ambiguous": false
   },
   {
-   "id": 3115,
+   "id": 3120,
    "source_key": "CriminalCode/145/4/b",
    "path": "145/4/b",
    "division": "IV",
@@ -59422,7 +59614,7 @@
    "ambiguous": false
   },
   {
-   "id": 3116,
+   "id": 3121,
    "source_key": "CriminalCode/145/4/b",
    "path": "145/4/b",
    "division": "IV",
@@ -59438,7 +59630,7 @@
    "ambiguous": false
   },
   {
-   "id": 3117,
+   "id": 3122,
    "source_key": "CriminalCode/145/4/b",
    "path": "145/4/b",
    "division": "IV",
@@ -59456,7 +59648,7 @@
    "ambiguous": false
   },
   {
-   "id": 3118,
+   "id": 3123,
    "source_key": "CriminalCode/145/4/b",
    "path": "145/4/b",
    "division": "IV",
@@ -59472,7 +59664,7 @@
    "ambiguous": false
   },
   {
-   "id": 3119,
+   "id": 3124,
    "source_key": "CriminalCode/145/4/b",
    "path": "145/4/b",
    "division": "IV",
@@ -59490,7 +59682,7 @@
    "ambiguous": false
   },
   {
-   "id": 3120,
+   "id": 3125,
    "source_key": "CriminalCode/145/5",
    "path": "145/5",
    "division": "IV",
@@ -59508,7 +59700,7 @@
    "ambiguous": false
   },
   {
-   "id": 3121,
+   "id": 3126,
    "source_key": "CriminalCode/145/5/a",
    "path": "145/5/a",
    "division": "IV",
@@ -59526,7 +59718,7 @@
    "ambiguous": false
   },
   {
-   "id": 3122,
+   "id": 3127,
    "source_key": "CriminalCode/145/5/a",
    "path": "145/5/a",
    "division": "IV",
@@ -59544,7 +59736,7 @@
    "ambiguous": false
   },
   {
-   "id": 3123,
+   "id": 3128,
    "source_key": "CriminalCode/145/5/a",
    "path": "145/5/a",
    "division": "IV",
@@ -59560,7 +59752,7 @@
    "ambiguous": false
   },
   {
-   "id": 3124,
+   "id": 3129,
    "source_key": "CriminalCode/145/6",
    "path": "145/6",
    "division": "IV",
@@ -59578,7 +59770,7 @@
    "ambiguous": false
   },
   {
-   "id": 3125,
+   "id": 3130,
    "source_key": "CriminalCode/145/6",
    "path": "145/6",
    "division": "IV",
@@ -59596,7 +59788,7 @@
    "ambiguous": false
   },
   {
-   "id": 3126,
+   "id": 3131,
    "source_key": "CriminalCode/145/8",
    "path": "145/8",
    "division": "IV",
@@ -59612,7 +59804,7 @@
    "ambiguous": false
   },
   {
-   "id": 3127,
+   "id": 3132,
    "source_key": "CriminalCode/145/8",
    "path": "145/8",
    "division": "IV",
@@ -59630,7 +59822,7 @@
    "ambiguous": false
   },
   {
-   "id": 3128,
+   "id": 3133,
    "source_key": "CriminalCode/145/8",
    "path": "145/8",
    "division": "IV",
@@ -59648,7 +59840,7 @@
    "ambiguous": false
   },
   {
-   "id": 3129,
+   "id": 3134,
    "source_key": "CriminalCode/145/8",
    "path": "145/8",
    "division": "IV",
@@ -59666,7 +59858,7 @@
    "ambiguous": false
   },
   {
-   "id": 3130,
+   "id": 3135,
    "source_key": "CriminalCode/145/8",
    "path": "145/8",
    "division": "IV",
@@ -59684,7 +59876,7 @@
    "ambiguous": false
   },
   {
-   "id": 3131,
+   "id": 3136,
    "source_key": "CriminalCode/145/8",
    "path": "145/8",
    "division": "IV",
@@ -59702,7 +59894,7 @@
    "ambiguous": false
   },
   {
-   "id": 3132,
+   "id": 3137,
    "source_key": "CriminalCode/145/8",
    "path": "145/8",
    "division": "IV",
@@ -59720,7 +59912,7 @@
    "ambiguous": false
   },
   {
-   "id": 3133,
+   "id": 3138,
    "source_key": "CriminalCode/145/8",
    "path": "145/8",
    "division": "IV",
@@ -59736,7 +59928,7 @@
    "ambiguous": false
   },
   {
-   "id": 3134,
+   "id": 3139,
    "source_key": "CriminalCode/145/8",
    "path": "145/8",
    "division": "IV",
@@ -59754,7 +59946,7 @@
    "ambiguous": false
   },
   {
-   "id": 3135,
+   "id": 3140,
    "source_key": "CriminalCode/145/8",
    "path": "145/8",
    "division": "IV",
@@ -59772,7 +59964,7 @@
    "ambiguous": false
   },
   {
-   "id": 3136,
+   "id": 3141,
    "source_key": "CriminalCode/145/8",
    "path": "145/8",
    "division": "IV",
@@ -59790,7 +59982,7 @@
    "ambiguous": false
   },
   {
-   "id": 3137,
+   "id": 3142,
    "source_key": "CriminalCode/145/8",
    "path": "145/8",
    "division": "IV",
@@ -59808,7 +60000,7 @@
    "ambiguous": false
   },
   {
-   "id": 3138,
+   "id": 3143,
    "source_key": "CriminalCode/145/9",
    "path": "145/9",
    "division": "IV",
@@ -59826,7 +60018,7 @@
    "ambiguous": false
   },
   {
-   "id": 3139,
+   "id": 3144,
    "source_key": "CriminalCode/145/9",
    "path": "145/9",
    "division": "IV",
@@ -59842,7 +60034,7 @@
    "ambiguous": false
   },
   {
-   "id": 3140,
+   "id": 3145,
    "source_key": "CriminalCode/145/9",
    "path": "145/9",
    "division": "IV",
@@ -59858,7 +60050,7 @@
    "ambiguous": false
   },
   {
-   "id": 3141,
+   "id": 3146,
    "source_key": "CriminalCode/145/9",
    "path": "145/9",
    "division": "IV",
@@ -59876,7 +60068,7 @@
    "ambiguous": false
   },
   {
-   "id": 3142,
+   "id": 3147,
    "source_key": "CriminalCode/145/9",
    "path": "145/9",
    "division": "IV",
@@ -59892,7 +60084,7 @@
    "ambiguous": false
   },
   {
-   "id": 3143,
+   "id": 3148,
    "source_key": "CriminalCode/145/9",
    "path": "145/9",
    "division": "IV",
@@ -59910,7 +60102,7 @@
    "ambiguous": false
   },
   {
-   "id": 3144,
+   "id": 3149,
    "source_key": "CriminalCode/145/9",
    "path": "145/9",
    "division": "IV",
@@ -59928,7 +60120,7 @@
    "ambiguous": false
   },
   {
-   "id": 3145,
+   "id": 3150,
    "source_key": "CriminalCode/145/9",
    "path": "145/9",
    "division": "IV",
@@ -59946,7 +60138,7 @@
    "ambiguous": false
   },
   {
-   "id": 3146,
+   "id": 3151,
    "source_key": "CriminalCode/145/9",
    "path": "145/9",
    "division": "IV",
@@ -59964,7 +60156,7 @@
    "ambiguous": false
   },
   {
-   "id": 3147,
+   "id": 3152,
    "source_key": "CriminalCode/145/9/a",
    "path": "145/9/a",
    "division": "IV",
@@ -59980,7 +60172,7 @@
    "ambiguous": false
   },
   {
-   "id": 3148,
+   "id": 3153,
    "source_key": "CriminalCode/145/9/a",
    "path": "145/9/a",
    "division": "IV",
@@ -59998,7 +60190,7 @@
    "ambiguous": false
   },
   {
-   "id": 3149,
+   "id": 3154,
    "source_key": "CriminalCode/145/9/a",
    "path": "145/9/a",
    "division": "IV",
@@ -60014,7 +60206,7 @@
    "ambiguous": false
   },
   {
-   "id": 3150,
+   "id": 3155,
    "source_key": "CriminalCode/145/9/a",
    "path": "145/9/a",
    "division": "IV",
@@ -60030,7 +60222,7 @@
    "ambiguous": false
   },
   {
-   "id": 3151,
+   "id": 3156,
    "source_key": "CriminalCode/145/9/a",
    "path": "145/9/a",
    "division": "IV",
@@ -60046,7 +60238,7 @@
    "ambiguous": false
   },
   {
-   "id": 3152,
+   "id": 3157,
    "source_key": "CriminalCode/145/9/a",
    "path": "145/9/a",
    "division": "IV",
@@ -60062,7 +60254,7 @@
    "ambiguous": false
   },
   {
-   "id": 3153,
+   "id": 3158,
    "source_key": "CriminalCode/145/9/a",
    "path": "145/9/a",
    "division": "IV",
@@ -60080,7 +60272,7 @@
    "ambiguous": false
   },
   {
-   "id": 3154,
+   "id": 3159,
    "source_key": "CriminalCode/145/9/a",
    "path": "145/9/a",
    "division": "IV",
@@ -60096,7 +60288,7 @@
    "ambiguous": false
   },
   {
-   "id": 3155,
+   "id": 3160,
    "source_key": "CriminalCode/145/9/a",
    "path": "145/9/a",
    "division": "IV",
@@ -60112,7 +60304,7 @@
    "ambiguous": false
   },
   {
-   "id": 3156,
+   "id": 3161,
    "source_key": "CriminalCode/145/9/a",
    "path": "145/9/a",
    "division": "IV",
@@ -60130,7 +60322,7 @@
    "ambiguous": false
   },
   {
-   "id": 3157,
+   "id": 3162,
    "source_key": "CriminalCode/145/9/b",
    "path": "145/9/b",
    "division": "IV",
@@ -60148,7 +60340,7 @@
    "ambiguous": false
   },
   {
-   "id": 3158,
+   "id": 3163,
    "source_key": "CriminalCode/145/9/b",
    "path": "145/9/b",
    "division": "IV",
@@ -60166,7 +60358,7 @@
    "ambiguous": false
   },
   {
-   "id": 3159,
+   "id": 3164,
    "source_key": "CriminalCode/145/9/b",
    "path": "145/9/b",
    "division": "IV",
@@ -60182,7 +60374,7 @@
    "ambiguous": false
   },
   {
-   "id": 3160,
+   "id": 3165,
    "source_key": "CriminalCode/145/9/b",
    "path": "145/9/b",
    "division": "IV",
@@ -60198,7 +60390,7 @@
    "ambiguous": false
   },
   {
-   "id": 3161,
+   "id": 3166,
    "source_key": "CriminalCode/145/9/c",
    "path": "145/9/c",
    "division": "IV",
@@ -60216,7 +60408,7 @@
    "ambiguous": false
   },
   {
-   "id": 3162,
+   "id": 3167,
    "source_key": "CriminalCode/145/9/c",
    "path": "145/9/c",
    "division": "IV",
@@ -60232,7 +60424,7 @@
    "ambiguous": false
   },
   {
-   "id": 3163,
+   "id": 3168,
    "source_key": "CriminalCode/145/9/c",
    "path": "145/9/c",
    "division": "IV",
@@ -60250,7 +60442,7 @@
    "ambiguous": false
   },
   {
-   "id": 3164,
+   "id": 3169,
    "source_key": "CriminalCode/145/9/c",
    "path": "145/9/c",
    "division": "IV",
@@ -60266,7 +60458,7 @@
    "ambiguous": false
   },
   {
-   "id": 3165,
+   "id": 3170,
    "source_key": "CriminalCode/145/9/c",
    "path": "145/9/c",
    "division": "IV",
@@ -60284,7 +60476,7 @@
    "ambiguous": false
   },
   {
-   "id": 3166,
+   "id": 3171,
    "source_key": "CriminalCode/145/9/d",
    "path": "145/9/d",
    "division": "IV",
@@ -60302,7 +60494,7 @@
    "ambiguous": false
   },
   {
-   "id": 3167,
+   "id": 3172,
    "source_key": "CriminalCode/145/9/d",
    "path": "145/9/d",
    "division": "IV",
@@ -60320,7 +60512,7 @@
    "ambiguous": false
   },
   {
-   "id": 3168,
+   "id": 3173,
    "source_key": "CriminalCode/145/9/d",
    "path": "145/9/d",
    "division": "IV",
@@ -60336,7 +60528,7 @@
    "ambiguous": false
   },
   {
-   "id": 3169,
+   "id": 3174,
    "source_key": "CriminalCode/145/9/d",
    "path": "145/9/d",
    "division": "IV",
@@ -60354,7 +60546,7 @@
    "ambiguous": false
   },
   {
-   "id": 3170,
+   "id": 3175,
    "source_key": "CriminalCode/145/9/d",
    "path": "145/9/d",
    "division": "IV",
@@ -60370,7 +60562,7 @@
    "ambiguous": false
   },
   {
-   "id": 3171,
+   "id": 3176,
    "source_key": "CriminalCode/145/9/d",
    "path": "145/9/d",
    "division": "IV",
@@ -60388,7 +60580,7 @@
    "ambiguous": false
   },
   {
-   "id": 3172,
+   "id": 3177,
    "source_key": "CriminalCode/145/10",
    "path": "145/10",
    "division": "IV",
@@ -60404,7 +60596,7 @@
    "ambiguous": false
   },
   {
-   "id": 3173,
+   "id": 3178,
    "source_key": "CriminalCode/145/10",
    "path": "145/10",
    "division": "IV",
@@ -60422,7 +60614,7 @@
    "ambiguous": false
   },
   {
-   "id": 3174,
+   "id": 3179,
    "source_key": "CriminalCode/145/11",
    "path": "145/11",
    "division": "IV",
@@ -60440,7 +60632,7 @@
    "ambiguous": false
   },
   {
-   "id": 3175,
+   "id": 3180,
    "source_key": "CriminalCode/146",
    "path": "146",
    "division": "IV",
@@ -60458,7 +60650,7 @@
    "ambiguous": false
   },
   {
-   "id": 3176,
+   "id": 3181,
    "source_key": "CriminalCode/146/a",
    "path": "146/a",
    "division": "IV",
@@ -60476,7 +60668,7 @@
    "ambiguous": false
   },
   {
-   "id": 3177,
+   "id": 3182,
    "source_key": "CriminalCode/146/a",
    "path": "146/a",
    "division": "IV",
@@ -60492,7 +60684,7 @@
    "ambiguous": false
   },
   {
-   "id": 3178,
+   "id": 3183,
    "source_key": "CriminalCode/146/b",
    "path": "146/b",
    "division": "IV",
@@ -60510,7 +60702,7 @@
    "ambiguous": false
   },
   {
-   "id": 3179,
+   "id": 3184,
    "source_key": "CriminalCode/146/b",
    "path": "146/b",
    "division": "IV",
@@ -60526,7 +60718,7 @@
    "ambiguous": false
   },
   {
-   "id": 3180,
+   "id": 3185,
    "source_key": "CriminalCode/146/b",
    "path": "146/b",
    "division": "IV",
@@ -60544,7 +60736,7 @@
    "ambiguous": false
   },
   {
-   "id": 3181,
+   "id": 3186,
    "source_key": "CriminalCode/147",
    "path": "147",
    "division": "IV",
@@ -60562,7 +60754,7 @@
    "ambiguous": false
   },
   {
-   "id": 3182,
+   "id": 3187,
    "source_key": "CriminalCode/147/a",
    "path": "147/a",
    "division": "IV",
@@ -60580,7 +60772,7 @@
    "ambiguous": false
   },
   {
-   "id": 3183,
+   "id": 3188,
    "source_key": "CriminalCode/147/a",
    "path": "147/a",
    "division": "IV",
@@ -60598,7 +60790,7 @@
    "ambiguous": false
   },
   {
-   "id": 3184,
+   "id": 3189,
    "source_key": "CriminalCode/147/a",
    "path": "147/a",
    "division": "IV",
@@ -60614,7 +60806,7 @@
    "ambiguous": false
   },
   {
-   "id": 3185,
+   "id": 3190,
    "source_key": "CriminalCode/147/b",
    "path": "147/b",
    "division": "IV",
@@ -60632,7 +60824,7 @@
    "ambiguous": false
   },
   {
-   "id": 3186,
+   "id": 3191,
    "source_key": "CriminalCode/147/b",
    "path": "147/b",
    "division": "IV",
@@ -60650,7 +60842,7 @@
    "ambiguous": false
   },
   {
-   "id": 3187,
+   "id": 3192,
    "source_key": "CriminalCode/147/b",
    "path": "147/b",
    "division": "IV",
@@ -60666,7 +60858,7 @@
    "ambiguous": false
   },
   {
-   "id": 3188,
+   "id": 3193,
    "source_key": "CriminalCode/147/c",
    "path": "147/c",
    "division": "IV",
@@ -60684,7 +60876,7 @@
    "ambiguous": false
   },
   {
-   "id": 3189,
+   "id": 3194,
    "source_key": "CriminalCode/147/c",
    "path": "147/c",
    "division": "IV",
@@ -60702,7 +60894,7 @@
    "ambiguous": false
   },
   {
-   "id": 3190,
+   "id": 3195,
    "source_key": "CriminalCode/147/c",
    "path": "147/c",
    "division": "IV",
@@ -60718,7 +60910,7 @@
    "ambiguous": false
   },
   {
-   "id": 3191,
+   "id": 3196,
    "source_key": "CriminalCode/148",
    "path": "148",
    "division": "IV",
@@ -60736,7 +60928,7 @@
    "ambiguous": false
   },
   {
-   "id": 3192,
+   "id": 3197,
    "source_key": "CriminalCode/148/a",
    "path": "148/a",
    "division": "IV",
@@ -60752,7 +60944,7 @@
    "ambiguous": false
   },
   {
-   "id": 3193,
+   "id": 3198,
    "source_key": "CriminalCode/148/a",
    "path": "148/a",
    "division": "IV",
@@ -60768,7 +60960,7 @@
    "ambiguous": false
   },
   {
-   "id": 3194,
+   "id": 3199,
    "source_key": "CriminalCode/148/b",
    "path": "148/b",
    "division": "IV",
@@ -60784,7 +60976,7 @@
    "ambiguous": false
   },
   {
-   "id": 3195,
+   "id": 3200,
    "source_key": "CriminalCode/148/b",
    "path": "148/b",
    "division": "IV",
@@ -60800,7 +60992,7 @@
    "ambiguous": false
   },
   {
-   "id": 3196,
+   "id": 3201,
    "source_key": "CriminalCode/149/1",
    "path": "149/1",
    "division": "IV",
@@ -60816,7 +61008,7 @@
    "ambiguous": false
   },
   {
-   "id": 3197,
+   "id": 3202,
    "source_key": "CriminalCode/149/1",
    "path": "149/1",
    "division": "IV",
@@ -60834,7 +61026,7 @@
    "ambiguous": false
   },
   {
-   "id": 3198,
+   "id": 3203,
    "source_key": "CriminalCode/149/1",
    "path": "149/1",
    "division": "IV",
@@ -60843,7 +61035,7 @@
    "quote": "escape",
    "mode": "scope",
    "governing": [
-    368
+    372
    ],
    "pointer": null,
    "pointer_target": [],
@@ -60852,7 +61044,7 @@
    "ambiguous": false
   },
   {
-   "id": 3199,
+   "id": 3204,
    "source_key": "CriminalCode/149/2",
    "path": "149/2",
    "division": "IV",
@@ -60870,7 +61062,7 @@
    "ambiguous": false
   },
   {
-   "id": 3200,
+   "id": 3205,
    "source_key": "CriminalCode/149/2",
    "path": "149/2",
    "division": "IV",
@@ -73639,7 +73831,43 @@
     "code_occurrences_in_scope": 0
    },
    {
+    "id": 366,
+    "term": "tobacco product",
+    "site": "CriminalCode/121.1/1",
+    "scope": [],
+    "status": "inForce",
+    "code_occurrences": 2,
+    "code_occurrences_in_scope": 0
+   },
+   {
     "id": 367,
+    "term": "raw leaf tobacco",
+    "site": "CriminalCode/121.1/1",
+    "scope": [],
+    "status": "inForce",
+    "code_occurrences": 2,
+    "code_occurrences_in_scope": 0
+   },
+   {
+    "id": 368,
+    "term": "packaged",
+    "site": "CriminalCode/121.1/1",
+    "scope": [],
+    "status": "inForce",
+    "code_occurrences": 1,
+    "code_occurrences_in_scope": 0
+   },
+   {
+    "id": 369,
+    "term": "stamped",
+    "site": "CriminalCode/121.1/1",
+    "scope": [],
+    "status": "inForce",
+    "code_occurrences": 1,
+    "code_occurrences_in_scope": 0
+   },
+   {
+    "id": 371,
     "term": "evidence",
     "site": "CriminalCode/136/2",
     "scope": [
@@ -80807,59 +81035,64 @@
    2867,
    2880,
    2886,
-   2944,
-   2952,
-   2974,
-   2989,
-   3018,
-   3019,
-   3080,
-   3083,
-   3084,
+   2920,
+   2921,
+   2922,
+   2923,
+   2924,
+   2949,
+   2957,
+   2979,
+   2994,
+   3023,
+   3024,
    3085,
    3088,
-   3091,
+   3089,
+   3090,
    3093,
-   3095,
    3096,
-   3097,
-   3099,
+   3098,
    3100,
+   3101,
    3102,
+   3104,
+   3105,
    3107,
-   3109,
-   3116,
-   3118,
+   3112,
+   3114,
+   3121,
    3123,
-   3126,
-   3133,
-   3139,
-   3140,
-   3142,
+   3128,
+   3131,
+   3138,
+   3144,
+   3145,
    3147,
-   3149,
-   3150,
-   3151,
    3152,
    3154,
    3155,
+   3156,
+   3157,
    3159,
    3160,
-   3162,
    3164,
-   3168,
-   3170,
-   3172,
+   3165,
+   3167,
+   3169,
+   3173,
+   3175,
    3177,
-   3179,
+   3182,
    3184,
-   3187,
-   3190,
+   3189,
    3192,
-   3193,
-   3194,
    3195,
-   3196
+   3197,
+   3198,
+   3199,
+   3200,
+   3201
   ],
   "conditional_uses": [
    88,
@@ -80951,10 +81184,23 @@
     ],
     "alias": null,
     "terms": [
-     "computer data",
-     "computer system"
+     "computer system",
+     "computer data"
     ],
     "french_confirms": true
+   },
+   {
+    "site": "CriminalCode/121.1/1",
+    "kind": "external",
+    "containers": [],
+    "alias": "Excise Act, 2001",
+    "terms": [
+     "stamped",
+     "packaged",
+     "raw leaf tobacco",
+     "tobacco product"
+    ],
+    "french_confirms": null
    },
    {
     "site": "CriminalCode/83.222/8/def/court",
@@ -81048,8 +81294,7 @@
     ],
     "alias": null,
     "terms": [
-     "break",
-     "place"
+     "break"
     ],
     "french_confirms": true
    }
@@ -81093,6 +81338,16 @@
      "charge",
      "emploi"
     ]
+   },
+   {
+    "site": "CriminalCode/121.1/1",
+    "english": [
+     "tobacco product",
+     "raw leaf tobacco",
+     "packaged",
+     "stamped"
+    ],
+    "french": []
    },
    {
     "site": "CriminalCode/136/2",

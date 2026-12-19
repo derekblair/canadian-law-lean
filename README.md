@@ -60,6 +60,32 @@ The findings are M3-F035–M3-F154 in [FAULTS.md](FAULTS.md): the unresolved
 citation, citations of repealed text, bilingual citation and structure
 asymmetries, and the tranche-2 definition-graph catalogue.
 
+Tranche 3 adds **Parts V, VI and VII (ss. 150–213)** as **1,138 English
+and 1,135 French provision nodes**, a layer over the joined catalogue of
+**6,851 nodes**. Pairing gives 1,126 pairs; 12 keys are English-only and 9
+French-only (the four subsection 164(8) definitions, keyed differently in the
+two versions; continued text; and finer divisions at ss. 161(2) and 207.1(1)(d)).
+
+Its citation layer classifies 641 English and 636 French occurrences: 1,290
+internal edges, built as `ResolvedReference`s over the joined catalogue; 26
+of tranche 1's forward edges (subsection 7(4.1)), now resolved; 500 typed
+forward edges into later Parts; 128 external; and **eight unresolved**
+citations (paragraph 161(1.1)(d) cites subsections of section 212, which the
+consolidation prints only as its repeal marker). In each language 3 edges
+target repealed text; they are kept, with the target status recorded.
+
+The definition graph grows to 565 term nodes and resolves **1,933 further use
+sites**. The findings are M3-F159–M3-F234 in [FAULTS.md](FAULTS.md): the
+unresolved citations, citations of repealed text, bilingual citation and
+structure asymmetries, and the tranche-3 definition-graph catalogue.
+
+Tranche 3's toolchain corrects two tranche-2 modules, which are regenerated
+and rebuilt with it: `Tranche2/References.lean` (2,038 internal and 616 forward
+edges: the citation grammar now reads historical glosses, list connectors and
+instruments introduced by a parent unit) and `Tranche2/Definitions.lean`
+(134 new term nodes: the definition index now reads “have the same meanings
+as”). The tranche-2 findings are then M3-F035–M3-F158.
+
 M2e closes the last pending schedule row. The Manitoba Act, 1870 (row 2) was
 held back by one link: the pre-repeal wording of RSC 1927 c. 124 ss. 19–20,
 the last statutory successors of its s. 32. RSC 1906 c. 99 is openly digitized,

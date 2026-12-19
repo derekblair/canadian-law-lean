@@ -70,7 +70,7 @@ OWN = {'en': 'DefinedTermEn', 'fr': 'DefinedTermFr'}
 # An explicit pointer after a term: "a judge as defined in section 493".
 POINTER = re.compile(r',? (?:as defined in|within the meaning of|as those terms are defined in) ')
 # A definition adopting another's meaning ("has the same meaning as in subsection 467.1(1)").
-SAME_MEANING = re.compile(r'\b(?:has|have) the same meaning as (in )?')
+SAME_MEANING = re.compile(r'\b(?:has|have) the same meanings? as (in )?')
 # A treaty named by its full title, up to "done at" / "signed at".
 TITLE = re.compile(r'\b(?:Convention|Protocol|Agreement|Treaty|Covenant)\s+(?:for|on|against|among|between|'
                    r'concerning|relating)\b.*?(?=, (?:done|signed|adopted|concluded|opened for signature) at\b)')
@@ -337,13 +337,23 @@ class Graph:
                              site['definienda'] if site else [])
         return list(self.matcher.find(node['text'], regions))
 
-    def incorporation(self, site):
-        """What an English definition adopts: ('code', containers, None), ('alias', paths, term)
-        or ('external', [], instrument); None if it states its own meaning."""
+    def clauses(self, site):
+        """The adoption clauses of an English definition, in order: each 'has the same meaning as'
+        clause (164.1(10) has two), with what it adopts and the definienda it governs. Empty when
+        the definition states its own meaning."""
         unit = self.tables['en'][site['path']]
-        m = SAME_MEANING.search(unit['text'])
-        if not m:
-            return None
+        out = []
+        for m in SAME_MEANING.finditer(unit['text']):
+            adoption = self.adoption(site, m)
+            if adoption:
+                out.append({'start': m.start(), 'adoption': adoption,
+                            'subjects': self.adoption_subjects(site, m.start()) or site['terms']})
+        return out
+
+    def adoption(self, site, m):
+        """What one adoption clause adopts: ('code', containers, None), ('alias', paths, term)
+        or ('external', [], instrument); None when the clause adopts nothing the graph records."""
+        unit = self.tables['en'][site['path']]
         if not m.group(1):
             ref = next((s for s in unit['spans'] if s['start'] == m.end() and s['tag'] == 'DefinitionRef'), None)
             if ref is None:
@@ -358,18 +368,20 @@ class Graph:
             return ('external', [], targets[0]['instrument'])
         return ('code', [t['address'] for t in targets if t['scope'] in ('internal', 'forward')], None)
 
-    def adoption_subjects(self, site):
-        """The definienda that are subjects of the site's 'has the same meaning'
-        clause, walked backwards from the clause over separator text. Empty when
-        the subject list carries intervening text (s. 2.1's condition); the
-        caller then treats every term of the site as a subject."""
+    def adoption_subjects(self, site, start=None):
+        """The definienda that are subjects of an adoption clause, walked backwards from the
+        clause at `start` (the first clause by default) over separator text. Empty when the
+        subject list carries intervening text (s. 2.1's condition); the caller then treats
+        every term of the site as a subject."""
         unit = self.tables['en'][site['path']]
-        m = SAME_MEANING.search(unit['text'])
-        if not m:
-            return []
-        spans = sorted((s for s in unit['spans'] if s['tag'] == OWN['en'] and s['end'] <= m.start()),
+        if start is None:
+            m = SAME_MEANING.search(unit['text'])
+            if not m:
+                return []
+            start = m.start()
+        spans = sorted((s for s in unit['spans'] if s['tag'] == OWN['en'] and s['end'] <= start),
                        key=lambda s: s['start'])
-        covered, position = [], m.start()
+        covered, position = [], start
         for s in reversed(spans):
             gap = unit['text'][s['end']:position]
             if not re.fullmatch(r'[\s,]*(?:(?:and|or|et|ou)[\s,]*)?', gap):
@@ -419,19 +431,21 @@ def build(nodes, census, plan, number=1, base=None):
                 (kind == 'unit' and tranche_of[g.code['en'].units[value]['division']] <= number)
                 for kind, value in site['scope']):
             choose(site['path'], f'stated scope reaches tranche {number}')
-    incorporations = {}
+    incorporations = {}                # site path -> its adoption clauses
     for site in g.index['en']:
-        inc = g.incorporation(site) if site['tranche'] == number else None
-        if inc:
-            incorporations[site['path']] = inc
-            kind, containers, alias = inc
-            # Only the terms the adoption clause governs adopt its meaning
+        if site['tranche'] != number:
+            continue
+        clauses = g.clauses(site)
+        if clauses:
+            incorporations[site['path']] = clauses
+            # Only the terms an adoption clause governs adopt its meaning
             # (98(2): "break has the same meaning as in section 321, and place
             # means …" — place states its own meaning).
-            subjects = g.adoption_subjects(site) or site['terms']
-            for term in subjects:
-                for target in incorporated_paths(g, kind, containers, alias or term):
-                    choose(target, f'incorporated by {site["key"]}')
+            for clause in clauses:
+                kind, containers, alias = clause['adoption']
+                for term in clause['subjects']:
+                    for target in incorporated_paths(g, kind, containers, alias or term):
+                        choose(target, f'incorporated by {site["key"]}')
     for node in g.nodes:
         occurrences = g.occurrences(node)
         for (a, b, kind, targets) in g.pointers(node):
@@ -469,19 +483,20 @@ def build(nodes, census, plan, number=1, base=None):
                 assert t['condition'] is None or t['condition'] in g.tables['en'][path]['text'], (path, term)
                 terms.append(t)
                 by_site[(language, path)].append(t)
-    for path, (kind, containers, alias) in incorporations.items():
-        subjects = g.adoption_subjects(g.sites[('en', path)]) or g.sites[('en', path)]['terms']
-        for t in by_site[('en', path)]:
-            if t['term'] not in subjects:
-                continue
-            if kind == 'external':
-                t['incorporates_external'] = alias
-                continue
-            wanted = alias or t['term']
-            found = [u for p in incorporated_paths(g, kind, containers, wanted) for u in by_site[('en', p)]
-                     if u['term'] == wanted]
-            assert len(found) == 1, (path, t['term'], found)
-            t['incorporates'] = found[0]['id']
+    for path, clauses in incorporations.items():
+        for clause in clauses:
+            kind, containers, alias = clause['adoption']
+            for t in by_site[('en', path)]:
+                if t['term'] not in clause['subjects']:
+                    continue
+                if kind == 'external':
+                    t['incorporates_external'] = alias
+                    continue
+                wanted = alias or t['term']
+                found = [u for p in incorporated_paths(g, kind, containers, wanted) for u in by_site[('en', p)]
+                         if u['term'] == wanted]
+                assert len(found) == 1, (path, t['term'], found)
+                t['incorporates'] = found[0]['id']
     by_surface = defaultdict(list)
     for t in terms:
         for s in t['surfaces']:
@@ -571,11 +586,13 @@ def findings(g, terms, uses, elsewhere, incorporations, number=1):
                for term, ts in sorted(act_wide.items())
                if len(ts) > 1 and (number == 1 or any(t['tranche'] == number for t in ts))]
     incorporated = []
-    for path, (kind, containers, alias) in sorted(incorporations.items()):
+    for path, clauses in sorted(incorporations.items()):
         site = g.sites[('en', path)]
-        incorporated.append({'site': site['key'], 'kind': kind, 'containers': containers, 'alias': alias,
-                             'terms': site['terms'],
-                             'french_confirms': g.french_confirms(site, containers) if kind == 'code' else None})
+        for clause in clauses:
+            kind, containers, alias = clause['adoption']
+            incorporated.append({'site': site['key'], 'kind': kind, 'containers': containers, 'alias': alias,
+                                 'terms': clause['subjects'],
+                                 'french_confirms': g.french_confirms(site, containers) if kind == 'code' else None})
     count = Counter((t['language'], t['site_path']) for t in terms if t['tranche'] == number)
     bilingual = [{'site': f'{ACT}/{path}',
                   'english': [t['term'] for t in terms if t['language'] == 'en' and t['site_path'] == path],
