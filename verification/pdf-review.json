@@ -1,5 +1,5 @@
 {
- "stage": "M3 tranche-2 PDF after the crossed review of draft PR #8: section 9 states the release gate as a result. The gate's reporting step is repaired in tools/verify.py and awaits one run on a machine that can hold the M2 layer",
+ "stage": "M3 tranche-2 PDF, released with PR #8: the PDF built by the release gate's rerun at 80abb68 (verification/result.json). It renders identically on all 13 pages to the inspected PDF.",
  "pages": 13,
  "render_dpi": 110,
  "lane_author_review": {
@@ -55,11 +55,11 @@
   "13": "e3e4bbbf3fcfeb306e05f6c7ef3b7f74e2820b313400089ef4b0db95a7f6d3cd"
  },
  "pdf_sha256_at_inspection": "1942bb49687d9462b4f407ec4f5335f594ef50e7520aaa6b1791056d361e1bee",
- "final_pdf_sha256": "1942bb49687d9462b4f407ec4f5335f594ef50e7520aaa6b1791056d361e1bee",
+ "final_pdf_sha256": "469aaf14c8664cedc9ac3a492c4140ec52c616be1fe5767ec589e3774f116609",
  "final_render_identical_to_inspected": true,
  "inspected_utc": "2026-12-17T20:36:00+00:00",
  "pdf_built_by": "bash tools/build_paper.sh (Tectonic 0.17.0, --only-cached), in the crossed-review lane; not by tools/verify.py",
- "sandbox_note": "The lane sandbox redirects XDG_CACHE_HOME; the existing Tectonic bundle cache (46 MB) was already in the sandbox cache. Nothing was downloaded. verification/result.json is still the tranche-1 gate's until the gate is re-run (see REVIEW-criminal-code-tranche2.md).",
+ "sandbox_note": "The lane sandbox redirects XDG_CACHE_HOME; the existing Tectonic bundle cache (46 MB) was already in the sandbox cache. Nothing was downloaded. verification/result.json is the gate rerun's (2026-12-17T21:47:43Z) and records the released PDF's SHA-256.",
  "crossed_review": {
   "reviewed_pr_head": "15894895c73773d237f75fce00951258fe3c9add",
   "by": "crossed reviewer (lane criminal-code-review on nibbles); not the tranche author",
@@ -89,5 +89,14 @@
   "page_12_inspected": true,
   "result": "PASS: no clipping, overlap, missing glyphs or layout change; page 12 inspected on the render, pages 1-11 and 13 byte-identical renders",
   "note": "The PDF embeds its creation time, so each rebuild of identical text has a new SHA-256; the page renders identify the content. tools/verify.py rebuilds the PDF on every gate run and records that build's SHA-256 in verification/result.json."
+ },
+ "released_pdf": {
+  "sha256": "469aaf14c8664cedc9ac3a492c4140ec52c616be1fe5767ec589e3774f116609",
+  "built_by": "tools/verify.py, release gate rerun on bakkie at 80abb68 (committed as ba2c6d7; PR #8 merged at c80cbe2)",
+  "gate_verified_utc": "2026-12-17T21:47:43.675479+00:00",
+  "result_json_pdf_sha256_matches": true,
+  "compared_utc": "2026-12-19T04:37:52+00:00",
+  "compared_by": "author lane (criminal-code-tranche2)",
+  "render_comparison": "released and inspected PDFs rendered at 110 DPI: 13 of 13 pages byte-identical to page_png_sha256; pdftotext identical"
  }
 }
