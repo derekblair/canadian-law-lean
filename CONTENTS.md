@@ -123,8 +123,33 @@ every tranche-1 certificate is reused. The tranche join model is
 | [CriminalCode/Tranche2/Parents](CanadianLaw/CriminalCode/Tranche2/Parents.lean) | Every joined node's parent resolves; the roots are tranche 1's. |
 | [CriminalCode/Tranche2/Bilingual](CanadianLaw/CriminalCode/Tranche2/Bilingual.lean) | Pair completeness, the involution of the pairing and the exact one-language lists. |
 | [CriminalCode/Tranche2/Census](CanadianLaw/CriminalCode/Tranche2/Census.lean) | The new section nodes are exactly the census sections of the four Parts. |
-| [CriminalCode/Tranche2/References](CanadianLaw/CriminalCode/Tranche2/References.lean) | 2,020 internal `ResolvedReference`s, 154 promoted edges, 600 forward edges, 175 external and 1 unresolved citation, with the exact repealed-target lists. |
-| [CriminalCode/Tranche2/Definitions](CanadianLaw/CriminalCode/Tranche2/Definitions.lean) | Term sites through tranche 2, 3,201 checked use sites, and the exact tranche-2 finding lists. |
+| [CriminalCode/Tranche2/References](CanadianLaw/CriminalCode/Tranche2/References.lean) | 2,038 internal `ResolvedReference`s, 154 promoted edges, 616 forward edges, 175 external and 1 unresolved citation, with the exact repealed-target lists (regenerated with tranche 3). |
+| [CriminalCode/Tranche2/Definitions](CanadianLaw/CriminalCode/Tranche2/Definitions.lean) | Term sites through tranche 2, 3,206 checked use sites, and the exact tranche-2 finding lists (regenerated with tranche 3). |
 | [MILESTONE-26.md](MILESTONE-26.md) | Repairs to the predecessor's layer, the build constraints, what is verified and what is not. |
 | [DONE-canadian-law-m3t2.md](DONE-canadian-law-m3t2.md) | The tranche's DONE token: PARTIAL, with the open bar item. |
 | [REVIEW-criminal-code-tranche2.md](REVIEW-criminal-code-tranche2.md) | Crossed review of draft PR #8: every claim checked first-hand; verdict FAIL on one open item (the gate has not completed; `verification/result.json` is tranche 1's). |
+
+## M3 tranche 3: Criminal Code, Parts V, VI and VII
+
+A layer over the joined catalogue of tranches 1 and 2, built like tranche 2
+(`tools/m3_tranches.py`); the tranche's data is in `data/m3/tranche3/`. Building
+it corrects two tranche-2 modules, which are regenerated with it: the citation
+grammar reads historical glosses, list connectors and instruments introduced
+by a parent unit, and the definition index reads the plural "have the same
+meanings as".
+
+| Module or file | Contents |
+|---|---|
+| [CriminalCode/Tranche3](CanadianLaw/CriminalCode/Tranche3.lean) | Generated umbrella importing every tranche-3 module. |
+| [CriminalCode/Tranche3/Support](CanadianLaw/CriminalCode/Tranche3/Support.lean) | Hand-written: tranche 2's chunk-composition and block-access lemmas exported under the tranche-3 namespace; nothing is re-proved. |
+| [CriminalCode/Tranche3/Data](CanadianLaw/CriminalCode/Tranche3/Data.lean) | 1,138 English and 1,135 French tranche-3 `Provision` nodes. |
+| [CriminalCode/Tranche3/Corpus](CanadianLaw/CriminalCode/Tranche3/Corpus.lean) | Joined catalogue of 6,851 nodes, kept as blocks of 64 with `joined_get`; scope, keys, sources, statuses, exact repealed list, kind lists. |
+| [CriminalCode/Tranche3/Uniqueness](CanadianLaw/CriminalCode/Tranche3/Uniqueness.lean) | No language/key collision in the joined catalogue; the certificate's joined lists are written in the balanced form its permutation theorem states. |
+| [CriminalCode/Tranche3/Parents](CanadianLaw/CriminalCode/Tranche3/Parents.lean) | Every joined node's parent resolves; the roots are tranche 1's. |
+| [CriminalCode/Tranche3/Bilingual](CanadianLaw/CriminalCode/Tranche3/Bilingual.lean) | Pair completeness, the involution of the pairing and the exact one-language lists (12 English-only, 9 French-only keys). |
+| [CriminalCode/Tranche3/Census](CanadianLaw/CriminalCode/Tranche3/Census.lean) | The new section nodes are exactly the census sections of the three Parts. |
+| [CriminalCode/Tranche3/References](CanadianLaw/CriminalCode/Tranche3/References.lean) | 1,290 internal `ResolvedReference`s, 26 promoted edges, 500 forward edges, 128 external and 8 unresolved citations, with the exact repealed-target lists. |
+| [CriminalCode/Tranche3/Definitions](CanadianLaw/CriminalCode/Tranche3/Definitions.lean) | Term sites through tranche 3, 1,933 checked use sites, and the exact tranche-3 finding lists. |
+| [tools/layer_audit.py](tools/layer_audit.py) | Axiom audit of one layer's named theorems, for a lane that cannot hold the whole library. |
+| [MILESTONE-27.md](MILESTONE-27.md) | The audit of the preserved WIP, the two build repairs, what is verified and what is not. |
+| [DONE-canadian-law-m3t3.md](DONE-canadian-law-m3t3.md) | The tranche's DONE token, with the open bar item. |
