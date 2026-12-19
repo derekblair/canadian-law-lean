@@ -23534,16 +23534,16 @@
    "quote": "paragraph (a)",
    "start": 59,
    "end": 72,
-   "form": "paragraph",
+   "form": "paragraph-of-definition",
    "scope": "internal",
    "kind": "paragraph",
-   "address": "197/2/a",
-   "key": "CriminalCode/197/2/a",
-   "label": "197/2/a",
+   "address": "197/1/def/common-gaming-house/a",
+   "key": "CriminalCode/197/1/def/common-gaming-house/a",
+   "label": "197/1/def/common-gaming-house/a",
    "status": "inForce",
    "division": "VII",
    "tranche": 3,
-   "target_index": 5524
+   "target_index": 5502
   },
   {
    "occurrence": "T3-R0574",
@@ -36454,16 +36454,16 @@
    "quote": "alinéa a)",
    "start": 50,
    "end": 59,
-   "form": "paragraph",
+   "form": "paragraph-of-definition",
    "scope": "internal",
    "kind": "paragraph",
-   "address": "197/2/a",
-   "key": "CriminalCode/197/2/a",
-   "label": "197/2/a",
+   "address": "197/1/def/common-gaming-house/a",
+   "key": "CriminalCode/197/1/def/common-gaming-house/a",
+   "label": "197/1/def/common-gaming-house/a",
    "status": "inForce",
    "division": "VII",
    "tranche": 3,
-   "target_index": 6659
+   "target_index": 6640
   },
   {
    "occurrence": "T3-R1213",

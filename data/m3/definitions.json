@@ -1,11 +1,11 @@
 {
  "counts": {
   "index_sites": {
-   "en": 518,
+   "en": 523,
    "fr": 518
   },
   "unscoped_index_sites": {
-   "en": 1,
+   "en": 2,
    "fr": 3
   },
   "term_nodes": {
@@ -24616,6 +24616,7 @@
    "end": 7,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -24643,6 +24644,7 @@
    "end": 67,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -24661,6 +24663,7 @@
    "end": 103,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -25162,6 +25165,7 @@
    "end": 96,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -25216,6 +25220,7 @@
    "end": 50,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -25488,6 +25493,7 @@
    "end": 58,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -25592,6 +25598,7 @@
    "end": 148,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -26623,6 +26630,7 @@
    "end": 40,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -26781,6 +26789,7 @@
    "end": 62,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -26799,6 +26808,7 @@
    "end": 83,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -27006,6 +27016,7 @@
    "end": 42,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -28530,6 +28541,7 @@
    "end": 83,
    "quote": "courts",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -28800,6 +28812,7 @@
    "end": 85,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -28818,6 +28831,7 @@
    "end": 209,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -28836,6 +28850,7 @@
    "end": 13,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -28854,6 +28869,7 @@
    "end": 107,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -28872,6 +28888,7 @@
    "end": 142,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -28890,6 +28907,7 @@
    "end": 13,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -28908,6 +28926,7 @@
    "end": 74,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -28926,6 +28945,7 @@
    "end": 113,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -30619,6 +30639,7 @@
    "end": 105,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -30637,6 +30658,7 @@
    "end": 299,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -30685,6 +30707,7 @@
    "end": 86,
    "quote": "court",
    "defined_at": [
+    "164.1/10",
     "164/8/def/court",
     "320/8/def/court",
     "492.21/def/court",
@@ -32206,6 +32229,16 @@
     ],
     "defined_at": [
      {
+      "site": "CriminalCode/164.1/10",
+      "division": "V",
+      "scope": [
+       [
+        "unit",
+        "164.1"
+       ]
+      ]
+     },
+     {
       "site": "CriminalCode/164/8/def/court",
       "division": "V",
       "scope": [
@@ -32316,6 +32349,16 @@
      ]
     ],
     "defined_at": [
+     {
+      "site": "CriminalCode/164.1/10",
+      "division": "V",
+      "scope": [
+       [
+        "unit",
+        "164.1"
+       ]
+      ]
+     },
      {
       "site": "CriminalCode/164/8/def/court",
       "division": "V",
@@ -40992,6 +41035,25 @@
    },
    {
     "language": "en",
+    "section": "121.1",
+    "division": "IV",
+    "tranche": 2,
+    "path": "121.1/1",
+    "key": "CriminalCode/121.1/1",
+    "form": "in-text",
+    "terms": [
+     "tobacco product",
+     "raw leaf tobacco",
+     "packaged",
+     "stamped"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "No person shall sell, offer for sale, transport, deliver, distribute or have in their possession for the purpose of sale a tobacco product, or raw leaf tobacco that is not packaged, unless it is stamped. The terms ",
+    "scope": []
+   },
+   {
+    "language": "en",
     "section": "123",
     "division": "IV",
     "tranche": 2,
@@ -41464,6 +41526,31 @@
      [
       "unit",
       "164"
+     ]
+    ]
+   },
+   {
+    "language": "en",
+    "section": "164.1",
+    "division": "V",
+    "tranche": 3,
+    "path": "164.1/10",
+    "key": "CriminalCode/164.1/10",
+    "form": "in-text",
+    "terms": [
+     "computer data",
+     "computer system",
+     "court",
+     "illicit material",
+     "judge"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "In this section, ",
+    "scope": [
+     [
+      "unit",
+      "164.1"
      ]
     ]
    },
@@ -42410,6 +42497,53 @@
    },
    {
     "language": "en",
+    "section": "227",
+    "division": "VIII",
+    "tranche": 4,
+    "path": "227/5",
+    "key": "CriminalCode/227/5",
+    "form": "in-text",
+    "terms": [
+     "medical assistance in dying",
+     "medical practitioner",
+     "nurse practitioner"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "In this section, ",
+    "scope": [
+     [
+      "unit",
+      "227"
+     ]
+    ]
+   },
+   {
+    "language": "en",
+    "section": "241",
+    "division": "VIII",
+    "tranche": 4,
+    "path": "241/7",
+    "key": "CriminalCode/241/7",
+    "form": "in-text",
+    "terms": [
+     "medical assistance in dying",
+     "medical practitioner",
+     "nurse practitioner",
+     "pharmacist"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "In this section, ",
+    "scope": [
+     [
+      "unit",
+      "241"
+     ]
+    ]
+   },
+   {
+    "language": "en",
     "section": "241.1",
     "division": "VIII",
     "tranche": 4,
@@ -42582,6 +42716,29 @@
      [
       "unit",
       "244.2/1/a"
+     ]
+    ]
+   },
+   {
+    "language": "en",
+    "section": "245",
+    "division": "VIII",
+    "tranche": 4,
+    "path": "245/3",
+    "key": "CriminalCode/245/3",
+    "form": "in-text",
+    "terms": [
+     "medical assistance in dying",
+     "medical practitioner",
+     "nurse practitioner"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "In subsection (2), ",
+    "scope": [
+     [
+      "unit",
+      "245/2"
      ]
     ]
    },

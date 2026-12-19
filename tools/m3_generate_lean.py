@@ -743,6 +743,13 @@ def earlier_text(number, one, many):
     return one if number == 2 else many.format(first=1, last=number - 1, n=number, last_cap=number - 1)
 
 
+def previous_catalogue(number):
+    """The joined catalogue before tranche `number`, as a Lean name whose `toList` is an exact
+    prefix of this tranche's `joined`: tranche 1's catalogue for tranche 2 (tranche 1 is the
+    base namespace and has no `joined` of its own), the previous tranche's `joined` afterwards."""
+    return 'CanadianLaw.CriminalCode.corpus' if number == 2 else f'{namespace(number - 1)}.joined'
+
+
 def generated_names(number, english, french):
     """The joined catalogue through `number`, named node by node: each tranche's Generated
     namespace in turn (tranche 1's is the base namespace), English nodes then French. Returns
@@ -891,7 +898,8 @@ def render_data2(english, french, out, ns):
 def render_corpus2(english, french, divisions, joined, out, ns, number):
     nodes = english + french
     base = 'CanadianLaw.CriminalCode'          # fixed vocabulary (tranche 1)
-    prev = previous_namespace(number)          # the joined catalogue so far and its certificates
+    prev = previous_namespace(number)          # the certificates of the joined catalogue so far
+    earlier = previous_catalogue(number)       # that catalogue: an exact prefix of this tranche's
     W, w = title_word(number), word(number)    # 'Two', 'three'
     parts = ', '.join(divisions[:-1]) + ' or ' + divisions[-1]
     joined_size = len(joined)
@@ -918,7 +926,7 @@ def render_corpus2(english, french, divisions, joined, out, ns, number):
         f'/-- The tranche-{number} catalogue: English nodes, then French parallel nodes. -/',
         'def corpus : Array Provision := (english.toList ++ french.toList).toArray', '',
         joined_doc,
-        f'def joined : Array Provision := ({prev}.corpus.toList ++ corpus.toList).toArray', '',
+        f'def joined : Array Provision := ({earlier}.toList ++ corpus.toList).toArray', '',
         '/-- The joined catalogue as blocks of 64 nodes, in order; `joined` is their concatenation. -/',
         f'def joinedBlocks : List (List Provision) := {lean_list(block_rows)}',
         '/-- The node `blockGet` returns outside the catalogue; no certificate reaches it. -/',
@@ -967,12 +975,12 @@ def render_corpus2(english, french, divisions, joined, out, ns, number):
         'theorem corpus_all_keys_qualified : corpus.toList.all Provision.qualified = true := corpusQualified_checked', '',
                 f'/-- Every joined node has an Act-qualified key: {earlier_text(number, "tranche 1\'s certificate, then tranche 2\'s", "tranches 1 to {last}\'s certificates, then tranche {n}\'s")}. -/',
         'theorem all_keys_qualified : joined.toList.all Provision.qualified = true := by',
-        f'  change ({prev}.corpus.toList ++ corpus.toList).all Provision.qualified = true',
+        f'  change ({earlier}.toList ++ corpus.toList).all Provision.qualified = true',
         f'  rw [List.all_append, {prev}.all_keys_qualified, corpus_all_keys_qualified]',
         '  rfl', '',
         'theorem corpus_single_act : corpus.toList.all (·.act == .criminalCode) = true := corpusAct_checked', '',
         'theorem single_act : joined.toList.all (·.act == .criminalCode) = true := by',
-        f'  change ({prev}.corpus.toList ++ corpus.toList).all (·.act == .criminalCode) = true',
+        f'  change ({earlier}.toList ++ corpus.toList).all (·.act == .criminalCode) = true',
         f'  rw [List.all_append, {prev}.single_act, corpus_single_act]',
         '  rfl', '',
         f'theorem tranche_{w}_scope : corpus.toList.all (fun p => tranche{W}Parts.contains p.part) = true :=',
@@ -987,14 +995,14 @@ def render_corpus2(english, french, divisions, joined, out, ns, number):
         f'    ((p.language == .en && p.source == {q(XML["en"])}) ||',
         f'     (p.language == .fr && p.source == {q(XML["fr"])})) &&',
         '      p.sha256 != "") = true := by',
-        f'  change ({prev}.corpus.toList ++ corpus.toList).all _ = true',
+        f'  change ({earlier}.toList ++ corpus.toList).all _ = true',
         f'  rw [List.all_append, {prev}.source_records, corpus_source_records]',
         '  rfl', '',
         'theorem corpus_consolidation_statuses_only :',
         '    corpus.toList.all (fun p => p.status == .inForce || p.status == .repealed) = true := corpusStatus_checked', '',
         'theorem consolidation_statuses_only :',
         '    joined.toList.all (fun p => p.status == .inForce || p.status == .repealed) = true := by',
-        f'  change ({prev}.corpus.toList ++ corpus.toList).all _ = true',
+        f'  change ({earlier}.toList ++ corpus.toList).all _ = true',
         f'  rw [List.all_append, {prev}.consolidation_statuses_only, corpus_consolidation_statuses_only]',
         '  rfl', '',
         f'def tranche{W}RepealedCoordinates : List (Language × String) := '
@@ -1009,7 +1017,7 @@ def render_corpus2(english, french, divisions, joined, out, ns, number):
         '/-- The repealed nodes of the joined catalogue, exactly. -/',
         'theorem repealed_exact :',
         '    (joined.toList.filter (·.status == .repealed)).map Provision.coordinate = repealedCoordinates := by',
-        f'  change (({prev}.corpus.toList ++ corpus.toList).filter (·.status == .repealed)).map Provision.coordinate = _',
+        f'  change (({earlier}.toList ++ corpus.toList).filter (·.status == .repealed)).map Provision.coordinate = _',
         f'  rw [List.filter_append, List.map_append, {prev}.repealed_exact, corpus_repealed_exact]',
         '  rfl', '',
         f'def englishKinds : List String := {lean_list([q(p["kind"]) for p in english])}',
@@ -1060,6 +1068,7 @@ def render_parents2(nodes, out, ns, number):
         assert j is None or j < i, ('parent must precede child', nodes[i]['key'])
     base = 'CanadianLaw.CriminalCode'
     prev = previous_namespace(number)
+    earlier = previous_catalogue(number)
     pred = f'(witnessed joined.toList {base}.isParentOf (fun p => p.parent.isNone))'
     lines = tranche_header(f'{ns}.Support', f'{ns}.Corpus', f'{base}.Parents') + [
         f'namespace {ns}', '',
@@ -1086,7 +1095,7 @@ def render_parents2(nodes, out, ns, number):
         '/-- The roots of the joined catalogue are exactly tranche 1\'s (the Act nodes). -/',
         'theorem roots_exact :',
         '    (joined.toList.filter (·.parent.isNone)).map Provision.coordinate = rootCoordinates := by',
-        f'  change (({prev}.corpus.toList ++ corpus.toList).filter (·.parent.isNone)).map Provision.coordinate = _',
+        f'  change (({earlier}.toList ++ corpus.toList).filter (·.parent.isNone)).map Provision.coordinate = _',
         f'  rw [List.filter_append, List.map_append, {prev}.roots_exact, corpus_no_roots]',
         '  rfl', '',
         '/-- Every joined node is a root or has its named parent in the joined catalogue. -/',

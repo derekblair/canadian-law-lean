@@ -257,7 +257,7 @@ def rootCoordinates : List (Language × String) := CanadianLaw.CriminalCode.root
 /-- The roots of the joined catalogue are exactly tranche 1's (the Act nodes). -/
 theorem roots_exact :
     (joined.toList.filter (·.parent.isNone)).map Provision.coordinate = rootCoordinates := by
-  change ((CanadianLaw.CriminalCode.Tranche2.corpus.toList ++ corpus.toList).filter (·.parent.isNone)).map Provision.coordinate = _
+  change ((CanadianLaw.CriminalCode.Tranche2.joined.toList ++ corpus.toList).filter (·.parent.isNone)).map Provision.coordinate = _
   rw [List.filter_append, List.map_append, CanadianLaw.CriminalCode.Tranche2.roots_exact, corpus_no_roots]
   rfl
 

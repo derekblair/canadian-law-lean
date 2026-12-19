@@ -75,7 +75,7 @@ GLOSS_RE = {language: re.compile(pattern) for language, pattern in GLOSS.items()
 # instrument the next one names ("... 245 (common assault) or subsection 246(1) (assault with
 # intent) of the Criminal Code, chapter C-34 of the Revised Statutes of Canada, 1970").
 CONNECTOR = {'en': re.compile(r'^\s*(?:\([^()]*\))?\s*(?:,|or|and)\s+(?:to\s+)?$'),
-             'fr': re.compile(r'^\s*(?:\([^()]*\))?\s*(?:,|ou|et)\s+(?:(?:à|a|au|aux)\s+)?$')}
+             'fr': re.compile(r'^\s*(?:\([^()]*\))?\s*(?:,|ou|et)\s+(?:(?:à|a|au|aux|des|de|du)\s+)?$')}
 # A citation of a former version of an Act by its chapter in the Revised Statutes of Canada.
 FORMER_VERSION = {'en': re.compile(r', chapter ([A-Z]-\d+) of the Revised Statutes of Canada, (\d{4})'),
                   'fr': re.compile(r', chapitre ([A-Z]-\d+) des Statuts revisés du Canada de (\d{4})')}
@@ -383,6 +383,11 @@ def parse(text, spans, language, key, container=None):
         elif following is not None and following.level in LEVELS and former_version(following.external) and \
                 CONNECTOR[language].match(text[citation.end:following.start]):
             citation.external = following.external
+        elif following is not None and following.definition and not citation.definition and \
+                CONNECTOR[language].match(text[citation.end:following.start]):
+            # "paragraph (a) or subparagraph (b)(ii) or (iii) of the definition common gaming house in
+            # subsection (1)": the definition named at the end locates every member of the list
+            citation.definition = following.definition
 
     # 2. definitions named without a designator ("the definition peace officer in section 2")
     for m in DEFINITION_LEAD[language].finditer(text):

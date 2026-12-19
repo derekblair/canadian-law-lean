@@ -14759,7 +14759,14 @@
       {
        "path": "121.1/1",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "tobacco product",
+        "raw leaf tobacco",
+        "packaged",
+        "stamped"
+       ],
+       "equivalents": []
       },
       {
        "path": "121.1/2",
@@ -17564,7 +17571,15 @@
       {
        "path": "164.1/10",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "computer data",
+        "computer system",
+        "court",
+        "illicit material",
+        "judge"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -23542,7 +23557,13 @@
       {
        "path": "227/5",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "medical assistance in dying",
+        "medical practitioner",
+        "nurse practitioner"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -24222,7 +24243,14 @@
       {
        "path": "241/7",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "medical assistance in dying",
+        "medical practitioner",
+        "nurse practitioner",
+        "pharmacist"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
@@ -25227,7 +25255,13 @@
       {
        "path": "245/3",
        "kind": "subsection",
-       "status": "inForce"
+       "status": "inForce",
+       "terms": [
+        "medical assistance in dying",
+        "medical practitioner",
+        "nurse practitioner"
+       ],
+       "equivalents": []
       }
      ],
      "historical_notes": [
