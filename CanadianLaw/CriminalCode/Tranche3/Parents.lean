@@ -2,6 +2,7 @@
 import CanadianLaw.CriminalCode.Tranche3.Support
 import CanadianLaw.CriminalCode.Tranche3.Corpus
 import CanadianLaw.CriminalCode.Parents
+import CanadianLaw.CriminalCode.Tranche2.Parents
 
 -- Elaborated synchronously: the certificates below are many small kernel decisions,
 -- and async elaboration would give each of them a thread of its own.

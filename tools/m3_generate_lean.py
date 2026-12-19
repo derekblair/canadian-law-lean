@@ -1074,7 +1074,9 @@ def render_parents2(nodes, out, ns, number):
     prev = previous_namespace(number)
     earlier = previous_catalogue(number)
     pred = f'(witnessed joined.toList {base}.isParentOf (fun p => p.parent.isNone))'
-    lines = tranche_header(f'{ns}.Support', f'{ns}.Corpus', f'{base}.Parents') + [
+    # tranche 1's Parents for `isParentOf`, the previous tranche's for its `roots_exact`
+    earlier_parents = [f'{prev}.Parents'] if prev != base else []
+    lines = tranche_header(f'{ns}.Support', f'{ns}.Corpus', f'{base}.Parents', *earlier_parents) + [
         f'namespace {ns}', '',
         '/-- Extraction supplies indices into the joined catalogue; the kernel checks every',
         'structural relationship, chunked so no single check walks the whole catalogue. -/',
