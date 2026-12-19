@@ -1,11 +1,13 @@
 # Milestone 26 — M3 tranche 2: Lean layer, faults catalogue, paper
 
-**Status: the tranche-2 Lean layer builds from its committed source (no
-`sorry`), its named theorems pass the axiom audit, the tranche-2 faults block,
-the statistics and the paper section are generated, and the paper is built and
-inspected. The library-wide release gate has not been run: it does not fit the
-lane's memory limit (last section). The tranche ends PARTIAL on that one
-point.**
+**Status: PASS, merged (PR #8, `c80cbe2`).** The tranche-2 Lean layer builds
+from its committed source (no `sorry`), its named theorems pass the axiom
+audit, the tranche-2 faults block, the statistics and the paper section are
+generated, and the paper is built and inspected. The author lane closed
+PARTIAL because the library-wide release gate does not fit its memory limit
+(last section, as written then); the gate then ran on bakkie, a crossed review
+repaired four defects in the gate's reporting step, and the rerun passed
+("Closure" at the end).**
 
 ## Scope
 
@@ -143,6 +145,7 @@ Verified on the committed tree:
   `theorems.json` (4,406 named theorems) and `m2b-statistics.tex`.
 - **Paper:** 13 pages, built and inspected (`verification/pdf-review.md`).
 
+As written when the lane closed (since closed; see the last section).
 Not run: **`python3 tools/verify.py`**, the library-wide clean-slate gate. Its
 `lake clean; lake build` rebuilds the unchanged M2 layer, which this worktree
 has never built. The lane scope allows 4 GiB (`memory.max`) and throttles at
@@ -168,3 +171,18 @@ before `tools/build_paper.sh` would build (nothing was downloaded); and
 `~/projects/fleet-harness/reports/` is not writable from the lane, so the
 coordinator report on the gate's memory needs is in `DONE-canadian-law-m3t2.md`
 and in the lane's handoff, not on the desk.
+
+## Closure (2026-12-17)
+
+- Gate on bakkie at `7a866be` (`1589489`): 80 of 80 jobs, 4,406 named theorems
+  on standard axioms only, no forbidden construct. `tools/verify.py` then
+  stopped with a traceback before `result.json`.
+- `REVIEW-criminal-code-tranche2.md` (`80abb68`): crossed review, FAIL on that
+  one open item. The cause was four defects in the reporting tail this lane
+  added in `d9833a3`; no check was affected. Repaired in `ba1e5bf`.
+- Paper section 9 back to the result form, PDF rebuilt and page 12
+  re-inspected (`f22a6fd`).
+- Gate rerun at `80abb68` (`ba2c6d7`): `verification/result.json` complete,
+  PASS. The released PDF renders identically on all 13 pages to the inspected
+  one (`verification/pdf-review.md`).
+- Merged at `c80cbe2`.
