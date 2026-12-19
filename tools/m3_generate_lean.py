@@ -1042,13 +1042,17 @@ def render_corpus2(english, french, divisions, joined, out, ns, number):
     write_module(out, 'Corpus', lines)
 
 
-def render_uniqueness2(nodes, out, ns):
+def render_uniqueness2(nodes, out, ns, number):
+    """`no_coordinate_collisions` over the joined catalogue. From tranche 3 on the joined lists
+    of the certificate are written as the balanced tree its permutation theorem states (see
+    `lean_render.uniqueness_certificate`): the catalogue outgrows the chain form, whose
+    re-association in `codes_nodup` costs quadratic memory. Tranche 2's text is unchanged."""
     coordinates = [(p['language'], p['key']) for p in nodes]
     base = 'CanadianLaw.CriminalCode'
     lines = tranche_header(f'{ns}.Corpus', 'CanadianLaw.UniquenessSupport') + [
         f'namespace {ns}.UniquenessCertificate',
         'open CanadianLaw.UniquenessCertificate', '',
-    ] + uniqueness_certificate(coordinates) + [
+    ] + uniqueness_certificate(coordinates, balanced=number >= 3) + [
         'theorem coordinates_agree : coordinates.toList = compactCoordinates := by rfl', '',
         f'end {ns}.UniquenessCertificate', '',
         f'namespace {ns}', '',
@@ -1673,7 +1677,7 @@ def render_tranche(number, census, plan):
     check_nodes(nodes, divisions)
     render_data2(english, french, out, ns)
     render_corpus2(english, french, divisions, joined, out, ns, number)
-    render_uniqueness2(joined, out, ns)
+    render_uniqueness2(joined, out, ns, number)
     render_parents2(joined, out, ns, number)
     english_only, french_only = render_bilingual2(english, french, out, ns, number)
     render_census2(english, french, divisions, out, ns, number)
