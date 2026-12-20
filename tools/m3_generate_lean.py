@@ -1309,6 +1309,10 @@ def unresolved_doc(unresolved, number):
     if not unresolved:
         return ['/-- No citation of this tranche is unresolved. -/']
     units = sorted({u['label'] for u in unresolved})
+    if len(unresolved) == 1:
+        return [f'/-- The one citation the census cannot resolve, exactly: the designator {units[0]}, which',
+                'the consolidation prints no unit for (its section stands repealed without units). Recorded',
+                'with its reason, never given a witness; fault-reported. -/']
     return [f'/-- The {len(unresolved)} citations the census cannot resolve, exactly: the designators',
             f'{", ".join(units)}, which the consolidation prints no unit for (their sections stand repealed',
             'without units). Recorded with their reason, never given a witness; fault-reported. -/']

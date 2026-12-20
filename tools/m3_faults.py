@@ -125,6 +125,26 @@ REVIEWED = {
         'French nodes keep `fr-` keys. The eight nodes are therefore reported as one-language units above, and are '
         'kept as marked repealed nodes.'),
 }
+# Section 214 prints three repealed definitions in each version (2018, c. 21, s. 13): aircraft, operate and
+# vessel in English; aéronef, bateau and conduire in French. The French ones name no English equivalent and all six
+# share one repeal citation, so the source offers no pairing. The narrative is the same for each root; the
+# guards require all six repeal markers.
+_SECTION_214 = (
+    'Section 214 prints three repealed definitions in each version, all repealed by 2018, c. 21, s. 13: '
+    '“aircraft”, “operate” and “vessel” in English; “aéronef”, “bateau” and “conduire” in French. The French '
+    'definitions name no English equivalent, and one repeal citation serves all six, so the source offers no '
+    'one-to-one pairing: the French nodes keep `fr-` keys and are listed with the other one-language units '
+    'above. The six nodes are kept as marked repealed nodes; nothing is paired by hand.')
+_GUARDS_214 = [
+    ('en', '214/def/aircraft', 'aircraft[Repealed, 2018, c. 21, s. 13]'),
+    ('en', '214/def/operate', 'operate[Repealed, 2018, c. 21, s. 13]'),
+    ('en', '214/def/vessel', 'vessel[Repealed, 2018, c. 21, s. 13]'),
+    ('fr', '214/def/fr-aeronef', 'aéronef[Abrogée, 2018, ch. 21, art. 13]'),
+    ('fr', '214/def/fr-bateau', 'bateau[Abrogée, 2018, ch. 21, art. 13]'),
+    ('fr', '214/def/fr-conduire', 'conduire[Abrogée, 2018, ch. 21, art. 13]'),
+]
+for _root in ('214/def/aircraft', '214/def/operate', '214/def/vessel', '214/def (French-only repealed definitions)'):
+    REVIEWED[_root] = (_GUARDS_214, _SECTION_214)
 
 
 def node_text(nodes, language, path):
@@ -204,7 +224,8 @@ def structure_findings(nodes, kinds=False):
             path = key[len(ACT) + 1:].split('/')
             root = '/'.join(path[:3] if path[1:2] == ['def'] else path[:2])
             if path[1:2] == ['def'] and path[2].startswith('fr-'):
-                root = '2/def (French-only repealed definitions)'
+                # the root names the section the definitions sit in (section 2's wording is tranche 1's)
+                root = f'{path[0]}/def (French-only repealed definitions)'
             groups[root][side].append(key[len(ACT) + 1:])
     found = []
     for root, (en_only, fr_only) in sorted(groups.items()):
@@ -248,15 +269,16 @@ def scope_text(scope):
 # whose uses are analysed. `conditional_note` is the reviewed remark on the sites
 # of the conditional-definition finding (none where no review was made), and
 # `conditional_tail` closes that finding.
-TRANCHE_ONE = dict(scope='Part I', name='tranche-1', part='I', term_counts_note='',
+TRANCHE_ONE = dict(scope='Part I', name='tranche-1', part='I', term_counts_note='', data_file='data/m3/definitions.json',
                    conditional_note=' They occur in the law-enforcement justification provisions, where the '
                                     'condition appears unmet;',
                    conditional_tail='the kernel records the conditional link and does not evaluate the condition.')
 TRANCHE_TWO = dict(scope='tranche 2', name='tranche-2', part='II', conditional_note='', term_counts_note='',
-                   conditional_tail='The kernel records the conditional link and does not evaluate the condition.')
+                   conditional_tail='The kernel records the conditional link and does not evaluate the condition.',
+                   data_file='data/m3/tranche2/definitions.json')
 # Reviewed remark on the sites of the conditional-definition finding in tranche 3: the twelve
 # uses are checked below to lie in Parts VI and VII, where no firearm term is in play.
-TRANCHE_THREE = dict(scope='tranche 3', name='tranche-3', part='V',
+TRANCHE_THREE = dict(scope='tranche 3', name='tranche-3', part='V', data_file='data/m3/tranche3/definitions.json',
                      term_counts_note=', or only one version has a term node at the site (the one-language '
                                      'finding lists those)',
                      conditional_note=' They are the licences of Part VI (authorizations to intercept private '
@@ -264,10 +286,36 @@ TRANCHE_THREE = dict(scope='tranche 3', name='tranche-3', part='V',
                                       'a word or expression to the firearm terms of subsection 84(1), so the '
                                       'condition appears unmet;',
                      conditional_tail='the kernel records the conditional link and does not evaluate the condition.')
-WORDINGS = {1: TRANCHE_ONE, 2: TRANCHE_TWO, 3: TRANCHE_THREE}
+# Reviewed remark on the sites of the defined-but-unused finding in tranche 4: both entries are local
+# definitions, and the second governs no use anywhere in the Code.
+TRANCHE_FOUR = dict(scope='tranche 4', name='tranche-4', part='VIII', data_file='data/m3/tranche4/definitions.json',
+                    term_counts_note=', or only one version has a term node at the site (the one-language '
+                                    'finding lists those)',
+                    unused_note=' Both entries are local definitions whose scope their text states: “operate” is a '
+                                'repealed definition of section 214 for the purposes of Part VIII, and its surface '
+                                'forms never occur in Part VIII; subsection 273.1(1) gives “consent” for the purposes '
+                                'of sections 271, 272 and 273, where the word does not occur. The word occurs '
+                                'elsewhere in the Code, outside that scope — in this tranche in section 265 and '
+                                'paragraph 273.2(a)(iii), where no definition reaches it.',
+                    counsel_note=' In `286.2/4/d` the word is the verb (“did not counsel or encourage”); in the others '
+                                 'grammar suggests the noun,',
+                    guards=[('en', '286.2/4/d', 'did not counsel or encourage'), ('en', '265/1/a', 'without the consent'),
+                            ('en', '273.2/a/iii', 'consent'), ('en', '215/2', 'a legal duty within the meaning of subsection (1)'),
+                            ('en', '231/5.1/b', 'the victim, within the meaning of section 279.04'),
+                            ('en', '236/2/b', 'the victim, within the meaning of section 279.04')],
+                    pointer_note=' The pointer of “duty” in subsection 215(2) (“a legal duty within the meaning of '
+                                 'subsection (1)”) names a unit that uses the word and defines nothing; the pointer '
+                                 'of “victim” in paragraphs 231(5.1)(b) and 236(2)(b) names section 279.04, which '
+                                 'states when a person exploits another and defines no victim. Section 2 defines '
+                                 '“victim” for the whole Act; whether these pointers narrow that meaning is '
+                                 'interpretation and is left to the reader.',
+                    conditional_note='', conditional_tail='The kernel records the conditional link and does not evaluate the condition.')
+WORDINGS = {1: TRANCHE_ONE, 2: TRANCHE_TWO, 3: TRANCHE_THREE, 4: TRANCHE_FOUR}
 
 
-def counsel_homonym(ambiguous, uses, terms, homonyms, context):
+def counsel_homonym(ambiguous, uses, terms, homonyms, context, note=None):
+    """“counsel”: noun (s. 2) and verb (s. 22(3)), both Act-wide. `note` is a tranche's reviewed remark on
+    the grammar of its uses; without it the noun is what the grammar of every use suggests."""
     sites = ' and '.join(f'`{s[len(ACT) + 1:]}`' for d in homonyms for s in d['sites'])
     return ('Homonym definitions: “counsel” (noun, s. 2) and “counsel” (verb, s. 22(3))',
             'ambiguous use (reported, not decided)', f'{ACT}/22/3',
@@ -275,7 +323,7 @@ def counsel_homonym(ambiguous, uses, terms, homonyms, context):
             'counselling) belong to s. 22(3) alone, but the bare form “counsel” is both, so '
             f'{len(ambiguous)} uses resolve to two term nodes of different meaning: ' +
             '; '.join(f'`{u["path"]}` “…{context(u, 40)}…”' for u in ambiguous) +
-            '. Grammar suggests the noun in each, but choosing is interpretation and is left to the reader.')
+            '.' + (note or ' Grammar suggests the noun in each,') + ' but choosing is interpretation and is left to the reader.')
 
 
 def public_place_homonym(ambiguous, uses, terms, homonyms, context):
@@ -296,7 +344,49 @@ def public_place_homonym(ambiguous, uses, terms, homonyms, context):
             'would refine the stated rule; that is left to the reader, and the uses are reported, not decided.')
 
 
-HOMONYMS = {'counsel': counsel_homonym, 'public place': public_place_homonym}
+def evidence_homonym(ambiguous, uses, terms, homonyms, context):
+    """Tranche 2: “evidence” is defined for Part IV (section 118) and again for section 136 (subsection 136(2),
+    “evidence, for the purposes of this section, does not include evidence that is not material”). Both scopes are
+    local, so the stated rule ranks nothing between them and uses in section 136 resolve to both term nodes."""
+    sites = sorted({terms[i]['site'] for i in {t for u in ambiguous for t in u['governing']}})
+    assert [x[len(ACT) + 1:] for x in sites] == ['118/def/evidence', '136/2'], sites
+    assert all(u['source_key'][len(ACT) + 1:].split('/')[0] == '136' for u in ambiguous)
+    return ('Two local definitions of “evidence” reaching section 136: section 118 (for Part IV) and subsection 136(2)',
+            'ambiguous use (reported, not decided)', f'{ACT}/136/2',
+            'Section 118 defines “evidence” for the purposes of Part IV, and subsection 136(2) is indexed as an in-text '
+            'definition of the same term for the purposes of section 136 (“evidence, for the purposes of this section, '
+            'does not include evidence that is not material”: the index grammar reads the “include” of “does not '
+            'include”). Both stated scopes are local, and the resolution rule displaces an Act-wide definition by a '
+            f'local one without ranking two local scopes, so {len(ambiguous)} uses in section 136 resolve to two term '
+            'nodes of different meaning: ' +
+            '; '.join(f'`{u["path"]}` “…{context(u, 40)}…”' for u in ambiguous) +
+            '. Subsection 136(2) carves immaterial evidence out of the Part IV meaning rather than stating a second '
+            'one, but merging the two would refine the stated rule; that is left to the reader, and the uses are '
+            'reported, not decided.')
+
+
+def guardian_homonym(ambiguous, uses, terms, homonyms, context):
+    """Tranche 4: “guardian” is defined for Part VIII (section 214) and again for sections 280 to 283
+    (subsection 280(2)). Both scopes are local; the stated rule displaces an Act-wide definition by a local one
+    and ranks nothing else, so uses in sections 280 to 283 resolve to both term nodes."""
+    sites = sorted({terms[i]['site'] for i in {t for u in ambiguous for t in u['governing']}})
+    assert [x[len(ACT) + 1:] for x in sites] == ['214/def/guardian', '280/2'], sites
+    assert all(u['source_key'][len(ACT) + 1:].split('/')[0] in ('280', '281', '282', '283') for u in ambiguous)
+    return ('Two local definitions of “guardian”: section 214 (for Part VIII) and subsection 280(2) (for sections 280 to 283)',
+            'ambiguous use (reported, not decided)', f'{ACT}/280/2',
+            'Section 214 defines “guardian” for the purposes of Part VIII (“guardian includes a person who has in law '
+            'or in fact the custody or control of a child”), and subsection 280(2) defines it again for the purposes of '
+            'sections 280 to 283 (“guardian includes any person who has in law or in fact the custody or control of '
+            'another person”). Both stated scopes are local, and the resolution rule displaces an Act-wide definition '
+            f'by a local one without ranking two local scopes, so {len(ambiguous)} uses in sections 280 to 283 resolve '
+            'to two term nodes of different meaning: ' +
+            '; '.join(f'`{u["path"]}` “…{context(u, 40)}…”' for u in ambiguous) +
+            '. The section-list definition is the narrower one, but ranking a section scope above a Part scope '
+            'would refine the stated rule; that is left to the reader, and the uses are reported, not decided.')
+
+
+HOMONYMS = {'counsel': counsel_homonym, 'public place': public_place_homonym,
+            'evidence': evidence_homonym, 'guardian': guardian_homonym}
 
 
 def definition_findings(graph, nodes, index, terms, homonyms, wording):
@@ -307,6 +397,9 @@ def definition_findings(graph, nodes, index, terms, homonyms, wording):
     and `homonyms` the inconsistent Act-wide double definitions of the base graph."""
     scope, name = wording['scope'], wording['name']
     uses, f = graph['uses'], graph['findings']
+    for language, path, quote in wording.get('guards', []):   # a reviewed remark must still be the text's
+        if quote not in node_text(nodes, language, path):
+            raise SystemExit(f'Reviewed remark of {name} is stale: {quote!r} not in {language} {path}')
     found = []
 
     def context(u, width=50):
@@ -318,7 +411,7 @@ def definition_findings(graph, nodes, index, terms, homonyms, wording):
     found.append((f'{scope} definitions used nowhere in {scope}', 'defined-but-unused (catalogue)', f'{ACT}/2',
                   f'{len(unused)} {name} English term nodes govern no use in {scope} text. Most serve other '
                   'Parts (their Act-wide scope reaches them); the last columns count occurrences of their '
-                  'surface forms in the whole Code and within the stated scope.\n\n' +
+                  f'surface forms in the whole Code and within the stated scope.{wording.get("unused_note", "")}\n\n' +
                   table(['Term', 'Definition', 'Status', 'Code occurrences', 'In scope'],
                         [[x['term'], f'`{x["site"][len(ACT) + 1:]}`', x['status'], x['code_occurrences'],
                           x['code_occurrences_in_scope']] for x in unused])))
@@ -353,16 +446,33 @@ def definition_findings(graph, nodes, index, terms, homonyms, wording):
                   f'{len(elsewhere)} surface forms occur in {scope} text ({sum(len(x["occurrences"]) for x in elsewhere)} '
                   f'occurrences) that the Code defines only in provisions whose stated scope does not reach {scope}. '
                   f'In {scope} they bear their ordinary meaning; the list is a catalogue of shared vocabulary, '
-                  'not a claim of error. Occurrence sites are in `data/m3/definitions.json`.\n\n' +
+                  f'not a claim of error. Occurrence sites are in `{wording["data_file"]}`.\n\n' +
                   table(['Surface', f'{scope} occurrences', 'Defined at (division)'],
                         [[x['surface'], len(x['occurrences']),
                           ', '.join(f'`{d["site"][len(ACT) + 1:]}` ({d["division"]})' for d in x['defined_at'])]
                          for x in elsewhere])))
     ambiguous = [uses[i] for i in f['ambiguous_uses']]
-    if ambiguous:
-        quotes = {u['quote'] for u in ambiguous}
-        assert len(quotes) == 1, ('one homonym per finding', quotes)
-        found.append(HOMONYMS[next(iter(quotes))](ambiguous, uses, terms, homonyms, context))
+    by_lemma = defaultdict(list)
+    for u in ambiguous:
+        lemmas = {t['term'] for t in terms if t['id'] in u['governing'] and u['quote'] in t['surfaces']}
+        assert len(lemmas) == 1, ('a homonym: the governing term nodes share one word', u, lemmas)
+        by_lemma[lemmas.pop()].append(u)
+    for lemma in sorted(by_lemma):          # one finding per homonym, in alphabetical order
+        if lemma == 'counsel':
+            found.append(counsel_homonym(by_lemma[lemma], uses, terms, homonyms, context,
+                                         note=wording.get('counsel_note')))
+        else:
+            found.append(HOMONYMS[lemma](by_lemma[lemma], uses, terms, homonyms, context))
+    pointers = [uses[i] for i in f.get('unmatched_pointers', [])]
+    if pointers:
+        listed = '; '.join(f'`{u["path"]}` “{u["quote"]}” — {u["pointer"]} (target: '
+                           f'{", ".join(u["pointer_target"]) or "none"})' for u in pointers)
+        found.append(('Terms followed by a pointer to a unit that defines them nowhere',
+                      'unmatched pointer (reported, not decided)', pointers[0]['source_key'],
+                      f'{len(pointers)} {name} uses are followed by an explicit pointer (“as defined in”, “within the '
+                      'meaning of”) whose target the definition index does not read as a definition of that term, '
+                      f'so the use resolves to no term node: {listed}. Each pointer is recorded with its targets and '
+                      'is never redirected to a definition the text does not name.' + wording.get('pointer_note', '')))
     conditional = [uses[i] for i in f['conditional_uses']]
     if conditional:
         governing = {}
@@ -426,8 +536,10 @@ TWO_BEGIN = '<!-- M3 tranche-2 findings: generated by tools/m3_faults.py; do not
 TWO_END = '<!-- end of generated M3 tranche-2 findings -->'
 THREE_BEGIN = '<!-- M3 tranche-3 findings: generated by tools/m3_faults.py; do not edit by hand -->'
 THREE_END = '<!-- end of generated M3 tranche-3 findings -->'
+FOUR_BEGIN = '<!-- M3 tranche-4 findings: generated by tools/m3_faults.py; do not edit by hand -->'
+FOUR_END = '<!-- end of generated M3 tranche-4 findings -->'
 # The block markers of each later built tranche. tools/verify.py takes them from here.
-TRANCHE_BLOCK_MARKERS = {2: (TWO_BEGIN, TWO_END), 3: (THREE_BEGIN, THREE_END)}
+TRANCHE_BLOCK_MARKERS = {2: (TWO_BEGIN, TWO_END), 3: (THREE_BEGIN, THREE_END), 4: (FOUR_BEGIN, FOUR_END)}
 
 
 def load_tranche(number, name):
@@ -688,6 +800,11 @@ INTROS = {
     'tranche 3': ('## M3 tranche-3 findings (Criminal Code)',
                   'M3 tranche 3 adds **{count} findings** (M3-F{first:03d}–M3-F{last:03d}), generated from '
                   '`data/m3/tranche3/`: the nodes, citations and definition graph of Parts V, VI and VII over the '
+                  'joined catalogue. They are catalogue observations about the pinned consolidation and its '
+                  'encoding, not conclusions about the validity or meaning of any provision.'),
+    'tranche 4': ('## M3 tranche-4 findings (Criminal Code)',
+                  'M3 tranche 4 adds **{count} findings** (M3-F{first:03d}–M3-F{last:03d}), generated from '
+                  '`data/m3/tranche4/`: the nodes, citations and definition graph of Parts VIII and VIII.1 over the '
                   'joined catalogue. They are catalogue observations about the pinned consolidation and its '
                   'encoding, not conclusions about the validity or meaning of any provision.'),
     'tranche 2': ('## M3 tranche-2 findings (Criminal Code)',

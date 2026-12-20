@@ -1227,7 +1227,7 @@ At these tranche-1 definition sites the versions name different numbers of terms
 
 ## M3 tranche-2 findings (Criminal Code)
 
-M3 tranche 2 adds **124 findings** (M3-F035–M3-F158), generated from `data/m3/tranche2/`: the nodes, citations and definition graph of Parts II, II.1, III and IV over the joined catalogue. They are catalogue observations about the pinned consolidation and its encoding, not conclusions about the validity or meaning of any provision.
+M3 tranche 2 adds **125 findings** (M3-F035–M3-F159), generated from `data/m3/tranche2/`: the nodes, citations and definition graph of Parts II, II.1, III and IV over the joined catalogue. They are catalogue observations about the pinned consolidation and its encoding, not conclusions about the validity or meaning of any provision.
 
 ## M3-F035 — Section 83.31: the French designator “83.3(5)b)” is not in the consolidation
 
@@ -2159,7 +2159,7 @@ English only (paragraphs and continued text): `99/1/a`, `99/1/b`, `99/1/continue
 **Kind:** defined-but-unused (catalogue).
 **Provision:** `CriminalCode/2`.
 
-6 tranche-2 English term nodes govern no use in tranche 2 text. Most serve other Parts (their Act-wide scope reaches them); the last columns count occurrences of their surface forms in the whole Code and within the stated scope.
+5 tranche-2 English term nodes govern no use in tranche 2 text. Most serve other Parts (their Act-wide scope reaches them); the last columns count occurrences of their surface forms in the whole Code and within the stated scope.
 
 | Term | Definition | Status | Code occurrences | In scope |
 |---|---|---|---|---|
@@ -2168,7 +2168,6 @@ English only (paragraphs and continued text): `99/1/a`, `99/1/b`, `99/1/continue
 | raw leaf tobacco | `121.1/1` | inForce | 2 | 0 |
 | packaged | `121.1/1` | inForce | 1 | 0 |
 | stamped | `121.1/1` | inForce | 1 | 0 |
-| evidence | `136/2` | inForce | 727 | 0 |
 
 ## M3-F126 — “Canadian” used in tranche 2 outside every definition’s scope
 
@@ -2231,7 +2230,7 @@ English only (paragraphs and continued text): `99/1/a`, `99/1/b`, `99/1/continue
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/47/3`.
 
-26 occurrences at `47/3`, `47/3`, `47/3`, `55`, `55`, `83.039/2/f`, `83.039/2/f`, `83.039/2/f`, `83.039/2/g`, `83.05/6.1`, `83.05/6.1`, `83.13/1.1`, `83.14/2`, `83.3/8/a`, `108/4`, `108/4`, `111/3`, `117.011/3`, `117.02/1/continued`, `117.05/3`, `117.05/3`, `117.12/1`, `117.12/2`, `117.12/2`, `117.13/1`, `117.13/3`. The Code defines “evidence” at `118/def/evidence` (scope: Part IV); `136/2` (scope: `118/def/evidence`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…ll be convicted of high treason or treason on the evidence of only one witness, unless the evidence of that …” / “…n on the evidence of only one witness, unless the evidence of that witness is corroborated in a material par…” / “…tness is corroborated in a material particular by evidence that implicates the accused.…” / “…any provision in section 47 or sections 50 to 53, evidence of an overt act is not admissible unless that ove…” / …
+26 occurrences at `47/3`, `47/3`, `47/3`, `55`, `55`, `83.039/2/f`, `83.039/2/f`, `83.039/2/f`, `83.039/2/g`, `83.05/6.1`, `83.05/6.1`, `83.13/1.1`, `83.14/2`, `83.3/8/a`, `108/4`, `108/4`, `111/3`, `117.011/3`, `117.02/1/continued`, `117.05/3`, `117.05/3`, `117.12/1`, `117.12/2`, `117.12/2`, `117.13/1`, `117.13/3`. The Code defines “evidence” at `118/def/evidence` (scope: Part IV); `136/2` (scope: `136`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…ll be convicted of high treason or treason on the evidence of only one witness, unless the evidence of that …” / “…n on the evidence of only one witness, unless the evidence of that witness is corroborated in a material par…” / “…tness is corroborated in a material particular by evidence that implicates the accused.…” / “…any provision in section 47 or sections 50 to 53, evidence of an overt act is not admissible unless that ove…” / …
 
 ## M3-F135 — “export” used in tranche 2 outside every definition’s scope
 
@@ -2364,7 +2363,7 @@ English only (paragraphs and continued text): `99/1/a`, `99/1/b`, `99/1/continue
 **Kind:** used-but-undefined (catalogue).
 **Provision:** `CriminalCode/part/II`.
 
-56 surface forms occur in tranche 2 text (1298 occurrences) that the Code defines only in provisions whose stated scope does not reach tranche 2. In tranche 2 they bear their ordinary meaning; the list is a catalogue of shared vocabulary, not a claim of error. Occurrence sites are in `data/m3/definitions.json`.
+56 surface forms occur in tranche 2 text (1298 occurrences) that the Code defines only in provisions whose stated scope does not reach tranche 2. In tranche 2 they bear their ordinary meaning; the list is a catalogue of shared vocabulary, not a claim of error. Occurrence sites are in `data/m3/tranche2/definitions.json`.
 
 | Surface | tranche 2 occurrences | Defined at (division) |
 |---|---|---|
@@ -2432,19 +2431,26 @@ English only (paragraphs and continued text): `99/1/a`, `99/1/b`, `99/1/continue
 
 Both definitions at `2/def/counsel` and `22/3` apply to the whole Act. The verb forms (counsels, counselled, counselling) belong to s. 22(3) alone, but the bare form “counsel” is both, so 2 uses resolve to two term nodes of different meaning: `83.06/1` “…gency Preparedness shall be returned to counsel representing the Minister and shall not…”; `83.25/1` “…ed by the Attorney General of Canada or counsel acting on his or her behalf in any terr…”. Grammar suggests the noun in each, but choosing is interpretation and is left to the reader.
 
-## M3-F155 — Conditional definition: s. 2.1 “authorization”, “licence”, “registration certificate”
+## M3-F155 — Two local definitions of “evidence” reaching section 136: section 118 (for Part IV) and subsection 136(2)
+
+**Kind:** ambiguous use (reported, not decided).
+**Provision:** `CriminalCode/136/2`.
+
+Section 118 defines “evidence” for the purposes of Part IV, and subsection 136(2) is indexed as an in-text definition of the same term for the purposes of section 136 (“evidence, for the purposes of this section, does not include evidence that is not material”: the index grammar reads the “include” of “does not include”). Both stated scopes are local, and the resolution rule displaces an Act-wide definition by a local one without ranking two local scopes, so 11 uses in section 136 resolve to two term nodes of different meaning: `136/1` “…witness in a judicial proceeding, gives evidence with respect to any matter of fact or k…”; `136/1` “…uently, in a judicial proceeding, gives evidence that is contrary to his previous eviden…”; `136/1` “…idence that is contrary to his previous evidence is guilty of an indictable offence and …”; `136/1` “…ears, whether or not the prior or later evidence or either is true, but no person shall …”; `136/1` “…nable doubt that the accused, in giving evidence in either of the judicial proceedings, …”; `136/1.1` “…Evidence given under section 714.1, 714.2 or 714…”; `136/1.1` “…ion 46(2) of the Canada Evidence Act or evidence or a statement given under an order mad…”; `136/1.1` “…in Criminal Matters Act is deemed to be evidence given by a witness in a judicial procee…”; `136/2` “…poses of this section, does not include evidence that is not material.…”; `136/2.1` “…hat person is alleged to have given the evidence in respect of which the offence is char…”; `136/2.1` “…ect of which the offence is charged, is evidence that it was given in a judicial proceed…”. Subsection 136(2) carves immaterial evidence out of the Part IV meaning rather than stating a second one, but merging the two would refine the stated rule; that is left to the reader, and the uses are reported, not decided.
+
+## M3-F156 — Conditional definition: s. 2.1 “authorization”, “licence”, “registration certificate”
 
 **Kind:** conditional definition (condition not evaluated).
 **Provision:** `CriminalCode/2.1`.
 
 Section 2.1 gives these words the meaning in subsection 84(1) only “when used in relation to those words and expressions” (the firearm terms). 43 tranche 2 uses are governed only by this conditional definition: `56.1/3` “…ocial Insurance Number card, a driver’s licence, a health insurance card, a birth certi…”; `83.03/3` “…section under and in accordance with an authorization granted under section 83.032.…”; `83.032/2.1` “…information in writing about whether an authorization is required to carry out an activity or…”; `83.032/4` “…A person is eligible to be granted an authorization if they are in Canada or are a Canadian…”; `83.032/9` “…he Public Safety Minister may grant the authorization under subsection (1) if they are satisf…”; `83.032/9/b/iii` “…conditions, that may be included in the authorization, and…”; `83.032/10` “… must assess the impact of granting the authorization on the financing of terrorism, and in d…”; `83.032/12` “…The Public Safety Minister may make the authorization subject to any terms and conditions tha…”; `83.032/13` “…An authorization applies not only to the person to whom …”; `83.032/13` “…ecified activity in accordance with the authorization.…”; `83.032/14` “…An authorization is valid for the period of not more tha…”; `83.032/14` “…han five years that is specified in the authorization.…”; `83.032/15/c` “…le in international law to granting the authorization.…”; `83.032/16` “…ry Instruments Act does not apply to an authorization.…”; `83.034` “…ime during the period of validity of an authorization granted under section 83.032 or renewed…”; `83.034` “…0) in respect of any person to whom the authorization applies. For the purpose of those revie…”; `83.034` “…may request that the person to whom the authorization is granted provide any additional infor…”; `83.034` “…but the request must relate only to the authorization or its renewal.…”; `83.035/1` “…The Public Safety Minister may renew an authorization granted under section 83.032 for succes…”; `83.035/1` “…t out in the regulations and before the authorization expires.…”; `83.035/2` “…plication for renewal is made after the authorization expires, the Public Safety Minister may…”; `83.035/2` “…he Public Safety Minister may renew the authorization if, in that Minister’s opinion, there a…”; `83.036/1` “…The Public Safety Minister may amend an authorization granted under section 83.032 or renewed…”; `83.036/2` “…y Minister is not permitted to amend an authorization if the amendment would be so significan…”; `83.036/2` “…s to change the essential nature of the authorization, including if the amendment would repla…”; `83.036/2` “…bsection 83.032(1) and specified in the authorization or add another such purpose.…”; `83.036/3` “…The person to whom the authorization is granted must provide to the Public S…”; `83.037` “…ster may, at any time after granting an authorization under section 83.032, suspend or revoke…”; `83.037/a` “…a person to whom the authorization applies fails to comply with the author…”; `83.037/a` “…zation applies fails to comply with the authorization, including any terms and conditions inc…”; `83.037/b` “…the person to whom the authorization is granted fails, without reasonable ex…”; `83.0391/a` “…respecting applications for authorization referred to in subsection 83.032(1);…”; `83.0391/b` “…vocation or restriction of the scope of authorizations by the Public Safety Minister for the p…”; `83.0391/c` “…ting reporting by the person to whom an authorization is granted under section 83.032 for the…”; `83.0391/c` “…purpose of ensuring compliance with the authorization and with any terms and conditions inclu…”; `83.0392/1.1` “… set out the number of applications for authorizations made, approved or refused in the previo…”; `83.09/2` “… designated by him or her, may make the authorization subject to any terms and conditions tha…”; `83.09/4` “…If a person has obtained an authorization under subsection (1), any other person …”; `83.09/4` “…ctivities or transactions, to which the authorization relates is not subject to sections 83.0…”; `83.09/4` “…83.11 if the terms or conditions of the authorization that are imposed under subsection (2), …”; `83.3/11/b` “…the authorizations, licences and registration certificates…”; `83.3/11/b` “…the authorizations, licences and registration certificates that are …”; `83.3/11/b` “…the authorizations, licences and registration certificates that are held by the person shall be su…”. The kernel records the conditional link and does not evaluate the condition.
 
-## M3-F156 — Definitions whose own text uses the defined term
+## M3-F157 — Definitions whose own text uses the defined term
 
 **Kind:** self-use (catalogue).
 **Provision:** `CriminalCode/2`.
 
-28 uses lie inside a definition of the term that governs them, e.g. “day … of the same day”. The mechanical resolution is circular there; the word in the definiens bears its ordinary sense, which is interpretation.
+29 uses lie inside a definition of the term that governs them, e.g. “day … of the same day”. The mechanical resolution is circular there; the word in the definiens bears its ordinary sense, which is interpretation.
 
 | Definition text | Surface | Context |
 |---|---|---|
@@ -2476,8 +2482,9 @@ Section 2.1 gives these words the meaning in subsection 84(1) only “when used 
 | `118/def/government/b` | government | …the government of a province, or… |
 | `118/def/office/a` | office | …an office or appointment under the gove… |
 | `118/def/witness` | witness | …r not he is competent to be a witness, and includes a child of tend… |
+| `136/2` | evidence | …his section, does not include evidence that is not material.… |
 
-## M3-F157 — Definitions naming a different number of terms in the two versions
+## M3-F158 — Definitions naming a different number of terms in the two versions
 
 **Kind:** bilingual definition asymmetry (catalogue).
 **Provision:** `CriminalCode/2`.
@@ -2495,7 +2502,7 @@ At these tranche-2 definition sites the versions name different numbers of terms
 | `58/2` | — | certificat de citoyenneté, certificat de naturalisation |
 | `84/1/def/prescribed` | prescribed | — |
 
-## M3-F158 — Tranche-2 definition sites with a term node in one language only
+## M3-F159 — Tranche-2 definition sites with a term node in one language only
 
 **Kind:** bilingual definition asymmetry.
 **Provision:** `CriminalCode/84/1/def/prescribed`.
@@ -2516,16 +2523,16 @@ At these tranche-2 definition sites only one language has a term node. Where the
 
 ## M3 tranche-3 findings (Criminal Code)
 
-M3 tranche 3 adds **76 findings** (M3-F159–M3-F234), generated from `data/m3/tranche3/`: the nodes, citations and definition graph of Parts V, VI and VII over the joined catalogue. They are catalogue observations about the pinned consolidation and its encoding, not conclusions about the validity or meaning of any provision.
+M3 tranche 3 adds **76 findings** (M3-F160–M3-F235), generated from `data/m3/tranche3/`: the nodes, citations and definition graph of Parts V, VI and VII over the joined catalogue. They are catalogue observations about the pinned consolidation and its encoding, not conclusions about the validity or meaning of any provision.
 
-## M3-F159 — Section 161: citations of subsections of a section repealed in its entirety
+## M3-F160 — Section 161: citations of subsections of a section repealed in its entirety
 
 **Kind:** unresolved citation (the consolidation prints no unit for the designator).
 **Provision:** `CriminalCode/161/1.1/d`.
 
 EN “subsection 212(1) (procuring), 212(2) (living on the avails of prostitution of person under 18 years), 212(2.1) (aggravated offence in relation to living on the avails of prostitution of person under 18 years) or 212(4)”; FR “paragraphes 212(1) (proxénétisme), 212(2) (vivre des produits de la prostitution d’une personne âgée de moins de dix-huit ans), 212(2.1) (infraction grave — vivre des produits de la prostitution d’une personne âgée de moins de dix-huit ans) ou 212(4)”. Each cites 212(1), 212(2), 212(2.1), 212(4), but the consolidation prints section 212 only as its repeal marker (“[Abrogé, 2014, ch. 25, art. 13]”), with no unit text, in both languages. The cited subsections have no census row, so no target is guessed: each designator is recorded as unresolved with that reason and is never given a Code witness (the citing provision refers to the Act as it read before the provision came into force).
 
-## M3-F160 — Citations of repealed text from `164/6/continued`
+## M3-F161 — Citations of repealed text from `164/6/continued`
 
 **Kind:** reference to repealed text.
 **Provision:** `CriminalCode/164/6/continued`.
@@ -2537,7 +2544,7 @@ EN “sections 673 to 696”; FR “articles 673 à 696”. The census records e
 | `681` | repealed | XXI | 9 | forward |
 | `690` | repealed | XXI | 9 | forward |
 
-## M3-F161 — Citations of repealed text from `169`
+## M3-F162 — Citations of repealed text from `169`
 
 **Kind:** reference to repealed text.
 **Provision:** `CriminalCode/169`.
@@ -2548,7 +2555,7 @@ EN “section 163, 165, 167 or 168”; FR “article 163, 165, 167 ou 168”. Th
 |---|---|---|---|---|
 | `165` | repealed | V | 3 | internal |
 
-## M3-F162 — Section 164.1: citations differ between the language versions
+## M3-F163 — Section 164.1: citations differ between the language versions
 
 **Kind:** bilingual citation asymmetry.
 **Provision:** `CriminalCode/164.1`.
@@ -2561,7 +2568,7 @@ The two versions of this section do not cite the same targets. Each row is a cit
 
 The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
 
-## M3-F163 — Section 164.3: citations differ between the language versions
+## M3-F164 — Section 164.3: citations differ between the language versions
 
 **Kind:** bilingual citation asymmetry.
 **Provision:** `CriminalCode/164.3`.
@@ -2575,7 +2582,7 @@ The two versions of this section do not cite the same targets. Each row is a cit
 
 The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
 
-## M3-F164 — Section 172.1: citations differ between the language versions
+## M3-F165 — Section 172.1: citations differ between the language versions
 
 **Kind:** bilingual citation asymmetry.
 **Provision:** `CriminalCode/172.1`.
@@ -2588,7 +2595,7 @@ The two versions of this section do not cite the same targets. Each row is a cit
 
 The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
 
-## M3-F165 — Section 183: citations differ between the language versions
+## M3-F166 — Section 183: citations differ between the language versions
 
 **Kind:** bilingual citation asymmetry.
 **Provision:** `CriminalCode/183`.
@@ -2604,7 +2611,7 @@ The two versions of this section do not cite the same targets. Each row is a cit
 
 The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
 
-## M3-F166 — Section 184: citations differ between the language versions
+## M3-F167 — Section 184: citations differ between the language versions
 
 **Kind:** bilingual citation asymmetry.
 **Provision:** `CriminalCode/184`.
@@ -2617,7 +2624,7 @@ The two versions of this section do not cite the same targets. Each row is a cit
 
 The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
 
-## M3-F167 — Section 184.1: citations differ between the language versions
+## M3-F168 — Section 184.1: citations differ between the language versions
 
 **Kind:** bilingual citation asymmetry.
 **Provision:** `CriminalCode/184.1`.
@@ -2630,7 +2637,7 @@ The two versions of this section do not cite the same targets. Each row is a cit
 
 The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
 
-## M3-F168 — Section 184.2: citations differ between the language versions
+## M3-F169 — Section 184.2: citations differ between the language versions
 
 **Kind:** bilingual citation asymmetry.
 **Provision:** `CriminalCode/184.2`.
@@ -2643,7 +2650,7 @@ The two versions of this section do not cite the same targets. Each row is a cit
 
 The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
 
-## M3-F169 — Section 184.3: citations differ between the language versions
+## M3-F170 — Section 184.3: citations differ between the language versions
 
 **Kind:** bilingual citation asymmetry.
 **Provision:** `CriminalCode/184.3`.
@@ -2656,7 +2663,7 @@ The two versions of this section do not cite the same targets. Each row is a cit
 
 The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
 
-## M3-F170 — Section 184.5: citations differ between the language versions
+## M3-F171 — Section 184.5: citations differ between the language versions
 
 **Kind:** bilingual citation asymmetry.
 **Provision:** `CriminalCode/184.5`.
@@ -2669,7 +2676,7 @@ The two versions of this section do not cite the same targets. Each row is a cit
 
 The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
 
-## M3-F171 — Section 187: citations differ between the language versions
+## M3-F172 — Section 187: citations differ between the language versions
 
 **Kind:** bilingual citation asymmetry.
 **Provision:** `CriminalCode/187`.
@@ -2683,7 +2690,7 @@ The two versions of this section do not cite the same targets. Each row is a cit
 
 The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
 
-## M3-F172 — Section 191: citations differ between the language versions
+## M3-F173 — Section 191: citations differ between the language versions
 
 **Kind:** bilingual citation asymmetry.
 **Provision:** `CriminalCode/191`.
@@ -2696,7 +2703,7 @@ The two versions of this section do not cite the same targets. Each row is a cit
 
 The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
 
-## M3-F173 — Section 196: citations differ between the language versions
+## M3-F174 — Section 196: citations differ between the language versions
 
 **Kind:** bilingual citation asymmetry.
 **Provision:** `CriminalCode/196`.
@@ -2710,7 +2717,7 @@ The two versions of this section do not cite the same targets. Each row is a cit
 
 The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
 
-## M3-F174 — Section 199: citations differ between the language versions
+## M3-F175 — Section 199: citations differ between the language versions
 
 **Kind:** bilingual citation asymmetry.
 **Provision:** `CriminalCode/199`.
@@ -2727,77 +2734,77 @@ The two versions of this section do not cite the same targets. Each row is a cit
 
 The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
 
-## M3-F175 — Unit structure differs between the versions at `161/1`
+## M3-F176 — Unit structure differs between the versions at `161/1`
 
 **Kind:** bilingual structure asymmetry.
 **Provision:** `CriminalCode/161/1`.
 
 French only (continued text): `161/1/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
 
-## M3-F176 — Unit structure differs between the versions at `161/2`
+## M3-F177 — Unit structure differs between the versions at `161/2`
 
 **Kind:** bilingual structure asymmetry.
 **Provision:** `CriminalCode/161/2`.
 
 English only (paragraphs): `161/2/a`, `161/2/b`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
 
-## M3-F177 — Unit structure differs between the versions at `164.2/1`
+## M3-F178 — Unit structure differs between the versions at `164.2/1`
 
 **Kind:** bilingual structure asymmetry.
 **Provision:** `CriminalCode/164.2/1`.
 
 French only (continued text): `164.2/1/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
 
-## M3-F178 — Unit structure differs between the versions at `164/8`
+## M3-F179 — Unit structure differs between the versions at `164/8`
 
 **Kind:** bilingual structure asymmetry.
 **Provision:** `CriminalCode/164/8`.
 
 English only (definitions): `164/8/def/advertisement-for-conversion-therapy`, `164/8/def/advertisement-of-sexual-services`, `164/8/def/intimate-image`, `164/8/def/voyeuristic-recording`; French only (definitions): `164/8/def/fr-enregistrement-voyeuriste`, `164/8/def/fr-image-intime`, `164/8/def/fr-publicite-de-services-sexuels`, `164/8/def/fr-publicite-de-therapie-de-conversion`. Subsection 164(8) prints five repealed definitions in both versions. “Crime comic” pairs by key: both versions print the same repeal citation (2018, c. 29, s. 12). The other four (repealed 2026, c. 19, s. 18) are printed in both versions too, but the French definitions name no English equivalent and the four French ones share one repeal citation with the four English ones, so the source offers no one-to-one pairing: the French nodes keep `fr-` keys. The eight nodes are therefore reported as one-language units above, and are kept as marked repealed nodes.
 
-## M3-F179 — Unit structure differs between the versions at `174/1`
+## M3-F180 — Unit structure differs between the versions at `174/1`
 
 **Kind:** bilingual structure asymmetry.
 **Provision:** `CriminalCode/174/1`.
 
 English only (continued text): `174/1/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
 
-## M3-F180 — Unit structure differs between the versions at `175/1`
+## M3-F181 — Unit structure differs between the versions at `175/1`
 
 **Kind:** bilingual structure asymmetry.
 **Provision:** `CriminalCode/175/1`.
 
 English only (continued text): `175/1/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
 
-## M3-F181 — Unit structure differs between the versions at `196/5`
+## M3-F182 — Unit structure differs between the versions at `196/5`
 
 **Kind:** bilingual structure asymmetry.
 **Provision:** `CriminalCode/196/5`.
 
 English only (continued text): `196/5/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
 
-## M3-F182 — Unit structure differs between the versions at `201/2`
+## M3-F183 — Unit structure differs between the versions at `201/2`
 
 **Kind:** bilingual structure asymmetry.
 **Provision:** `CriminalCode/201/2`.
 
 English only (continued text): `201/2/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
 
-## M3-F183 — Unit structure differs between the versions at `204/10`
+## M3-F184 — Unit structure differs between the versions at `204/10`
 
 **Kind:** bilingual structure asymmetry.
 **Provision:** `CriminalCode/204/10`.
 
 French only (continued text): `204/10/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
 
-## M3-F184 — Unit structure differs between the versions at `207.1/1`
+## M3-F185 — Unit structure differs between the versions at `207.1/1`
 
 **Kind:** bilingual structure asymmetry.
 **Provision:** `CriminalCode/207.1/1`.
 
 English only (clauses): `207.1/1/d/ii/A`, `207.1/1/d/ii/B`; French only (subparagraphs): `207.1/1/d/A`, `207.1/1/d/B`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
 
-## M3-F185 — tranche 3 definitions used nowhere in tranche 3
+## M3-F186 — tranche 3 definitions used nowhere in tranche 3
 
 **Kind:** defined-but-unused (catalogue).
 **Provision:** `CriminalCode/2`.
@@ -2815,313 +2822,313 @@ English only (clauses): `207.1/1/d/ii/A`, `207.1/1/d/ii/B`; French only (subpara
 | disorderly house | `197/1/def/disorderly-house` | inForce | 0 | 0 |
 | prostitute | `197/1/def/prostitute` | repealed | 0 | 0 |
 
-## M3-F186 — “disorderly house” is defined but used nowhere in the Code
+## M3-F187 — “disorderly house” is defined but used nowhere in the Code
 
 **Kind:** defined-but-unused (whole Code).
 **Provision:** `CriminalCode/197/1/def/disorderly-house`.
 
 The in-force definition at `197/1/def/disorderly-house` (scope: Part VII) defines a term whose surface forms occur nowhere else in the English text of the pinned Code. The definition is kept as a node; nothing is inferred about its purpose.
 
-## M3-F187 — “Canadian” used in tranche 3 outside every definition’s scope
+## M3-F188 — “Canadian” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/193/2/f`.
 
 5 occurrences at `193/2/f`, `207.1/1/c`, `207.1/1/d/ii/B`, `207.1/1/d/ii/B`, `207.1/1/d/ii/B`. The Code defines “Canadian” at `83.01/1/def/canadian` (scope: Part II.1); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…ere the disclosure is made to the Director of the Canadian Security Intelligence Service or to an employee o…” / “…e is not operated within five nautical miles of a Canadian port at which the ship calls or is scheduled to c…” / “…is not scheduled to disembark any passengers at a Canadian port who have embarked at another Canadian port, …” / “…s at a Canadian port who have embarked at another Canadian port, without calling on at least one non-Canadia…” / …
 
-## M3-F188 — “association” used in tranche 3 outside every definition’s scope
+## M3-F189 — “association” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/185/1.1/b`.
 
 5 occurrences at `185/1.1/b`, `186/1.1/b`, `186.1/b`, `196/5/b`, `196.1/5/b`. The Code defines “association” at `204/11` (scope: `204`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…ted for the benefit of, at the direction of or in association with a criminal organization;…” / “…ted for the benefit of, at the direction of or in association with a criminal organization;…” / “…ted for the benefit of, at the direction of or in association with a criminal organization;…” / “…ted for the benefit of, at the direction of or in association with a criminal organization, or…” / …
 
-## M3-F189 — “bestiality” used in tranche 3 outside every definition’s scope
+## M3-F190 — “bestiality” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/161/1.1/c`.
 
 2 occurrences at `161/1.1/c`, `183/def/offence/a/xxvii.01`. The Code defines “bestiality” at `160/7` (scope: `160`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “… intercourse with step-daughter), 155 (buggery or bestiality), 157 (gross indecency), 166 (parent or guardian …” / “…subsection 160(3.1) (representation of bestiality),…”
 
-## M3-F190 — “child” used in tranche 3 outside every definition’s scope
+## M3-F191 — “child” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/150.1/2.2/a`.
 
 6 occurrences at `150.1/2.2/a`, `155/1`, `183/def/offence/a/xxix.3`, `183/def/offence/a/xxix.4`, `183/def/offence/a/xxix.5`, `183/def/offence/a/xlvi.1`. The Code defines “child” at `172/3` (scope: `172`); `214/def/child` (scope: Part VIII); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…year and they have had or are expecting to have a child as a result of the relationship; and…” / “…erson is by blood relationship his or her parent, child, brother, sister, grandparent or grandchild, as t…” / “…1 (making sexually explicit material available to child),…” / “…section 172.1 (luring a child),…” / …
 
-## M3-F191 — “child sexual abuse and exploitation material” used in tranche 3 outside every definition’s scope
+## M3-F192 — “child sexual abuse and exploitation material” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/a/xxix`.
 
 1 occurrence at `183/def/offence/a/xxix`. The Code defines “child sexual abuse and exploitation material” at `163.1/1` (scope: `163.1`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…section 163.1 (child sexual abuse and exploitation material),…”
 
-## M3-F192 — “computer data” used in tranche 3 outside every definition’s scope
+## M3-F193 — “computer data” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/a/xvi.1`.
 
 1 occurrence at `183/def/offence/a/xvi.1`. The Code defines “computer data” at `83.223/11/def/computer-data` (scope: `83.223`); `102.1/4` (scope: `102.1`); `164.1/10` (scope: `164.1`); `342.1/2/def/computer-data` (scope: `342.1`); `487.011/def/computer-data` (scope: `487.011`, `487.012`, `487.013`, `487.0131`, `487.014`, `487.0141`, `487.015`, `487.016`, `487.017`, `487.018`, `487.019`, `487.0191`, `487.0192`, `487.01921`, `487.0193`, `487.0194`, `487.0195`, `487.0196`, `487.0197`, `487.0198`, `487.0199`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…section 102.1 (possession of computer data),…”
 
-## M3-F193 — “computer system” used in tranche 3 outside every definition’s scope
+## M3-F194 — “computer system” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/a/lviii`.
 
 5 occurrences at `183/def/offence/a/lviii`, `184/2/e`, `184/2/e/i`, `184/2/e/ii`, `184/3/a`. The Code defines “computer system” at `83.223/11/def/computer-system` (scope: `83.223`); `102.1/4` (scope: `102.1`); `164.1/10` (scope: `164.1`); `342.1/2/def/computer-system` (scope: `342.1`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…ossession of device to obtain unauthorized use of computer system or to commit mischief),…” / “…ng from, directed to or transmitting through that computer system, if the interception is reasonably necessary for…” / “…managing the quality of service of the computer system as it relates to performance factors such as the …” / “…protecting the computer system against any act that would be an offence under su…” / …
 
-## M3-F194 — “consent” used in tranche 3 outside every definition’s scope
+## M3-F195 — “consent” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
-**Provision:** `CriminalCode/153.1/1`.
+**Provision:** `CriminalCode/162.1/1`.
 
-22 occurrences at `153.1/1`, `153.1/2.1`, `153.1/2.2`, `153.1/4`, `153.1/5/a/iii`, `162.1/1`, `162.1/1`, `162.1/1.1`, `162.1/1.1`, `164/7`, `172/4`, `174/3`, `183.1`, `183.1`, `184/2/a`, `189/6`, `193/1`, `193/1`, `193.1/1/b`, `193.1/1/c`, `197/1/def/keeper/e`, `207/1/f`. The Code defines “consent” at `153.1/2` (scope: `153.1/3`); `273.1/1` (scope: `273.1/2`, `265/3`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “… or incites that person to, without that person’s consent,…” / “…Consent must be present at the time the sexual activity i…” / “…The question of whether no consent is obtained under subsection (3) or (4) or 265(3)…” / “…nstrued as limiting the circumstances in which no consent is obtained.…” / …
+17 occurrences at `162.1/1`, `162.1/1`, `162.1/1.1`, `162.1/1.1`, `164/7`, `172/4`, `174/3`, `183.1`, `183.1`, `184/2/a`, `189/6`, `193/1`, `193/1`, `193.1/1/b`, `193.1/1/c`, `197/1/def/keeper/e`, `207/1/f`. The Code defines “consent” at `153.1/2` (scope: `153.1`); `273.1/1` (scope: `271`, `272`, `273`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…e person depicted in the image did not give their consent to that conduct, or being reckless as to whether …” / “…kless as to whether or not that person gave their consent to that conduct, is guilty…” / “…person depicted in the image would not give their consent to that conduct, or being reckless as to whether …” / “…as to whether or not that person would give their consent to that conduct, is…” / …
 
-## M3-F195 — “court” used in tranche 3 outside every definition’s scope
+## M3-F196 — “court” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/155/3`.
 
 36 occurrences at `155/3`, `160/4`, `160/4/a`, `161/1`, `161/1`, `161/1/c`, `161/1/d`, `161/2`, `161/3`, `161/3`, `161/3`, `161/3`, `161/3`, `162.2/1`, `162.2/1`, `162.2/1`, `162.2/2`, `162.2/3`, `162.2/3`, `162.2/3`, `162.2/3`, `162.2/3`, `163.1/4.3`, `164.2/1`, `164.2/2`, `164.2/4`, `168/2/b`, `168/2/c/i`, `172/4`, `187/1`, `187/1.5`, `190`, `194/1`, `194/3`, `196/1`, `199/3`. The Code defines “court” at `83.222/8/def/court` (scope: `83.222`); `83.223/11/def/court` (scope: `83.223`); `164/8/def/court` (scope: `164`); `164.1/10` (scope: `164.1`); `320/8/def/court` (scope: `320`); `492.21/def/court` (scope: Part XV.1); `601/10` (scope: `601`); `672.1/1/def/court` (scope: Part XX.1); `715.3/1/def/court` (scope: Part XXII.1); `716/def/court` (scope: Part XXIII); `752/def/court` (scope: Part XXIV); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…No accused shall be determined by a court to be guilty of an offence under this section if …” / “…The court may, in addition to any other sentence that it ma…” / “… premises as an animal during any period that the court considers appropriate but, in the case of a secon…” / “…of a person who is under the age of 18 years, the court that sentences the offender or directs that the a…” / …
 
-## M3-F196 — “data” used in tranche 3 outside every definition’s scope
+## M3-F197 — “data” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/a/lvi.1`.
 
 2 occurrences at `183/def/offence/a/lvi.1`, `184/2/e/i`. The Code defines “data” at `83.223/11/def/data` (scope: `83.223`); `342.1/2/def/data` (scope: `342.1`); `487.011/def/data` (scope: `487.011`, `487.012`, `487.013`, `487.0131`, `487.014`, `487.0141`, `487.015`, `487.016`, `487.017`, `487.018`, `487.019`, `487.0191`, `487.0192`, `487.01921`, `487.0193`, `487.0194`, `487.0195`, `487.0196`, `487.0197`, `487.0198`, `487.0199`); `488.01/1/def/data` (scope: `488.01`, `488.02`); `492.1/8/def/data` (scope: `492.1`); `492.2/6/def/data` (scope: `492.2`); `841/def/data` (scope: `841`, `842`, `843`, `844`, `845`, `846`, `847`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…ction 342.01 (instruments for copying credit card data or forging or falsifying credit cards),…” / “… the integrity and availability of the system and data, or…”
 
-## M3-F197 — “device” used in tranche 3 outside every definition’s scope
+## M3-F198 — “device” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/electro-magnetic-acoustic-mechanical-or-other-device`.
 
 24 occurrences at `183/def/electro-magnetic-acoustic-mechanical-or-other-device`, `183/def/offence/a/iii.02`, `183/def/offence/a/xii.01`, `183/def/offence/a/xii.02`, `183/def/offence/a/xxxi`, `183/def/offence/a/liv`, `183/def/offence/a/lviii`, `186/5.1`, `191/2/a`, `191/2/b`, `191/2/b.1`, `191/2/c`, `191/2/d`, `191/3`, `193.1/1/b`, `202/1/b`, `202/1/b`, `206/1/b`, `206/1/c`, `206/4`, `207/4`, `207/4/c`, `207/4/c`, `207.1/4/def/lottery-scheme`. The Code defines “device” at `52.2/3` (scope: `52.2`); `82.2` (scope: `82.3`, `82.4`, `82.5`); `327/4` (scope: `327`); `342.2/4` (scope: `342.2`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…c, acoustic, mechanical or other device means any device or apparatus that is used or is capable of being …” / “…section 52.2 (sabotage — device),…” / “…tc., of nuclear material, radioactive material or device),…” / “…tion of nuclear material, radioactive material or device),…” / …
 
-## M3-F198 — “escape” used in tranche 3 outside every definition’s scope
+## M3-F199 — “escape” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/a/xxvii`.
 
 1 occurrence at `183/def/offence/a/xxvii`. The Code defines “escape” at `149/2` (scope: `149`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…subsection 145(1) (escape, etc.),…”
 
-## M3-F199 — “essential infrastructure” used in tranche 3 outside every definition’s scope
+## M3-F200 — “essential infrastructure” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/a/iii.01`.
 
 1 occurrence at `183/def/offence/a/iii.01`. The Code defines “essential infrastructure” at `52.1/2` (scope: `52.1`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…section 52.1 (sabotage — essential infrastructure),…”
 
-## M3-F200 — “evidence” used in tranche 3 outside every definition’s scope
+## M3-F201 — “evidence” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/153.1/5/c`.
 
-38 occurrences at `153.1/5/c`, `153.1/6`, `153.1/6`, `153.1/6`, `160/3.3/a`, `162/7/a`, `162.1/4/a`, `163/4`, `171.1/3`, `171.1/3`, `172.1/3`, `172.1/3`, `172.2/3`, `172.2/3`, `175/2`, `175/2`, `175/2`, `184.1/2`, `185/3`, `187/1.4/a`, `188/5`, `189/5`, `189/5/a`, `189/6`, `190`, `193/2/a`, `193/2/a`, `193/3`, `195/2/m`, `195/2/n`, `195/2.1/h`, `195/2.1/i`, `199/1`, `199/2`, `199/4/a`, `199/4/b`, `199/6`, `199/7`. The Code defines “evidence” at `118/def/evidence` (scope: Part IV); `136/2` (scope: `118/def/evidence`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…there is no evidence that the complainant’s voluntary agreement to the…” / “…e, a judge, if satisfied that there is sufficient evidence and that, if believed by the jury, the evidence w…” / “…t evidence and that, if believed by the jury, the evidence would constitute a defence, shall instruct the ju…” / “…, shall instruct the jury, when reviewing all the evidence relating to the determination of the honesty of t…” / …
+38 occurrences at `153.1/5/c`, `153.1/6`, `153.1/6`, `153.1/6`, `160/3.3/a`, `162/7/a`, `162.1/4/a`, `163/4`, `171.1/3`, `171.1/3`, `172.1/3`, `172.1/3`, `172.2/3`, `172.2/3`, `175/2`, `175/2`, `175/2`, `184.1/2`, `185/3`, `187/1.4/a`, `188/5`, `189/5`, `189/5/a`, `189/6`, `190`, `193/2/a`, `193/2/a`, `193/3`, `195/2/m`, `195/2/n`, `195/2.1/h`, `195/2.1/i`, `199/1`, `199/2`, `199/4/a`, `199/4/b`, `199/6`, `199/7`. The Code defines “evidence” at `118/def/evidence` (scope: Part IV); `136/2` (scope: `136`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…there is no evidence that the complainant’s voluntary agreement to the…” / “…e, a judge, if satisfied that there is sufficient evidence and that, if believed by the jury, the evidence w…” / “…t evidence and that, if believed by the jury, the evidence would constitute a defence, shall instruct the ju…” / “…, shall instruct the jury, when reviewing all the evidence relating to the determination of the honesty of t…” / …
 
-## M3-F201 — “export” used in tranche 3 outside every definition’s scope
+## M3-F202 — “export” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/163.1/3`.
 
 3 occurrences at `163.1/3`, `183/def/offence/h/i`, `183/def/offence/h/i`. The Code defines “export” at `84/1/def/export` (scope: Part III); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…ailable, distributes, sells, advertises, imports, exports or possesses for the purpose of transmission, mak…” / “…section 13 (export or attempt to export),…” / “…section 13 (export or attempt to export),…”
 
-## M3-F202 — “fair or exhibition” used in tranche 3 outside every definition’s scope
+## M3-F203 — “fair or exhibition” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/207/1/c/i`.
 
 2 occurrences at `207/1/c/i`, `207/1/c/i`. The Code defines “fair or exhibition” at `206/3.1` (scope: `206`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…designated that fair or exhibition as a fair or exhibition where a lottery scheme ma…” / “…designated that fair or exhibition as a fair or exhibition where a lottery scheme may be conducted and manag…”
 
-## M3-F203 — “fixed platform” used in tranche 3 outside every definition’s scope
+## M3-F204 — “fixed platform” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/a/ix`.
 
 1 occurrence at `183/def/offence/a/ix`. The Code defines “fixed platform” at `78.1/5/def/fixed-platform` (scope: `78.1`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…ion 78.1 (offences against maritime navigation or fixed platforms),…”
 
-## M3-F204 — “government” used in tranche 3 outside every definition’s scope
+## M3-F205 — “government” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/a/xxi`.
 
 5 occurrences at `183/def/offence/a/xxi`, `207/1/a`, `207/1/a`, `207/1/e`, `207/1/e`. The Code defines “government” at `118/def/government` (scope: Part IV); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…section 121 (fraud on government),…” / “…for the government of a province, either alone or in conjunction wit…” / “…province, either alone or in conjunction with the government of another province, to conduct and manage a lott…” / “…for the government of a province to agree with the government of ano…” / …
 
-## M3-F205 — “guardian” used in tranche 3 outside every definition’s scope
+## M3-F206 — “guardian” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/a/xxix.1`.
 
 1 occurrence at `183/def/offence/a/xxix.1`. The Code defines “guardian” at `150/def/guardian` (scope: Part V); `214/def/guardian` (scope: Part VIII); `280/2` (scope: `280`, `281`, `282`, `283`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…section 170 (parent or guardian procuring sexual activity),…”
 
-## M3-F206 — “identity document” used in tranche 3 outside every definition’s scope
+## M3-F207 — “identity document” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/a/iii.1`.
 
 1 occurrence at `183/def/offence/a/iii.1`. The Code defines “identity document” at `56.1/3` (scope: `56.1`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…section 56.1 (identity documents),…”
 
-## M3-F207 — “import” used in tranche 3 outside every definition’s scope
+## M3-F208 — “import” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/163.1/3`.
 
 5 occurrences at `163.1/3`, `183/def/offence/h/ii`, `183/def/offence/h/ii`, `202/1/b`, `202/1/g`. The Code defines “import” at `84/1/def/import` (scope: Part III); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “… makes available, distributes, sells, advertises, imports, exports or possesses for the purpose of transmis…” / “…section 14 (import or attempt to import),…” / “…section 14 (import or attempt to import),…” / “…imports, makes, buys, sells, rents, leases, hires or keep…” / …
 
-## M3-F208 — “intimate image” used in tranche 3 outside every definition’s scope
+## M3-F209 — “intimate image” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/a/xxvii.2`.
 
 2 occurrences at `183/def/offence/a/xxvii.2`, `183/def/offence/a/xxvii.3`. The Code defines “intimate image” at `162.1/2` (scope: `162.1`); `164/8/def/intimate-image` (scope: `164`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…subsection 162.1(1) (intimate image — publication, etc.),…” / “…subsection 162.1(1.1) (intimate image — threat to publish, etc.),…”
 
-## M3-F209 — “judge” used in tranche 3 outside every definition’s scope
+## M3-F210 — “judge” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/153/1.2`.
 
 72 occurrences at `153/1.2`, `153.1/6`, `164.3/1`, `164.3/2`, `164.3/4`, `164.3/4`, `184.2/2`, `184.2/3`, `184.2/4/d`, `184.2/5`, `184.2/5`, `184.3/2`, `184.3/6`, `184.3/7`, `184.3/8`, `184.3/8/a`, `184.3/8/b`, `184.3/8/c`, `184.3/8/c`, `184.3/8/d`, `185/1`, `185/1/f`, `185/3`, `185/3`, `185/4`, `185/4`, `185/4`, `186/1`, `186/1.1`, `186/2`, `186/3`, `186/4/d`, `186/5.2`, `186/5.2`, `186/5.2/a`, `186/6`, `186/6/c`, `186/6/continued`, `186/7`, `186/8`, `186/8`, `187/1`, `187/1`, `187/1.1`, `187/1.1`, `187/1.3`, `187/1.4`, `187/1.5`, `187/1.5`, `187/4`, `187/7`, `187/7`, `187/7`, `188/1`, `188/2`, `188/5`, `188/6`, `188/6`, `190`, `196/2`, `196/3`, `196/3/continued`, `196/4/b`, `196/5`, `196/5/continued`, `196.1/2`, `196.1/3`, `196.1/3`, `196.1/4/b`, `196.1/5`, `196.1/5`, `199/3`. The Code defines “judge” at `83.039/4` (scope: `83.039`); `83.05/11` (scope: `83.05`); `83.222/8/def/judge` (scope: `83.222`); `83.223/11/def/judge` (scope: `83.223`); `164/8/def/judge` (scope: `164`); `164.1/10` (scope: `164.1`); `320/8/def/judge` (scope: `320`); `462.3/1/def/judge` (scope: Part XII.2); `487.011/def/judge` (scope: `487.011`, `487.012`, `487.013`, `487.0131`, `487.014`, `487.0141`, `487.015`, `487.016`, `487.017`, `487.018`, `487.019`, `487.0191`, `487.0192`, `487.01921`, `487.0193`, `487.0194`, `487.0195`, `487.0196`, `487.0197`, `487.0198`, `487.0199`); `488.1/1/def/judge` (scope: `488.1`); `490.2/5` (scope: `490.2`, `490.5`, `490.8`); `492.1/8/def/judge` (scope: `492.1`); `492.2/6/def/judge` (scope: `492.2`); `493/def/judge` (scope: Part XVI); `552/def/judge` (scope: Part XIX); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…A judge may infer that a person is in a relationship with…” / “…nduct that is the subject-matter of the charge, a judge, if satisfied that there is sufficient evidence a…” / “… in the thing forfeited may apply in writing to a judge for an order under subsection (4).…” / “…The judge shall fix a day — not less than thirty days after…” / …
 
-## M3-F210 — “judicial proceeding” used in tranche 3 outside every definition’s scope
+## M3-F211 — “judicial proceeding” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/168/2/a`.
 
 1 occurrence at `168/2/a`. The Code defines “judicial proceeding” at `118/def/judicial-proceeding` (scope: Part IV); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…blishes any matter for use in connection with any judicial proceedings or communicates it to persons who are concerned i…”
 
-## M3-F211 — “offence” used in tranche 3 outside every definition’s scope
+## M3-F212 — “offence” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/150.1/1`.
 
 181 occurrences at `150.1/1`, `150.1/1`, `150.1/2`, `150.1/2.1`, `150.1/3`, `150.1/4`, `150.1/5`, `151/a`, `151/b`, `152/1`, `152/2`, `152/2/a`, `152/2/b`, `153/1`, `153/1.1`, `153/1.1/a`, `153/1.1/b`, `153.1/1`, `153.1/1.1`, `153.1/1.1/a`, `153.1/1.1/b`, `155/2`, `155/3`, `156`, `160/1`, `160/1`, `160/2`, `160/2`, `160/3/a`, `160/3/b`, `160/3.1`, `160/3.2`, `160/3.4`, `160/3.4/a`, `160/3.4/b`, `160/4/a`, `160/4/b`, `160/5`, `161/1`, `161/1`, `161/1.1`, `161/1.1/a`, `161/1.1/b`, `161/1.1/c`, `161/1.1/d`, `161/1.1/d`, `161/2/b`, `161/4/a`, `161/4/b`, `162/1`, `162/4`, `162/4`, `162/5`, `162/5/a`, `162/5/b`, `162/6`, `162/6`, `162.1/1/a`, `162.1/1/b`, `162.1/1.1/a`, `162.1/1.1/b`, `162.1/2/a/iii`, `162.1/3`, `162.2/1`, `162.2/1`, `162.2/4/a`, `162.2/4/b`, `163/1`, `163/2`, `163/3`, `163/3`, `163.1/1/b`, `163.1/1/c`, `163.1/1/d`, `163.1/2`, `163.1/3`, `163.1/4/a`, `163.1/4/b`, `163.1/4.1/a`, `163.1/4.1/b`, `163.1/4.21/a`, `163.1/4.21/b`, `163.1/4.3`, `163.1/4.3`, `163.1/6`, `163.1/6`, `163.1/7`, `164/8/def/illicit-material/c`, `164.1/5.1`, `164.2/1`, `164.2/1/a`, `164.2/1/b/i`, `164.3/4/a`, `164.3/4/b`, `167/1`, `167/2`, `168/1`, `169`, `169/a`, `169/b`, `169.1/1`, `169.1/1`, `169.1/1`, `169.1/1`, `169.1/1`, `169.1/4`, `169.1/4/a`, `169.1/4/b`, `170`, `171`, `171.1/1`, `171.1/1/a`, `171.1/1/b`, `171.1/1/c`, `171.1/2`, `171.1/2/a`, `171.1/2/b`, `172/1/a`, `172/1/b`, `172.1/1`, `172.1/1/a`, `172.1/1/a`, `172.1/1/b`, `172.1/1/c`, `172.1/2`, `172.1/2/a`, `172.1/2/b`, `172.2/1`, `172.2/1`, `172.2/2`, `172.2/2/a`, `172.2/2/b`, `173/1/a`, `173/1/b`, `173/2/a`, `173/2/b`, `174/1/continued`, `175/1/continued`, `176/1`, `176/1`, `176/2`, `176/3`, `177`, `180/1`, `180/1`, `182`, `182`, `199/1`, `199/1`, `199/2`, `199/6`, `201/1/a`, `201/1/b`, `201/2/continued`, `202/1`, `202/1/c`, `202/1/j`, `202/2`, `202/2`, `202/2/a`, `202/2/b`, `202/2/c`, `203/continued`, `203/d`, `203/e`, `203/f`, `204/10/a`, `204/10/b`, `206/1`, `206/1`, `206/4`, `207/3/a/i`, `207/3/a/ii`, `207/3/b`, `207.1/3/a/i`, `207.1/3/a/ii`, `207.1/3/b`, `209/a`, `209/b`, `213/1`, `213/1.1`. The Code defines “offence” at `183/def/offence` (scope: Part VI); `715.3/1/def/offence` (scope: Part XXII.1); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “… (2) to (2.2), when an accused is charged with an offence under section 151 or 152 or subsection 153(1), 16…” / “…on 153(1), 160(3) or 173(2) or is charged with an offence under section 271, 272 or 273 in respect of a com…” / “…When an accused is charged with an offence under section 151 or 152, subsection 173(2) or se…” / “…If an accused is charged with an offence under section 151 or 152, subsection 173(2) or se…” / …
 
-## M3-F212 — “office” used in tranche 3 outside every definition’s scope
+## M3-F213 — “office” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/186/2`.
 
 1 occurrence at `186/2`. The Code defines “office” at `118/def/office` (scope: Part IV); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…given to intercept a private communication at the office or residence of a solicitor, or at any other plac…”
 
-## M3-F213 — “official” used in tranche 3 outside every definition’s scope
+## M3-F214 — “official” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/e`.
 
 1 occurrence at `183/def/offence/e`. The Code defines “official” at `118/def/official` (scope: Part IV); `269.1/2/def/official` (scope: `269.1`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…section 3 (bribing a foreign public official) of the Corruption of Foreign Public Officials Ac…”
 
-## M3-F214 — “place” used in tranche 3 outside every definition’s scope
+## M3-F215 — “place” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/150/def/public-place`.
 
 25 occurrences at `150/def/public-place`, `150/def/theatre`, `153.1/2.1`, `161/1/a.1`, `162/1/a`, `164/4`, `172/1`, `173/1`, `173/2`, `175/1/c`, `184.2/4/c`, `184.2/4/c`, `185/1/e`, `186/2`, `186/3`, `186/4/c`, `186/4/c`, `187/1`, `187/1`, `187/1.1`, `188.1`, `188.1`, `189/5/b`, `195/2/j`, `195/2/j`. The Code defines “place” at `98/2` (scope: `98`); `197/1/def/place` (scope: Part VII); `244.2/2` (scope: `244.2/1/a`); `286.1/5` (scope: `286.1`); `348/3` (scope: `348`, `351`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…public place includes any place to which the public have access as of right or by…” / “…theatre includes any place that is open to the public where entertainments a…” / “…at the time the sexual activity in question takes place.…” / “…d in the order ordinarily resides or of any other place specified in the order;…” / …
 
-## M3-F215 — “prescribed” used in tranche 3 outside every definition’s scope
+## M3-F216 — “prescribed” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/161/1`.
 
 11 occurrences at `161/1`, `161/1`, `161/3`, `161/3`, `162.2/1`, `162.2/1`, `162.2/3`, `162.2/3`, `196/1`, `204/6`, `204/8/b`. The Code defines “prescribed” at `84/1/def/prescribed` (scope: Part III); `672.1/1/def/prescribed` (scope: Part XX.1); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “… is convicted, or is discharged on the conditions prescribed in a probation order under section 730, of an off…” / “…e imposed for that offence or any other condition prescribed in the order of discharge, shall consider making …” / “…g the parties, that court may vary the conditions prescribed in the order if, in the opinion of the court, the…” / “…f changed circumstances after the conditions were prescribed.…” / …
 
-## M3-F216 — “report” used in tranche 3 outside every definition’s scope
+## M3-F217 — “report” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/168/2/b`.
 
 10 occurrences at `168/2/b`, `168/2/c/i`, `168/2/c/i`, `195/1`, `195/2`, `195/2.1`, `195/3`, `195/4`, `195/5`, `195/5/continued`. The Code defines “report” at `107/3` (scope: `107`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…prints or publishes a notice or report under the direction of a court; or…” / “…in a volume or part of a genuine series of law reports that does not form part of any other publication …” / “…t of any other publication and consists solely of reports of proceedings in courts of law, or…” / “…as possible after the end of each year, prepare a report relating to…” / …
 
-## M3-F217 — “sell” used in tranche 3 outside every definition’s scope
+## M3-F218 — “sell” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/160/3.1`.
 
 11 occurrences at `160/3.1`, `162/4`, `162.1/1`, `162.1/1.1`, `163/2/a`, `163.1/3`, `163.1/4.21`, `171.1/1`, `202/1/b`, `202/1/d`, `206/1/b`. The Code defines “sell” at `183/def/sell` (scope: Part VI); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “… who knowingly publishes, distributes, transmits, sells, makes available or advertises any visual represe…” / “…ints, copies, publishes, distributes, circulates, sells, advertises or makes available the recording, or …” / “… who knowingly publishes, distributes, transmits, sells, makes available or advertises an intimate image …” / “…ingly threatens to publish, distribute, transmit, sell, make available or advertise an intimate image of…” / …
 
-## M3-F218 — “sexually explicit material” used in tranche 3 outside every definition’s scope
+## M3-F219 — “sexually explicit material” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/a/xxix.3`.
 
 1 occurrence at `183/def/offence/a/xxix.3`. The Code defines “sexually explicit material” at `171.1/5` (scope: `171.1/1`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…section 171.1 (making sexually explicit material available to child),…”
 
-## M3-F219 — “ship” used in tranche 3 outside every definition’s scope
+## M3-F220 — “ship” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/206/1/c`.
 
 8 occurrences at `206/1/c`, `207/1/h`, `207.1/1/a`, `207.1/1/b`, `207.1/1/c`, `207.1/1/d`, `207.1/4/def/international-cruise-ship`, `207.1/4/def/international-cruise-ship`. The Code defines “ship” at `78.1/5/def/ship` (scope: `78.1`); `477/1` (scope: `477.1`, `477.2`, `477.3`, `477.4`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…knowingly sends, transmits, mails, ships, delivers or allows to be sent, transmitted, mail…” / “… to use such a thing, or to send, transmit, mail, ship, deliver or allow to be sent, transmitted, mailed…” / “…cipating in the lottery scheme are located on the ship;…” / “…selling or pool system of betting located off the ship;…” / …
 
-## M3-F220 — “slot machine” used in tranche 3 outside every definition’s scope
+## M3-F221 — “slot machine” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/207/4.01`.
 
 2 occurrences at `207/4.01`, `207/4.01`. The Code defines “slot machine” at `207/4.01` (scope: `207/4/c`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. One occurrence lies in the defining provision itself, outside the scope that provision states for its own definition. Contexts: “…4(c), slot machine means any automatic machine or slot machine, other than any automatic machine or slot machine…” / “…slot machine, other than any automatic machine or slot machine that dispenses as prizes only one or more free ga…”
 
-## M3-F221 — “statement” used in tranche 3 outside every definition’s scope
+## M3-F222 — “statement” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/f/i`.
 
 4 occurrences at `183/def/offence/f/i`, `184.3/4`, `189/5/a`, `189/5/b`. The Code defines “statement” at `107/3` (scope: `107`); `118/def/evidence` (scope: Part IV); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…section 153 (false statements), or…” / “…n that does not produce a writing shall include a statement of the circumstances that make it impracticable t…” / “… will be adduced in the form of a recording, or a statement setting out full particulars of the private commu…” / “…a statement respecting the time, place and date of the privat…”
 
-## M3-F222 — “superior court” used in tranche 3 outside every definition’s scope
+## M3-F223 — “superior court” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/194/3`.
 
 1 occurrence at `194/3`. The Code defines “superior court” at `84/1/def/superior-court` (scope: Part III); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “… by filing the order, enter as a judgment, in the superior court of the province in which the trial was held, the …”
 
-## M3-F223 — “theatre” used in tranche 3 outside every definition’s scope
+## M3-F224 — “theatre” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/204/2`.
 
 4 occurrences at `204/2`, `204/2`, `204/8/e`, `204/8/e`. The Code defines “theatre” at `150/def/theatre` (scope: Part V); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “… in accordance with the regulations, in a betting theatre referred to in paragraph (8)(e), or by any means …” / “…ace-course of an association or to such a betting theatre, are deemed to be made on the race-course of the …” / “… that is conducted by an association in a betting theatre owned or leased by the association in a province …” / “…ued a licence to that association for the betting theatre.…”
 
-## M3-F224 — “three-card monte” used in tranche 3 outside every definition’s scope
+## M3-F225 — “three-card monte” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/207/4/a`.
 
 2 occurrences at `207/4/a`, `207.1/4/def/lottery-scheme/a`. The Code defines “three-card monte” at `206/2` (scope: `206`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…three-card monte, punch board or coin table;…” / “…three-card monte, punch board or coin table; or…”
 
-## M3-F225 — “tobacco product” used in tranche 3 outside every definition’s scope
+## M3-F226 — “tobacco product” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/g/ii`.
 
 1 occurrence at `183/def/offence/g/ii`. The Code defines “tobacco product” at `121.1/1` (scope: not parsed); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…section 216 (unlawful possession of tobacco product),…”
 
-## M3-F226 — “transfer” used in tranche 3 outside every definition’s scope
+## M3-F227 — “transfer” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/h/iv`.
 
 1 occurrence at `183/def/offence/h/iv`. The Code defines “transfer” at `84/1/def/transfer` (scope: Part III); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…section 16 (no transfer of permits),…”
 
-## M3-F227 — “visual recording” used in tranche 3 outside every definition’s scope
+## M3-F228 — “visual recording” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/160/3.1`.
 
 4 occurrences at `160/3.1`, `162.1/2/a`, `162.1/2/b`, `164/8/def/illicit-material/a`. The Code defines “visual recording” at `162/2` (scope: `162`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…mistaken for a photographic, film, video or other visual recording of a person committing bestiality.…” / “…a visual recording of a person made by any means including a photogr…” / “…, if the depiction is likely to be mistaken for a visual recording of that person.…” / “…mistaken for a photographic, film, video or other visual recording of a person committing bestiality, as defined in …”
 
-## M3-F228 — “young person” used in tranche 3 outside every definition’s scope
+## M3-F229 — “young person” used in tranche 3 outside every definition’s scope
 
 **Kind:** used-but-undefined.
 **Provision:** `CriminalCode/183/def/offence/a/xxix.01`.
 
 2 occurrences at `183/def/offence/a/xxix.01`, `183/def/offence/b.2/vi`. The Code defines “young person” at `153/2` (scope: `153`); `169.1/5` (scope: `169.1`); `487.04/def/young-person` (scope: `487.04`, `487.05`, `487.051`, `487.052`, `487.053`, `487.054`, `487.055`, `487.0551`, `487.0552`, `487.056`, `487.057`, `487.058`, `487.06`, `487.07`, `487.071`, `487.08`, `487.09`, `487.091`, `487.0911`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…section 169.1 (recruitment — young person),…” / “…section 14 (use of young person),…”
 
-## M3-F229 — Terms the Code defines only for other Parts, used in tranche 3
+## M3-F230 — Terms the Code defines only for other Parts, used in tranche 3
 
 **Kind:** used-but-undefined (catalogue).
 **Provision:** `CriminalCode/part/V`.
 
-56 surface forms occur in tranche 3 text (468 occurrences) that the Code defines only in provisions whose stated scope does not reach tranche 3. In tranche 3 they bear their ordinary meaning; the list is a catalogue of shared vocabulary, not a claim of error. Occurrence sites are in `data/m3/definitions.json`.
+56 surface forms occur in tranche 3 text (468 occurrences) that the Code defines only in provisions whose stated scope does not reach tranche 3. In tranche 3 they bear their ordinary meaning; the list is a catalogue of shared vocabulary, not a claim of error. Occurrence sites are in `data/m3/tranche3/definitions.json`.
 
 | Surface | tranche 3 occurrences | Defined at (division) |
 |---|---|---|
@@ -3182,21 +3189,21 @@ The in-force definition at `197/1/def/disorderly-house` (scope: Part VII) define
 | vehicles | 1 | `269.01/2/def/vehicle` (VIII) |
 | warrant | 20 | `493/def/warrant` (XVI) |
 
-## M3-F230 — Two local definitions of “public place”: subsection 197(1) (Part VII) and subsection 213(2)
+## M3-F231 — Two local definitions of “public place”: subsection 197(1) (Part VII) and subsection 213(2)
 
 **Kind:** ambiguous use (reported, not decided).
 **Provision:** `CriminalCode/213/2`.
 
 Subsection 197(1) defines “public place” for the purposes of Part VII, and subsection 213(2) defines it again for the purposes of section 213. Both stated scopes are local, and the resolution rule displaces an Act-wide definition by a local one without ranking two local scopes, so 3 uses in section 213 resolve to two term nodes of different meaning: `213/1` “…ishable on summary conviction who, in a public place or in any place open to public view, fo…”; `213/1.1` “…exual services for consideration — in a public place, or in any place open to public view, t…”; `213/2` “…ied, and any motor vehicle located in a public place or in any place open to public view.…”. The section’s definition is the narrower one, but ranking a section scope above a Part scope would refine the stated rule; that is left to the reader, and the uses are reported, not decided.
 
-## M3-F231 — Conditional definition: s. 2.1 “authorization”, “licence”, “registration certificate”
+## M3-F232 — Conditional definition: s. 2.1 “authorization”, “licence”, “registration certificate”
 
 **Kind:** conditional definition (condition not evaluated).
 **Provision:** `CriminalCode/2.1`.
 
 Section 2.1 gives these words the meaning in subsection 84(1) only “when used in relation to those words and expressions” (the firearm terms). 12 tranche 3 uses are governed only by this conditional definition: `191/2/d` “…e or component under the authority of a licence issued by the Minister of Public Safety…”; `191/3` “…A licence issued for the purpose of paragraph (2)…”; `197/2/b` “…f and in accordance with the terms of a licence issued by the Attorney General of the p…”; `204/8/e` “…tuel betting, including the granting of licences therefor, that is conducted by an assoc…”; `204/8/e` “…vernor in Council thereof, has issued a licence to that association for the betting the…”; `207/1/b` “…r religious organization, pursuant to a licence issued by the Lieutenant Governor in Co…”; `207/1/c/ii` “…issued a licence for the conduct and management of a lot…”; `207/1/d` “…for any person, pursuant to a licence issued by the Lieutenant Governor in Co…”; `207/1/f` “…for any person, pursuant to a licence issued by the Lieutenant Governor in Co…”; `207/1/g` “…n accordance with the applicable law or licence, that is required for the conduct, mana…”; `207/2` “…Subject to this Act, a licence issued by or under the authority of the…”; `207/2` “…tion in the lottery scheme to which the licence relates as the Lieutenant Governor in C…”. They are the licences of Part VI (authorizations to intercept private communications) and Part VII (lottery schemes and betting): none relates a word or expression to the firearm terms of subsection 84(1), so the condition appears unmet; the kernel records the conditional link and does not evaluate the condition.
 
-## M3-F232 — Definitions whose own text uses the defined term
+## M3-F233 — Definitions whose own text uses the defined term
 
 **Kind:** self-use (catalogue).
 **Provision:** `CriminalCode/2`.
@@ -3246,7 +3253,7 @@ Section 2.1 gives these words the meaning in subsection 84(1) only “when used 
 | `206/2` | three-card monte | …ns the game commonly known as three-card monte and includes any other game t… |
 | `213/2` | public place | …ny motor vehicle located in a public place or in any place open to publi… |
 
-## M3-F233 — Definitions naming a different number of terms in the two versions
+## M3-F234 — Definitions naming a different number of terms in the two versions
 
 **Kind:** bilingual definition asymmetry (catalogue).
 **Provision:** `CriminalCode/2`.
@@ -3266,7 +3273,7 @@ At these tranche-3 definition sites the versions name different numbers of terms
 | `164/8/def/voyeuristic-recording` | voyeuristic recording | — |
 | `197/1/def/place` | place | local, endroit |
 
-## M3-F234 — Tranche-3 definition sites with a term node in one language only
+## M3-F235 — Tranche-3 definition sites with a term node in one language only
 
 **Kind:** bilingual definition asymmetry.
 **Provision:** `CriminalCode/153.1/2`.
@@ -3286,3 +3293,744 @@ At these tranche-3 definition sites only one language has a term node. Where the
 | `164/8/def/fr-publicite-de-therapie-de-conversion` | French | “publicité de thérapie de conversion” | the consolidation has no English unit at this path; the English version’s repealed definitions under `164/8/def` are keyed `164/8/def/advertisement-for-conversion-therapy`, `164/8/def/advertisement-of-sexual-services`, `164/8/def/crime-comic`, `164/8/def/intimate-image`, `164/8/def/voyeuristic-recording` |
 
 <!-- end of generated M3 tranche-3 findings -->
+
+<!-- M3 tranche-4 findings: generated by tools/m3_faults.py; do not edit by hand -->
+
+## M3 tranche-4 findings (Criminal Code)
+
+M3 tranche 4 adds **73 findings** (M3-F236–M3-F308), generated from `data/m3/tranche4/`: the nodes, citations and definition graph of Parts VIII and VIII.1 over the joined catalogue. They are catalogue observations about the pinned consolidation and its encoding, not conclusions about the validity or meaning of any provision.
+
+## M3-F236 — Section 286.1: citations of subsections of a section repealed in its entirety
+
+**Kind:** unresolved citation (the consolidation prints no unit for the designator).
+**Provision:** `CriminalCode/286.1/3/b`.
+
+EN “subsection 212(4)”; FR “paragraphe 212(4)”. Each cites 212(4), but the consolidation prints section 212 only as its repeal marker (“[Abrogé, 2014, ch. 25, art. 13]”), with no unit text, in both languages. The cited subsections have no census row, so no target is guessed: each designator is recorded as unresolved with that reason and is never given a Code witness (the citing provision refers to the Act as it read before the provision came into force).
+
+## M3-F237 — Citations of repealed text from `320.26/b`
+
+**Kind:** reference to repealed text.
+**Provision:** `CriminalCode/320.26/b`.
+
+EN “sections 253, 254 and 255”; FR “articles 253, 254 et 255”. The census records each target below as repealed in the pinned consolidation, while the citing provision is in force and still lists it. Internal edges are kept with the target status recorded (`internal_repealed_targets_exact`); forward edges are kept as typed forward references with the target status recorded, not dropped.
+
+| Target | Status | Division | Built by tranche | Edge |
+|---|---|---|---|---|
+| `253` | repealed | VIII | 4 | internal |
+| `254` | repealed | VIII | 4 | internal |
+| `255` | repealed | VIII | 4 | internal |
+
+## M3-F238 — Citations of repealed text from `320/6/continued`
+
+**Kind:** reference to repealed text.
+**Provision:** `CriminalCode/320/6/continued`.
+
+EN “sections 673 to 696”; FR “articles 673 à 696”. The census records each target below as repealed in the pinned consolidation, while the citing provision is in force and still lists it. Internal edges are kept with the target status recorded (`internal_repealed_targets_exact`); forward edges are kept as typed forward references with the target status recorded, not dropped.
+
+| Target | Status | Division | Built by tranche | Edge |
+|---|---|---|---|---|
+| `681` | repealed | XXI | 9 | forward |
+| `690` | repealed | XXI | 9 | forward |
+
+## M3-F239 — Section 241.2: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/241.2`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `241.2/3.1/e` (paragraph): “paragraph (3)(e) or (3.1)(e)”, “paragraph (e)” | `241.2/3.1/e.1` ×2, `241.2/3.1/f`, `241.2/3.1/h` ×2, `241.2/3.1/i`, `241.2/5.1/b`, `241.2/6` | `241.2/3.1/e.1` ×2, `241.2/3.1/f`, `241.2/3.1/h`, `241.2/3.1/i`, `241.2/5.1/b`, `241.2/6` |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F240 — Section 264: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/264`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `264/2` (subsection): “subsection (2)” | `264/1` | — |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F241 — Section 276.01: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/276.01`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `276/2` (subsection): “subsection 276(2)” | `276.01/1`, `276.01/4` ×2 | `276.01/1`, `276.01/4` |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F242 — Section 276.02: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/276.02`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `276.02/4` (subsection): “subsection (4)” | `276.02/5` | — |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F243 — Section 276.03: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/276.03`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `276.01/1` (subsection): “subsection 276.01(1)” | `276.03/1/a`, `276.03/1/b` | `276.03/1/a` |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F244 — Section 276.06: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/276.06`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `276.06/7` (subsection): “subsection (7)” | `276.06/8` | — |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F245 — Section 276.07: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/276.07`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `276.06/1` (subsection): “subsection 276.06(1)” | `276.07/1/a`, `276.07/1/b` | `276.07/1/a` |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F246 — Section 276.11: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/276.11`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `276.1/1` (subsection): “subsection 276.1(1)” | `276.11/1/a`, `276.11/1/b` | `276.11/1/a` |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F247 — Section 278.15: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/278.15`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `278.14/1` (subsection): “paragraphe 278.14(1)” | — | `278.15/1` |
+| `278.15/1` (subsection): “paragraphe (1)” | — | `278.15/2` |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F248 — Section 278.17: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/278.17`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `278.17/1` (subsection): “subsection (1)” | `278.17/2` | — |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F249 — Section 278.24: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/278.24`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `278.23/1` (subsection): “paragraphe 278.23(1)” | — | `278.24/1` |
+| `278.24/1` (subsection): “paragraphe (1)” | — | `278.24/2` |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F250 — Section 278.26: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/278.26`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `278.26/1` (subsection): “subsection (1)” | `278.26/2` | — |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F251 — Section 278.31: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/278.31`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `278.31/4` (subsection): “subsection (4)” | `278.31/5` | — |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F252 — Section 278.32: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/278.32`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `278.3/1` (subsection): “subsection 278.3(1)” | `278.32/1/a`, `278.32/1/b` | `278.32/1/a` |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F253 — Section 278.36: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/278.36`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `278.35/1` (subsection): “subsection 278.35(1)” | `278.36/1/a`, `278.36/1/b` | `278.36/1/a` |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F254 — Section 279.01: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/279.01`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `279.01/1` (subsection): “subsection (1)”, “subsections (1) and 279.011(1)” | `279.01/2`, `279.01/3` | `279.01/3` |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F255 — Section 279.011: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/279.011`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `279.011/1` (subsection): “subsection (1)” | `279.011/2` | — |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F256 — Section 319: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/319`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `319/2.2/a` (paragraph): “paragraph (a) or (b)” | `319/2.2/c` ×2 | `319/2.2/c` |
+| `319/2.2/b` (paragraph): “paragraph (a) or (b)” | `319/2.2/c` ×2 | `319/2.2/c` |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F257 — Section 320: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/320`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `320/1` (subsection): “subsection (1)” | `320/2`, `320/3`, `320/4`, `320/5` | — |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F258 — Section 320.1: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/320.1`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `320.1/5` (subsection): “subsection (5)”, “subsections (5) to (7)” | `320.1/3`, `320.1/9` | `320.1/3`, `320.1/6`, `320.1/9` |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F259 — Section 320.28: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/320.28`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `320.28/5` (subsection): “subsection (5)” | `320.28/4`, `320.28/4/a`, `320.28/4/b` | `320.28/4` |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F260 — Section 320.31: citations differ between the language versions
+
+**Kind:** bilingual citation asymmetry.
+**Provision:** `CriminalCode/320.31`.
+
+The two versions of this section do not cite the same targets. Each row is a cited target with a different number of citations; the citing units are listed per version, each unit once per citation.
+
+| Target | English citing units | French citing units |
+|---|---|---|
+| `320.31/3/a` (paragraph): “paragraphs (a) and (b)” | `320.31/3/c` | — |
+| `320.31/3/b` (paragraph): “paragraphs (a) and (b)” | `320.31/3/c` | — |
+
+The citation graph differs between the authoritative versions at this point. Both edge sets are recorded as written.
+
+## M3-F261 — Citations placed in different units in the two versions
+
+**Kind:** bilingual citation placement.
+**Provision:** `CriminalCode/278.18`.
+
+Per section, both versions cite the same targets, but these citations sit in different units because the versions divide the text differently (see the unit-structure findings):
+
+| Node | English only | French only |
+|---|---|---|
+| `278.18/1.1` | `278.18/1/a`, `278.18/1/b`, `278.18/1/c` | — |
+| `278.18/1.1/a` | — | `278.18/1/a`, `278.18/1/b`, `278.18/1/c` |
+| `278.27/1.1` | `278.27/1/a`, `278.27/1/b`, `278.27/1/c` | — |
+| `278.27/1.1/a` | — | `278.27/1/a`, `278.27/1/b`, `278.27/1/c` |
+
+## M3-F262 — Unit structure differs between the versions at `214/def (French-only repealed definitions)`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/214/def`.
+
+French only (definitions): `214/def/fr-aeronef`, `214/def/fr-bateau`, `214/def/fr-conduire`. Section 214 prints three repealed definitions in each version, all repealed by 2018, c. 21, s. 13: “aircraft”, “operate” and “vessel” in English; “aéronef”, “bateau” and “conduire” in French. The French definitions name no English equivalent, and one repeal citation serves all six, so the source offers no one-to-one pairing: the French nodes keep `fr-` keys and are listed with the other one-language units above. The six nodes are kept as marked repealed nodes; nothing is paired by hand.
+
+## M3-F263 — Unit structure differs between the versions at `214/def/aircraft`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/214/def/aircraft`.
+
+English only (definition): `214/def/aircraft`. Section 214 prints three repealed definitions in each version, all repealed by 2018, c. 21, s. 13: “aircraft”, “operate” and “vessel” in English; “aéronef”, “bateau” and “conduire” in French. The French definitions name no English equivalent, and one repeal citation serves all six, so the source offers no one-to-one pairing: the French nodes keep `fr-` keys and are listed with the other one-language units above. The six nodes are kept as marked repealed nodes; nothing is paired by hand.
+
+## M3-F264 — Unit structure differs between the versions at `214/def/operate`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/214/def/operate`.
+
+English only (definition): `214/def/operate`. Section 214 prints three repealed definitions in each version, all repealed by 2018, c. 21, s. 13: “aircraft”, “operate” and “vessel” in English; “aéronef”, “bateau” and “conduire” in French. The French definitions name no English equivalent, and one repeal citation serves all six, so the source offers no one-to-one pairing: the French nodes keep `fr-` keys and are listed with the other one-language units above. The six nodes are kept as marked repealed nodes; nothing is paired by hand.
+
+## M3-F265 — Unit structure differs between the versions at `214/def/vessel`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/214/def/vessel`.
+
+English only (definition): `214/def/vessel`. Section 214 prints three repealed definitions in each version, all repealed by 2018, c. 21, s. 13: “aircraft”, “operate” and “vessel” in English; “aéronef”, “bateau” and “conduire” in French. The French definitions name no English equivalent, and one repeal citation serves all six, so the source offers no one-to-one pairing: the French nodes keep `fr-` keys and are listed with the other one-language units above. The six nodes are kept as marked repealed nodes; nothing is paired by hand.
+
+## M3-F266 — Unit structure differs between the versions at `246/continued`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/246/continued`.
+
+English only (continued text): `246/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
+
+## M3-F267 — Unit structure differs between the versions at `269.1/2`
+
+**Kind:** bilingual structure asymmetry.
+**Provision:** `CriminalCode/269.1/2`.
+
+English only (continued text): `269.1/2/def/official/continued`. The other version expresses the same content without these units (run-in text or a different division). Keys pair only where both versions have the unit; the asymmetry is recorded, not normalized.
+
+## M3-F268 — tranche 4 definitions used nowhere in tranche 4
+
+**Kind:** defined-but-unused (catalogue).
+**Provision:** `CriminalCode/2`.
+
+2 tranche-4 English term nodes govern no use in tranche 4 text. Most serve other Parts (their Act-wide scope reaches them); the last columns count occurrences of their surface forms in the whole Code and within the stated scope. Both entries are local definitions whose scope their text states: “operate” is a repealed definition of section 214 for the purposes of Part VIII, and its surface forms never occur in Part VIII; subsection 273.1(1) gives “consent” for the purposes of sections 271, 272 and 273, where the word does not occur. The word occurs elsewhere in the Code, outside that scope — in this tranche in section 265 and paragraph 273.2(a)(iii), where no definition reaches it.
+
+| Term | Definition | Status | Code occurrences | In scope |
+|---|---|---|---|---|
+| operate | `214/def/operate` | repealed | 35 | 0 |
+| consent | `273.1/1` | inForce | 245 | 0 |
+
+## M3-F269 — “Canadian” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/279.03/1`.
+
+4 occurrences at `279.03/1`, `279.03/2`, `290/1/b`, `320.12/b`. The Code defines “Canadian” at `83.01/1/def/canadian` (scope: Part II.1); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…ration status — whether or not the document is of Canadian origin or is authentic — is guilty of…” / “…ration status — whether or not the document is of Canadian origin or is authentic — is guilty of an indictab…” / “…being a Canadian citizen resident in Canada leaves Canada with int…” / “… poses a threat to the life, health and safety of Canadians;…”
+
+## M3-F270 — “aircraft” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/320.11/def/conveyance`.
+
+3 occurrences at `320.11/def/conveyance`, `320.11/def/operate/b`, `320.36/2`. The Code defines “aircraft” at `214/def/aircraft` (scope: Part VIII); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…conveyance means a motor vehicle, a vessel, an aircraft or railway equipment. (moyen de transport)…” / “…in respect of a vessel or aircraft, to navigate it, to assist in its navigation or t…” / “…d/or to the operation of a motor vehicle, vessel, aircraft or railway equipment.…”
+
+## M3-F271 — “association” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/231/6.1/a`.
+
+10 occurrences at `231/6.1/a`, `231/6.1/b`, `239/1/a`, `240.1/1/c`, `244/2/a`, `244.2/3/a`, `272/2/a`, `273/2/a`, `279/1.1/a`, `279.1/2/a`. The Code defines “association” at `204/11` (scope: `204`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…son for the benefit of, at the direction of or in association with a criminal organization; or…” / “…ent for the benefit of, at the direction of or in association with a criminal organization.…” / “…ed for the benefit of, at the direction of, or in association with, a criminal organization, to imprisonment fo…” / “…er person on behalf of, at the direction of or in association with the person who removes the organ, knowing th…” / …
+
+## M3-F272 — “communicating” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/241.2/3/g`.
+
+3 occurrences at `241.2/3/g`, `241.2/3.1/j`, `264/2/b`. The Code defines “communicating” at `319/7/def/communicating` (scope: `319`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…if the person has difficulty communicating, take all necessary measures to provide a reliabl…” / “…if the person has difficulty communicating, take all necessary measures to provide a reliabl…” / “…repeatedly communicating with, either directly or indirectly, the other pe…”
+
+## M3-F273 — “computer system” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/320.1/1`.
+
+4 occurrences at `320.1/1`, `320.1/1/b`, `320.1/2`, `320.1/5`. The Code defines “computer system” at `83.223/11/def/computer-system` (scope: `83.223`); `102.1/4` (scope: `102.1`); `164.1/10` (scope: `164.1`); `342.1/2/def/computer-system` (scope: `342.1`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…e court, the judge may order the custodian of the computer system to…” / “…o longer stored on and made available through the computer system; and…” / “… Canada, the judge may order the custodian of the computer system to post the text of the notice at the location wh…” / “…anda available, it may order the custodian of the computer system to delete the material.…”
+
+## M3-F274 — “consent” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/227/4`.
+
+46 occurrences at `227/4`, `240.1/1/a`, `240.1/1/a`, `240.1/1/a`, `240.1/1/b`, `240.1/1/b`, `240.1/1/b`, `240.1/1/c`, `240.1/1/c`, `240.1/1/c`, `241.2/1/e`, `241.2/3/h`, `241.2/3.1/i`, `241.2/3.1/k`, `241.2/3.2/a`, `241.2/3.2/a/iii`, `241.2/3.2/a/iv`, `241.2/3.2/b`, `241.2/3.4`, `241.2/3.5`, `241.2/3.5/a`, `241.2/3.5/a/ii`, `241.2/3.5/b`, `241.31/3/a/i/B`, `241.31/3/a/i/C`, `265/1/a`, `265/3`, `268/4`, `269.1/1`, `270.1/1`, `273.1/1.1`, `273.1/1.2`, `273.1/2`, `273.1/3`, `273.2/a/iii`, `279.01/2`, `279.011/2`, `283/2`, `284`, `293/1/a`, `293/1/b`, `318/3`, `319/6.1`, `320/7`, `320.23/1`, `320.29/1/c/i`. The Code defines “consent” at `153.1/2` (scope: `153.1`); `273.1/1` (scope: `271`, `272`, `273`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…on 14 does not apply with respect to a person who consents to have death inflicted on them by means of medic…” / “…it was removed or a person lawfully authorized to consent on behalf of the person from whom it was removed …” / “…on from whom it was removed did not give informed consent to the removal, or being reckless as to whether o…” / “…oval, or being reckless as to whether or not such consent was given;…” / …
+
+## M3-F275 — “court” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/236/2`.
+
+54 occurrences at `236/2`, `264/4`, `264/5`, `264/5`, `269.01/1`, `278.13/1`, `278.14/1`, `278.16/4/c`, `278.16/4/d`, `278.16/7`, `278.16/7`, `278.2/2/a`, `278.22/1`, `278.23/1`, `278.25/4/c`, `278.25/4/d`, `278.25/6`, `278.25/6`, `279/1.21`, `282/1`, `285`, `286.2/6`, `290/2/d`, `305/a`, `307/1`, `316/2`, `320.1/1`, `320.1/1/a`, `320.1/2`, `320.1/4`, `320.1/5`, `320.1/6`, `320.1/6`, `320.1/7`, `320.1/7`, `320.22`, `320.23/1`, `320.23/1`, `320.23/2`, `320.24/1`, `320.24/3`, `320.24/4`, `320.24/5/a`, `320.24/6`, `320.24/9`, `320.24/10/a`, `320.24/10/b`, `320.24/10/c`, `320.25/1`, `320.25/1`, `320.25/2`, `320.31/10`, `320.32/3`, `320.34/2`. The Code defines “court” at `83.222/8/def/court` (scope: `83.222`); `83.223/11/def/court` (scope: `83.223`); `164/8/def/court` (scope: `164`); `164.1/10` (scope: `164.1`); `320/8/def/court` (scope: `320`); `492.21/def/court` (scope: Part XV.1); `601/10` (scope: `601`); `672.1/1/def/court` (scope: Part XX.1); `715.3/1/def/court` (scope: Part XXII.1); `716/def/court` (scope: Part XXIII); `752/def/court` (scope: Part XXIV); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…The court that imposes a sentence for manslaughter shall co…” / “…s convicted of an offence under this section, the court imposing the sentence on the person shall conside…” / “…Where the court is satisfied of the existence of an aggravating f…” / “…to give effect to it for sentencing purposes, the court shall give reasons for its decision.…” / …
+
+## M3-F276 — “device” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/247/1/a`.
+
+7 occurrences at `247/1/a`, `247/1/b`, `320.11/def/approved-screening-device`, `320.18/2`, `320.24/10`, `320.27/2`, `320.39/a`. The Code defines “device” at `52.2/3` (scope: `52.2`); `82.2` (scope: `82.3`, `82.4`, `82.5`); `327/4` (scope: `327`); `342.2/4` (scope: `342.2`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…sets or places a trap, device or other thing that is likely to cause death or b…” / “…ession of a place, knowingly permits such a trap, device or other thing to remain in that place.…” / “…approved screening device means a device that is designed to ascertain the presence of alc…” / “…y are registered in an alcohol ignition interlock device program established under the law of the province…” / …
+
+## M3-F277 — “duty” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/214/def/abandon/a`.
+
+23 occurrences at `214/def/abandon/a`, `215/1`, `215/2`, `215/2/a`, `215/2/a/i`, `215/2/a/ii`, `215/2/a/ii`, `215/2/b`, `215/2/b`, `215/2/b`, `215/4/d`, `216`, `217`, `217.1`, `231/4/a`, `231/4/b`, `241.31/6`, `263/1`, `263/2`, `263/3`, `269.01/1`, `270/1/a`, `270.1/1`. The Code defines “duty” at `219/2` (scope: `219`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…harge of a child by a person who is under a legal duty to do so, and…” / “…Every one is under a legal duty…” / “… (1), fails without lawful excuse to perform that duty, if…” / “…with respect to a duty imposed by paragraph (1)(a) or (b),…” / …
+
+## M3-F278 — “evidence” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/215/4/b`.
+
+127 occurrences at `215/4/b`, `215/4/b`, `215/4/c`, `215/4/c`, `222/6`, `232/4`, `265/4`, `265/4`, `265/4`, `269.1/4`, `269.1/4`, `273.2/c`, `275`, `276/1`, `276/2`, `276/2`, `276/3`, `276/3/c`, `276/3/e`, `276/5`, `276/5`, `276.01/1`, `276.01/2`, `276.01/2`, `276.01/4`, `276.01/4`, `276.02/1`, `276.02/4`, `276.02/4/a`, `276.02/4/a`, `276.02/4/c`, `276.02/4/c`, `276.03/1/b`, `276.03/1/d`, `276.04`, `276.04`, `276.06/1`, `276.06/2`, `276.06/2`, `276.06/7`, `276.06/7/a`, `276.06/7/a`, `276.06/7/c`, `276.06/7/c`, `276.07/1/b`, `276.07/1/c`, `276.08`, `276.08`, `276.1/1`, `276.1/2`, `276.1/2/a`, `276.1/4`, `276.1/4/a`, `276.1/4/a`, `276.1/4/c`, `276.1/4/c`, `276.1/5`, `276.1/5`, `276.1/6`, `276.1/6`, `276.11/1/b`, `276.11/1/c`, `276.12`, `276.12`, `277`, `278.12/3/c`, `278.12/4`, `278.14/1/b`, `278.16/2`, `278.18/1/b`, `278.21/3/c`, `278.21/4`, `278.23/1/b`, `278.25/2`, `278.27/1/b`, `278.29/1`, `278.29/2/a`, `278.29/2/c`, `278.29/2/c`, `278.29/3/f`, `278.3/2/b`, `278.3/2/c`, `278.3/5`, `278.31/4/d`, `278.32/1/b`, `278.32/1/d`, `278.33`, `278.33`, `278.35/4`, `278.35/4/a`, `278.35/4/a`, `278.35/4/c`, `278.35/4/c`, `278.35/5`, `278.36/1/b`, `278.37`, `278.37`, `279.01/3`, `279.01/3`, `279.04/2`, `282/2`, `286.2/3`, `286.2/3`, `291/2`, `292/2`, `292/2`, `292/2`, `307/2`, `316/1`, `316/3`, `320.31/2`, `320.31/3`, `320.31/3`, `320.31/3/c`, `320.31/5`, `320.31/6`, `320.31/7`, `320.31/7`, `320.31/8`, `320.31/9`, `320.31/10`, `320.31/10`, `320.32/1`, `320.32/2`, `320.32/6`, `320.32/7`, `320.33`. The Code defines “evidence” at `118/def/evidence` (scope: Part IV); `136/2` (scope: `136`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…evidence that a person has in any way recognized a child a…” / “…hild as being his child is, in the absence of any evidence to the contrary, proof that the child is his chil…” / “…evidence that a person has failed for a period of one mont…” / “…he age of sixteen years is, in the absence of any evidence to the contrary, proof that the person has failed…” / …
+
+## M3-F279 — “government” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/241.2/1/a`.
+
+3 occurrences at `241.2/1/a`, `241.31/3.1`, `305/b`. The Code defines “government” at `118/def/government` (scope: Part IV); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…uld be eligible — for health services funded by a government in Canada;…” / “…nsultation with representatives of the provincial governments responsible for health, must establish guidelines…” / “…ity of a public department or a department of the government of a province.…”
+
+## M3-F280 — “hate propaganda” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/320.1/1`.
+
+3 occurrences at `320.1/1`, `320.1/5`, `320.1/7`. The Code defines “hate propaganda” at `320/8/def/hate-propaganda` (scope: `320`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…hin the meaning of subsection 342.1(2) that makes hate propaganda available, that is stored on and made available t…” / “…hin the meaning of subsection 342.1(2) that makes hate propaganda available, it may order the custodian of the comp…” / “…hin the meaning of subsection 342.1(2) that makes hate propaganda available, the court shall order that the electro…”
+
+## M3-F281 — “hatred” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/298/1`.
+
+1 occurrence at `298/1`. The Code defines “hatred” at `319/7/def/hatred` (scope: `319`); `320.1001/2` (scope: `320.1001`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…e the reputation of any person by exposing him to hatred, contempt or ridicule, or that is designed to ins…”
+
+## M3-F282 — “judge” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/265/4`.
+
+132 occurrences at `265/4`, `274`, `276/2`, `276/3`, `276/3/h`, `276.01/1`, `276.01/3`, `276.01/4`, `276.01/4`, `276.01/4`, `276.01/5`, `276.02/3`, `276.02/4`, `276.03/1/c`, `276.03/1/c`, `276.03/1/d`, `276.04`, `276.06/1`, `276.06/4`, `276.06/7`, `276.07/1/c`, `276.08`, `276.1/1`, `276.1/2/c`, `276.1/2/c`, `276.1/4`, `276.1/5`, `276.1/6`, `276.11/1/c`, `276.12`, `278.12/1`, `278.12/2`, `278.12/5`, `278.12/6`, `278.12/6`, `278.13/1`, `278.13/1`, `278.13/3`, `278.14/1`, `278.14/1`, `278.14/1`, `278.14/2`, `278.14/2`, `278.15/1`, `278.15/1`, `278.15/2`, `278.15/2`, `278.16/1`, `278.16/1`, `278.16/2`, `278.16/2`, `278.16/3`, `278.16/4`, `278.16/4`, `278.16/4/a`, `278.16/5`, `278.16/5`, `278.16/5`, `278.16/7`, `278.17/1`, `278.18/1/c`, `278.18/1/c`, `278.21/1`, `278.21/2`, `278.21/5`, `278.21/6`, `278.21/6`, `278.22/1`, `278.22/1`, `278.22/3`, `278.23/1`, `278.23/1`, `278.23/1`, `278.23/2`, `278.23/2`, `278.24/1`, `278.24/1`, `278.24/2`, `278.24/2`, `278.25/1`, `278.25/1`, `278.25/2`, `278.25/2`, `278.25/3`, `278.25/4`, `278.25/4`, `278.25/4/a`, `278.25/6`, `278.26/1`, `278.27/1/c`, `278.27/1/c`, `278.29/2`, `278.29/3`, `278.29/3/i`, `278.3/1`, `278.3/4`, `278.3/5`, `278.3/5`, `278.3/5`, `278.3/6`, `278.31/3`, `278.31/4`, `278.31/4/d`, `278.32/1/c`, `278.32/1/c`, `278.32/1/d`, `278.33`, `278.35/1`, `278.35/2/d`, `278.35/2/d`, `278.35/4`, `278.35/5`, `278.35/5`, `278.35/5`, `278.35/6`, `278.36/1/c`, `278.37`, `278.98/1`, `278.98/4`, `316/2`, `317`, `317`, `319/4`, `320.1/1`, `320.1/1`, `320.1/2`, `320.1/2`, `320.25/1`, `320.25/1`, `320.25/2`, `320.28/10`, `320.28/10`. The Code defines “judge” at `83.039/4` (scope: `83.039`); `83.05/11` (scope: `83.05`); `83.222/8/def/judge` (scope: `83.222`); `83.223/11/def/judge` (scope: `83.223`); `164/8/def/judge` (scope: `164`); `164.1/10` (scope: `164.1`); `320/8/def/judge` (scope: `320`); `462.3/1/def/judge` (scope: Part XII.2); `487.011/def/judge` (scope: `487.011`, `487.012`, `487.013`, `487.0131`, `487.014`, `487.0141`, `487.015`, `487.016`, `487.017`, `487.018`, `487.019`, `487.0191`, `487.0192`, `487.01921`, `487.0193`, `487.0194`, `487.0195`, `487.0196`, `487.0197`, `487.0198`, `487.0199`); `488.1/1/def/judge` (scope: `488.1`); `490.2/5` (scope: `490.2`, `490.5`, `490.8`); `492.1/8/def/judge` (scope: `492.1`); `492.2/6/def/judge` (scope: `492.2`); `493/def/judge` (scope: Part XVI); `552/def/judge` (scope: Part XIX); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…nduct that is the subject-matter of the charge, a judge, if satisfied that there is sufficient evidence a…” / “…orroboration is required for a conviction and the judge shall not instruct the jury that it is unsafe to …” / “…any other person, shall not be adduced unless the judge, provincial court judge or justice determines, in…” / “… evidence is admissible under subsection (2), the judge, provincial court judge or justice shall take int…” / …
+
+## M3-F283 — “keeper” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/231/4/b`.
+
+1 occurrence at `231/4/b`. The Code defines “keeper” at `197/1/def/keeper` (scope: Part VII); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…a warden, deputy warden, instructor, keeper, jailer, guard or other officer or a permanent em…”
+
+## M3-F284 — “offence” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/215/2`.
+
+558 occurrences at `215/2`, `215/3`, `215/3/a`, `215/3/b`, `218/a`, `218/b`, `220`, `220/a`, `221/a`, `221/b`, `222/3`, `231/5`, `231/5.1/c`, `231/5.1/c`, `231/6`, `231/6.01`, `231/6.01`, `231/6.1/b`, `231/6.2`, `232/2`, `235/1`, `236/1`, `236/1/a`, `236/2/c`, `236/2/c`, `237/a`, `237/b`, `238/1`, `239/1`, `239/1/a`, `239/1/a`, `239/1/a`, `239/1/a/i`, `239/1/a/ii`, `239/1/a.1`, `239/2`, `239/2`, `239/2`, `239/2`, `239/2/a`, `239/2/b`, `239/2/c`, `239/2/c`, `239/2/continued`, `239/2/continued`, `239/2/continued`, `239/3`, `239/3`, `240`, `240.1/1`, `240.1/2`, `240.1/3`, `240.1/3`, `241/1`, `241/2`, `241/3`, `241/4`, `241/5`, `241/5.1`, `241.3/a`, `241.3/b`, `241.31/4/a`, `241.31/4/b`, `241.31/5/a`, `241.31/5/b`, `241.4/1`, `241.4/2`, `241.4/3`, `241.4/3/a`, `241.4/3/b`, `242/a`, `242/b`, `243/a`, `243/b`, `244/1`, `244/2`, `244/2`, `244/2/a`, `244/2/a`, `244/2/a/i`, `244/2/a/ii`, `244/3`, `244/3`, `244/3`, `244/3`, `244/3/a`, `244/3/b`, `244/3/c`, `244/3/c`, `244/3/continued`, `244/3/continued`, `244/3/continued`, `244/4`, `244/4`, `244.1/continued`, `244.2/1`, `244.2/3`, `244.2/3`, `244.2/3/a`, `244.2/3/a`, `244.2/3/a/i`, `244.2/3/a/ii`, `244.2/4`, `244.2/4`, `244.2/4`, `244.2/4`, `244.2/4/a`, `244.2/4/b`, `244.2/4/c`, `244.2/4/c`, `244.2/4/continued`, `244.2/4/continued`, `244.2/4/continued`, `244.2/5`, `244.2/5`, `245/1/a`, `245/1/b`, `245/1/b`, `246`, `246/continued`, `247/1`, `247/1`, `247/2`, `247/2/a`, `247/2/b`, `247/3`, `247/3`, `247/3/a`, `247/3/b`, `247/4`, `247/4`, `247/4`, `247/5`, `247/5`, `248`, `262`, `262`, `263/3/b`, `263/3/c`, `263.1/1`, `263.1/1`, `263.1/1/a`, `263.1/1/b`, `263.1/2/a`, `263.1/2/b`, `263.1/3`, `263.1/3/a`, `263.1/3/b`, `263.1/3/c`, `263.1/3/d`, `263.1/4`, `263.1/4`, `264/1`, `264/3`, `264/3/a`, `264/3/b`, `264/4`, `264/4`, `264.1/1`, `264.1/2`, `264.1/2/a`, `264.1/2/b`, `264.1/3`, `264.1/3/a`, `264.1/3/b`, `266/a`, `266/b`, `267`, `267`, `268/2`, `269/a`, `269/b`, `269.01/1`, `269.01/1`, `269.01/1`, `269.1/1`, `269.1/4`, `270/1`, `270/2`, `270/2/a`, `270/2/b`, `270.01/1`, `270.01/2`, `270.01/2/a`, `270.01/2/b`, `270.02`, `270.03`, `270.03`, `270.1/1`, `270.1/3`, `270.1/3/a`, `270.1/3/b`, `271/a`, `271/b`, `272/1`, `272/1/d`, `272/2`, `272/2`, `272/2/a`, `272/2/a`, `272/2/a`, `272/2/a/i`, `272/2/a/ii`, `272/2/a.1`, `272/3`, `272/3`, `272/3`, `272/3`, `272/3/a`, `272/3/b`, `272/3/c`, `272/3/c`, `272/3/continued`, `272/3/continued`, `272/3/continued`, `272/4`, `272/4`, `273/2`, `273/2/a`, `273/2/a`, `273/2/a`, `273/2/a/i`, `273/2/a/ii`, `273/2/a.1`, `273/3`, `273/3`, `273/3`, `273/3`, `273/3/a`, `273/3/b`, `273/3/c`, `273/3/c`, `273/3/continued`, `273/3/continued`, `273/3/continued`, `273/4`, `273/4`, `273.3/1/a`, `273.3/1/b`, `273.3/1/c`, `273.3/1/d`, `273.3/1/d`, `273.3/2/a`, `273.3/2/b`, `274`, `275`, `276/1`, `276/1`, `276/2`, `276/3/b`, `276.03/2`, `276.07/2`, `276.11/2`, `277`, `278`, `278.1/def/record`, `278.11/1`, `278.11/1`, `278.11/1`, `278.11/1/a`, `278.11/1/a`, `278.11/1/b`, `278.11/1/b`, `278.18/2`, `278.2/1`, `278.2/1`, `278.2/1`, `278.2/1/a`, `278.2/1/a`, `278.2/1/b`, `278.2/1/b`, `278.27/2`, `278.29/1`, `278.29/1`, `278.29/1`, `278.29/1/a`, `278.29/1/a`, `278.29/1/b`, `278.29/1/b`, `278.29/3/b`, `278.32/2`, `278.36/2`, `278.98/1`, `278.98/2`, `278.98/2`, `279/1`, `279/1.1`, `279/1.1`, `279/1.1/a`, `279/1.1/a`, `279/1.1/a`, `279/1.1/a/i`, `279/1.1/a/ii`, `279/1.1/a.1`, `279/1.1/a.2`, `279/1.2`, `279/1.2`, `279/1.2`, `279/1.2`, `279/1.2/a`, `279/1.2/b`, `279/1.2/c`, `279/1.2/c`, `279/1.2/continued`, `279/1.2/continued`, `279/1.2/continued`, `279/1.3`, `279/1.3`, `279/2/a`, `279/2/b`, `279.01/1`, `279.01/1/a`, `279.011/1`, `279.011/1/a`, `279.02/1`, `279.02/1/a`, `279.02/1/b`, `279.02/2`, `279.02/2`, `279.03/1`, `279.03/1/a`, `279.03/1/b`, `279.03/2`, `279.03/2`, `279.1/2`, `279.1/2/a`, `279.1/2/a`, `279.1/2/a`, `279.1/2/a/i`, `279.1/2/a/ii`, `279.1/2/a.1`, `279.1/2.1`, `279.1/2.1`, `279.1/2.1`, `279.1/2.1`, `279.1/2.1/a`, `279.1/2.1/b`, `279.1/2.1/c`, `279.1/2.1/c`, `279.1/2.1/continued`, `279.1/2.1/continued`, `279.1/2.1/continued`, `279.1/2.2`, `279.1/2.2`, `280/1/a`, `280/1/b`, `281/a`, `281/b`, `282/1/a`, `282/1/b`, `282/2`, `282/2`, `282/2`, `282/2`, `283/1/a`, `283/1/b`, `284`, `285`, `285`, `286`, `286.1/1/a`, `286.1/1/a/i`, `286.1/1/a/i/A`, `286.1/1/a/i/B`, `286.1/1/a/ii/A`, `286.1/1/a/ii/B`, `286.1/1/b`, `286.1/1/b/i/A`, `286.1/1/b/i/B`, `286.1/1/b/ii/A`, `286.1/1/b/ii/B`, `286.1/2`, `286.1/2/a`, `286.1/2/b`, `286.1/3`, `286.1/3`, `286.1/3`, `286.1/3`, `286.1/3/a`, `286.1/3/b`, `286.1/4`, `286.1/4`, `286.1/4`, `286.1/4`, `286.2/1`, `286.2/1/a`, `286.2/1/b`, `286.2/2`, `286.2/2`, `286.2/5`, `286.2/5/d`, `286.2/6`, `286.3/1`, `286.3/1`, `286.3/2`, `286.3/2`, `286.4/a`, `286.4/b`, `286.5/1/a`, `286.5/1/b`, `286.5/2`, `286.5/2`, `286.5/2`, `290/3`, `291/1/a`, `291/1/b`, `292/1/a`, `292/1/b`, `292/2`, `293/1`, `293/1`, `293/2`, `293.1/a`, `293.1/b`, `293.2/a`, `293.2/b`, `294`, `294`, `295/a`, `295/b`, `300/a`, `300/b`, `301/a`, `301/b`, `302/1`, `302/2`, `302/3`, `302/3/a`, `302/3/b`, `318/1`, `319/1/a`, `319/1/b`, `319/2/a`, `319/2/b`, `319/2.1/a`, `319/2.1/b`, `319/2.2`, `319/2.3`, `319/2.3/a`, `319/2.3/b`, `319/3`, `319/3.1`, `319/3.2`, `319/4`, `319/4`, `319/6.1`, `320/8/def/hate-propaganda`, `320.1001/1`, `320.1001/1`, `320.1001/1`, `320.1001/1/a`, `320.1001/1/b`, `320.1001/3`, `320.1001/4`, `320.1001/5`, `320.1001/5/a`, `320.1001/5/b`, `320.1001/5/c`, `320.1001/5/d`, `320.1001/6`, `320.1001/6`, `320.102/a`, `320.102/b`, `320.103/a`, `320.103/b`, `320.104/a`, `320.104/b`, `320.13/1`, `320.13/2`, `320.13/3`, `320.14/1`, `320.14/2`, `320.14/2`, `320.14/3`, `320.14/3`, `320.14/4`, `320.14/5`, `320.14/6`, `320.14/7`, `320.15/1`, `320.15/2`, `320.15/2`, `320.15/3`, `320.15/3`, `320.15/4`, `320.15/4`, `320.16/1`, `320.16/2`, `320.16/2`, `320.16/2`, `320.16/3`, `320.16/3`, `320.16/3`, `320.17`, `320.18/1`, `320.18/2`, `320.19/1`, `320.19/1/a`, `320.19/1/a/i`, `320.19/1/a/ii`, `320.19/1/a/iii`, `320.19/1/b`, `320.19/1/b/i`, `320.19/1/b/ii`, `320.19/1/b/iii`, `320.19/2`, `320.19/3`, `320.19/3`, `320.19/4`, `320.19/4`, `320.19/5`, `320.19/5/a`, `320.19/5/b`, `320.2`, `320.2/a`, `320.2/a/i`, `320.2/a/ii`, `320.2/a/iii`, `320.2/b`, `320.21`, `320.21/a`, `320.21/b`, `320.21/c`, `320.22`, `320.22/a`, `320.22/e`, `320.23/1`, `320.24/1`, `320.24/1`, `320.24/2/a`, `320.24/2/b`, `320.24/2/c`, `320.24/3`, `320.24/3`, `320.24/4`, `320.24/4`, `320.24/5/a`, `320.24/5/b`, `320.24/9`, `320.24/10/a`, `320.24/10/b`, `320.24/10/c`, `320.25/1`, `320.26`, `320.26`, `320.26`, `320.26`, `320.26`, `320.26/a`, `320.26/b`, `320.28/1`, `320.28/2`, `320.31/10`, `320.32/6`, `320.34/1`, `320.35`, `320.36/4`, `320.37/1`. The Code defines “offence” at `183/def/offence` (scope: Part VI); `715.3/1/def/offence` (scope: Part XXII.1); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…Every person commits an offence who, being under a legal duty within the meaning …” / “…Every one who commits an offence under subsection (2)…” / “…is guilty of an indictable offence and liable to imprisonment for a term not exceedi…” / “…is guilty of an offence punishable on summary conviction.…” / …
+
+## M3-F285 — “office” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/278.16/4/d`.
+
+4 occurrences at `278.16/4/d`, `278.25/4/d`, `302/1/b`, `302/2`. The Code defines “office” at `118/def/office` (scope: Part IV); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…ecord or therapeutic record be viewed only at the offices of the court;…” / “…ecord or therapeutic record be viewed only at the offices of the court;…” / “…n or procure for another person an appointment or office of profit or trust,…” / “…xtorted or to confer or procure an appointment or office of profit or trust, publishes or threatens to pub…”
+
+## M3-F286 — “official” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/291/2`.
+
+4 occurrences at `291/2`, `320.32/1`, `320.32/6`, `320.33`. The Code defines “official” at `118/def/official` (scope: Part IV); `269.1/2/def/official` (scope: `269.1`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…hich it relates without proof of the signature or official character of the person by whom it purports to be…” / “…certificate without proof of the signature or the official character of the person who signed the certificat…” / “…alleged in them without proof of the signature or official character of the person who signed them:…” / “…in the document without proof of the signature or official character of the person who signed it.…”
+
+## M3-F287 — “place” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/214/def/form-of-marriage/a`.
+
+19 occurrences at `214/def/form-of-marriage/a`, `214/def/form-of-marriage/b`, `214/def/form-of-marriage/b`, `247/1/a`, `247/1/b`, `247/1/b`, `247/3`, `247/4`, `248`, `264/2/a`, `264/2/a`, `264/2/c`, `273.1/1.1`, `278.16/4/f`, `278.25/4/f`, `290/3`, `308/d`, `319/7/def/public-place`, `320/4`. The Code defines “place” at `98/2` (scope: `98`); `197/1/def/place` (scope: Part VII); `244.2/2` (scope: `244.2/1/a`); `286.1/5` (scope: `286.1`); `348/3` (scope: `348`, `351`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…by the law of the place where it was celebrated, or…” / “…by the law of the place where an accused is tried, notwithstanding that i…” / “…t it is not recognized as valid by the law of the place where it was celebrated; (formalité de mariage)…” / “…sets or places a trap, device or other thing that is likely to c…” / …
+
+## M3-F288 — “police officer” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/231/4/a`.
+
+1 occurrence at `231/4/a`. The Code defines “police officer” at `183/def/police-officer` (scope: Part VI); `462.48/17` (scope: `462.48`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…a police officer, police constable, constable, sheriff, deputy she…”
+
+## M3-F289 — “prescribed” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/235/2`.
+
+8 occurrences at `235/2`, `241/5`, `320.11/def/evaluating-officer`, `320.14/1/c`, `320.14/1/d`, `320.14/4`, `320.14/4`, `320.27/1/a`. The Code defines “prescribed” at `84/1/def/prescribed` (scope: Part III); `672.1/1/def/prescribed` (scope: Part XX.1); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…Part XXIII, the sentence of imprisonment for life prescribed by this section is a minimum punishment.…” / “…rson to self-administer a substance that has been prescribed for that other person as part of the provision of…” / “… means a peace officer who has the qualifications prescribed by regulation that are required in order to act a…” / “…the blood drug concentration for the drug that is prescribed by regulation; or…” / …
+
+## M3-F290 — “prohibition order” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/320.23/2`.
+
+10 occurrences at `320.23/2`, `320.24/5.1`, `320.24/6`, `320.24/7`, `320.24/8`, `320.24/9`, `320.24/9`, `320.25/1`, `320.25/3`, `320.25/3`. The Code defines “prohibition order” at `84/1/def/prohibition-order` (scope: Part III); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…imum punishment under section 320.19 or to make a prohibition order under section 320.24, but it shall not direct a d…” / “…Subject to subsection (9), a prohibition order takes effect on the day that it is made.…” / “…A court that makes a prohibition order under this section shall cause the order to be re…” / “…ubsection (6) does not affect the validity of the prohibition order.…” / …
+
+## M3-F291 — “public place” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/320.22/b`.
+
+2 occurrences at `320.22/b`, `320.24/8`. The Code defines “public place” at `150/def/public-place` (scope: Part V); `197/1/def/public-place` (scope: Part VII); `213/2` (scope: `213`); `286.1/5` (scope: `286.1`); `319/7/def/public-place` (scope: `319`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…speed, on a street, road or highway or in another public place;…” / “…tion on a street, road or highway or in any other public place.…”
+
+## M3-F292 — “record” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/276.02/5`.
+
+8 occurrences at `276.02/5`, `276.06/8`, `278.1/def/record`, `278.1/def/record`, `278.1/def/record`, `278.1/def/record`, `278.1/def/therapeutic-record`, `278.98/3`. The Code defines “record” at `278.1/def/record` (scope: `278.11`, `278.12`, `278.13`, `278.14`, `278.15`, `278.16`, `278.17`, `278.18`, `278.19`, `278.2`, `278.21`, `278.22`, `278.23`, `278.24`, `278.25`, `278.26`, `278.27`, `278.28`, `278.29`, `278.3`, `278.31`, `278.32`, `278.33`, `278.34`, `278.35`, `278.36`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. One occurrence lies in the defining provision itself, outside the scope that provision states for its own definition. Contexts: “…vided under subsection (4) must be entered in the record of the proceedings or, if the proceedings are not…” / “…vided under subsection (7) must be entered in the record of the proceedings or, if the proceedings are not…” / “…record means any form of record that contains personal information for which ther…” / “…ment, child welfare, adoption and social services records, personal journals and diaries, and any record co…” / …
+
+## M3-F293 — “report” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/297`.
+
+6 occurrences at `297`, `307/1`, `307/2`, `307/2`, `308`, `308/b`. The Code defines “report” at `107/3` (scope: `107`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…eriodical containing public news, intelligence or reports of events, or any remarks or observations thereon…” / “… faith, for the information of the public, a fair report of the proceedings of the Senate or House of Comm…” / “…ection does not apply to a person who publishes a report of evidence taken or offered in any proceeding be…” / “…ting to any matter of marriage or divorce, if the report is published without authority from or leave of t…” / …
+
+## M3-F294 — “sell” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/303/3`.
+
+3 occurrences at `303/3`, `304/1`, `304/2`. The Code defines “sell” at `183/def/sell` (scope: Part VI); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…publish a defamatory libel by reason only that he sells a number or part of a newspaper that contains a d…” / “…publish a defamatory libel by reason only that he sells a book, magazine, pamphlet or other thing, other …” / “…Where a servant, in the course of his employment, sells a book, magazine, pamphlet or other thing, other …”
+
+## M3-F295 — “sexual activity” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/273.1/1`.
+
+7 occurrences at `273.1/1`, `273.1/1.1`, `273.1/2/e`, `276.1/5`, `276.1/6`, `278.12/4/h`, `278.21/4/h`. The Code defines “sexual activity” at `276/4` (scope: `276`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…ary agreement of the complainant to engage in the sexual activity in question.…” / “…Consent must be present at the time the sexual activity in question takes place.…” / “…the complainant, having consented to engage in sexual activity, expresses, by words or conduct, a lack of agreem…” / “…udge or justice is satisfied that the evidence of sexual activity is admissible under subsection 276(2), taking int…” / …
+
+## M3-F296 — “statement” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/269.1/2/def/torture/a/i`.
+
+9 occurrences at `269.1/2/def/torture/a/i`, `269.1/4`, `269.1/4`, `276.06/3`, `278.12/4/d`, `278.21/4/d`, `319/6`, `320.31/9`, `320.31/9`. The Code defines “statement” at `107/3` (scope: `107`); `118/def/evidence` (scope: Part IV); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…he person or from a third person information or a statement,…” / “…dings over which Parliament has jurisdiction, any statement obtained as a result of the commission of an offe…” / “…missible in evidence, except as evidence that the statement was so obtained.…” / “… from any preliminary inquiry or any sworn police statement.…” / …
+
+## M3-F297 — “third party” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/231/5/c`.
+
+2 occurrences at `231/5/c`, `265/2`. The Code defines “third party” at `278.11/2` (scope: `278.11/1`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…n 272 (sexual assault with a weapon, threats to a third party or causing bodily harm);…” / “…sault, sexual assault with a weapon, threats to a third party or causing bodily harm and aggravated sexual assa…”
+
+## M3-F298 — “transfer” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/279.01/1`.
+
+2 occurrences at `279.01/1`, `279.011/1`. The Code defines “transfer” at `84/1/def/transfer` (scope: Part III); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…Every person who recruits, transports, transfers, receives, holds, conceals or harbours a person, …” / “…Every person who recruits, transports, transfers, receives, holds, conceals or harbours a person u…”
+
+## M3-F299 — “vehicle” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/244.2/2`.
+
+1 occurrence at `244.2/2`. The Code defines “vehicle” at `269.01/2/def/vehicle` (scope: `269.01`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…— or any motor vehicle, vessel, aircraft, railway vehicle, container or trailer.…”
+
+## M3-F300 — “witness” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/241.2/3/c`.
+
+72 occurrences at `241.2/3/c`, `241.2/3.1/c`, `241.2/5`, `241.2/5.1`, `276.02/2`, `276.03/1.1/b`, `276.03/1.1/b`, `276.03/1.1/c`, `276.03/1.1/c`, `276.06/6`, `276.07/1.1/b`, `276.07/1.1/b`, `276.07/1.1/c`, `276.07/1.1/c`, `276.11/1.1/b`, `276.11/1.1/b`, `276.11/1.1/c`, `276.11/1.1/c`, `278.11/1`, `278.12/3/b`, `278.12/4`, `278.12/4/b`, `278.12/4/d`, `278.12/4/e`, `278.12/4/f`, `278.12/4/f`, `278.12/5`, `278.13/2`, `278.13/2`, `278.14/1/b`, `278.14/2`, `278.16/1`, `278.16/3`, `278.16/4`, `278.18/1.1/b`, `278.18/1.1/b`, `278.18/1.1/c`, `278.18/1.1/c`, `278.2/1`, `278.2/2/b`, `278.21/3/b`, `278.21/4`, `278.21/4/b`, `278.21/4/d`, `278.21/4/e`, `278.21/4/f`, `278.21/4/f`, `278.21/5`, `278.22/2`, `278.22/2`, `278.23/1/b`, `278.23/2`, `278.25/1`, `278.25/3`, `278.25/4`, `278.27/1.1/b`, `278.27/1.1/b`, `278.27/1.1/c`, `278.27/1.1/c`, `278.31/2`, `278.32/1.1/b`, `278.32/1.1/b`, `278.32/1.1/c`, `278.32/1.1/c`, `278.35/1`, `278.35/8`, `278.36/1.1/b`, `278.36/1.1/b`, `278.36/1.1/c`, `278.36/1.1/c`, `292/2`, `292/2`. The Code defines “witness” at `118/def/witness` (scope: Part IV); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…rson under subsection (4) — before an independent witness who then also signed and dated the request;…” / “…rson under subsection (4) — before an independent witness who then also signed and dated the request;…” / “…al assist­ance in dying may act as an independent witness, except if they…” / “…ce in dying is permitted to act as an independent witness, except for…” / …
+
+## M3-F301 — “young person” used in tranche 4 outside every definition’s scope
+
+**Kind:** used-but-undefined.
+**Provision:** `CriminalCode/284`.
+
+5 occurrences at `284`, `284`, `285`, `285`, `286`. The Code defines “young person” at `153/2` (scope: `153`); `169.1/5` (scope: `169.1`); `487.04/def/young-person` (scope: `487.04`, `487.05`, `487.051`, `487.052`, `487.053`, `487.054`, `487.055`, `487.0551`, `487.0552`, `487.056`, `487.057`, `487.058`, `487.06`, `487.07`, `487.071`, `487.08`, `487.09`, `487.091`, `487.0911`); no stated scope reaches these sites, so no definition governs them and the word bears its ordinary meaning unless a reader decides otherwise. Contexts: “…ealing, detaining, receiving or harbouring of any young person was done with the consent of the parent, guardian…” / “…ing the lawful possession, care or charge of that young person.…” / “…ealing, detaining, receiving or harbouring of any young person was necessary to protect the young person from da…” / “… of any young person was necessary to protect the young person from danger of imminent harm or if the person cha…” / …
+
+## M3-F302 — Terms the Code defines only for other Parts, used in tranche 4
+
+**Kind:** used-but-undefined (catalogue).
+**Provision:** `CriminalCode/part/VIII`.
+
+31 surface forms occur in tranche 4 text (574 occurrences) that the Code defines only in provisions whose stated scope does not reach tranche 4. In tranche 4 they bear their ordinary meaning; the list is a catalogue of shared vocabulary, not a claim of error. Occurrence sites are in `data/m3/tranche4/definitions.json`.
+
+| Surface | tranche 4 occurrences | Defined at (division) |
+|---|---|---|
+| Minister | 4 | `672.68/1` (XX.1), `696.7/def/minister` (XXI.2) |
+| accused | 148 | `493/def/accused` (XVI), `672.1/1/def/accused` (XX.1), `716/def/accused` (XXIII) |
+| applicants | 8 | `696.7/def/applicant` (XXI.2) |
+| assessment | 4 | `672.1/1/def/assessment` (XX.1) |
+| assessments | 5 | `672.1/1/def/assessment` (XX.1) |
+| change | 3 | `732.1/1/def/change` (XXIII), `742/def/change` (XXIII) |
+| company | 2 | `400/2` (X) |
+| costs | 2 | `809/5` (XXVII) |
+| custodian | 4 | `488.1/1/def/custodian` (XV) |
+| disposition | 1 | `672.1/1/def/disposition` (XX.1) |
+| document | 17 | `321/def/document` (IX), `487.011/def/document` (XV), `488.01/1/def/document` (XV), `488.1/1/def/document` (XV) |
+| documents | 1 | `321/def/document` (IX), `487.011/def/document` (XV), `488.01/1/def/document` (XV), `488.1/1/def/document` (XV) |
+| fine | 19 | `716/def/fine` (XXIII) |
+| function | 1 | `342.1/2/def/function` (IX) |
+| functions | 2 | `342.1/2/def/function` (IX) |
+| goods | 2 | `379` (X) |
+| information | 70 | `785/def/information` (XXVII) |
+| interest | 14 | `347.1/1/def/interest` (IX), `347/2/def/interest` (IX) |
+| interests | 27 | `347.1/1/def/interest` (IX), `347/2/def/interest` (IX) |
+| officer | 3 | `488.01/1/def/officer` (XV), `488.1/1/def/officer` (XV) |
+| order | 77 | `462.371/1` (XII.2), `785/def/order` (XXVII) |
+| orders | 16 | `462.371/1` (XII.2), `785/def/order` (XXVII) |
+| parties | 3 | `672.1/1/def/party` (XX.1) |
+| party | 8 | `672.1/1/def/party` (XX.1) |
+| proceedings | 61 | `785/def/proceedings` (XXVII) |
+| sentence | 21 | `673/def/sentence` (XXI), `785/def/sentence` (XXVII) |
+| sentences | 3 | `673/def/sentence` (XXI), `785/def/sentence` (XXVII) |
+| sexual offences | 5 | `487.055/3` (XV) |
+| trial | 35 | `785/def/trial` (XXVII) |
+| utters | 2 | `448/def/utter` (XII) |
+| warrant | 6 | `493/def/warrant` (XVI) |
+
+## M3-F303 — Homonym definitions: “counsel” (noun, s. 2) and “counsel” (verb, s. 22(3))
+
+**Kind:** ambiguous use (reported, not decided).
+**Provision:** `CriminalCode/22/3`.
+
+Both definitions at `2/def/counsel` and `22/3` apply to the whole Act. The verb forms (counsels, counselled, counselling) belong to s. 22(3) alone, but the bare form “counsel” is both, so 10 uses resolve to two term nodes of different meaning: `276.02/3` “…ing of their right to be represented by counsel.…”; `276.1/7` “…nant has the right to be represented by counsel.…”; `278.13/3` “…ing of their right to be represented by counsel.…”; `278.16/4/c` “…that the accused and counsel for the accused not disclose the conten…”; `278.22/3` “…ing of their right to be represented by counsel.…”; `278.25/4/c` “…that the accused and counsel for the accused not disclose the conten…”; `278.31/3` “…ing of their right to be represented by counsel.…”; `278.35/8` “…ness has the right to be represented by counsel.…”; `283/2` “… the consent of the Attorney General or counsel instructed by him for that purpose.…”; `286.2/4/d` “…the benefit is derived, if they did not counsel or encourage that person to provide sex…”. In `286.2/4/d` the word is the verb (“did not counsel or encourage”); in the others grammar suggests the noun, but choosing is interpretation and is left to the reader.
+
+## M3-F304 — Two local definitions of “guardian”: section 214 (for Part VIII) and subsection 280(2) (for sections 280 to 283)
+
+**Kind:** ambiguous use (reported, not decided).
+**Provision:** `CriminalCode/280/2`.
+
+Section 214 defines “guardian” for the purposes of Part VIII (“guardian includes a person who has in law or in fact the custody or control of a child”), and subsection 280(2) defines it again for the purposes of sections 280 to 283 (“guardian includes any person who has in law or in fact the custody or control of another person”). Both stated scopes are local, and the resolution rule displaces an Act-wide definition by a local one without ranking two local scopes, so 7 uses in sections 280 to 283 resolve to two term nodes of different meaning: `280/1` “…f and against the will of the parent or guardian of that person or of any other person w…”; `281` “…Every person who, not being the parent, guardian or person having the lawful care or cha…”; `281` “…rson with intent to deprive a parent or guardian, or any other person who has the lawful…”; `282/1` “…Every one who, being the parent, guardian or person having the lawful care or cha…”; `282/1` “…ada, with intent to deprive a parent or guardian, or any other person who has the lawful…”; `283/1` “…Everyone who, being the parent, guardian or person having the lawful care or cha…”; `283/1` “…hild , with intent to deprive a parent, guardian or any other person who has the lawful …”. The section-list definition is the narrower one, but ranking a section scope above a Part scope would refine the stated rule; that is left to the reader, and the uses are reported, not decided.
+
+## M3-F305 — Terms followed by a pointer to a unit that defines them nowhere
+
+**Kind:** unmatched pointer (reported, not decided).
+**Provision:** `CriminalCode/215/2`.
+
+3 tranche-4 uses are followed by an explicit pointer (“as defined in”, “within the meaning of”) whose target the definition index does not read as a definition of that term, so the use resolves to no term node: `215/2` “duty” — within the meaning of subsection (1) (target: 215/1); `231/5.1/b` “victim” — within the meaning of section 279.04 (target: 279.04); `236/2/b` “victim” — within the meaning of section 279.04 (target: 279.04). Each pointer is recorded with its targets and is never redirected to a definition the text does not name. The pointer of “duty” in subsection 215(2) (“a legal duty within the meaning of subsection (1)”) names a unit that uses the word and defines nothing; the pointer of “victim” in paragraphs 231(5.1)(b) and 236(2)(b) names section 279.04, which states when a person exploits another and defines no victim. Section 2 defines “victim” for the whole Act; whether these pointers narrow that meaning is interpretation and is left to the reader.
+
+## M3-F306 — Definitions whose own text uses the defined term
+
+**Kind:** self-use (catalogue).
+**Provision:** `CriminalCode/2`.
+
+6 uses lie inside a definition of the term that governs them, e.g. “day … of the same day”. The mechanical resolution is circular there; the word in the definiens bears its ordinary sense, which is interpretation.
+
+| Definition text | Surface | Context |
+|---|---|---|
+| `219/2` | duty | …of this section, duty means a duty imposed by law.… |
+| `241.1/def/nurse-practitioner` | nurse practitioner | … is entitled to practise as a nurse practitioner — or under an equivalent desi… |
+| `269.01/2/def/vehicle` | vehicle | …e includes a bus, paratransit vehicle, licensed taxi cab, train, su… |
+| `319/7/def/communicating` | communicating | …communicating includes communicating by telephone, broadcasting or… |
+| `320/8/def/judge` | judge | …judge means a judge of a court. (juge)… |
+| `320.11/def/evaluating-officer` | evaluating officer | …equired in order to act as an evaluating officer. (agent évaluateur)… |
+
+## M3-F307 — Definitions naming a different number of terms in the two versions
+
+**Kind:** bilingual definition asymmetry (catalogue).
+**Provision:** `CriminalCode/2`.
+
+At these tranche-4 definition sites the versions name different numbers of terms (the French often gives two equivalents for one English term), or only one version has a term node at the site (the one-language finding lists those). Term nodes are kept per language; pairing is by site.
+
+| Site | English terms | French terms |
+|---|---|---|
+| `214/def/aircraft` | aircraft | — |
+| `214/def/fr-aeronef` | — | aéronef |
+| `214/def/fr-bateau` | — | bateau |
+| `214/def/fr-conduire` | — | conduire |
+| `214/def/operate` | operate | — |
+| `214/def/vessel` | vessel | — |
+| `273.1/1` | consent | — |
+
+## M3-F308 — Tranche-4 definition sites with a term node in one language only
+
+**Kind:** bilingual definition asymmetry.
+**Provision:** `CriminalCode/214/def/aircraft`.
+
+At these tranche-4 definition sites only one language has a term node. Where the other version has the unit but the definition index does not recognize its lead-in, nothing is inferred: the asymmetry is recorded, and term nodes stay per language.
+
+| Site | Language | Terms | The other version |
+|---|---|---|---|
+| `214/def/aircraft` | English | “aircraft” | the consolidation has no French unit at this path; the French version’s repealed definitions under `214/def` are keyed `214/def/child`, `214/def/fr-aeronef`, `214/def/fr-bateau`, `214/def/fr-conduire` |
+| `214/def/operate` | English | “operate” | the consolidation has no French unit at this path; the French version’s repealed definitions under `214/def` are keyed `214/def/child`, `214/def/fr-aeronef`, `214/def/fr-bateau`, `214/def/fr-conduire` |
+| `214/def/vessel` | English | “vessel” | the consolidation has no French unit at this path; the French version’s repealed definitions under `214/def` are keyed `214/def/child`, `214/def/fr-aeronef`, `214/def/fr-bateau`, `214/def/fr-conduire` |
+| `273.1/1` | English | “consent” | the French unit exists, but the definition index records no terms for it (“Sous réserve du paragraphe (2) et du paragraphe 265(3), le consentement consiste, pour l’application des artic…”) |
+| `214/def/fr-aeronef` | French | “aéronef” | the consolidation has no English unit at this path; the English version’s repealed definitions under `214/def` are keyed `214/def/aircraft`, `214/def/child`, `214/def/operate`, `214/def/vessel` |
+| `214/def/fr-bateau` | French | “bateau” | the consolidation has no English unit at this path; the English version’s repealed definitions under `214/def` are keyed `214/def/aircraft`, `214/def/child`, `214/def/operate`, `214/def/vessel` |
+| `214/def/fr-conduire` | French | “conduire” | the consolidation has no English unit at this path; the English version’s repealed definitions under `214/def` are keyed `214/def/aircraft`, `214/def/child`, `214/def/operate`, `214/def/vessel` |
+
+<!-- end of generated M3 tranche-4 findings -->
