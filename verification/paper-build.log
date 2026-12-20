@@ -93,6 +93,6 @@ Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 3
 Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 42: invalid constant used : math
 note: Rerunning TeX because "preprint.out" changed ...
 note: Running xdvipdfmx ...
-note: Writing `/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-gate/paper/preprint.log` (15.0888671875 KiB)
-note: Writing `/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-gate/paper/preprint.pdf` (81.7021484375 KiB)
+note: Writing `/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-gate/paper/preprint.pdf` (88.4130859375 KiB)
+note: Writing `/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-gate/paper/preprint.log` (15.0986328125 KiB)
 note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
