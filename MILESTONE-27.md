@@ -83,8 +83,8 @@ two repairs.
 The lane allows 4 GiB and throttles at 3 GiB. The build ran through a driver
 of this lane (`.work/lbuild3.sh`, not in the branch): Lake itself drives,
 through the predecessor's private sysroot, one job and one thread, with
-pacing and a watchdog at 3,500 MB of the lane's anonymous memory; the skip
-list of the kernel check stayed empty. `verification/tranche3-build.log`.
+pacing and a watchdog at 3,500 MB of the lane's anonymous memory; no run of
+this lane used a kernel-check skip list. `verification/tranche3-build.log`.
 
 | Module | Time |
 |---|---|
@@ -203,10 +203,15 @@ Verified on the committed tree:
 
 - **Build.** Every module of `CanadianLaw/CriminalCode/Tranche3/` was
   compiled from its committed source in this worktree with the full kernel
-  check, and so was every other module of the Criminal Code layer (none
-  through a skip list). `verification/tranche3-build.log`.
-- **Axiom audit of the Criminal Code layer.** 6,486 named theorems (609
-  tranche 1, 3,100 tranche 2, 2,777 tranche 3) depend only on subsets of
+  check, from nothing. Of the layer's other modules, all but one were
+  compiled from their committed source with the full kernel check in this
+  lane or, by its driver's records, by the predecessor lane; the one is
+  tranche 1's `Bilingual`, whose build product here is the predecessor's and
+  whose kernel check this lane can neither evidence nor reproduce
+  (correction 3 below). `verification/tranche3-build.log`.
+- **Axiom audit of the Criminal Code layer.** 6,486 named theorems in 23
+  modules (609 tranche 1, 3,100 tranche 2, 2,777 tranche 3) depend only on
+  subsets of
   `propext`, `Classical.choice` and `Quot.sound`: 2,728 on none, 1,889 on
   `propext`, 649 on `propext` and `Quot.sound`, 1,220 on all three.
   `verification/tranche3-axioms.log`.
@@ -228,3 +233,61 @@ section states the gate as a requirement over 7,185 named theorems. Running
 the gate where `lake build` may use the machine closes this milestone. The
 699 M1–M2e theorems were not re-audited here; they are unchanged and were
 audited by the tranche-1 gate.
+
+## Corrections after the crossed review (author, 2026-12-19, 23:45 PST)
+
+The crossed review (`REVIEW-criminal-code-tranche3.md`, verdict PARTIAL on the
+one open item) checked this record first-hand and found statements in it that
+are stale or wrong. Each is corrected here; none changes a number of the
+tranche, a source byte, a Lean module or the PDF.
+
+1. **"`verification/result.json` … still the tranche-1 gate's" was wrong.**
+   It is the tranche-2 gate's, byte-identical to `ba2c6d7`'s (verified
+   2026-12-17T21:47:43Z, 4,406 named theorems), as are `axioms.log` and
+   `build.log`. I repeated the tranche-2 lane's wording, which predates its
+   own gate run, without opening the file.
+2. **The gate "runs separately on bakkie" was a statement of intent, not of
+   fact.** No gate run exists at this head. The review ran the unmodified
+   gate in its lane: every non-Lean check passed, and the clean build was
+   stopped at modules of earlier layers that a 4 GiB lane cannot hold
+   (tranche 1's `Bilingual`, M1's `Correspondence`, M2's `JoinedCorpus`).
+3. **The kernel check of the layer's build products was over-stated.** I
+   wrote that no module had been built through the predecessor's skip list,
+   citing its wrapper log; that log survives only from its last build (20:55).
+   The skip list was in use from 06:58 that day until 20:55, and no driver
+   log survives for the 20:27–20:43 build that produced tranche 1's
+   `Bilingual` and `Tranche2/References` in this worktree. After the review
+   this lane built those it can hold from nothing, with the full kernel
+   check: `Tranche2.References` (a module this branch changes: 121 s),
+   tranche 1's `Parents` (19 s) and `References` (131 s); exit 0, every
+   dependent build product byte-identical, the layer audit reproduced
+   byte-identically (`verification/tranche3-build.log`, invocation 5). What
+   stands for the rest: tranche 1's `Corpus`, `Census` and `Definitions`
+   were built at 20:21–20:23 with an empty skip list (`lb-main.log`);
+   `Tranche2.Corpus` and `UniquenessSupport` at 06:58–07:00 while the list
+   held tranche 1's `Corpus` only (`lb-prereq.log`); tranche 1's `Data`,
+   `Support`, `DefinitionGraph` and `Tranche2.Data`, `Tranche2.Support` on
+   2026-12-17, before the skip wrapper existed; the review itself built nine
+   of tranche 1's ten modules from nothing and audited their 602 theorems.
+   **Not evidenced in this worktree, and not reproducible in a 4 GiB lane:
+   the kernel check of tranche 1's `Bilingual` (7 theorems).** It is
+   unchanged since main and was checked and audited by the tranche-1 and
+   tranche-2 gates on bakkie; the gate at this head checks it again. The
+   layer audit does not depend on it: `#print axioms` reads proof terms from
+   the compiled environment, whatever checked them.
+4. **The layer's 6,486 named theorems are in 23 modules with theorems** (a
+   commit message of this lane says 24).
+5. **The hash seed.** The review found that the text of M3-F159 depended on
+   Python's per-process hash seed (a set of languages iterated in
+   `unresolved_without_units`) and fixed `tools/m3_faults.py` (`d47a8f3`).
+   This lane's "byte-identical" regeneration was one of two outcomes, and I
+   had not varied the seed. With the fix, this lane regenerated the tree
+   under `PYTHONHASHSEED` 0–15 (the M3 generators and the gate's post-steps)
+   and 100–103 (the gate's whole pre-Lean stage): byte-identical in all 20
+   runs (`verification/tranche3-regeneration-seeds.log`). A static scan of
+   the generators for the same pattern finds no other unsorted set iteration
+   that reaches an output: the remaining candidates are `sorted(...)` or
+   guarded by a one-element assertion (`HOMONYMS[next(iter(quotes))]`).
+6. **Four tranche-2 numbers the DONE file omitted:** use sites 3,201 → 3,206,
+   ungoverned uses 351 → 356, defined-but-unused 2 → 6, bilingual term-count
+   findings 7 → 8.

@@ -1,0 +1,27 @@
+# Author lane, response to the crossed review of PR #9 (its finding: the regenerated FAULTS.md depended on
+# Python's hash seed at b4adcd7f; fixed by the review in d47a8f3). Run in the criminal-code-tranche3 worktree.
+# Stage B is exactly the generators tools/verify.py runs before its first lake command.
+# Hash-seed sweep of the regeneration (author lane, 2026-12-19T19:52:06-08:00, head d47a8f3; tools/m3_faults.py carries the crossed review's fix)
+# stage A: the 6 M3 generators; stage B: the gate's 34 pre-Lean generators; both then run the gate's 5 post-steps
+# a run passes when every script exits 0 and git status is empty afterwards
+seed=0 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=1 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=2 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=3 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=4 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=5 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=6 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=7 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=8 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=9 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=10 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=11 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=12 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=13 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=14 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=15 stage A: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=100 stage B: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=101 stage B: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=102 stage B: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+seed=103 stage B: byte-identical (FAULTS.md 94ecd785fdb487e0, m3-statistics.tex 3a99459a9fdb27bd, Audit.lean 63336e325b5d6111)
+# end 2026-12-19T20:05:25-08:00, rc=0

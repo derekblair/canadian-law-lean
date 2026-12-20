@@ -5,7 +5,9 @@
 The tranche is complete and verified as far as this lane's limits allow. One
 bar item is open: the library-wide clean-slate release gate
 (`python3 tools/verify.py`) was not run, because it does not fit the lane's
-memory limit (handoff note 1). It runs separately on bakkie.
+memory limit (handoff note 1). It is to be run on bakkie; no gate run exists at
+this head (the crossed review attempted it in its own lane and could not hold
+three modules of earlier layers).
 
 Branch: `criminal-code-tranche3`. Draft PR: https://github.com/derekblair/canadian-law-lean/pull/9.
 Not merged.
@@ -28,11 +30,11 @@ repaired in the generator without changing any statement.
 | Definition graph | 565 term nodes joined (120 new: 60 English, of which 59 are defined in tranche 3 and 1 is later-tranche). 1,933 use sites: 1,913 by scope, 3 mention, 17 pointer, 0 external. Findings: 512 ungoverned uses of 42 terms, 3 ambiguous (“public place”), 12 conditional (s. 2.1), 40 self-uses, 8 defined-but-unused, 56 terms defined only for other Parts (468 occurrences), 5 English and 4 French definition sites with no term node of the other language. |
 | Lean layer | `CanadianLaw/CriminalCode/Tranche3/`, namespace `CanadianLaw.CriminalCode.Tranche3`, 9 files. Every module compiled from its committed source in this lane with the full kernel check, from nothing: **exit 0, no `sorry`** (`verification/tranche3-build.log`). 2,777 new named theorems; `Audit.lean` and `theorems.json` cover 7,185. |
 | sorry / admit / native_decide | 0 / 0 / 0 in all 88 Lean files (the gate's scan, run standalone). |
-| Axioms | Criminal Code layer audited: 6,486 named theorems (609 tranche 1, 3,100 tranche 2, 2,777 tranche 3), each a subset of `propext`, `Classical.choice` and `Quot.sound` (`verification/tranche3-axioms.log`). The 699 M1–M2e theorems were not re-audited here: they are unchanged and were audited by the tranche-1 gate. |
+| Axioms | Criminal Code layer audited: 6,486 named theorems in 23 modules (609 tranche 1, 3,100 tranche 2, 2,777 tranche 3), each a subset of `propext`, `Classical.choice` and `Quot.sound` (`verification/tranche3-axioms.log`). The 699 M1–M2e theorems were not re-audited here: they are unchanged and were audited by the tranche-1 gate. |
 | Regeneration | PASS: the gate's regeneration pass (36 generator scripts and its 5 post-steps) leaves the tree byte-identical. |
 | Fault catalogue | Tranche 3 adds **76 findings, M3-F159–M3-F234**; catalogue total 296 = 62 (M1–M2e) + 234 (M3). |
 | Paper | 15 pages (tranche 2: 13), built and inspected (`verification/pdf-review.md`). SHA-256 `25d0b43d2121ffc8cada5348b129018e01d500fc2b0eedd6c4a5a0f3382a6f8e`. |
-| Clean-slate library build and gate | **Not run.** `verification/result.json`, `build.log`, `axioms.log` and `clean.log` are still the tranche-1 gate's. |
+| Clean-slate library build and gate | **Not run.** `verification/result.json`, `build.log`, `axioms.log` and `clean.log` are still the tranche-2 gate's (`ba2c6d7`, verified 2026-12-17T21:47:43Z, 4,406 named theorems). |
 
 The 76 findings: 42 used-but-undefined terms, 13 sections whose versions
 cite different targets, 10 bilingual structure asymmetries, 2 citations of
@@ -71,6 +73,10 @@ regenerated and rebuilt with tranche 3:
 - `Tranche2/Definitions.lean`: 134 new term nodes (it stated 130). Subsection
   121.1(1) adopts four terms from another Act and states no scope; the index
   now reads it, and the four carry none.
+
+Four more tranche-2 numbers move with them: use sites 3,201 → 3,206,
+ungoverned uses 351 → 356, defined-but-unused 2 → 6, bilingual term-count
+findings 7 → 8.
 
 The tranche-2 findings are therefore M3-F035–M3-F158 (124; it released with
 120). The paper's tranche-2 section, the README and `CONTENTS.md` carry the
@@ -124,6 +130,16 @@ are unchanged, and the M2 and tranche-1/2 generated Lean is byte-identical.
 5. **This lane was frozen twice** by the cap (02:14–05:55 and 06:11–06:24
    PST) between two commands. Milestones were pushed between freezes, and
    the detached builds ran through them.
+6. **Crossed review: PARTIAL on the gate; one defect fixed by the review.**
+   The review found that the text of M3-F159 depended on Python's hash seed
+   (a set iterated in `tools/m3_faults.py`) and fixed it (`d47a8f3`). With
+   the fix this lane regenerated the tree under 20 hash seeds: byte-identical
+   every time (`verification/tranche3-regeneration-seeds.log`). It also
+   showed that the kernel check of the layer's build products was over-stated
+   here: the predecessor's olean of tranche 1's `Bilingual` is the one whose
+   kernel check no 4 GiB lane can evidence or reproduce; `Tranche2.References`
+   and tranche 1's `Parents` and `References` were rebuilt from nothing in
+   this lane after the review. `MILESTONE-27.md` carries the corrections.
 
 ## Milestones and head
 
@@ -136,6 +152,10 @@ are unchanged, and the M2 and tranche-1/2 generated Lean is byte-identical.
 - `cd6fadf`: the Criminal Code layer built and audited; `CONTENTS.md`.
 - 27 (`d540afb`): the tranche-3 modules rebuilt from nothing in this lane;
   this milestone's record.
+- `edfd556`, `d47a8f3`, `18046cc`: the crossed review (checkpoint; the
+  hash-seed fix; the verdict, PARTIAL on the gate).
+- After the review: this lane's corrections, the seed sweep and the three
+  modules rebuilt from nothing (paperwork and evidence only).
 
 Evidence files: `verification/tranche3-build.log`,
 `verification/tranche3-axioms.log`, `verification/pdf-review.md` and
@@ -144,5 +164,6 @@ Evidence files: `verification/tranche3-build.log`,
 Branch head when the evidence was sealed:
 **`d540afba00bd67f139a5ee703709358ea2a7a62b`**.
 This DONE token is committed afterwards as paperwork only. It changes no
-formal data, source bytes or PDF. The final chat handoff reports the resulting
-branch head.
+formal data, source bytes or PDF; the corrections made after the crossed
+review are paperwork and evidence in the same sense. The final chat handoff
+reports the resulting branch head.
