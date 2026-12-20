@@ -153,3 +153,4 @@ meanings as".
 | [tools/layer_audit.py](tools/layer_audit.py) | Axiom audit of one layer's named theorems, for a lane that cannot hold the whole library. |
 | [MILESTONE-27.md](MILESTONE-27.md) | The audit of the preserved WIP, the two build repairs, what is verified and what is not. |
 | [DONE-canadian-law-m3t3.md](DONE-canadian-law-m3t3.md) | The tranche's DONE token, with the open bar item. |
+| [REVIEW-criminal-code-tranche3.md](REVIEW-criminal-code-tranche3.md) | Crossed review of draft PR #9: every claim checked first-hand; one gate-blocking generator defect fixed; verdict PARTIAL on one open item (the library-wide gate cannot be held in a 4 GiB lane; evidence in `verification/review3-*`). |
