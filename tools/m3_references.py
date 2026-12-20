@@ -24,7 +24,7 @@ tranche, in which every earlier tranche is an exact prefix.
 from collections import Counter, defaultdict
 import json
 
-from m3_citations import CodeIndex, parse, unused_anaphora
+from m3_citations import CodeIndex, container_instrument, parse, unused_anaphora
 from m3_tranches import BUILT, DATA, data_dir, joined_nodes, load as load_tranche, nodes as tranche_nodes, \
     occurrence_prefix
 
@@ -50,12 +50,24 @@ def extract(nodes, joined, indexes, number):
     occurrences, internal, forward, external, unresolved = [], [], [], [], []
     position = {(n['language'], n['key']): i for i, n in enumerate(joined)}
     prefix = occurrence_prefix(number)
+
+    def instrument_of(node):
+        """The instrument the nearest enclosing unit introduces (container_instrument), if any."""
+        key = node['parent']
+        while key:
+            parent = joined[position[(node['language'], key)]]
+            found = container_instrument(parent)
+            if found:
+                return found
+            key = parent['parent']
+        return None
+
     for node in nodes:
         if node['kind'] in HEADINGS:
             continue
         language, key = node['language'], node['key']
         context = key[len(PREFIX):]
-        for citation in parse(node['text'], node['spans'], language, key):
+        for citation in parse(node['text'], node['spans'], language, key, container=instrument_of(node)):
             assert node['text'][citation.start:citation.end] == citation.quote
             occurrence = f'{prefix}{len(occurrences) + 1:04}'
             targets = indexes[language].resolve(citation, context)

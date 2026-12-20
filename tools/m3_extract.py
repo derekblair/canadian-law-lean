@@ -49,7 +49,7 @@ OTHER_TERM = {'en': 'DefinedTermFr', 'fr': 'DefinedTermEn'}
 # The source marks the definiendum with its own defined-term markup; a lead-in
 # citing another definition ("the definition of …") is not a definition site.
 REFERENCE_LEAD = {'en': re.compile(r'definition (?:of )?$'), 'fr': re.compile(r'définition (?:de |d’)$')}
-DEFINING = {'en': re.compile(r'\b(?:means|includes?|has the same meaning|have the same meaning)\b'),
+DEFINING = {'en': re.compile(r'\b(?:means|includes?|has the same meanings?|have the same meanings?)\b'),
             'fr': re.compile(r'(?:s’entend|s’entendent|désigne|désignent|comprend|vise|se dit)\b')}
 
 

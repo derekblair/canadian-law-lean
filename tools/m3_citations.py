@@ -52,12 +52,39 @@ NUM = r'\d+(?:\.\d+)*'
 COMPONENT = {
     'en': r'\([0-9a-z]+(?:\.\d+)?\)',
     # French paragraphs print as "a)"; subsections and subparagraphs keep "(…)".
-    'fr': r'(?:\([0-9a-z]+(?:\.\d+)?\)|(?<![A-Za-zÀ-ÿ’\'])[a-z](?:\.\d+)?\))',
+    # A French paragraph letter normally follows the subsection directly ("184(2)c)"); the
+    # consolidation also prints it after a space ("184(2) c)"), which is accepted here.
+    'fr': r'(?:\([0-9a-z]+(?:\.\d+)?\)|(?<![A-Za-zÀ-ÿ’\'])\s?[a-z](?:\.\d+)?\))',
 }
 SEPARATOR = {
     'en': r'(?:,\s+(?:(?:and|or)\s+)?|\s+(?:and|or|to)\s+)',
     'fr': r'(?:,\s+(?:(?:et|ou)\s+)?|\s+(?:et|ou|à)\s+)',
 }
+# A parenthetical gloss after a designator, as historical lists print one ("section 144 (rape),
+# 145 (attempt to commit rape)"; "paragraphes 85(1) (usage d'une arme à feu ...)"). A gloss is
+# never a designator ("(a)", "(2.01)", "(iv)"), and a parenthetical that names a citation (a head
+# word inside) is not a gloss: nothing that holds a designator or a citation is ever skipped.
+ROMAN = r'm{0,4}(?:cm|cd|d?c{0,3})(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3})'
+DESIGNATOR_FORM = r'\d+(?:\.\d+)?|[a-zA-Z](?:\.\d+)?|' + ROMAN
+NO_HEAD = {'en': r'(?![^()]*\b(?:section|sections|subsection|subsections|paragraph|paragraphs|Part|Act)\b)',
+           'fr': r'(?![^()]*\b(?:article|articles|paragraphe|paragraphes|alinéa|alinéas|partie|loi)\b)'}
+GLOSS = {language: r' \((?!(?:' + DESIGNATOR_FORM + r')\))' + NO_HEAD[language] + r'[^()]*\)'
+         for language in ('en', 'fr')}
+GLOSS_RE = {language: re.compile(pattern) for language, pattern in GLOSS.items()}
+# A citation joined to the next by a bare list connector ("or", "and", a comma) shares the
+# instrument the next one names ("... 245 (common assault) or subsection 246(1) (assault with
+# intent) of the Criminal Code, chapter C-34 of the Revised Statutes of Canada, 1970").
+CONNECTOR = {'en': re.compile(r'^\s*(?:\([^()]*\))?\s*(?:,|or|and)\s+(?:to\s+)?$'),
+             'fr': re.compile(r'^\s*(?:\([^()]*\))?\s*(?:,|ou|et)\s+(?:(?:à|a|au|aux|des|de|du)\s+)?$')}
+# A citation of a former version of an Act by its chapter in the Revised Statutes of Canada.
+FORMER_VERSION = {'en': re.compile(r', chapter ([A-Z]-\d+) of the Revised Statutes of Canada, (\d{4})'),
+                  'fr': re.compile(r', chapitre ([A-Z]-\d+) des Statuts revisés du Canada de (\d{4})')}
+# A unit that introduces the provisions of one instrument, which its sub-units then list
+# ("any of the following provisions of the Competition Act, namely,"). A numbered citation in a
+# sub-unit that names no instrument of its own cites that instrument.
+CONTAINER = {'en': re.compile(r'^(?:any|either) of the following provisions of (?:the )?(.+?),? namely,$'),
+             'fr': re.compile(r'^l’une des dispositions suivantes de (?:(?:la |l’|le |les |du |des |de la |de l’))?(.+?) :$')}
+THIS_ACT = {'en': 'this Act', 'fr': 'la présente loi'}
 RANGE = {'en': re.compile(r'\bto\b'), 'fr': re.compile(r'\bà\b')}
 PART = r'(?:[IVXL]+(?:\.\d+)?|\d+)'
 # A citation may open a sentence ("Subsection (1) does not apply", "Le paragraphe…").
@@ -76,7 +103,7 @@ def designator(language):
 
 def head_pattern(language):
     heads = sorted(HEADS[language], key=len, reverse=True)
-    sep, d = SEPARATOR[language], designator(language)
+    sep, d = rf'(?:{GLOSS[language]})?{SEPARATOR[language]}', designator(language)
     alternatives = []
     for head in heads:
         level = HEADS[language][head]
@@ -123,10 +150,22 @@ INSTRUMENT_ANAPHORA = {
     ('fr', 'CriminalCode/117.13/1', 'paragraphe 15(2)'): ' de cette dernière',
 }
 
+# Reviewed irregular designators: (language, node key, quoted citation) -> the designator the
+# citation prints irregularly. "In paragraph 4(c)" (English 207(4.01)) names paragraph (4)(c) of
+# its section; the French writes "À l’alinéa (4)c)". Quote and offsets stay the source's.
+IRREGULAR = {
+    ('en', 'CriminalCode/207/4.01', 'paragraph 4(c)'): '(4)(c)',
+}
+USED_IRREGULAR = set()
+
 # Reviewed anaphora: (language, node key, quoted anaphor) -> the term it names.
 ANAPHORA = {
     ('en', 'CriminalCode/25.1/3.1', 'of that term'): 'competent authority',
     ('fr', 'CriminalCode/2/def/justice-system-participant/b/vi', 'ce terme'): 'agent de la paix',
+    # "… alleged to be illicit material described in any of paragraphs (a) to (d) of the
+    # definition of that term in subsection (8)": the term named just before; the French
+    # writes "de la définition de matériel illicite au paragraphe (8)".
+    ('en', 'CriminalCode/164/1/b', 'of that term'): 'illicit material',
 }
 
 
@@ -139,10 +178,10 @@ def unused_anaphora(keys=None):
     With `keys`, only entries for those node keys are considered: a run that
     parses one tranche cannot vouch for another tranche's entries.
     """
-    entries = set(ANAPHORA) | set(TREATY_ANAPHORA) | set(INSTRUMENT_ANAPHORA)
+    entries = set(ANAPHORA) | set(TREATY_ANAPHORA) | set(INSTRUMENT_ANAPHORA) | set(IRREGULAR)
     if keys is not None:
         entries = {e for e in entries if e[1] in keys}
-    return sorted(entries - USED_ANAPHORA)
+    return sorted(entries - USED_ANAPHORA - USED_IRREGULAR)
 
 
 @dataclass
@@ -180,8 +219,46 @@ def spans_at(spans, offset, tags):
     return [s for s in spans if s['start'] == offset and s['tag'] in tags]
 
 
-def parse(text, spans, language, key):
-    """Return the citations in one node's text, in order, without overlaps."""
+def former_version(title):
+    """Whether an instrument title names a former version of an Act by its chapter."""
+    return bool(title) and (', chapter ' in title or ', chapitre ' in title)
+
+
+def instrument_title(text, spans, language, start):
+    """(instrument title, end) for the XRefExternal span that starts at `start`, with a former
+    version's chapter appended when the text cites one (", chapter C-34 of the Revised Statutes
+    of Canada, 1970"). None when no span starts there."""
+    hit = spans_at(spans, start, {'XRefExternal'})
+    if not hit:
+        return None
+    former = FORMER_VERSION[language].match(text, hit[0]['end'])
+    if former:
+        chapter = ('chapter ' if language == 'en' else 'chapitre ') + former.group(1) + (
+            ' of the Revised Statutes of Canada, ' if language == 'en'
+            else ' des Statuts revisés du Canada de ') + former.group(2)
+        return f'{hit[0]["text"]}, {chapter}', former.end()
+    return hit[0]['text'], hit[0]['end']
+
+
+def container_instrument(node):
+    """The instrument whose provisions a unit introduces and its sub-units list, or None.
+
+    "any of the following provisions of the Competition Act, namely," names the instrument of
+    every numbered citation in the subparagraphs that follow; "... of this Act, namely,"
+    names the Code itself, which the resolver reaches without help. The title must be the
+    unit's own marked statute (XRefExternal); nothing is taken from an unmarked phrase."""
+    m = CONTAINER[node['language']].match(node['text'])
+    if not m or m.group(1) == THIS_ACT[node['language']]:
+        return None
+    marked = [s for s in node['spans'] if s['tag'] == 'XRefExternal' and s['text'] == m.group(1)]
+    return m.group(1) if marked else None
+
+
+def parse(text, spans, language, key, container=None):
+    """Return the citations in one node's text, in order, without overlaps.
+
+    `container` is the instrument the node's enclosing unit introduces (see
+    `container_instrument`): a numbered citation that names no instrument cites it."""
     pattern, heads = PATTERNS[language]
     citations, taken = [], []
     used = USED_ANAPHORA
@@ -191,6 +268,10 @@ def parse(text, spans, language, key):
 
     def external_tail(offset):
         """(instrument title or '' when anaphoric, end) for "of the X Act" and the like."""
+        start = offset
+        gloss = GLOSS_RE[language].match(text, offset)
+        if gloss:
+            offset = gloss.end()
         rest = text[offset:]
         m = TREATY[language].match(rest)
         if m:
@@ -200,10 +281,10 @@ def parse(text, spans, language, key):
             return '', offset + m.end()
         m = EXTERNAL_OF[language].match(rest)
         if m:
-            hit = spans_at(spans, offset + m.end(), {'XRefExternal'})
-            if hit:
-                return hit[0]['text'], hit[0]['end']
-        return None, offset
+            title = instrument_title(text, spans, language, offset + m.end())
+            if title:
+                return title
+        return None, start
 
     def qualifiers(citation):
         """Extend a numbered citation with its definition and/or external-instrument qualifier."""
@@ -256,6 +337,8 @@ def parse(text, spans, language, key):
         head, listing = m.group(f'h{index}'), m.group(f'l{index}')
         level = HEADS[language][head]
         list_start = m.start(f'l{index}')
+        # glosses are blanked (same length, so offsets hold): never a designator, never a range marker
+        listing = GLOSS_RE[language].sub(lambda g: ' ' * len(g.group()), listing)
         items, previous_end = [], None
         for d in re.finditer(PART if level == 'part' else FORM if level == 'form' else designator(language), listing):
             item = Item(d.group(), list_start + d.start(), list_start + d.end())
@@ -276,12 +359,35 @@ def parse(text, spans, language, key):
             used.add((language, key, m.group()))
         else:
             qualifiers(citation)
+        reviewed = IRREGULAR.get((language, key, m.group()))
+        if reviewed is not None:
+            # the reviewed designator replaces the printed one; quote and offsets stay the source's
+            citation.items = [Item(reviewed, list_start, m.end())]
+            USED_IRREGULAR.add((language, key, m.group()))
         if level == 'section' and citation.external is not None and language == 'fr' and \
                 citation.external.lower() in ('la convention', 'l’accord'):
             citation.level = 'article'
         citation.quote = text[citation.start:citation.end]
         citations.append(citation)
         taken.append((citation.start, citation.end))
+
+    # 1b. A citation in a unit that introduces one instrument's provisions, and that names no
+    #     instrument of its own, cites that instrument. A citation joined to the next by a bare
+    #     connector cites the former version of an Act that the next one names by its chapter.
+    for n, citation in enumerate(citations):
+        if citation.level not in LEVELS or citation.external is not None:
+            continue
+        following = citations[n + 1] if n + 1 < len(citations) else None
+        if container:
+            citation.external = container
+        elif following is not None and following.level in LEVELS and former_version(following.external) and \
+                CONNECTOR[language].match(text[citation.end:following.start]):
+            citation.external = following.external
+        elif following is not None and following.definition and not citation.definition and \
+                CONNECTOR[language].match(text[citation.end:following.start]):
+            # "paragraph (a) or subparagraph (b)(ii) or (iii) of the definition common gaming house in
+            # subsection (1)": the definition named at the end locates every member of the list
+            citation.definition = following.definition
 
     # 2. definitions named without a designator ("the definition peace officer in section 2")
     for m in DEFINITION_LEAD[language].finditer(text):
@@ -534,8 +640,19 @@ class CodeIndex:
             else:
                 paths.append(('path', path))
             previous = path
-        return [self.unit_target(p) if kind == 'path' else self.unresolved('designator not in the census', p)
-                for kind, p in paths]
+        out = []
+        for kind, p in paths:
+            if kind == 'path':
+                out.append(self.unit_target(p))
+                continue
+            section, parts = components(p, self.language)
+            row = self.units.get(section) if section and parts else None
+            if row and row['status'] == 'repealed' and not self.children.get(section):
+                # e.g. subsection 212(1): the consolidation prints section 212 as repealed, without its units
+                out.append(self.unresolved('unit of a section the consolidation prints as repealed, without units', p))
+            else:
+                out.append(self.unresolved('designator not in the census', p))
+        return out
 
     def self_target(self, level, context):
         section = context.split('/')[0]
