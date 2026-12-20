@@ -986,9 +986,10 @@ def externalReferences : List ExternalReference := [{ occurrence := "T4-R0104.0"
 
 theorem external_reference_count : externalReferences.length = 2 := by decide
 
-/-- The 2 citations the census cannot resolve, exactly: the designators
-212(4), which the consolidation prints no unit for (their sections stand repealed
-without units). Recorded with their reason, never given a witness; fault-reported. -/
+/-- The one designator the census cannot resolve, exactly: 212(4), cited in both
+languages (2 citations: EN “subsection 212(4)”, FR “paragraphe 212(4)”), which the
+consolidation prints no unit for (its section stands repealed without units). Recorded
+with its reason, never given a witness; fault-reported. -/
 def unresolvedCitations : List UnresolvedCitation := [{ occurrence := "T4-R0477.0", source := 7943, sourceKey := "CriminalCode/286.1/3/b", language := .en, quote := "subsection 212(4)", startOffset := 17, endOffset := 34, form := "subsection", reason := "unit of a section the consolidation prints as repealed, without units" }, { occurrence := "T4-R1167.0", source := 9559, sourceKey := "CriminalCode/286.1/3/b", language := .fr, quote := "paragraphe 212(4)", startOffset := 27, endOffset := 44, form := "subsection", reason := "unit of a section the consolidation prints as repealed, without units" }]
 
 theorem unresolved_sources_checked : unresolvedCitations.all (·.check joined) = true := by decide +kernel

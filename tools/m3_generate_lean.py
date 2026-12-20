@@ -1309,9 +1309,12 @@ def unresolved_doc(unresolved, number):
     if not unresolved:
         return ['/-- No citation of this tranche is unresolved. -/']
     units = sorted({u['label'] for u in unresolved})
-    if len(unresolved) == 1:
-        return [f'/-- The one citation the census cannot resolve, exactly: the designator {units[0]}, which',
-                'the consolidation prints no unit for (its section stands repealed without units). Recorded',
+    if len(units) == 1:                      # one designator, cited in both languages
+        per = {language: sorted(u['quote'] for u in unresolved if u['language'] == language) for language in ('en', 'fr')}
+        assert all(len(quotes) == 1 for quotes in per.values()), per
+        return [f'/-- The one designator the census cannot resolve, exactly: {units[0]}, cited in both',
+                f'languages ({len(unresolved)} citations: EN “{per["en"][0]}”, FR “{per["fr"][0]}”), which the',
+                'consolidation prints no unit for (its section stands repealed without units). Recorded',
                 'with its reason, never given a witness; fault-reported. -/']
     return [f'/-- The {len(unresolved)} citations the census cannot resolve, exactly: the designators',
             f'{", ".join(units)}, which the consolidation prints no unit for (their sections stand repealed',
@@ -1554,8 +1557,16 @@ def render_definitions2(graph, prev_graph, census, joined, out, ns, number):
         return f'⟨{q(label)}, {path_literal(u["path"])}, .{u["status"]}, {lean_list([q(x) for x in u["terms"]])}⟩'
 
     earlier = 'tranche 1\'s table' if number == 2 else f'the table of tranches 1 to {number - 1}'
+    # A pointer or mention use whose pointer names no definition of the term resolves to no term node and is
+    # reported (`unmatchedPointer`, tranche 4 on); where there is none, tranche 2's and 3's statement stands.
+    unmatched = graph['findings'].get('unmatched_pointers', [])
+    reported = ' || unmatchedPointer u' if unmatched else ''
     lines = tranche_header(f'{ns}.Census', f'{ns}.Support', f'{prev}.Definitions') + [
         f'namespace {ns}', '',
+        *(['/-- A pointer or mention use followed by a pointer to a unit that defines the term nowhere: it',
+           'resolves to no term node and is reported, never redirected. -/',
+           'def unmatchedPointer (u : UseSite) : Bool :=',
+           '  (u.mode == .pointer || u.mode == .mention) && u.governing.isEmpty', ''] if unmatched else []),
         f'/-- Surface forms searched in the English tranche-{number} text: {earlier}, then the new',
         'forms. Term nodes and uses name them by position in this joined table. -/',
         f'def surfaceForms : List String := {prev}.surfaceForms ++ {lean_list([q(s) for s in graph["surfaces"]])}', '']
@@ -1609,10 +1620,15 @@ def render_definitions2(graph, prev_graph, census, joined, out, ns, number):
         f'  simp only [uses, List.all_append, {", ".join(c + "_checked" for c in use_chunks)}, Bool.and_self]', '']
     # finding certificates, chunked over the use chunks
     found = graph['findings']
+    unmatched = found.get('unmatched_pointers', [])
+    for u in uses:     # every use is governed, external, ungoverned or an unmatched pointer (the last two: reported)
+        assert u['governing'] or u['mode'] in ('scope', 'external') or u['id'] in unmatched, u
     finding_preds = [('ungoverned', '(·.ungoverned)', found['ungoverned_uses']),
                      ('ambiguous', '(·.ambiguous terms)', found['ambiguous_uses']),
                      ('conditional', '(·.conditional terms)', found['conditional_uses']),
                      ('self', '(·.selfUse)', found['self_uses'])]
+    if unmatched:
+        finding_preds.append(('unmatched', 'unmatchedPointer', unmatched))
     for fname, pred, ids in finding_preds:
         idset = set(ids)
         for offset in range(0, len(uses), INDEX_CHUNK):
@@ -1643,7 +1659,7 @@ def render_definitions2(graph, prev_graph, census, joined, out, ns, number):
         f'    (unusedNewTerms newTerms uses {len(base_terms)}).filterMap (fun i => (terms[i]?).map (·.term)) =',
         f'      {lean_list([q(x["term"]) for x in found["defined_but_unused"]])} := by decide +kernel', '',
         'theorem every_use_governed_or_reported :',
-        '    uses.all (fun u => !u.governing.isEmpty || u.mode == .external || u.ungoverned) = true := by',
+        f'    uses.all (fun u => !u.governing.isEmpty || u.mode == .external || u.ungoverned{reported}) = true := by',
         '  decide +kernel', '',
         '/-- Every incorporation link names another term node of the same language. -/',
         'theorem incorporations_checked : terms.all (·.incorporationCheck terms) = true := by decide +kernel', '',

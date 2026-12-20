@@ -12,6 +12,11 @@ set_option maxHeartbeats 0
 
 namespace CanadianLaw.CriminalCode.Tranche4
 
+/-- A pointer or mention use followed by a pointer to a unit that defines the term nowhere: it
+resolves to no term node and is reported, never redirected. -/
+def unmatchedPointer (u : UseSite) : Bool :=
+  (u.mode == .pointer || u.mode == .mention) && u.governing.isEmpty
+
 /-- Surface forms searched in the English tranche-4 text: the table of tranches 1 to 3, then the new
 forms. Term nodes and uses name them by position in this joined table. -/
 def surfaceForms : List String := CanadianLaw.CriminalCode.Tranche3.surfaceForms ++ ["Abandon", "Abandons", "Aircraft", "Aircrafts", "Analyst", "Analysts", "Approved container", "Approved containers", "Approved drug screening equipment", "Approved drug screening equipments", "Approved instrument", "Approved instruments", "Approved screening device", "Approved screening devices", "Communicating", "Communicatings", "Conversion therapies", "Conversion therapy", "Conveyance", "Conveyances", "Duties", "Duty", "Evaluating officer", "Evaluating officers", "Expose", "Exposes", "Form of marriage", "Forms of marriage", "Genocide", "Genocides", "Hate propaganda", "Hate propagandas", "Hatred", "Hatreds", "Holocaust", "Holocausts", "Identifiable group", "Identifiable groups", "Law enforcement officer", "Law enforcement officers", "Medical assistance in dying", "Medical assistance in dyings", "Medical practitioner", "Medical practitioners", "Newspaper", "Newspapers", "Nurse practitioner", "Nurse practitioners", "Operate", "Operates", "Pharmacist", "Pharmacists", "Public transit employee", "Public transit employees", "Qualified medical practitioner", "Qualified medical practitioners", "Qualified technician", "Qualified technicians", "Record", "Records", "Sexual activities", "Sexual activity", "Statementses", "Sterilization procedure", "Sterilization procedures", "Therapeutic record", "Therapeutic records", "Third parties", "Third party", "Torture", "Tortures", "Vehicle", "Vehicles", "Vessel", "Vessels", "abandon", "abandons", "aircraft", "aircrafts", "analyst", "analysts", "approved container", "approved containers", "approved drug screening equipment", "approved drug screening equipments", "approved instrument", "approved instruments", "approved screening device", "approved screening devices", "communicating", "communicatings", "conversion therapies", "conversion therapy", "conveyance", "conveyances", "duties", "duty", "evaluating officer", "evaluating officers", "expose", "exposes", "form of marriage", "forms of marriage", "genocide", "genocides", "hate propaganda", "hate propagandas", "hatred", "hatreds", "identifiable group", "identifiable groups", "law enforcement officer", "law enforcement officers", "medical assistance in dying", "medical assistance in dyings", "medical practitioner", "medical practitioners", "newspaper", "newspapers", "nurse practitioner", "nurse practitioners", "operate", "operates", "pharmacist", "pharmacists", "public transit employee", "public transit employees", "qualified medical practitioner", "qualified medical practitioners", "qualified technician", "qualified technicians", "record", "records", "sexual activities", "sexual activity", "statementses", "sterilization procedure", "sterilization procedures", "therapeutic record", "therapeutic records", "third parties", "third party", "torture", "tortures", "vehicle", "vehicles", "vessel", "vessels"]
@@ -3722,6 +3727,635 @@ theorem self_uses_exact : (uses.filter (·.selfUse)).map (·.id) =
   simp only [uses, List.filter_append, List.map_append, uses00_self, uses01_self, uses02_self, uses03_self, uses04_self, uses05_self, uses06_self, uses07_self, uses08_self, uses09_self, uses10_self, uses11_self, uses12_self, uses13_self, uses14_self, uses15_self, uses16_self, uses17_self, uses18_self, uses19_self, uses20_self, uses21_self, uses22_self, uses23_self, uses24_self, uses25_self, uses26_self, uses27_self, uses28_self, uses29_self, uses30_self, uses31_self, uses32_self, uses33_self, uses34_self, uses35_self, uses36_self, uses37_self, uses38_self, uses39_self, uses40_self, uses41_self, uses42_self, uses43_self, uses44_self, uses45_self, uses46_self, uses47_self, uses48_self, uses49_self, uses50_self, uses51_self, uses52_self, uses53_self, uses54_self, uses55_self, uses56_self, uses57_self, uses58_self, uses59_self, uses60_self, uses61_self, uses62_self, uses63_self, uses64_self, uses65_self, uses66_self, uses67_self, uses68_self, uses69_self, uses70_self, uses71_self, uses72_self, uses73_self, uses74_self, uses75_self, uses76_self, uses77_self, uses78_self, uses79_self, uses80_self, uses81_self, uses82_self, uses83_self, uses84_self, uses85_self, uses86_self, uses87_self, uses88_self, uses89_self, uses90_self, uses91_self, uses92_self, uses93_self, uses94_self, uses95_self, uses96_self, uses97_self, uses98_self, uses99_self, uses100_self, uses101_self, uses102_self, uses103_self, uses104_self, uses105_self, uses106_self, uses107_self, uses108_self, uses109_self, uses110_self, uses111_self, uses112_self, uses113_self, uses114_self, uses115_self, uses116_self, uses117_self, uses118_self, uses119_self, uses120_self, uses121_self, uses122_self, uses123_self, uses124_self, uses125_self, uses126_self, uses127_self, uses128_self, uses129_self, uses130_self, uses131_self, uses132_self, uses133_self, uses134_self, uses135_self, uses136_self, uses137_self, uses138_self, uses139_self, uses140_self, uses141_self, uses142_self, uses143_self, uses144_self, uses145_self, uses146_self, uses147_self, uses148_self, uses149_self, uses150_self, uses151_self, uses152_self, uses153_self, uses154_self, uses155_self, uses156_self, uses157_self, uses158_self, uses159_self, uses160_self, uses161_self, uses162_self, uses163_self, uses164_self, uses165_self, uses166_self, uses167_self, uses168_self, uses169_self, uses170_self, uses171_self, uses172_self, uses173_self, uses174_self, uses175_self, uses176_self, uses177_self, uses178_self, uses179_self, uses180_self, uses181_self, uses182_self, uses183_self, uses184_self, uses185_self, uses186_self, uses187_self, uses188_self, uses189_self, uses190_self, uses191_self, uses192_self, uses193_self, uses194_self, uses195_self, uses196_self, uses197_self, uses198_self, uses199_self, uses200_self, uses201_self, uses202_self, uses203_self, uses204_self, uses205_self, uses206_self, uses207_self]
   rfl
 
+theorem uses00_unmatched : (uses00.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses01_unmatched : (uses01.filter unmatchedPointer).map (·.id) =
+    [20] := by decide +kernel
+
+theorem uses02_unmatched : (uses02.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses03_unmatched : (uses03.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses04_unmatched : (uses04.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses05_unmatched : (uses05.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses06_unmatched : (uses06.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses07_unmatched : (uses07.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses08_unmatched : (uses08.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses09_unmatched : (uses09.filter unmatchedPointer).map (·.id) =
+    [155] := by decide +kernel
+
+theorem uses10_unmatched : (uses10.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses11_unmatched : (uses11.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses12_unmatched : (uses12.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses13_unmatched : (uses13.filter unmatchedPointer).map (·.id) =
+    [209] := by decide +kernel
+
+theorem uses14_unmatched : (uses14.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses15_unmatched : (uses15.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses16_unmatched : (uses16.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses17_unmatched : (uses17.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses18_unmatched : (uses18.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses19_unmatched : (uses19.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses20_unmatched : (uses20.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses21_unmatched : (uses21.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses22_unmatched : (uses22.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses23_unmatched : (uses23.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses24_unmatched : (uses24.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses25_unmatched : (uses25.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses26_unmatched : (uses26.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses27_unmatched : (uses27.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses28_unmatched : (uses28.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses29_unmatched : (uses29.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses30_unmatched : (uses30.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses31_unmatched : (uses31.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses32_unmatched : (uses32.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses33_unmatched : (uses33.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses34_unmatched : (uses34.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses35_unmatched : (uses35.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses36_unmatched : (uses36.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses37_unmatched : (uses37.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses38_unmatched : (uses38.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses39_unmatched : (uses39.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses40_unmatched : (uses40.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses41_unmatched : (uses41.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses42_unmatched : (uses42.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses43_unmatched : (uses43.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses44_unmatched : (uses44.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses45_unmatched : (uses45.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses46_unmatched : (uses46.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses47_unmatched : (uses47.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses48_unmatched : (uses48.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses49_unmatched : (uses49.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses50_unmatched : (uses50.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses51_unmatched : (uses51.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses52_unmatched : (uses52.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses53_unmatched : (uses53.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses54_unmatched : (uses54.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses55_unmatched : (uses55.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses56_unmatched : (uses56.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses57_unmatched : (uses57.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses58_unmatched : (uses58.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses59_unmatched : (uses59.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses60_unmatched : (uses60.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses61_unmatched : (uses61.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses62_unmatched : (uses62.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses63_unmatched : (uses63.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses64_unmatched : (uses64.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses65_unmatched : (uses65.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses66_unmatched : (uses66.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses67_unmatched : (uses67.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses68_unmatched : (uses68.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses69_unmatched : (uses69.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses70_unmatched : (uses70.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses71_unmatched : (uses71.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses72_unmatched : (uses72.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses73_unmatched : (uses73.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses74_unmatched : (uses74.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses75_unmatched : (uses75.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses76_unmatched : (uses76.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses77_unmatched : (uses77.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses78_unmatched : (uses78.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses79_unmatched : (uses79.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses80_unmatched : (uses80.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses81_unmatched : (uses81.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses82_unmatched : (uses82.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses83_unmatched : (uses83.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses84_unmatched : (uses84.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses85_unmatched : (uses85.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses86_unmatched : (uses86.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses87_unmatched : (uses87.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses88_unmatched : (uses88.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses89_unmatched : (uses89.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses90_unmatched : (uses90.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses91_unmatched : (uses91.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses92_unmatched : (uses92.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses93_unmatched : (uses93.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses94_unmatched : (uses94.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses95_unmatched : (uses95.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses96_unmatched : (uses96.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses97_unmatched : (uses97.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses98_unmatched : (uses98.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses99_unmatched : (uses99.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses100_unmatched : (uses100.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses101_unmatched : (uses101.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses102_unmatched : (uses102.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses103_unmatched : (uses103.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses104_unmatched : (uses104.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses105_unmatched : (uses105.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses106_unmatched : (uses106.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses107_unmatched : (uses107.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses108_unmatched : (uses108.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses109_unmatched : (uses109.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses110_unmatched : (uses110.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses111_unmatched : (uses111.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses112_unmatched : (uses112.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses113_unmatched : (uses113.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses114_unmatched : (uses114.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses115_unmatched : (uses115.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses116_unmatched : (uses116.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses117_unmatched : (uses117.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses118_unmatched : (uses118.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses119_unmatched : (uses119.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses120_unmatched : (uses120.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses121_unmatched : (uses121.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses122_unmatched : (uses122.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses123_unmatched : (uses123.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses124_unmatched : (uses124.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses125_unmatched : (uses125.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses126_unmatched : (uses126.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses127_unmatched : (uses127.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses128_unmatched : (uses128.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses129_unmatched : (uses129.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses130_unmatched : (uses130.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses131_unmatched : (uses131.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses132_unmatched : (uses132.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses133_unmatched : (uses133.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses134_unmatched : (uses134.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses135_unmatched : (uses135.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses136_unmatched : (uses136.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses137_unmatched : (uses137.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses138_unmatched : (uses138.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses139_unmatched : (uses139.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses140_unmatched : (uses140.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses141_unmatched : (uses141.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses142_unmatched : (uses142.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses143_unmatched : (uses143.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses144_unmatched : (uses144.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses145_unmatched : (uses145.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses146_unmatched : (uses146.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses147_unmatched : (uses147.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses148_unmatched : (uses148.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses149_unmatched : (uses149.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses150_unmatched : (uses150.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses151_unmatched : (uses151.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses152_unmatched : (uses152.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses153_unmatched : (uses153.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses154_unmatched : (uses154.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses155_unmatched : (uses155.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses156_unmatched : (uses156.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses157_unmatched : (uses157.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses158_unmatched : (uses158.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses159_unmatched : (uses159.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses160_unmatched : (uses160.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses161_unmatched : (uses161.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses162_unmatched : (uses162.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses163_unmatched : (uses163.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses164_unmatched : (uses164.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses165_unmatched : (uses165.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses166_unmatched : (uses166.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses167_unmatched : (uses167.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses168_unmatched : (uses168.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses169_unmatched : (uses169.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses170_unmatched : (uses170.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses171_unmatched : (uses171.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses172_unmatched : (uses172.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses173_unmatched : (uses173.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses174_unmatched : (uses174.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses175_unmatched : (uses175.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses176_unmatched : (uses176.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses177_unmatched : (uses177.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses178_unmatched : (uses178.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses179_unmatched : (uses179.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses180_unmatched : (uses180.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses181_unmatched : (uses181.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses182_unmatched : (uses182.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses183_unmatched : (uses183.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses184_unmatched : (uses184.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses185_unmatched : (uses185.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses186_unmatched : (uses186.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses187_unmatched : (uses187.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses188_unmatched : (uses188.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses189_unmatched : (uses189.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses190_unmatched : (uses190.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses191_unmatched : (uses191.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses192_unmatched : (uses192.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses193_unmatched : (uses193.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses194_unmatched : (uses194.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses195_unmatched : (uses195.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses196_unmatched : (uses196.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses197_unmatched : (uses197.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses198_unmatched : (uses198.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses199_unmatched : (uses199.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses200_unmatched : (uses200.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses201_unmatched : (uses201.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses202_unmatched : (uses202.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses203_unmatched : (uses203.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses204_unmatched : (uses204.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses205_unmatched : (uses205.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses206_unmatched : (uses206.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem uses207_unmatched : (uses207.filter unmatchedPointer).map (·.id) =
+    [] := by decide +kernel
+
+theorem unmatched_uses_exact : (uses.filter unmatchedPointer).map (·.id) =
+    [20, 155, 209] := by
+  simp only [uses, List.filter_append, List.map_append, uses00_unmatched, uses01_unmatched, uses02_unmatched, uses03_unmatched, uses04_unmatched, uses05_unmatched, uses06_unmatched, uses07_unmatched, uses08_unmatched, uses09_unmatched, uses10_unmatched, uses11_unmatched, uses12_unmatched, uses13_unmatched, uses14_unmatched, uses15_unmatched, uses16_unmatched, uses17_unmatched, uses18_unmatched, uses19_unmatched, uses20_unmatched, uses21_unmatched, uses22_unmatched, uses23_unmatched, uses24_unmatched, uses25_unmatched, uses26_unmatched, uses27_unmatched, uses28_unmatched, uses29_unmatched, uses30_unmatched, uses31_unmatched, uses32_unmatched, uses33_unmatched, uses34_unmatched, uses35_unmatched, uses36_unmatched, uses37_unmatched, uses38_unmatched, uses39_unmatched, uses40_unmatched, uses41_unmatched, uses42_unmatched, uses43_unmatched, uses44_unmatched, uses45_unmatched, uses46_unmatched, uses47_unmatched, uses48_unmatched, uses49_unmatched, uses50_unmatched, uses51_unmatched, uses52_unmatched, uses53_unmatched, uses54_unmatched, uses55_unmatched, uses56_unmatched, uses57_unmatched, uses58_unmatched, uses59_unmatched, uses60_unmatched, uses61_unmatched, uses62_unmatched, uses63_unmatched, uses64_unmatched, uses65_unmatched, uses66_unmatched, uses67_unmatched, uses68_unmatched, uses69_unmatched, uses70_unmatched, uses71_unmatched, uses72_unmatched, uses73_unmatched, uses74_unmatched, uses75_unmatched, uses76_unmatched, uses77_unmatched, uses78_unmatched, uses79_unmatched, uses80_unmatched, uses81_unmatched, uses82_unmatched, uses83_unmatched, uses84_unmatched, uses85_unmatched, uses86_unmatched, uses87_unmatched, uses88_unmatched, uses89_unmatched, uses90_unmatched, uses91_unmatched, uses92_unmatched, uses93_unmatched, uses94_unmatched, uses95_unmatched, uses96_unmatched, uses97_unmatched, uses98_unmatched, uses99_unmatched, uses100_unmatched, uses101_unmatched, uses102_unmatched, uses103_unmatched, uses104_unmatched, uses105_unmatched, uses106_unmatched, uses107_unmatched, uses108_unmatched, uses109_unmatched, uses110_unmatched, uses111_unmatched, uses112_unmatched, uses113_unmatched, uses114_unmatched, uses115_unmatched, uses116_unmatched, uses117_unmatched, uses118_unmatched, uses119_unmatched, uses120_unmatched, uses121_unmatched, uses122_unmatched, uses123_unmatched, uses124_unmatched, uses125_unmatched, uses126_unmatched, uses127_unmatched, uses128_unmatched, uses129_unmatched, uses130_unmatched, uses131_unmatched, uses132_unmatched, uses133_unmatched, uses134_unmatched, uses135_unmatched, uses136_unmatched, uses137_unmatched, uses138_unmatched, uses139_unmatched, uses140_unmatched, uses141_unmatched, uses142_unmatched, uses143_unmatched, uses144_unmatched, uses145_unmatched, uses146_unmatched, uses147_unmatched, uses148_unmatched, uses149_unmatched, uses150_unmatched, uses151_unmatched, uses152_unmatched, uses153_unmatched, uses154_unmatched, uses155_unmatched, uses156_unmatched, uses157_unmatched, uses158_unmatched, uses159_unmatched, uses160_unmatched, uses161_unmatched, uses162_unmatched, uses163_unmatched, uses164_unmatched, uses165_unmatched, uses166_unmatched, uses167_unmatched, uses168_unmatched, uses169_unmatched, uses170_unmatched, uses171_unmatched, uses172_unmatched, uses173_unmatched, uses174_unmatched, uses175_unmatched, uses176_unmatched, uses177_unmatched, uses178_unmatched, uses179_unmatched, uses180_unmatched, uses181_unmatched, uses182_unmatched, uses183_unmatched, uses184_unmatched, uses185_unmatched, uses186_unmatched, uses187_unmatched, uses188_unmatched, uses189_unmatched, uses190_unmatched, uses191_unmatched, uses192_unmatched, uses193_unmatched, uses194_unmatched, uses195_unmatched, uses196_unmatched, uses197_unmatched, uses198_unmatched, uses199_unmatched, uses200_unmatched, uses201_unmatched, uses202_unmatched, uses203_unmatched, uses204_unmatched, uses205_unmatched, uses206_unmatched, uses207_unmatched]
+  rfl
+
 theorem use_counts : uses.length = 3328 ∧
     (uses.filter (·.mode == .scope)).length = 3316 ∧
     (uses.filter (·.mode == .mention)).length = 0 ∧
@@ -3739,7 +4373,7 @@ theorem defined_but_unused_exact :
       ["operate", "consent"] := by decide +kernel
 
 theorem every_use_governed_or_reported :
-    uses.all (fun u => !u.governing.isEmpty || u.mode == .external || u.ungoverned) = true := by
+    uses.all (fun u => !u.governing.isEmpty || u.mode == .external || u.ungoverned || unmatchedPointer u) = true := by
   decide +kernel
 
 /-- Every incorporation link names another term node of the same language. -/
