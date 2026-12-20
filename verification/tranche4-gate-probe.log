@@ -1,0 +1,50 @@
+-- Lane evidence: why the library-wide release gate (tools/verify.py) was not run to completion in this lane
+-- (tranche-4 lane, run b3490e3544cf46a2a07cce6d24a1c379, worktree criminal-code-tranche4, 2026-12-20 11:31-11:33 PST).
+-- The gate's `lake clean; lake build` rebuilds the unchanged M2 layer. A 12 GiB lane on this host was measured by the
+-- crossed review of PR #9 (REVIEW-criminal-code-tranche3.md) to be stopped at CanadianLaw.JoinedCorpus, which needs
+-- more than 9.5 GiB resident plus 4.5 GiB of swap. This lane (memory.max 12 GiB, memory.high 9 GiB) probed that one
+-- module itself instead of spending an hour rebuilding what it has already built, only to be stopped at the same
+-- place; tools/verify.py was not modified and `lake clean` was not run, so the layer's build products used for
+-- verification/tranche4-axioms.log stand.
+--   step 1  lake build CanadianLaw.Corpus CanadianLaw.ScheduledData (the imports of JoinedCorpus): 7 jobs, exit 0, 9 s.
+--   step 2  lake build CanadianLaw.JoinedCorpus through the lane's driver, anonymous memory capped at 11,500 MB (the OOM
+--           killer acts at 12,288) and swap growth at 1,500 MB (the host's swap is shared with other lanes):
+--           anonymous memory reached the lane's 9 GiB throttle at 45 s (peak 9,597 MB; 7,821 throttle events), then the
+--           module was swapped out at about 80 MB/s; the watchdog killed the build at 63 s with 1,510 MB swapped above
+--           the baseline. No OOM event. No olean was written for JoinedCorpus. Exit 137 is the watchdog's.
+--           The lane returned to 192 MB of anonymous memory afterwards.
+-- ================= driver log =================
+== start 2026-12-20T11:31:42-0800 label=gate probe step 1: prerequisites of CanadianLaw.JoinedCorpus (M1 Corpus, ScheduledData) cwd=/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-tranche4
+   command: ['/home/derekblair/.elan/bin/lake', 'build', 'CanadianLaw.Corpus', 'CanadianLaw.ScheduledData']
+   lane cgroup fh-lane-b3490e3544cf46a2a07cce6d24a1c379.scope: memory.max 12884901888 memory.high 9663676416 swap.max max
+   bounds: cap_mb=10500 swap_mb=1500 max_s=28800; LEAN_NUM_THREADS=1 (lean threads and Lake jobs); full kernel check; no sysroot
+  11:31:47 anon_mb=546 swap_mb=41 cpu_s=10 elapsed_s=5
+   summary: exit=0 killed_by=no peak_anon_mb=821 peak_swap_mb=0 cpu_s=13 throttle_high_events=0 oom_events=0 elapsed_s=9 end=2026-12-20T11:31:50-0800
+== start 2026-12-20T11:31:57-0800 label=gate probe step 2: CanadianLaw.JoinedCorpus (swap growth capped at 1,500 MB; lane 12 GiB max, 9 GiB throttle) cwd=/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-tranche4
+   command: ['/home/derekblair/.elan/bin/lake', 'build', 'CanadianLaw.JoinedCorpus']
+   lane cgroup fh-lane-b3490e3544cf46a2a07cce6d24a1c379.scope: memory.max 12884901888 memory.high 9663676416 swap.max max
+   bounds: cap_mb=11500 swap_mb=1500 max_s=28800; LEAN_NUM_THREADS=1 (lean threads and Lake jobs); full kernel check; no sysroot
+  11:32:02 anon_mb=1549 swap_mb=41 cpu_s=5 elapsed_s=5
+  11:32:07 anon_mb=2564 swap_mb=41 cpu_s=10 elapsed_s=10
+  11:32:12 anon_mb=1455 swap_mb=41 cpu_s=15 elapsed_s=15
+  11:32:17 anon_mb=2655 swap_mb=41 cpu_s=21 elapsed_s=20
+  11:32:22 anon_mb=4007 swap_mb=41 cpu_s=26 elapsed_s=25
+  11:32:27 anon_mb=5242 swap_mb=41 cpu_s=31 elapsed_s=30
+  11:32:32 anon_mb=6698 swap_mb=41 cpu_s=36 elapsed_s=35
+  11:32:37 anon_mb=8058 swap_mb=41 cpu_s=41 elapsed_s=40
+  11:32:42 anon_mb=9327 swap_mb=41 cpu_s=46 elapsed_s=45
+  11:32:47 anon_mb=9530 swap_mb=393 cpu_s=51 elapsed_s=50
+  11:32:52 anon_mb=9559 swap_mb=619 cpu_s=56 elapsed_s=55
+  11:32:57 anon_mb=9515 swap_mb=1192 cpu_s=61 elapsed_s=60
+   summary: exit=-9 killed_by=watchdog(swap 1510 MB above baseline > cap 1500 MB) peak_anon_mb=9597 peak_swap_mb=1510 cpu_s=64 throttle_high_events=7821 oom_events=0 elapsed_s=63 end=2026-12-20T11:33:00-0800
+-- === end of driver log ===
+
+-- ================= lake output: step 1 (.work/probe1.log) =================
+✔ [2/6] Built CanadianLaw.Constitution1982 (1.1s)
+✔ [4/7] Built CanadianLaw.Constitution1867 (996ms)
+✔ [5/7] Built CanadianLaw.CanadaAct1982 (225ms)
+✔ [6/7] Built CanadianLaw.ScheduledData (3.9s)
+✔ [7/7] Built CanadianLaw.Corpus (2.5s)
+Build completed successfully (7 jobs).
+
+-- ================= lake output: step 2 (.work/probe2.log) =================

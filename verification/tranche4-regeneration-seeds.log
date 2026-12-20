@@ -1,0 +1,17 @@
+# Hash-seed sweep of the regeneration (tranche-4 lane, 2026-12-20T11:16:05-08:00, head 4a091fb).
+# stage A: the 6 M3 generators and the gate's 5 post-steps; stage B: the gate's whole pre-Lean stage, through tools/verify.py's own main(),
+# stopped at its first lake command. A run passes when every script exits 0, git status and the digests are the same before and after the run.
+# committed digests: FAULTS.md=4382ecdf034672de paper/m3-statistics.tex=07689d6234fe615d CanadianLaw/Audit.lean=8d845711daee5496 paper/m2b-statistics.tex=21f9a5ed31fffcdc 
+seed=0 stage A: rc=0 byte-identical (FAULTS.md=4382ecdf034672de paper/m3-statistics.tex=07689d6234fe615d CanadianLaw/Audit.lean=8d845711daee5496 paper/m2b-statistics.tex=21f9a5ed31fffcdc )
+seed=1 stage A: rc=0 byte-identical (FAULTS.md=4382ecdf034672de paper/m3-statistics.tex=07689d6234fe615d CanadianLaw/Audit.lean=8d845711daee5496 paper/m2b-statistics.tex=21f9a5ed31fffcdc )
+seed=2 stage A: rc=0 byte-identical (FAULTS.md=4382ecdf034672de paper/m3-statistics.tex=07689d6234fe615d CanadianLaw/Audit.lean=8d845711daee5496 paper/m2b-statistics.tex=21f9a5ed31fffcdc )
+seed=3 stage A: rc=0 byte-identical (FAULTS.md=4382ecdf034672de paper/m3-statistics.tex=07689d6234fe615d CanadianLaw/Audit.lean=8d845711daee5496 paper/m2b-statistics.tex=21f9a5ed31fffcdc )
+seed=4 stage A: rc=0 byte-identical (FAULTS.md=4382ecdf034672de paper/m3-statistics.tex=07689d6234fe615d CanadianLaw/Audit.lean=8d845711daee5496 paper/m2b-statistics.tex=21f9a5ed31fffcdc )
+seed=5 stage A: rc=0 byte-identical (FAULTS.md=4382ecdf034672de paper/m3-statistics.tex=07689d6234fe615d CanadianLaw/Audit.lean=8d845711daee5496 paper/m2b-statistics.tex=21f9a5ed31fffcdc )
+seed=6 stage A: rc=0 byte-identical (FAULTS.md=4382ecdf034672de paper/m3-statistics.tex=07689d6234fe615d CanadianLaw/Audit.lean=8d845711daee5496 paper/m2b-statistics.tex=21f9a5ed31fffcdc )
+seed=7 stage A: rc=0 byte-identical (FAULTS.md=4382ecdf034672de paper/m3-statistics.tex=07689d6234fe615d CanadianLaw/Audit.lean=8d845711daee5496 paper/m2b-statistics.tex=21f9a5ed31fffcdc )
+seed=100 stage B: rc=0 byte-identical (FAULTS.md=4382ecdf034672de paper/m3-statistics.tex=07689d6234fe615d CanadianLaw/Audit.lean=8d845711daee5496 paper/m2b-statistics.tex=21f9a5ed31fffcdc )
+seed=101 stage B: rc=0 byte-identical (FAULTS.md=4382ecdf034672de paper/m3-statistics.tex=07689d6234fe615d CanadianLaw/Audit.lean=8d845711daee5496 paper/m2b-statistics.tex=21f9a5ed31fffcdc )
+seed=102 stage B: rc=0 byte-identical (FAULTS.md=4382ecdf034672de paper/m3-statistics.tex=07689d6234fe615d CanadianLaw/Audit.lean=8d845711daee5496 paper/m2b-statistics.tex=21f9a5ed31fffcdc )
+seed=103 stage B: rc=0 byte-identical (FAULTS.md=4382ecdf034672de paper/m3-statistics.tex=07689d6234fe615d CanadianLaw/Audit.lean=8d845711daee5496 paper/m2b-statistics.tex=21f9a5ed31fffcdc )
+# end 2026-12-20T11:30:03-08:00
