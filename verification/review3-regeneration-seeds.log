@@ -1,0 +1,33 @@
+# Crossed review of PR #9 — the gate's regeneration under four Python hash seeds
+# Reviewer lane criminal-code-review3 on nibbles, 2026-12-19. tools/m3_faults.py at b4adcd7f, then with the review's fix.
+
+## 1. The first run of the unmodified gate (random seed), before any Lean ran
+$(PATH=.work/shim:… python3 tools/verify.py)
+exit text: Generated files were stale: FAULTS.md
+
+## 2. tools/m3_faults.py at b4adcd7f, run alone under PYTHONHASHSEED 0..3
+seed=0 rc=0  1 French marker / 0 English   FAULTS.md sha256 94ecd785fdb487e0 (the committed bytes)
+seed=1 rc=0  0 French marker / 1 English   FAULTS.md sha256 a512cd06032e7819
+seed=2 rc=0  0 French marker / 1 English   FAULTS.md sha256 a512cd06032e7819
+seed=3 rc=0  1 French marker / 0 English   FAULTS.md sha256 94ecd785fdb487e0
+The one differing line is the text of M3-F159: the committed file quotes section 212's French repeal marker (“[Abrogé, 2014, ch. 25, art. 13]”), the other output its English marker (“[Repealed, 2014, c. 25, s. 13]”). Cause: unresolved_without_units iterated a set of languages and quoted the last row the loop visited.
+
+## 3. The gate's pre-Lean stage with tools/m3_faults.py at b4adcd7f (.work/gate_stage.py: tools/verify.py's own main(), stopped at its first lake command)
+seed=1 exit=1 output: Generated files were stale: FAULTS.md 
+seed=2 exit=1 output: Generated files were stale: FAULTS.md 
+seed=0 exit=0 output: [stage] reached ['lake', 'clean']: the pre-Lean stage is complete 
+seed=3 exit=0 output: [stage] reached ['lake', 'clean']: the pre-Lean stage is complete 
+
+## 4. The same stage with the fix (languages iterated in sorted order; the quoted marker chosen explicitly)
+seed=0 exit=0; tree afterwards: only tools/m3_faults.py (the fix) modified; output: [stage] reached ['lake', 'clean']: the pre-Lean stage is complete 
+seed=1 exit=0; tree afterwards: only tools/m3_faults.py (the fix) modified; output: [stage] reached ['lake', 'clean']: the pre-Lean stage is complete 
+seed=2 exit=0; tree afterwards: only tools/m3_faults.py (the fix) modified; output: [stage] reached ['lake', 'clean']: the pre-Lean stage is complete 
+seed=3 exit=0; tree afterwards: only tools/m3_faults.py (the fix) modified; output: [stage] reached ['lake', 'clean']: the pre-Lean stage is complete 
+
+## 5. tools/m3_faults.py with the fix, run alone under PYTHONHASHSEED 0..5
+seed=0 rc=0 FAULTS.md sha256 94ecd785fdb487e0
+seed=1 rc=0 FAULTS.md sha256 94ecd785fdb487e0
+seed=2 rc=0 FAULTS.md sha256 94ecd785fdb487e0
+seed=3 rc=0 FAULTS.md sha256 94ecd785fdb487e0
+seed=4 rc=0 FAULTS.md sha256 94ecd785fdb487e0
+seed=5 rc=0 FAULTS.md sha256 94ecd785fdb487e0

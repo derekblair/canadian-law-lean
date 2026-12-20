@@ -466,16 +466,21 @@ def unresolved_without_units(refs, nodes, census):
         sections = sorted({u['label'].split('(')[0] for u in items})
         assert len(sections) == 1, (source, sections)
         section = sections[0]
-        for language in languages:
-            row = next(x for x in census['languages'][language]['sections'] if x['label'] == section)
-            assert row['status'] == 'repealed' and not row['units'], (language, row)
+        rows = {language: next(x for x in census['languages'][language]['sections'] if x['label'] == section)
+                for language in sorted(languages)}
+        for language, item in rows.items():
+            assert item['status'] == 'repealed' and not item['units'], (language, item)
+        # One version's marker is quoted. The choice is fixed (the French version's, as the committed
+        # catalogue has it): the last row of a loop over the language set depended on Python's
+        # per-process hash seed, so two seeds of four regenerated a different FAULTS.md.
+        marker = rows['fr']['marker']
         quotes = '; '.join(f'{language.upper()} “{sorted({u["quote"] for u in items if u["language"] == language})[0]}”'
                            for language in ('en', 'fr'))
         designators = ', '.join(dict.fromkeys(u['label'] for u in items))
         found.append((f'Section {section_of(source)}: citations of subsections of a section repealed in its entirety',
                       'unresolved citation (the consolidation prints no unit for the designator)', source,
                       f'{quotes}. Each cites {designators}, but the consolidation prints section {section} only as its '
-                      f'repeal marker (“{row["marker"]}”), with no unit text, in both languages. The cited subsections '
+                      f'repeal marker (“{marker}”), with no unit text, in both languages. The cited subsections '
                       'have no census row, so no target is guessed: each designator is recorded as unresolved with that '
                       'reason and is never given a Code witness (the citing provision refers to the Act as it read '
                       'before the provision came into force).'))
