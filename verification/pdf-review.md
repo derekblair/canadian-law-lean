@@ -26,9 +26,9 @@ lane) contains **18 pages**; tranche 3's had 15, tranche 2's 13, tranche 1's 11.
 
 - All 18 pages were rendered at 110 DPI (`pdftoppm`) and viewed at 80
   DPI. No clipping, overlap, missing glyph or broken reference on any page.
-  Pages 1 and 11–18 carry the changed text; pages 2–10 and 12 carry the text
-  of the released PDF with page breaks moved by the added lines of the
-  abstract.
+  Pages 1, 11 and 13–17 carry new or changed text. Page 18 carries the end of
+  the bibliography, which only moved. Pages 2–10 and 12 carry the text of the
+  released PDF with page breaks moved by the added lines of the abstract.
 - The TeX log has no overfull, underfull, undefined-reference or
   missing-character warning; no rewording was needed.
 
@@ -49,6 +49,6 @@ theorems, and `pdf_sha256` is that of the committed PDF.
 This is author-team review, not external legal certification. Earlier
 inspections are in this file's history.
 
-Final PDF SHA-256: `25476368a03afe4559c70fd8da289ef8addd43c74e7d14fd39251b3b4ff79544`.
+Final PDF SHA-256: `98ce9bcdfa3e79abf04f86b6e418d135dc105d85ee3ec6e3513afaf201bded20`.
 Inspected PDF SHA-256: `2fea70a7c03ad426a5a956a50153ed673c9b55e6bec903613b06dd50f6add875`.
 Inspected UTC: `2026-12-20T19:31:24+00:00`.

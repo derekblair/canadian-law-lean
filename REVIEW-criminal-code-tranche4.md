@@ -11,8 +11,8 @@ The verdict rests on that run, so two facts about it come first:
 - **It did not run in a lane.** The coordinator started it over SSH, with no memory or task
   bound. It was accepted as the gate of record later that day, on the checks below.
 
-No blocking finding is open. F1 to F3 stand as written; F1 and F2 are to be settled before
-tranche 5.
+No blocking finding is open. F1 to F3 stand below as written. They were settled after the merge,
+on `criminal-code-f1f3-settlement`; the note under each says how.
 
 ## The gate of record
 
@@ -372,6 +372,12 @@ same will recur whenever a later tranche corrects an earlier one. Recommended be
 
 and say in the DONE record when IDs move.
 
+*Settled on `criminal-code-f1f3-settlement` (note by that lane, not by the reviewer).* New
+findings go to the end of the catalogue and released IDs do not move; a register,
+`data/m3/fault-ids.json`, holds the generator to that. `FAULTS.md`, “M3 fault IDs”, states the
+rule and publishes the old → new map. The citations listed above carry the present ID beside the
+old one, except the log, which the map covers.
+
 **F2 (non-blocking): `Tranche4.every_use_governed_or_reported` is now true of every list.**
 
 ```lean
@@ -415,6 +421,10 @@ Recommended: tie the disjunct to the exact list, rendered from the data, e.g.
 and mention use resolves. Alternatively, drop the theorem: `unmatched_uses_exact` already
 carries the content.
 
+*Settled on `criminal-code-f1f3-settlement` (note by that lane).* The statement ends in
+`[20, 155, 209].contains u.id`, rendered from the data. The generator's assert is replaced by a
+check against a list of the unresolved pointers that were read, so a new one stops generation.
+
 **F3 (nit): three sentences of the record are not literally true.**
 
 - “The tranche-1 data, modules and FAULTS block are byte-identical” (DONE and `MILESTONE-28.md`)
@@ -429,6 +439,10 @@ carries the content.
 - “Pages 1 and 11–18 carry the changed text” (`verification/pdf-review.md`) should read 1, 11
   and 13–18. The same sentence goes on to place page 12 among the unchanged pages, and
   `pdf-review.json` lists the changed pages as 1, 11, 13–18.
+
+*Settled on `criminal-code-f1f3-settlement` (note by that lane).* All three are corrected. In the
+third, the pages are given as 1, 11 and 13–17: page 18 holds only bibliography entries, word for
+word as in the tranche-3 PDF.
 
 **Observations (no action asked).**
 
@@ -457,7 +471,8 @@ carries the content.
 3. **Record the run.** Commit `verification/` as the gate writes it, and the gate-built PDF;
    refresh `verification/pdf-review.*`.
 
-Then F1 and F2 should be settled before tranche 5. Neither blocks this tranche.
+Then F1 and F2 should be settled before tranche 5. Neither blocks this tranche. (Both are
+settled; see the notes under them.)
 
 Token at `02aa374`: DONE-criminal-code-tranche4-review PARTIAL. After the gate of record:
 

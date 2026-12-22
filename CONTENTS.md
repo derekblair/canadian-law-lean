@@ -26,7 +26,7 @@
 | [data/corpus.json](data/corpus.json) | Reproducible normalized provision data and status provenance. |
 | [data/references.json](data/references.json) | Exact occurrence spans, resolved target metadata, typed external mentions and per-node review register. |
 | [REFERENCE-REVIEW.md](REFERENCE-REVIEW.md) | Extraction grammar, manual classifications, completeness boundary and bilingual exceptions. |
-| [FAULTS.md](FAULTS.md) | M1 to M3 findings with source and amendment provenance. |
+| [FAULTS.md](FAULTS.md) | M1 to M3 findings with source and amendment provenance; the rule for M3 fault IDs and the map of those that moved. |
 | [SEMANTIC-NOTES.md](SEMANTIC-NOTES.md) | Explicit modeling assumptions and source qualifications. |
 | [paper/preprint.tex](paper/preprint.tex) | Editable preprint source. |
 | [paper/preprint.pdf](paper/preprint.pdf) | Compiled preprint. |
@@ -100,11 +100,11 @@ the same structural layer. There is no separate parallel formal corpus.
 | [CriminalCode/Definitions](CanadianLaw/CriminalCode/Definitions.lean) | 311 term nodes with checked sites, 831 checked use sites and exact finding lists. |
 | [PIN-MANIFEST-M3.md](PIN-MANIFEST-M3.md) | Snapshot, provision counts by Part and status, bilingual position and the whole-Code tranche map. |
 | [sources/m3/criminal-code/MANIFEST.json](sources/m3/criminal-code/MANIFEST.json) | URLs, retrieval times and SHA-256 of the six pinned source files. |
-| [data/m3/](data/m3/) | Census, tranche plan, nodes, references (`references.json`) and definition graph (`definitions.json`). |
+| [data/m3/](data/m3/) | Census, tranche plan, nodes, references (`references.json`), definition graph (`definitions.json`) and the register of fault IDs (`fault-ids.json`). |
 | [paper/m3-statistics.tex](paper/m3-statistics.tex) | Generated counts printed by the preprint's M3 section. |
 
 The M3 generators are `tools/m3_*.py` (snapshot, extraction, manifest, citations,
-references, definitions, Lean rendering, faults and report), sharing
+references, definitions, Lean rendering, faults, fault IDs and report), sharing
 `tools/lean_render.py` with the M2 generator.
 
 ## M3 tranche 2: Criminal Code, Parts II, II.1, III and IV
@@ -178,7 +178,9 @@ that follows the definiendum ("for the purposes of sections 271, 272 and
 | [CriminalCode/Tranche4/Census](CanadianLaw/CriminalCode/Tranche4/Census.lean) | The new section nodes are exactly the census sections of the two Parts. |
 | [CriminalCode/Tranche4/References](CanadianLaw/CriminalCode/Tranche4/References.lean) | 2,237 internal `ResolvedReference`s, 354 promoted edges, 152 forward edges, 2 external and 2 unresolved citations, with the exact repealed-target lists. |
 | [CriminalCode/Tranche4/Definitions](CanadianLaw/CriminalCode/Tranche4/Definitions.lean) | Term sites through tranche 4, 3,328 checked use sites, and the exact tranche-4 finding lists. |
-| [MILESTONE-28.md](MILESTONE-28.md) | The scope rule and what it corrects, the build in the lane, what is verified and what is not. |
+| [MILESTONE-28.md](MILESTONE-28.md) | The scope rule and what it corrects, the build in the lane, what is verified and what is not, and the corrections after the crossed review (F1 to F3). |
 | [DONE-canadian-law-m3t4.md](DONE-canadian-law-m3t4.md) | The tranche's DONE token: PASS, by the gate of record (exit status not recorded, inferred). |
-| [REVIEW-criminal-code-tranche4.md](REVIEW-criminal-code-tranche4.md) | Crossed review of draft PR #11: every claim checked first-hand; three non-blocking findings (fault IDs renumbered, one vacuous statement, three record sentences); verdict PASS. The one item it left open, the library-wide gate, is closed by a run of the unmodified gate at `02aa374` on bakkie, started by the coordinator outside any lane: 98 modules, 11,555 named theorems, every expected value; its exit status was not recorded and is inferred from its output. The review's own evidence is in `verification/review4-*`. |
+| [REVIEW-criminal-code-tranche4.md](REVIEW-criminal-code-tranche4.md) | Crossed review of draft PR #11: every claim checked first-hand; three non-blocking findings (fault IDs renumbered, one vacuous statement, three record sentences), settled after the merge; verdict PASS. The one item it left open, the library-wide gate, is closed by a run of the unmodified gate at `02aa374` on bakkie, started by the coordinator outside any lane: 98 modules, 11,555 named theorems, every expected value; its exit status was not recorded and is inferred from its output. The review's own evidence is in `verification/review4-*`. |
 | [verification/tranche4-gate-bakkie.log](verification/tranche4-gate-bakkie.log) | The gate of record for tranche 4: how it was started, its output, the checks made of it, and the task and memory measurements that show why a 12 GiB, 256-task lane cannot hold the gate. |
+| [verification/f1f3-settlement.log](verification/f1f3-settlement.log) | The checks behind the settlement of F1 to F3: the fault-ID rule under change, the generator's new check on mutated data, the bounded build, the Lean proofs that the old statement was vacuous and the new one is not, and the axiom audit. |
+| [verification/f1f3-gate-bakkie.log](verification/f1f3-gate-bakkie.log) | The library-wide gate at `9b12883`, the head that settles F1 to F3, in a 12 GiB, 256-task lane: exit 1, at two modules the lane cannot hold. What was built and checked, what remains and the command for it, and a change that should let such a lane hold the gate. |

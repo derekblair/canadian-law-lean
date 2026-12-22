@@ -1,5 +1,5 @@
 {
-  "verified_utc": "2026-12-22T11:01:14.130981+00:00",
+  "verified_utc": "2026-12-22T18:00:50.579141+00:00",
   "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
   "clean_build_exit_code": 0,
   "forbidden_proof_count": 0,
@@ -30911,6 +30911,6 @@
       "fault_catalogue_entries": 73
     }
   },
-  "pdf_sha256": "25476368a03afe4559c70fd8da289ef8addd43c74e7d14fd39251b3b4ff79544",
+  "pdf_sha256": "98ce9bcdfa3e79abf04f86b6e418d135dc105d85ee3ec6e3513afaf201bded20",
   "reproducibility": "PASS"
 }

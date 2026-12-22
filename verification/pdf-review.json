@@ -31,10 +31,9 @@
    14,
    15,
    16,
-   17,
-   18
+   17
   ],
-  "note": "Every page was rendered at 110 DPI for this record and viewed at 80 DPI. Pages 1 and 11-18 carry changed text (the abstract; the tranche-2 findings bullets and closing paragraph; the tranche-4 section, which is section 9, so the faults section is 10 and reproducibility 11; the reproducibility paragraph; the bibliography moved). Pages 2-10 and 12 carry the text of the released PDF with page breaks moved by the added lines."
+  "note": "Every page was rendered at 110 DPI for this record and viewed at 80 DPI. Pages 1, 11 and 13-17 carry new or changed text (the abstract; the tranche-2 findings bullets and closing paragraph; the tranche-4 section, which is section 9, so the faults section is 10 and reproducibility 11; the reproducibility paragraph). Page 18 carries the end of the bibliography, which only moved. Pages 2-10 and 12 carry the text of the released PDF with page breaks moved by the added lines."
  },
  "layout_result": "PASS: 18 pages rendered; no clipping, overlap, missing glyph or broken reference on any page.",
  "layout_adjustment": "None was needed: the TeX log carries no overfull, underfull, undefined-reference or missing-character warning.",
@@ -60,7 +59,7 @@
   "18": "95695c30fa3ae5a89547d451e2191079842d87e7bf073cfbd830a229e9af6783"
  },
  "pdf_sha256_at_inspection": "2fea70a7c03ad426a5a956a50153ed673c9b55e6bec903613b06dd50f6add875",
- "final_pdf_sha256": "25476368a03afe4559c70fd8da289ef8addd43c74e7d14fd39251b3b4ff79544",
+ "final_pdf_sha256": "98ce9bcdfa3e79abf04f86b6e418d135dc105d85ee3ec6e3513afaf201bded20",
  "pdf_built_by": "python3 tools/verify.py on bakkie, 2026-12-22T11:01:13Z, at 02aa374 (the gate of record; REVIEW-criminal-code-tranche4.md). The PDF inspected was built by bash tools/build_paper.sh; its 18 page renders at 110 DPI are byte-identical to this one's.",
  "final_render_identical_to_inspected": true,
  "inspected_utc": "2026-12-20T19:31:24+00:00"

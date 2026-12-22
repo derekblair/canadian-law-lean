@@ -156,23 +156,23 @@ modules are regenerated and rebuilt with tranche 3:
   four more defined-but-unused entries).
 
 The tranche-2 findings are therefore M3-F035–M3-F158 (124; it released with
-120), and the paper's tranche-2 section, the README and `CONTENTS.md` carry
-the corrected counts from the generated macros. The tranche-1 modules and
-data are unchanged.
+120), now M3-F035–M3-F159, and the paper's tranche-2 section, the README and
+`CONTENTS.md` carry the corrected counts from the generated macros. The
+tranche-1 modules and data are unchanged.
 
 ## Faults
 
-Tranche 3 adds **76 findings, M3-F159–M3-F234**, computed from
-`data/m3/tranche3/`: 42 used-but-undefined terms, 13 sections whose versions
-cite different targets, 10 bilingual structure asymmetries, 2 citations of
-repealed text (section 169 still lists the repealed section 165; the
+Tranche 3 adds **76 findings, M3-F159–M3-F234** (now M3-F160–M3-F235),
+computed from `data/m3/tranche3/`: 42 used-but-undefined terms, 13 sections
+whose versions cite different targets, 10 bilingual structure asymmetries, 2
+citations of repealed text (section 169 still lists the repealed section 165; the
 continued text of subsection 164(6) cites a range spanning repealed
 sections), 1 unresolved citation, and 8 definition-graph catalogue entries.
 The catalogue totals 296 = 62 (M1–M2e) + 234 (M3).
 
 Two things a reader of the list should know:
 
-- The eight unresolved citations (M3-F159) are one provision in both
+- The eight unresolved citations (M3-F159, now M3-F160) are one provision in both
   languages: paragraph 161(1.1)(d) cites subsections 212(1), (2), (2.1) and
   (4), and the consolidation prints section 212 only as its repeal marker.
   They are recorded with that reason and are never given a witness.
@@ -180,9 +180,9 @@ Two things a reader of the list should know:
   recording" and the two advertisement definitions) are nodes under
   differently named keys in the two versions (`164/8/def/intimate-image`,
   `164/8/def/fr-image-intime`). Each is therefore both an English-only and a
-  French-only key and a one-language term site (M3-F178, M3-F234). The
-  French subsection 153.1(2) is a one-language site because the index
-  grammar does not read "le consentement consiste … en" as a definition.
+  French-only key and a one-language term site (M3-F178, M3-F234; now M3-F179,
+  M3-F235). The French subsection 153.1(2) is a one-language site because the
+  index grammar does not read "le consentement consiste … en" as a definition.
 
 The tranche-1 block regenerates byte-identically.
 
@@ -277,8 +277,8 @@ tranche, a source byte, a Lean module or the PDF.
    the compiled environment, whatever checked them.
 4. **The layer's 6,486 named theorems are in 23 modules with theorems** (a
    commit message of this lane says 24).
-5. **The hash seed.** The review found that the text of M3-F159 depended on
-   Python's per-process hash seed (a set of languages iterated in
+5. **The hash seed.** The review found that the text of M3-F159 (now M3-F160)
+   depended on Python's per-process hash seed (a set of languages iterated in
    `unresolved_without_units`) and fixed `tools/m3_faults.py` (`d47a8f3`).
    This lane's "byte-identical" regeneration was one of two outcomes, and I
    had not varied the seed. With the fix, this lane regenerated the tree
