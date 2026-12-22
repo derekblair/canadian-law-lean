@@ -11,10 +11,15 @@ its use sites and its findings, so every earlier certificate stays valid.
 index     Every definition site in the whole Code, in both languages. A site is a
           Definition element, or an in-text definition marked by the source's own
           defined-term markup ("For the purposes of this Act, counsel includes …").
-          Each site carries the scope its lead-in states ("In this Act", "The
-          following definitions apply in this Part", "For the purposes of this
-          section and sections 27.1, 76 and 77"). The shared citation grammar parses
-          that scope into roots: the Act, a Part, or census units.
+          Each site carries the scope its text states: the citations of its lead-in
+          ("In this Act", "The following definitions apply in this Part", "For the
+          purposes of this section and sections 27.1, 76 and 77"), except those of an
+          opening exception clause ("Subject to subsection (3), consent means …",
+          "Sous réserve du paragraphe (3), …"), which qualify the definition and do
+          not say where it applies; and the purpose clause that follows the
+          definiendum ("consent means, for the purposes of sections 271, 272 and
+          273, …"). The shared citation grammar parses that scope into roots: the
+          Act, a Part, or census units.
 
 terms     Term nodes. These are the terms defined in the built tranches. They
           also include later-tranche terms that reach built text: by stated
@@ -171,9 +176,46 @@ def code_units(root, language, keys):
                    'parent': '/'.join(parent), 'text': text, 'spans': spans, 'element': element}
 
 
-def scope_roots(text, spans, language, path, index):
+# An opening exception clause of a definition's lead-in: "Subject to subsection (3), …",
+# "Notwithstanding the definition evidence in section 118, …", "Sous réserve du paragraphe (3), …".
+# Its citations exclude or qualify; they do not state where the definition applies. The clause ends at
+# the first comma outside parentheses ("Subject to subsection (2), for the purposes of sections 830
+# to 838, appeal court means …": the second citation states the scope).
+EXCEPTION_OPENER = {
+    'en': re.compile(r'\s*(?:Subject to|Notwithstanding|Despite|Except (?:as|where|that))\b'),
+    'fr': re.compile(r'\s*(?:Sous réserve\b|Nonobstant\b|Malgré\b|Sauf\b|Hormis\b)'),
+}
+# A purpose clause directly after the definiendum, with or without a linking verb: "consent means,
+# for the purposes of sections 271, 272 and 273, …"; "evidence, for the purposes of this section,
+# does not include …". It states the scope where the lead-in states none.
+PURPOSE_CLAUSE = {
+    'en': re.compile(r'\s*(?:means|includes?|has the same meanings? as)?\s*,?\s*for the purposes? of '),
+    'fr': re.compile(r'\s*(?:s’entend(?:ent)?|consiste(?:nt)?|vise(?:nt)?|désigne(?:nt)?|comprend(?:ent)?)?\s*,?\s*'
+                     r'pour l’application (?:de la |de l’|d’|des |du |de |à l’|aux |au )?'),
+}
+
+
+def exception_clause_end(lead, language):
+    """Where the opening exception clause of a definition's lead-in ends; 0 when the lead-in opens otherwise."""
+    if not EXCEPTION_OPENER[language].match(lead):
+        return 0
+    depth = 0
+    for offset, char in enumerate(lead):
+        if char == '(':
+            depth += 1
+        elif char == ')':
+            depth -= 1
+        elif char == ',' and depth <= 0:
+            return offset + 1
+    return len(lead)
+
+
+def scope_roots(text, spans, language, path, index, skip=0):
+    """Scope roots of the citations in `text`; those starting before `skip` (an exception clause) do not count."""
     roots = []
     for citation in parse(text, spans, language, f'{ACT}/{path}'):
+        if citation.start < skip:
+            continue
         for target in index.resolve(citation, path):
             if target['scope'] not in ('internal', 'forward'):
                 continue
@@ -212,11 +254,28 @@ def definition_index(root, language, keys, index):
             lead_spans = [s for s in u['spans'] if s['end'] <= first]
             definienda = [(s['start'], s['end']) for s in spans]
         status = index.units.get(u['path'], {'status': 'inForce'})['status']
+        scope = scope_roots(lead_text, lead_spans, language, lead_path, index,
+                            skip=exception_clause_end(lead_text, language))
+        # the purpose clause after the definienda, when the text opens with one
+        after = PURPOSE_CLAUSE[language].match(u['text'], definienda[-1][1])
+        if after:
+            rest = u['text'][after.end():]
+            rest_spans = [{**s, 'start': s['start'] - after.end(), 'end': s['end'] - after.end()}
+                          for s in u['spans'] if s['start'] >= after.end()]
+            for citation in parse(rest, rest_spans, language, f'{ACT}/{u["path"]}'):
+                if citation.start:
+                    break                # the clause's citations are the first thing after the phrase
+                for target in index.resolve(citation, u['path']):
+                    if target['scope'] not in ('internal', 'forward'):
+                        continue
+                    root = ['act', ''] if target['kind'] == 'act' else \
+                        ['part', target['address']] if target['kind'] == 'part' else ['unit', target['address']]
+                    if root not in scope:
+                        scope.append(root)
         sites.append({'language': language, 'section': u['section'], 'division': u['division'],
                       'tranche': index.tranche[u['division']], 'path': u['path'], 'key': f'{ACT}/{u["path"]}',
                       'form': form, 'terms': terms, 'equivalents': equivalents, 'status': status,
-                      'lead': lead_text, 'scope': scope_roots(lead_text, lead_spans, language, lead_path, index),
-                      'definienda': definienda})
+                      'lead': lead_text, 'scope': scope, 'definienda': definienda})
     return sites, table
 
 

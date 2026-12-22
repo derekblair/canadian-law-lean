@@ -72,8 +72,14 @@ def tranche_macros(number, faults_text):
     findings = re.findall(r'^\*\*Kind:\*\* ([^.]+)\.', block, re.M)
     of = lambda kind: sum(k == kind for k in findings)
     english_repealed = [e for e in repealed if e['language'] == 'en']
-    return {
+    # ambiguous uses per homonym ("counsel" ×2, "evidence" ×11): one macro per word
+    ambiguous_by = Counter()
+    for i in found['ambiguous_uses']:
+        ambiguous_by[next(t['term'] for t in joined_terms(number) if uses[i]['quote'] in t['surfaces'])] += 1
+    camel = lambda lemma: ''.join(w.capitalize() for w in re.split(r'[^a-z]+', lemma.lower()) if w)
+    macros = {
         name('FirstSection'): f'{numbers[0]:g}', name('LastSection'): f'{numbers[-1]:g}',
+        name('UnmatchedPointers'): len(found.get('unmatched_pointers', [])),
         name('English'): language['en'], name('French'): language['fr'],
         name('Nodes'): len(nodes), name('Sections'): len(english),
         name('RepealedSections'): sum(n['status'] == 'repealed' for n in english),
@@ -123,6 +129,21 @@ def tranche_macros(number, faults_text):
         name('CitationAsymmetries'): of('bilingual citation asymmetry'),
         name('StructureAsymmetries'): of('bilingual structure asymmetry'),
     }
+    macros.update({name('Ambiguous' + camel(lemma)): count for lemma, count in sorted(ambiguous_by.items())})
+    # internal edges into each earlier tranche (per language), and promoted edges by the tranche they were
+    # forward edges of (both languages); only the tranches that have such edges get a macro
+    word_of = {1: 'One', 2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six', 7: 'Seven', 8: 'Eight',
+               9: 'Nine', 10: 'Ten'}
+    for earlier in range(1, number):
+        into = refs.get('internal_by_tranche', {})
+        en, fr = into.get('en', {}).get(str(earlier), 0), into.get('fr', {}).get(str(earlier), 0)
+        if en or fr:
+            macros[name(f'InternalIntoTranche{word_of[earlier]}English')] = en
+            macros[name(f'InternalIntoTranche{word_of[earlier]}French')] = fr
+    promoted_by = Counter(e.get('cited_from_tranche') for e in references.get('promoted', []))
+    for earlier, count in sorted(promoted_by.items()):
+        macros[name(f'PromotedFromTranche{word_of[earlier]}')] = count
+    return macros
 
 def main():
     census, plan, nodes = load('census.json'), load('tranches.json'), load('nodes.json')

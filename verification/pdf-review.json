@@ -1,6 +1,6 @@
 {
- "stage": "M3 tranche-3 PDF (draft PR #9, resume lane): a tranche-3 section, the summary and faults paragraphs extended, the tranche-2 section carrying its corrected counts from the generated macros",
- "pages": 15,
+ "stage": "M3 tranche-4 PDF (draft PR #11): a tranche-4 section, the summary and faults paragraphs extended, the tranche-2 section stating the eleven ambiguous uses of \"evidence\" that the scope rule brings, the tranche-3 section carrying its corrected counts from the generated macros, the reproducibility section no longer pointing at verification/result.json for this head",
+ "pages": 18,
  "render_dpi": 110,
  "lane_author_review": {
   "pages_inspected": [
@@ -18,43 +18,50 @@
    12,
    13,
    14,
-   15
+   15,
+   16,
+   17,
+   18
   ],
   "inspected_on_screen_dpi": 80,
   "text_changed_pages": [
    1,
-   9,
-   10,
    11,
-   12,
    13,
    14,
-   15
+   15,
+   16,
+   17,
+   18
   ],
-  "note": "Every page was rendered at 110 DPI for this record and viewed at 80 DPI. Pages 1 and 9-15 carry changed text (the abstract, the tranche-2 counts, the tranche-3 section, the faults paragraph, the named-theorem count); pages 2-8 carry the text of the released PDF with page breaks moved by the two added lines of the abstract."
+  "note": "Every page was rendered at 110 DPI for this record and viewed at 80 DPI. Pages 1 and 11-18 carry changed text (the abstract; the tranche-2 findings bullets and closing paragraph; the tranche-4 section, which is section 9, so the faults section is 10 and reproducibility 11; the reproducibility paragraph; the bibliography moved). Pages 2-10 and 12 carry the text of the released PDF with page breaks moved by the added lines."
  },
- "layout_result": "PASS: 15 pages rendered; no clipping, overlap, missing glyph or broken reference on any page.",
- "layout_adjustment": "One paragraph of the tranche-3 section (the Promoted item) was reworded to remove an underfull hbox; the log then carried no overfull, underfull, undefined-reference or missing-character warning.",
+ "layout_result": "PASS: 18 pages rendered; no clipping, overlap, missing glyph or broken reference on any page.",
+ "layout_adjustment": "None was needed: the TeX log carries no overfull, underfull, undefined-reference or missing-character warning.",
  "tex_log_warnings": [],
  "page_png_sha256": {
-  "1": "90e1d736776d6ee9b77aa743f6fdbb94080e7de6b4761761462b51a1a575156e",
-  "2": "070a86320ade9a96963ff56e8289ffac7558883c5984fbaf74590b78cd8f01a5",
-  "3": "d7242fd0823ae03bf91f53cba9a934d9c25bfb64d2c5c87dd5311f40414218cb",
-  "4": "5685748cfc77f50015fca6af70b04751d382da9e0bc0df447a8f8b5a635e2661",
-  "5": "4db3b98802ba4e69cef8cc889eafb19c7652e76424ff8c2b62c688eaa38b8058",
-  "6": "f8dc78ad59f36d1829720ea0bb84e206d1e4ab72927fc8a947c499650d8c9d8b",
-  "7": "7e72cf68aecdce8518db63c6932bd4bfc05f2d95ef4794b416d329e958777155",
-  "8": "10f3708aeffbb01667924aec288f06d410b18c1aaefb3f4a5fdce77b751d8008",
+  "1": "9fd34913267a3bece37776e70feded42db98e689ec5e55be67f18ad5aeacc36d",
+  "2": "0f3389c424a0b5073e395b049bc23470edd11582c5de2be4e8ee112c1c34ca3e",
+  "3": "c0f11217e6eb353e2553c9635c0d8c12f7557a934dc419f017a164d3f1595a55",
+  "4": "34ea868043b46e804dec09cf7702c9c516a4258e8a68a6690afa487e8213b390",
+  "5": "f24e38815760716d4a808f18e9799208c36f0276e1982396691011907d027317",
+  "6": "f462477a004a50d02d6bc3e30bbb89db261ca43b8d1c4f70c96e58d0dc3000cd",
+  "7": "5cd7e44fe1589cf20492cf13e3c383e9d032534777d44ad62b165921ae477c45",
+  "8": "cd94a3e27cebc1726590aa4aace7b8558337c5fc599c10ba33428c716aa1680e",
   "9": "e9f7ba514f2bb777b7721a8fd50a6f95ea9936b457ce6104b4df8fd5b4c0901e",
   "10": "efa3a2cdf888810fe5423c073d941b54086b33f236feed45e88f91138f86bec6",
-  "11": "f7e504253ec7534ad801f706d8f9fded4d2dd53bc7623a3ba749666e7be97969",
-  "12": "e44cb3ac0e0ae5424e0d0ff6e30494e9c83ad2fd2e902462f577725d24ca09cf",
-  "13": "dd0da2e078c25496bc2fdab9060a9c0aac3c2d85bde6c7cd51c142be8d223922",
-  "14": "383d8b84bc7a3211456df5484cfcfc41b3c5328fac3195fa36f638470809f822",
-  "15": "baffdf08a13793632e506fb776c8be816f640d8fbb243cc49ea3895a5e39ff52"
+  "11": "29c4b14aa6301e2f8e5a84e1f4bfeeaae8fd1105481e6273fca19e2d59522b12",
+  "12": "798e96655e601554b3e6eefd1c27d8e8a5318cf76e9e15deeee6dc434068093c",
+  "13": "8957fbefda83a31c13340f41bbc08a688baa3d44481a7797a0cba434a1502ebd",
+  "14": "1a5ead677ff45dfc19289a4f7bff973def631b8dbe975f2c1b5ee64aba102c6e",
+  "15": "7c3b074475aa7bd762152cb89862d90608f4f68239c1eb232cfb798381235727",
+  "16": "6bd25604eeae4e5af27e03642ad03ed6d0e2a6886766786437dc8d55c59a866f",
+  "17": "79e70f6db87f604c8239ea206c0d7cc211e16a33c7d363d4d8a0f9972d978671",
+  "18": "95695c30fa3ae5a89547d451e2191079842d87e7bf073cfbd830a229e9af6783"
  },
- "pdf_sha256_at_inspection": "25d0b43d2121ffc8cada5348b129018e01d500fc2b0eedd6c4a5a0f3382a6f8e",
- "final_pdf_sha256": "25d0b43d2121ffc8cada5348b129018e01d500fc2b0eedd6c4a5a0f3382a6f8e",
+ "pdf_sha256_at_inspection": "2fea70a7c03ad426a5a956a50153ed673c9b55e6bec903613b06dd50f6add875",
+ "final_pdf_sha256": "25476368a03afe4559c70fd8da289ef8addd43c74e7d14fd39251b3b4ff79544",
+ "pdf_built_by": "python3 tools/verify.py on bakkie, 2026-12-22T11:01:13Z, at 02aa374 (the gate of record; REVIEW-criminal-code-tranche4.md). The PDF inspected was built by bash tools/build_paper.sh; its 18 page renders at 110 DPI are byte-identical to this one's.",
  "final_render_identical_to_inspected": true,
- "inspected_utc": "2026-12-19T14:07:13+00:00"
+ "inspected_utc": "2026-12-20T19:31:24+00:00"
 }

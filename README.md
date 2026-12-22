@@ -15,9 +15,9 @@ provisions is not formalized, and no theorem here says what the law requires.
 Using Lean is not the same as formally verifying the law; the exact trust
 boundary is stated in [What is checked](#what-is-checked) below.
 
-The Criminal Code is now being built the same way, Part by Part; Part I
-(ss. 1–45) and Parts II–IV (ss. 46–149) have landed with their definition
-graphs kernel-resolved.
+The Criminal Code is now being built the same way, Part by Part; Parts I to
+VIII.1 (ss. 1–320.4) have landed with their definition graphs
+kernel-resolved.
 
 M3 begins the **Criminal Code** (R.S.C. 1985, c. C-46), built in tranches by Part
 ([PIN-MANIFEST-M3.md](PIN-MANIFEST-M3.md)). Tranche 1 pins the English and French
@@ -56,7 +56,7 @@ with the target status recorded.
 The definition graph grows to 441 term nodes and resolves **3,201 further use
 sites**. Every kernel certificate of the tranche is chunked, and the kernel
 reaches a catalogue node by block arithmetic instead of walking the list.
-The findings are M3-F035–M3-F154 in [FAULTS.md](FAULTS.md): the unresolved
+The findings are M3-F035–M3-F159 in [FAULTS.md](FAULTS.md): the unresolved
 citation, citations of repealed text, bilingual citation and structure
 asymmetries, and the tranche-2 definition-graph catalogue.
 
@@ -75,7 +75,7 @@ consolidation prints only as its repeal marker). In each language 3 edges
 target repealed text; they are kept, with the target status recorded.
 
 The definition graph grows to 565 term nodes and resolves **1,933 further use
-sites**. The findings are M3-F159–M3-F234 in [FAULTS.md](FAULTS.md): the
+sites**. The findings are M3-F160–M3-F235 in [FAULTS.md](FAULTS.md): the
 unresolved citations, citations of repealed text, bilingual citation and
 structure asymmetries, and the tranche-3 definition-graph catalogue.
 
@@ -84,7 +84,45 @@ and rebuilt with it: `Tranche2/References.lean` (2,038 internal and 616 forward
 edges: the citation grammar now reads historical glosses, list connectors and
 instruments introduced by a parent unit) and `Tranche2/Definitions.lean`
 (134 new term nodes: the definition index now reads “have the same meanings
-as”). The tranche-2 findings are then M3-F035–M3-F158.
+as”). The tranche-2 findings are then M3-F035–M3-F159 and the tranche-3
+findings M3-F160–M3-F235.
+
+Tranche 4's scope rule corrects the stated scope of one term node in each of
+tranches 2 and 3, whose `Definitions.lean` modules are regenerated and
+rebuilt with it: the definition index no longer reads the citations of an
+opening exception clause as a definition's scope, and reads the purpose clause
+that follows the definiendum. The term node of subsection 136(2) states the
+scope of section 136 and that of subsection 153.1(2) the scope of section
+153.1. With them tranche 2 has 445 term nodes, 3,206 use sites, 356 ungoverned
+uses, 13 ambiguous uses (the two of “counsel” and eleven of “evidence” in
+section 136), 29 self-uses and 5 defined-but-unused term nodes, and tranche 3
+has 507 ungoverned uses. No term node was added or removed.
+
+Tranche 4 adds **Parts VIII and VIII.1 (ss. 214–320.4)** as **1,618 English
+and 1,616 French provision nodes**, a layer over the joined catalogue of
+**10,085 nodes**. Pairing gives 1,613 pairs; 5 keys are English-only and 3
+French-only (the three repealed definitions of section 214 — aircraft, operate
+and vessel — which the two versions key differently, and continued text that
+the French prints run-in).
+
+Its citation layer classifies 699 English and 681 French occurrences: 2,237
+internal edges, built as `ResolvedReference`s over the joined catalogue; 354
+of the forward edges of tranches 1 to 3 (124, 46 and 184), now resolved; 152
+typed forward edges into tranches 5–11; 2 external (section 2 of the
+*Accessible Canada Act*); and **two unresolved** citations, one per language
+(paragraph 286.1(3)(b) cites subsection 212(4), which the consolidation prints
+only as its repeal marker). In each language 5 edges target repealed text;
+they are kept, with the target status recorded.
+
+The definition graph grows to 690 term nodes and resolves **3,328 further use
+sites**. Subsection 273.1(1) gives “consent” for the purposes of sections 271,
+272 and 273, where the word does not occur: with the scope rule its term node
+states that scope and governs no use. The findings are M3-F236–M3-F308 in
+[FAULTS.md](FAULTS.md): the unresolved citation, citations of repealed text,
+22 sections whose versions cite different targets, bilingual structure
+asymmetries, two homonyms (“counsel” and “guardian”), three uses followed by a
+pointer to a unit that defines the term nowhere, and the tranche-4
+definition-graph catalogue.
 
 M2e closes the last pending schedule row. The Manitoba Act, 1870 (row 2) was
 held back by one link: the pre-repeal wording of RSC 1927 c. 124 ss. 19–20,

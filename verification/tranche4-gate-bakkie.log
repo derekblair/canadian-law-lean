@@ -1,0 +1,1110 @@
+# The library-wide gate at 02aa374 (draft PR #11, M3 tranche 4) on bakkie, 2026-12-22: the run accepted as the gate of record, how the
+# gate lane checked it, and why that lane could not run the gate itself. Read with REVIEW-criminal-code-tranche4.md, "The gate of record".
+#
+# The run (section A): python3 tools/verify.py, unmodified, started by the coordinator over SSH at 02:31:18 PST in this worktree, eight
+# seconds after a checkout of 02aa374, outside any lane: no memory bound, no task bound, Lake's default parallelism. It wrote
+# verification/result.json at 03:01:14 PST and printed it, the last two statements of the gate's main().
+# ITS EXIT STATUS WAS NOT RECORDED. Exit 0 is inferred from that ending: every failed step raises SystemExit before result.json is written.
+#
+# Checked by the gate lane (dispatcher task 58766999c40a497fb0f544dac41928b5), which did not start the run: its outputs against the review's
+# expected values and against three independent audits, name by name; its build products against the sources at this head; its axiom audit,
+# run again, byte-identical; the forbidden-construct scan; the PDF (sections B and C). NOT repeated by the lane: the clean build.
+#
+# Why not (sections D to F): the lane is capped at 12 GiB (throttled at 9 GiB) and 256 tasks. CriminalCode.Uniqueness and JoinedUniqueness
+# abort at the task cap; JoinedCorpus needs at least 25,500 MiB and had not finished after 3,950 s, against 147 s in the accepted run.
+# No gate run was attempted in the lane.
+#
+# Times are PST (UTC-8) unless marked Z. Memory is in MiB. Probes compile one module with `lake env lean` and write no build product.
+
+======================================================================================================================
+A. The gate of record: the coordinator's run, 2026-12-22 02:31:18-03:01:14 PST (not started by the gate lane)
+======================================================================================================================
+
+--- how it was started, from this machine's journal
+From the systemd journal of this machine; commands quoted, connection details left out.
+The coordinator's SSH sessions:
+2026-12-22T02:31:10-08:00  cd ~/projects/canadian-law-lean/worktrees/criminal-code-gate && git fetch -q origin && git checkout -q 02aa374 && git rev-parse --short HEAD; git status --porcelain | head -3
+2026-12-22T02:31:18-08:00  export PATH=$HOME/.elan/bin:$PATH; cd ~/projects/canadian-law-lean/worktrees/criminal-code-gate && nohup python3 tools/verify.py > /tmp/cc-t4-gate.log 2>&1 & echo started; sleep 40; tail -3 /tmp/cc-t4-gate.log
+So: the gate as it is at 02aa374, checked out eight seconds earlier, with no memory bound, no task bound and
+Lake's default parallelism (16 CPUs). Its exit status was not recorded. result.json is written, and the JSON at the end
+of its stdout printed, by the last two statements of the gate's main(), after every check.
+The tranche-3 gate (734fcbd) was started the same way, not in a lane:
+2026-12-20T04:56:20-08:00  export PATH=$HOME/.elan/bin:$PATH; cd ~/projects/canadian-law-lean/worktrees/criminal-code-gate && nohup python3 tools/verify.py > /tmp/cc-t3-gate.log 2>&1 & echo started; sleep 45; tail -3 /tmp/cc-t3-gate.log
+When the gate lane started (04:39:27) that run's six changed files, and no others, were in the worktree, uncommitted. The lane copied
+them, with its build products, to .work/gate4/coordinator-run-0231/ (gitignored) and restored the tree to 02aa374.
+
+--- its stdout, verbatim
+Running clean lake build...
+✔ [2/100] Built CanadianLaw.UniquenessSupport (305ms)
+✔ [3/100] Built CanadianLaw.Provision (462ms)
+✔ [4/100] Built CanadianLaw.CanadaAct1982 (274ms)
+✔ [5/100] Built CanadianLaw.Reference (634ms)
+✔ [6/100] Built CanadianLaw.Semantics (1.5s)
+✔ [7/100] Built CanadianLaw.CriminalCode.Support (687ms)
+✔ [8/100] Built CanadianLaw.Constitution1867 (1.4s)
+✔ [9/100] Built CanadianLaw.Constitution1982 (1.5s)
+✔ [10/100] Built CanadianLaw.CriminalCode.DefinitionGraph (616ms)
+✔ [11/100] Built CanadianLaw.CriminalCode.Tranche2.Support (501ms)
+✔ [12/100] Built CanadianLaw.CriminalCode.Tranche3.Support (302ms)
+✔ [13/100] Built CanadianLaw.CriminalCode.Tranche4.Support (309ms)
+✔ [14/100] Built CanadianLaw.Corpus (2.8s)
+✔ [15/100] Built CanadianLaw.CriminalCode.Data (4.4s)
+✔ [16/100] Built CanadianLaw.Charter (534ms)
+✔ [17/100] Built CanadianLaw.ScheduledData (5.8s)
+✔ [18/100] Built CanadianLaw.CriminalCode.Tranche3.Data (11s)
+✔ [19/100] Built CanadianLaw.SemanticBridge (9.9s)
+✔ [20/100] Built CanadianLaw.Uniqueness (14s)
+✔ [21/100] Built CanadianLaw.CriminalCode.Tranche4.Data (21s)
+✔ [22/100] Built CanadianLaw.CriminalCode.Tranche2.Data (22s)
+✔ [23/100] Built CanadianLaw.ReferenceData.Chunk00 (36s)
+✔ [24/100] Built CanadianLaw.ReferenceData.Chunk01 (37s)
+✔ [25/100] Built CanadianLaw.CriminalCode.Corpus (40s)
+✔ [26/100] Built CanadianLaw.ReferenceData.Chunk02 (45s)
+✔ [27/100] Built CanadianLaw.CriminalCode.Parents (13s)
+✔ [28/100] Built CanadianLaw.ReferenceData.Chunk07 (56s)
+✔ [29/100] Built CanadianLaw.ReferenceData.Chunk04 (58s)
+✔ [30/100] Built CanadianLaw.ReferenceData.Chunk03 (64s)
+✔ [31/100] Built CanadianLaw.CriminalCode.Uniqueness (26s)
+✔ [32/100] Built CanadianLaw.CriminalCode.Census (27s)
+✔ [33/100] Built CanadianLaw.ReferenceData.Chunk05 (87s)
+✔ [34/100] Built CanadianLaw.ReferenceData.Chunk06 (99s)
+✔ [35/100] Built CanadianLaw.References (1.1s)
+✔ [36/100] Built CanadianLaw.CriminalCode.Bilingual (106s)
+✔ [37/100] Built CanadianLaw.Correspondence (47s)
+✔ [38/100] Built CanadianLaw.JoinedCorpus (147s)
+✔ [39/100] Built CanadianLaw.CriminalCode.References (99s)
+✔ [40/100] Built CanadianLaw.ScheduledSemantics (31s)
+✔ [41/100] Built CanadianLaw.JoinedUniqueness (63s)
+✔ [42/100] Built CanadianLaw.ScheduledParents (65s)
+✔ [43/100] Built CanadianLaw.CriminalCode.Definitions (154s)
+✔ [44/100] Built CanadianLaw.ScheduleInventory (108s)
+✔ [45/100] Built CanadianLaw.CriminalCode.Tranche2.Corpus (241s)
+✔ [46/100] Built CanadianLaw.JoinedReferenceData.Chunk19 (183s)
+✔ [47/100] Built CanadianLaw.JoinedReferenceData.Chunk20 (266s)
+✔ [48/100] Built CanadianLaw.JoinedReferenceData.Chunk26 (267s)
+✔ [49/100] Built CanadianLaw.JoinedReferenceData.Chunk18 (376s)
+✔ [50/100] Built CanadianLaw.JoinedReferenceData.Chunk11 (251s)
+✔ [51/100] Built CanadianLaw.JoinedReferenceData.Chunk12 (277s)
+✔ [52/100] Built CanadianLaw.JoinedReferenceData.Chunk22 (433s)
+✔ [53/100] Built CanadianLaw.JoinedReferenceData.Chunk04 (74s)
+✔ [54/100] Built CanadianLaw.JoinedReferenceData.Chunk13 (444s)
+✔ [55/100] Built CanadianLaw.JoinedReferenceData.Chunk05 (135s)
+✔ [56/100] Built CanadianLaw.JoinedReferenceData.Chunk16 (496s)
+✔ [57/100] Built CanadianLaw.JoinedReferenceData.Chunk06 (164s)
+✔ [58/100] Built CanadianLaw.JoinedReferenceData.Chunk10 (382s)
+✔ [59/100] Built CanadianLaw.JoinedReferenceData.Chunk07 (205s)
+✔ [60/100] Built CanadianLaw.JoinedReferenceData.Chunk02 (75s)
+✔ [61/100] Built CanadianLaw.JoinedReferenceData.Chunk01 (72s)
+✔ [62/100] Built CanadianLaw.JoinedReferenceData.Chunk14 (538s)
+✔ [63/100] Built CanadianLaw.CriminalCode.Tranche2.Census (9.7s)
+✔ [64/100] Built CanadianLaw.JoinedReferenceData.Chunk00 (77s)
+✔ [65/100] Built CanadianLaw.JoinedReferenceData.Chunk03 (99s)
+✔ [66/100] Built CanadianLaw.JoinedReferenceData.Chunk15 (569s)
+✔ [67/100] Built CanadianLaw.JoinedReferenceData.Chunk25 (647s)
+✔ [68/100] Built CanadianLaw.CriminalCode.Tranche2.References (102s)
+✔ [69/100] Built CanadianLaw.JoinedReferenceData.Chunk09 (442s)
+✔ [70/100] Built CanadianLaw.CriminalCode.Tranche3.Corpus (168s)
+✔ [71/100] Built CanadianLaw.CriminalCode.Tranche3.Census (8.2s)
+✔ [72/100] Built CanadianLaw.CriminalCode.Tranche2.Uniqueness (139s)
+✔ [73/100] Built CanadianLaw.JoinedReferenceData.Chunk23 (741s)
+✔ [74/100] Built CanadianLaw.JoinedReferenceData.Chunk21 (787s)
+✔ [75/100] Built CanadianLaw.CriminalCode.Tranche3.References (62s)
+✔ [76/100] Built CanadianLaw.CriminalCode.Tranche2.Parents (209s)
+✔ [77/100] Built CanadianLaw.JoinedReferenceData.Chunk24 (794s)
+✔ [78/100] Built CanadianLaw.JoinedReferenceData.Chunk08 (530s)
+✔ [79/100] Built CanadianLaw.JoinedReferenceData.Chunk17 (795s)
+✔ [80/100] Built CanadianLaw.JoinedReferences (1.9s)
+✔ [81/100] Built CanadianLaw.CriminalCode.Tranche3.Uniqueness (110s)
+✔ [82/100] Built CanadianLaw.CriminalCode.Tranche2.Definitions (304s)
+✔ [83/100] Built CanadianLaw.CriminalCode.Tranche3.Bilingual (190s)
+✔ [84/100] Built CanadianLaw.CriminalCode.Tranche4.Corpus (203s)
+✔ [85/100] Built CanadianLaw.CriminalCode.Tranche4.Census (6.4s)
+✔ [86/100] Built CanadianLaw.CriminalCode.Tranche4.References (63s)
+✔ [87/100] Built CanadianLaw.CriminalCode.Tranche2.Bilingual (446s)
+✔ [88/100] Built CanadianLaw.CriminalCode.Tranche2 (392ms)
+✔ [89/100] Built CanadianLaw.CriminalCode.Tranche4.Uniqueness (122s)
+✔ [90/100] Built CanadianLaw.CriminalCode.Tranche3.Parents (285s)
+✔ [91/100] Built CanadianLaw.CriminalCode.Tranche3.Definitions (205s)
+✔ [92/100] Built CanadianLaw.CriminalCode.Tranche3 (239ms)
+✔ [93/100] Built CanadianLaw.CriminalCode.Tranche4.Bilingual (257s)
+✔ [94/100] Built CanadianLaw.CriminalCode.Tranche4.Definitions (341s)
+✔ [95/100] Built CanadianLaw.CriminalCode.Tranche4.Parents (502s)
+✔ [96/100] Built CanadianLaw.CriminalCode.Tranche4 (220ms)
+✔ [97/100] Built CanadianLaw.CriminalCode (262ms)
+ℹ [98/100] Built CanadianLaw.Audit (2.8s)
+✔ [99/100] Built CanadianLaw (273ms)
+Build completed successfully (100 jobs).
+{
+  "verified_utc": "2026-12-22T11:01:14.130981+00:00",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "clean_build_exit_code": 0,
+  "forbidden_proof_count": 0,
+  "named_theorems": 11555,
+  "axiom_audit": "PASS: all dependencies are permitted standard axioms",
+  "provision_instances": 889,
+  "section_instances": 293,
+  "unique_sections": 224,
+  "internal_occurrences": 358,
+  "resolved_reference_edges": 485,
+  "external_occurrences": 277,
+  "fault_catalogue_entries": 370,
+  "m2_inventory": {
+    "schedule_rows": 30,
+    "m1_schedule_documents": 1,
+    "additional_closed_documents": 29,
+    "pending_documents": 0,
+    "included_document_identities": 32,
+    "m2_nodes": 1744,
+    "joined_nodes": 2633
+  },
+  "m2_provision_instances": 1744,
+  "joined_provision_instances": 2633,
+  "joined_references": {
+    "m1_edges": 485,
+    "promoted_m1_occurrences": 192,
+    "new_occurrences": 616,
+    "new_edges": 1038,
+    "joined_occurrences": 1166,
+    "joined_edges": 1715,
+    "external_occurrences": 355,
+    "pending_document_mentions": 0,
+    "target_statuses": {
+      "inForce": 1622,
+      "spent": 37,
+      "repealed": 56
+    }
+  },
+  "completeness_theorem": "CanadianLaw.ScheduledCoverage.section52_ab_full_document_coverage",
+  "coverage_scope": "M1 plus 29 source-closed additions; 0 pending documents explicitly excluded",
+  "m3_tranche1": {
+    "nodes": {
+      "en": 708,
+      "fr": 681
+    },
+    "references": {
+      "occurrences": {
+        "en": 307,
+        "fr": 306
+      },
+      "internal": {
+        "en": 223,
+        "fr": 223
+      },
+      "forward": {
+        "en": 220,
+        "fr": 220
+      },
+      "external": {
+        "en": 64,
+        "fr": 63
+      },
+      "unresolved": {},
+      "repealed_targets": {
+        "en": 1,
+        "fr": 1
+      },
+      "forward_by_tranche": {
+        "en": {
+          "2": 77,
+          "3": 13,
+          "4": 62,
+          "5": 34,
+          "7": 6,
+          "8": 5,
+          "9": 2,
+          "10": 11,
+          "11": 10
+        },
+        "fr": {
+          "2": 77,
+          "3": 13,
+          "4": 62,
+          "5": 34,
+          "7": 6,
+          "8": 5,
+          "9": 2,
+          "10": 11,
+          "11": 10
+        }
+      },
+      "forward_by_kind": {
+        "en": {
+          "form": 5,
+          "paragraph": 19,
+          "part": 3,
+          "section": 173,
+          "subsection": 20
+        },
+        "fr": {
+          "form": 5,
+          "paragraph": 19,
+          "part": 3,
+          "section": 173,
+          "subsection": 20
+        }
+      }
+    },
+    "definition_graph": {
+      "index_sites": {
+        "en": 523,
+        "fr": 518
+      },
+      "unscoped_index_sites": {
+        "en": 2,
+        "fr": 3
+      },
+      "term_nodes": {
+        "en-tranche-1": 127,
+        "en-tranche-2": 20,
+        "en-tranche-5": 2,
+        "en-tranche-7": 1,
+        "en-tranche-8": 1,
+        "fr-tranche-1": 136,
+        "fr-tranche-2": 20,
+        "fr-tranche-5": 2,
+        "fr-tranche-7": 1,
+        "fr-tranche-8": 1
+      },
+      "uses": 831,
+      "modes": {
+        "external": 1,
+        "mention": 12,
+        "pointer": 4,
+        "scope": 814
+      },
+      "elsewhere": 637
+    },
+    "definition_findings": {
+      "defined_but_unused": 42,
+      "used_but_undefined": 72,
+      "ungoverned_uses": 16,
+      "conditional_uses": 5,
+      "unmatched_pointers": 0,
+      "ambiguous_uses": 3,
+      "self_uses": 36,
+      "double_act_wide": 3,
+      "incorporations": 8,
+      "bilingual_term_counts": 9
+    },
+    "fault_catalogue_entries": 34
+  },
+  "m3_tranches": {
+    "tranche2": {
+      "nodes": {
+        "en": 1640,
+        "fr": 1549
+      },
+      "joined_nodes": 4578,
+      "references": {
+        "occurrences": {
+          "en": 866,
+          "fr": 810
+        },
+        "internal": {
+          "en": 1050,
+          "fr": 988
+        },
+        "forward": {
+          "en": 308,
+          "fr": 308
+        },
+        "external": {
+          "en": 88,
+          "fr": 87
+        },
+        "unresolved": {
+          "fr": 1
+        },
+        "repealed_targets": {
+          "en": 21,
+          "fr": 21
+        },
+        "forward_by_tranche": {
+          "en": {
+            "4": 23,
+            "5": 32,
+            "6": 4,
+            "7": 11,
+            "9": 61,
+            "10": 5,
+            "11": 172
+          },
+          "fr": {
+            "4": 23,
+            "5": 32,
+            "6": 4,
+            "7": 11,
+            "9": 61,
+            "10": 5,
+            "11": 172
+          }
+        },
+        "forward_by_kind": {
+          "en": {
+            "definition": 1,
+            "paragraph": 1,
+            "part": 9,
+            "section": 271,
+            "subsection": 26
+          },
+          "fr": {
+            "definition": 1,
+            "paragraph": 1,
+            "part": 9,
+            "section": 271,
+            "subsection": 26
+          }
+        },
+        "internal_by_tranche": {
+          "en": {
+            "1": 11,
+            "2": 1039
+          },
+          "fr": {
+            "1": 11,
+            "2": 977
+          }
+        },
+        "promoted": {
+          "en": 77,
+          "fr": 77
+        }
+      },
+      "definition_graph": {
+        "term_nodes": {
+          "en-tranche-2": 62,
+          "en-tranche-4": 2,
+          "en-tranche-5": 5,
+          "fr-tranche-2": 58,
+          "fr-tranche-4": 2,
+          "fr-tranche-5": 5
+        },
+        "uses": 3206,
+        "modes": {
+          "external": 2,
+          "mention": 6,
+          "pointer": 3,
+          "scope": 3195
+        },
+        "elsewhere": 1298
+      },
+      "definition_findings": {
+        "defined_but_unused": 5,
+        "used_but_undefined": 56,
+        "ungoverned_uses": 356,
+        "conditional_uses": 43,
+        "unmatched_pointers": 0,
+        "ambiguous_uses": 13,
+        "self_uses": 29,
+        "double_act_wide": 0,
+        "incorporations": 10,
+        "bilingual_term_counts": 8
+      },
+      "fault_catalogue_entries": 125
+    },
+    "tranche3": {
+      "nodes": {
+        "en": 1138,
+        "fr": 1135
+      },
+      "joined_nodes": 6851,
+      "references": {
+        "occurrences": {
+          "en": 641,
+          "fr": 636
+        },
+        "internal": {
+          "en": 651,
+          "fr": 639
+        },
+        "forward": {
+          "en": 248,
+          "fr": 252
+        },
+        "external": {
+          "en": 64,
+          "fr": 64
+        },
+        "unresolved": {
+          "en": 4,
+          "fr": 4
+        },
+        "repealed_targets": {
+          "en": 3,
+          "fr": 3
+        },
+        "forward_by_tranche": {
+          "en": {
+            "4": 90,
+            "5": 78,
+            "6": 35,
+            "7": 7,
+            "9": 31,
+            "10": 7
+          },
+          "fr": {
+            "4": 94,
+            "5": 78,
+            "6": 35,
+            "7": 7,
+            "9": 31,
+            "10": 7
+          }
+        },
+        "forward_by_kind": {
+          "en": {
+            "part": 3,
+            "section": 204,
+            "subsection": 41
+          },
+          "fr": {
+            "part": 3,
+            "section": 208,
+            "subsection": 41
+          }
+        },
+        "internal_by_tranche": {
+          "en": {
+            "1": 2,
+            "2": 71,
+            "3": 578
+          },
+          "fr": {
+            "1": 2,
+            "2": 71,
+            "3": 566
+          }
+        },
+        "promoted": {
+          "en": 13,
+          "fr": 13
+        }
+      },
+      "definition_graph": {
+        "term_nodes": {
+          "en-tranche-3": 59,
+          "en-tranche-7": 1,
+          "fr-tranche-3": 59,
+          "fr-tranche-7": 1
+        },
+        "uses": 1933,
+        "modes": {
+          "mention": 3,
+          "pointer": 17,
+          "scope": 1913
+        },
+        "elsewhere": 468
+      },
+      "definition_findings": {
+        "defined_but_unused": 8,
+        "used_but_undefined": 56,
+        "ungoverned_uses": 507,
+        "conditional_uses": 12,
+        "unmatched_pointers": 0,
+        "ambiguous_uses": 3,
+        "self_uses": 40,
+        "double_act_wide": 0,
+        "incorporations": 2,
+        "bilingual_term_counts": 10
+      },
+      "fault_catalogue_entries": 76
+    },
+    "tranche4": {
+      "nodes": {
+        "en": 1618,
+        "fr": 1616
+      },
+      "joined_nodes": 10085,
+      "references": {
+        "occurrences": {
+          "en": 699,
+          "fr": 681
+        },
+        "internal": {
+          "en": 1129,
+          "fr": 1108
+        },
+        "forward": {
+          "en": 76,
+          "fr": 76
+        },
+        "external": {
+          "en": 1,
+          "fr": 1
+        },
+        "unresolved": {
+          "en": 1,
+          "fr": 1
+        },
+        "repealed_targets": {
+          "en": 5,
+          "fr": 5
+        },
+        "forward_by_tranche": {
+          "en": {
+            "5": 21,
+            "9": 44,
+            "10": 3,
+            "11": 8
+          },
+          "fr": {
+            "5": 21,
+            "9": 44,
+            "10": 3,
+            "11": 8
+          }
+        },
+        "forward_by_kind": {
+          "en": {
+            "form": 4,
+            "part": 3,
+            "section": 64,
+            "subsection": 5
+          },
+          "fr": {
+            "form": 4,
+            "part": 3,
+            "section": 64,
+            "subsection": 5
+          }
+        },
+        "internal_by_tranche": {
+          "en": {
+            "1": 1,
+            "2": 16,
+            "3": 100,
+            "4": 1012
+          },
+          "fr": {
+            "1": 1,
+            "2": 16,
+            "3": 100,
+            "4": 991
+          }
+        },
+        "promoted": {
+          "en": 175,
+          "fr": 179
+        }
+      },
+      "definition_graph": {
+        "term_nodes": {
+          "en-tranche-4": 62,
+          "en-tranche-5": 1,
+          "fr-tranche-4": 61,
+          "fr-tranche-5": 1
+        },
+        "uses": 3328,
+        "modes": {
+          "pointer": 12,
+          "scope": 3316
+        },
+        "elsewhere": 574
+      },
+      "definition_findings": {
+        "defined_but_unused": 2,
+        "used_but_undefined": 31,
+        "ungoverned_uses": 1142,
+        "conditional_uses": 0,
+        "unmatched_pointers": 3,
+        "ambiguous_uses": 17,
+        "self_uses": 6,
+        "double_act_wide": 0,
+        "incorporations": 7,
+        "bilingual_term_counts": 7
+      },
+      "fault_catalogue_entries": 73
+    }
+  },
+  "pdf_sha256": "25476368a03afe4559c70fd8da289ef8addd43c74e7d14fd39251b3b4ff79544",
+  "reproducibility": "PASS"
+}
+
+--- SHA-256 of what it wrote; the first seven are committed with this file (clean.log is empty, as before)
+0135a818fa447d3a0c8f0bbf5d4c93ea477258ce33fc9172ff6695bf1a21d06c  verification/result.json
+f3935320f00e326716812476646896347e42ed0c0bfedcc1edcecb01adc5004c  verification/axioms.log
+b36a7520fae40160b9a79388066aa22d90b09a37e040c962482b7871802bf211  verification/build.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  verification/clean.log
+c2eba59d34befb9fb521e1c282f334ea633aefcc94ee4dbdf326f5a72a881593  verification/paper-build.log
+6e8c56cb6a81b75ea4154f2ee3c9a293f5be7683e3259b5a5b5b05d5ce2e6ab0  verification/pdfinfo.log
+25476368a03afe4559c70fd8da289ef8addd43c74e7d14fd39251b3b4ff79544  paper/preprint.pdf
+806e9e6d4e5eedbec9c66242b96a2d9d8b9b33571b37a4b4f6f72b6c5789c1b9  cc-t4-gate.log
+
+
+======================================================================================================================
+B. The checks of that run, made in the gate lane
+======================================================================================================================
+
+--- check_result.py: its outputs against the review's expected values and three independent audits
+--- the values the review expects
+ok    clean_build_exit_code: 0
+ok    forbidden_proof_count: 0
+ok    named_theorems: 11555
+ok    fault_catalogue_entries: 370
+ok    axiom_audit: "PASS: all dependencies are permitted standard axioms"
+ok    reproducibility: "PASS"
+ok    m3_tranches/tranche4/joined_nodes: 10085
+ok    m3_tranches/tranche4/nodes: {"en": 1618, "fr": 1616}
+ok    m3_tranches/tranche4/references/occurrences: {"en": 699, "fr": 681}
+ok    m3_tranches/tranche4/references/internal: {"en": 1129, "fr": 1108}
+ok    m3_tranches/tranche4/references/forward: {"en": 76, "fr": 76}
+ok    m3_tranches/tranche4/references/external: {"en": 1, "fr": 1}
+ok    m3_tranches/tranche4/references/unresolved: {"en": 1, "fr": 1}
+ok    m3_tranches/tranche4/references/repealed_targets: {"en": 5, "fr": 5}
+ok    m3_tranches/tranche4/references/promoted: {"en": 175, "fr": 179}
+ok    m3_tranches/tranche4/definition_graph/uses: 3328
+ok    m3_tranches/tranche4/definition_graph/modes: {"pointer": 12, "scope": 3316}
+ok    m3_tranches/tranche4/definition_graph/term_nodes: {"en-tranche-4": 62, "en-tranche-5": 1, "fr-tranche-4": 61, "fr-tranche-5": 1}
+ok    m3_tranches/tranche4/definition_graph/elsewhere: 574
+ok    m3_tranches/tranche4/fault_catalogue_entries: 73
+ok    m3_tranches/tranche4/definition_findings/ungoverned_uses: 1142
+ok    m3_tranches/tranche4/definition_findings/ambiguous_uses: 17
+ok    m3_tranches/tranche4/definition_findings/self_uses: 6
+ok    m3_tranches/tranche4/definition_findings/defined_but_unused: 2
+ok    m3_tranches/tranche4/definition_findings/used_but_undefined: 31
+ok    m3_tranches/tranche4/definition_findings/unmatched_pointers: 3
+ok    m3_tranches/tranche4/definition_findings/conditional_uses: 0
+ok    m3_tranches/tranche2/definition_findings/ambiguous_uses: 13
+ok    m3_tranches/tranche2/definition_findings/self_uses: 29
+ok    m3_tranches/tranche2/definition_findings/defined_but_unused: 5
+ok    m3_tranches/tranche2/fault_catalogue_entries: 125
+ok    m3_tranches/tranche3/definition_findings/ungoverned_uses: 507
+ok    lean_version: Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+--- every other key is as the tranche-3 gate reported it
+ok    keys that moved are exactly those the review lists: 69 moved, unlisted: []
+--- axioms
+ok    audit covers exactly theorems.json: 11555 audited, 11555 named
+ok    standard axioms only: 0 outside ['Classical.choice', 'Quot.sound', 'propext']
+ok    result.json axiom_dependencies equals axioms.log
+ok    no sorryAx, ofReduceBool or trustCompiler in the audit or the build
+      distribution: {"(none)": 5026, "Classical.choice, Quot.sound, propext": 2379, "Quot.sound, propext": 1058, "propext": 3092}
+ok    same axioms, name by name, as the tranche-3 gate (734fcbd): 7185 of 7185 shared, 0 differ
+ok    same axioms, name by name, as the crossed review's own build: 11082 of 11082 shared, 0 differ
+ok    same axioms, name by name, as the author's audit: 10856 of 10856 shared, 0 differ
+--- build
+ok    every module of the library was built in this run: 98 built, 98 in the tree
+ok    build completed, no error, no sorry, no replayed module
+ok    clean.log is empty
+--- paper
+ok    pdf_sha256 is that of the PDF: 25476368a03afe4559c70fd8da289ef8addd43c74e7d14fd39251b3b4ff79544
+
+ALL CHECKS HOLD for .work/gate4/coordinator-run-0231
+
+--- its build products against the sources at this head, and its axiom audit run again
+$ lake build --no-build   (2026-12-22T05:56:07-0800, head 02aa374, tree [])
+All targets up-to-date (100 jobs).
+$ lake env lean CanadianLaw/Audit.lean   (the gate's own audit command, on the build products of the 02:31 run)
+exit=0 after 3 s
+its output is byte-identical to the 02:31 run's axioms.log (1104357 bytes, sha256 f3935320f00e3267...)
+
+--- the forbidden-construct scan at this head
+forbidden-construct scan at 02aa374: 98 Lean files, 5 patterns, 0 hits 
+files containing the word sorry anywhere, comments and strings included: 0 
+
+
+======================================================================================================================
+C. The PDF it built against the committed one (2fea70a7..., inspected page by page by the author)
+======================================================================================================================
+
+--- pdf_compare.py, then the page renders
+bytes 99331 99327 | objects 37 37 | same object numbers True
+object 12 differs (len 24132 / 24132) at 16729: b"hyperref)/Producer(xdvipdfmx \\(0.1\\))/CreationDate(D:20261220193014-00'00')>>\n<</OpenAction[3 0 R/Fit]/PageMode/UseOutli" | b"hyperref)/Producer(xdvipdfmx \\(0.1\\))/CreationDate(D:20261222110113-00'00')>>\n<</OpenAction[3 0 R/Fit]/PageMode/UseOutli"
+object 245 differs (len 1639 / 1639) at 17: b'<</Type/XRef/ID[<e5e27abcb6ed4475a0bbfce63a408fef><e5e27abcb6ed4475a0bbfce63a' | b'<</Type/XRef/ID[<a1b0dcf88be396007315a5e29282588a><a1b0dcf88be396007315a5e292'
+extracted text identical: True 883 lines
+pages rendered at 110 DPI (pdftoppm version 26.11.0): gate-built 18, committed 18, recorded in pdf-review.json 18
+gate-built renders identical to the committed PDF's renders: True
+gate-built renders identical to the renders recorded at inspection (page_png_sha256): True 
+
+
+======================================================================================================================
+D. The gate lane
+======================================================================================================================
+
+--- its limits and resident tasks (lean is a probe of section F)
+recorded 2026-12-22T04:57:57-0800 on bakkie: the lane's cgroup and its resident tasks (threads count against pids.max)
+scope: fh-lane-58766999c40a497fb0f544dac41928b5.scope
+memory.max: 12884901888
+memory.high: 9663676416
+memory.swap.max: max
+memory.oom.group: 1
+pids.max: 256
+pids.current: 106
+pids.peak: 256
+pids.events: max 6 
+host: 16 CPUs, MemTotal 63789 MiB, available 40721 MiB SwapTotal 71987 MiB, free 55370 MiB
+tasks  process
+   41  /usr/lib/claude-code/claude --model claude-opus-5-6 --effort max --permission-mode acceptEdits
+   15  lean CanadianLaw/JoinedCorpus.lean 
+   11  npm exec @upstash/context7-mcp             
+   11  npm exec @coding-solo/godot-mcp             
+   11  node .cache/fh-sandbox/canadian-law-lean/npm/_npx/eea2bd7412d4593b/node_modules/.bin/context7-mcp 
+    7  node .cache/fh-sandbox/canadian-law-lean/npm/_npx/6e568f649a25892d/node_modules/.bin/godot-mcp 
+    1  /usr/bin/python3 -I .local/share/fleet-harness-tools/releases/e1f4c1da033da407b4d4c7d25804e8592acb1839/tools/d
+    1  /usr/bin/bash -c { case "${BASH_VERSINFO-}" in '2'|'3') \builtin printf '%s\n' '__CLAUDE_CODE_DID_NOT_RUN_BASH
+    1  /usr/bin/bash -c { case "${BASH_VERSINFO-}" in '2'|'3') \builtin printf '%s\n' '__CLAUDE_CODE_DID_NOT_RUN_BASH
+    1  /usr/bin/bash -c { case "${BASH_VERSINFO-}" in '2'|'3') \builtin printf '%s\n' '__CLAUDE_CODE_DID_NOT_RUN_BASH
+
+--- the paper step in the lane's environment
+The gate's last Lean-free step, bash tools/build_paper.sh, in a scratch copy of paper/ (fontconfig warnings left out):
+
+$ bash tools/build_paper.sh     (environment as the lane gives it: XDG_CACHE_HOME redirected to an empty per-project cache)
+Using /home/derekblair/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/tectonic
+note: using only cached resource files
+note: generating format "latex"
+error: failed to open input file "tectonic-format-latex.tex"
+exit=1
+
+$ TECTONIC_CACHE_DIR=~/.cache/tectonic bash tools/build_paper.sh     (the cache every earlier gate on this machine used)
+Using /home/derekblair/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/tectonic
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "preprint.out" changed ...
+note: Running xdvipdfmx ...
+note: Writing `<scratch>/papertest/paper/preprint.pdf` (96.9990234375 KiB)
+note: Writing `<scratch>/papertest/paper/preprint.log` (15.1162109375 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+exit=0
+
+
+======================================================================================================================
+E. The task cap: single modules in the lane, against the accepted run's build products (probes, NOT the gate)
+======================================================================================================================
+
+--- CanadianLaw.CriminalCode.Uniqueness (samples one in five)
+2026-12-22T04:44:51-0800 probe CanadianLaw/CriminalCode/Uniqueness.lean: lane tasks before 85 (this probe included), pids.max 256, memory.high 9216 MiB, memory.max 12288 MiB
+       0s anon=0 swap=0 lane=1233 lane_swap=0 high_ev=0 threads=0 host_avail=50140 host_swapfree=63675
+      10s anon=404 swap=0 lane=1667 lane_swap=0 high_ev=0 threads=166 host_avail=49794 host_swapfree=63675
+      20s anon=404 swap=0 lane=1509 lane_swap=0 high_ev=0 threads=166 host_avail=50232 host_swapfree=63675
+      30s anon=404 swap=0 lane=1510 lane_swap=0 high_ev=0 threads=166 host_avail=50178 host_swapfree=63675
+  result: exit=134 wall=38.8s killed_by_probe=None peak_lean_threads=166 peak_lane_tasks=256 pids.events.max +5 peak_anon=404 MiB peak_swap=0 MiB peak_lane=1672 MiB throttle_events +0 oom_kill +0
+  output tail: libc++abi: terminating due to uncaught exception of type lean::exception: failed to create thread: Resource temporarily unavailable
+
+--- CanadianLaw.Uniqueness and CriminalCode.Tranche2.Uniqueness, which sets Elab.async false (samples not kept)
+2026-12-22T04:46:03-0800 probe CanadianLaw/Uniqueness.lean: lane tasks before 89 (this probe included), pids.max 256, memory.high 9216 MiB, memory.max 12288 MiB
+  result: exit=0 wall=4.2s killed_by_probe=None peak_lean_threads=110 peak_lane_tasks=204 pids.events.max +0 peak_anon=533 MiB peak_swap=0 MiB peak_lane=1683 MiB throttle_events +0 oom_kill +0
+  output tail: (none)
+2026-12-22T04:46:07-0800 probe CanadianLaw/CriminalCode/Tranche2/Uniqueness.lean: lane tasks before 89 (this probe included), pids.max 256, memory.high 9216 MiB, memory.max 12288 MiB
+  result: exit=0 wall=55.5s killed_by_probe=None peak_lean_threads=8 peak_lane_tasks=102 pids.events.max +0 peak_anon=5766 MiB peak_swap=0 MiB peak_lane=6990 MiB throttle_events +0 oom_kill +0
+  output tail: (none)
+
+--- CanadianLaw.CriminalCode.Census and CanadianLaw.JoinedUniqueness (samples one in six)
+2026-12-22T04:47:22-0800 probe CanadianLaw/CriminalCode/Census.lean: lane tasks before 88 (this probe included), pids.max 256, memory.high 9216 MiB, memory.max 12288 MiB
+       0s anon=0 swap=0 lane=1079 lane_swap=0 high_ev=0 threads=0 host_avail=49493 host_swapfree=63679
+  result: exit=0 wall=9.5s killed_by_probe=None peak_lean_threads=147 peak_lane_tasks=240 pids.events.max +0 peak_anon=1080 MiB peak_swap=0 MiB peak_lane=2267 MiB throttle_events +0 oom_kill +0
+  output tail: (none)
+2026-12-22T04:47:31-0800 probe CanadianLaw/JoinedUniqueness.lean: lane tasks before 88 (this probe included), pids.max 256, memory.high 9216 MiB, memory.max 12288 MiB
+       0s anon=0 swap=0 lane=1077 lane_swap=0 high_ev=0 threads=0 host_avail=49887 host_swapfree=63679
+      12s anon=382 swap=0 lane=1347 lane_swap=0 high_ev=0 threads=163 host_avail=50340 host_swapfree=63672
+      24s anon=382 swap=0 lane=913 lane_swap=0 high_ev=0 threads=163 host_avail=50468 host_swapfree=63589
+  result: exit=134 wall=37.4s killed_by_probe=None peak_lean_threads=163 peak_lane_tasks=256 pids.events.max +1 peak_anon=382 MiB peak_swap=0 MiB peak_lane=1502 MiB throttle_events +0 oom_kill +0
+  output tail: libc++abi: terminating due to uncaught exception of type lean::exception: failed to create thread: Resource temporarily unavailable
+
+--- JoinedUniqueness cut to its first 20, 40, 60 and 72 chunks: 40, 80, 120 and 144 of its 330 kernel proofs (scratch copies)
+  result: exit=0 wall=1.6s killed_by_probe=None peak_lean_threads=40 peak_lane_tasks=135 pids.events.max +0 peak_anon=0 MiB peak_swap=0 MiB peak_lane=516 MiB throttle_events +0 oom_kill +0
+  result: exit=0 wall=3.0s killed_by_probe=None peak_lean_threads=73 peak_lane_tasks=168 pids.events.max +0 peak_anon=274 MiB peak_swap=0 MiB peak_lane=824 MiB throttle_events +0 oom_kill +0
+  result: exit=0 wall=5.6s killed_by_probe=None peak_lean_threads=106 peak_lane_tasks=201 pids.events.max +0 peak_anon=410 MiB peak_swap=0 MiB peak_lane=982 MiB throttle_events +0 oom_kill +0
+  result: exit=0 wall=7.5s killed_by_probe=None peak_lean_threads=125 peak_lane_tasks=220 pids.events.max +0 peak_anon=482 MiB peak_swap=0 MiB peak_lane=1096 MiB throttle_events +0 oom_kill +0
+
+
+======================================================================================================================
+F. The memory limit: CanadianLaw.JoinedCorpus in the lane (a probe, NOT the gate)
+======================================================================================================================
+
+--- samples every 10 s after the first 30 s, one in twelve shown; stopped by the lane at 3,950 s (exit 137 is that SIGKILL)
+2026-12-22T04:50:02-0800 probe CanadianLaw/JoinedCorpus.lean: lane tasks before 85 (this probe included), pids.max 256, memory.high 9216 MiB, memory.max 12288 MiB
+       0s anon=0 swap=0 lane=523 lane_swap=0 high_ev=0 threads=0 host_avail=50480 host_swapfree=63323
+      24s anon=8155 swap=0 lane=8739 lane_swap=0 high_ev=0 threads=15 host_avail=42331 host_swapfree=63323
+     120s anon=9129 swap=3208 lane=9215 lane_swap=3652 high_ev=34513 threads=15 host_avail=39722 host_swapfree=59670
+     241s anon=9121 swap=4969 lane=9215 lane_swap=5457 high_ev=64849 threads=15 host_avail=39756 host_swapfree=57865
+     361s anon=9113 swap=6284 lane=9215 lane_swap=6796 high_ev=91304 threads=15 host_avail=40749 host_swapfree=56527
+     481s anon=9104 swap=7444 lane=9215 lane_swap=8004 high_ev=120484 threads=15 host_avail=40769 host_swapfree=55318
+     602s anon=9106 swap=8445 lane=9215 lane_swap=9001 high_ev=145828 threads=15 host_avail=40789 host_swapfree=54322
+     720s anon=9063 swap=9288 lane=9215 lane_swap=12472 high_ev=168755 threads=15 host_avail=40925 host_swapfree=50851
+     840s anon=9055 swap=9295 lane=9215 lane_swap=13280 high_ev=192674 threads=15 host_avail=41007 host_swapfree=50043
+     961s anon=9005 swap=9828 lane=9215 lane_swap=14245 high_ev=220002 threads=15 host_avail=40497 host_swapfree=49078
+    1081s anon=9063 swap=9770 lane=9215 lane_swap=14257 high_ev=243587 threads=15 host_avail=40257 host_swapfree=49083
+    1202s anon=9062 swap=9771 lane=9215 lane_swap=14257 high_ev=266546 threads=15 host_avail=40611 host_swapfree=49083
+    1322s anon=9029 swap=9803 lane=9215 lane_swap=14237 high_ev=290327 threads=15 host_avail=40745 host_swapfree=49103
+    1440s anon=9069 swap=10221 lane=9215 lane_swap=14055 high_ev=310691 threads=15 host_avail=39849 host_swapfree=49286
+    1561s anon=9015 swap=11316 lane=9215 lane_swap=14041 high_ev=329903 threads=15 host_avail=39507 host_swapfree=49299
+    1681s anon=9023 swap=12178 lane=9215 lane_swap=14054 high_ev=347341 threads=15 host_avail=39734 host_swapfree=49287
+    1802s anon=9073 swap=13051 lane=9215 lane_swap=14097 high_ev=367684 threads=15 host_avail=39785 host_swapfree=49243
+    1922s anon=9089 swap=13903 lane=9215 lane_swap=14686 high_ev=389390 threads=15 host_avail=40237 host_swapfree=48654
+    2040s anon=9081 swap=14775 lane=9215 lane_swap=15535 high_ev=412324 threads=15 host_avail=39721 host_swapfree=47806
+    2161s anon=9097 swap=15619 lane=9215 lane_swap=16391 high_ev=436587 threads=15 host_avail=40768 host_swapfree=46950
+    2281s anon=9080 swap=16432 lane=9214 lane_swap=18043 high_ev=460469 threads=15 host_avail=40409 host_swapfree=45298
+    2401s anon=9081 swap=16431 lane=9215 lane_swap=19020 high_ev=484312 threads=15 host_avail=40830 host_swapfree=44321
+    2522s anon=9091 swap=16421 lane=9215 lane_swap=19024 high_ev=504980 threads=15 host_avail=40139 host_swapfree=44317
+    2640s anon=9100 swap=16412 lane=9215 lane_swap=19025 high_ev=524684 threads=15 host_avail=40119 host_swapfree=44316
+    2761s anon=9074 swap=16438 lane=9215 lane_swap=19499 high_ev=547942 threads=15 host_avail=40904 host_swapfree=43842
+    2881s anon=9098 swap=16414 lane=9215 lane_swap=19431 high_ev=568350 threads=15 host_avail=40660 host_swapfree=43911
+    3002s anon=9085 swap=16427 lane=9215 lane_swap=19408 high_ev=587344 threads=15 host_avail=40789 host_swapfree=43934
+    3120s anon=9088 swap=16424 lane=9215 lane_swap=19357 high_ev=604497 threads=15 host_avail=40544 host_swapfree=43985
+    3241s anon=9089 swap=16423 lane=9215 lane_swap=19400 high_ev=624693 threads=15 host_avail=40562 host_swapfree=43942
+    3361s anon=9089 swap=16423 lane=9215 lane_swap=19415 high_ev=646104 threads=15 host_avail=40171 host_swapfree=43927
+    3482s anon=8995 swap=16517 lane=9215 lane_swap=19340 high_ev=667751 threads=15 host_avail=40411 host_swapfree=44002
+    3600s anon=9098 swap=16414 lane=9215 lane_swap=19385 high_ev=687743 threads=15 host_avail=40432 host_swapfree=43957
+    3721s anon=9094 swap=16418 lane=9215 lane_swap=19420 high_ev=708058 threads=15 host_avail=40116 host_swapfree=43922
+    3841s anon=9094 swap=16418 lane=9215 lane_swap=19398 high_ev=728875 threads=15 host_avail=39930 host_swapfree=43944
+    3942s anon=8999 swap=16513 lane=9215 lane_swap=19347 high_ev=747423 threads=15 host_avail=40753 host_swapfree=43996
+  result: exit=137 wall=3949.9s killed_by_probe=None peak_lean_threads=15 peak_lane_tasks=124 pids.events.max +0 peak_anon=9134 MiB peak_swap=16550 MiB peak_lane=9217 MiB throttle_events +748738 oom_kill +0
+  output tail: (none)
+
+--- at the end: CPU seconds and major faults of the compile
+cpu s: 918.02 major faults: 73311299
+
+
+======================================================================================================================
+G. The helper scripts, verbatim
+======================================================================================================================
+
+--- check_result.py
+#!/usr/bin/env python3
+"""Check a completed gate run's outputs against what REVIEW-criminal-code-tranche4.md says the gate must report.
+
+usage: check_result.py <directory holding verification/{result.json,axioms.log,build.log,clean.log} and paper/preprint.pdf>
+
+Expected values are typed here from the review's table "What the gate will report" and "Expected results"; the
+audits it is compared with are read from the commits that recorded them.  Exit 0 only if every check holds.
+"""
+import hashlib, json, os, re, subprocess, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+D = sys.argv[1]
+ALLOWED = {'propext', 'Classical.choice', 'Quot.sound'}
+failures = []
+
+
+def check(label, ok, detail=''):
+    print(('ok    ' if ok else 'FAIL  ') + label + (f': {detail}' if detail else ''))
+    if not ok:
+        failures.append(label)
+
+
+def show(ref):
+    return subprocess.run(['git', 'show', ref], cwd=ROOT, capture_output=True, check=True).stdout
+
+
+def axioms(text):
+    """The gate's own two patterns (tools/verify.py, main)."""
+    found = {n: [] for n in re.findall(r"'([^']+)' does not depend on any axioms", text)}
+    for n, body in re.findall(r"'([^']+)' depends on axioms:\s*\[([^\]]*)\]", text, re.S):
+        found[n] = [s.strip() for s in body.split(',') if s.strip()]
+    return found
+
+
+def flat(d, p=''):
+    out = {}
+    for k, v in d.items():
+        if isinstance(v, dict):
+            out.update(flat(v, p + k + '.'))
+        else:
+            out[p + k] = v
+    return out
+
+
+r = json.load(open(f'{D}/verification/result.json'))
+old = json.loads(show('734fcbd:verification/result.json'))
+audit_text = open(f'{D}/verification/axioms.log').read()
+build = open(f'{D}/verification/build.log').read()
+names = [x['name'] for x in json.load(open(f'{ROOT}/verification/theorems.json'))]
+
+print('--- the values the review expects')
+g = lambda path: __import__('functools').reduce(lambda a, k: a[k], path.split('/'), r)
+T4 = 'm3_tranches/tranche4/'
+for path, want in {
+    'clean_build_exit_code': 0, 'forbidden_proof_count': 0, 'named_theorems': 11555, 'fault_catalogue_entries': 370,
+    'axiom_audit': 'PASS: all dependencies are permitted standard axioms', 'reproducibility': 'PASS',
+    T4 + 'joined_nodes': 10085, T4 + 'nodes': {'en': 1618, 'fr': 1616},
+    T4 + 'references/occurrences': {'en': 699, 'fr': 681}, T4 + 'references/internal': {'en': 1129, 'fr': 1108},
+    T4 + 'references/forward': {'en': 76, 'fr': 76}, T4 + 'references/external': {'en': 1, 'fr': 1},
+    T4 + 'references/unresolved': {'en': 1, 'fr': 1}, T4 + 'references/repealed_targets': {'en': 5, 'fr': 5},
+    T4 + 'references/promoted': {'en': 175, 'fr': 179},
+    T4 + 'definition_graph/uses': 3328, T4 + 'definition_graph/modes': {'pointer': 12, 'scope': 3316},
+    T4 + 'definition_graph/term_nodes': {'en-tranche-4': 62, 'en-tranche-5': 1, 'fr-tranche-4': 61, 'fr-tranche-5': 1},
+    T4 + 'definition_graph/elsewhere': 574, T4 + 'fault_catalogue_entries': 73,
+    T4 + 'definition_findings/ungoverned_uses': 1142, T4 + 'definition_findings/ambiguous_uses': 17,
+    T4 + 'definition_findings/self_uses': 6, T4 + 'definition_findings/defined_but_unused': 2,
+    T4 + 'definition_findings/used_but_undefined': 31, T4 + 'definition_findings/unmatched_pointers': 3,
+    T4 + 'definition_findings/conditional_uses': 0,
+    'm3_tranches/tranche2/definition_findings/ambiguous_uses': 13, 'm3_tranches/tranche2/definition_findings/self_uses': 29,
+    'm3_tranches/tranche2/definition_findings/defined_but_unused': 5, 'm3_tranches/tranche2/fault_catalogue_entries': 125,
+    'm3_tranches/tranche3/definition_findings/ungoverned_uses': 507,
+}.items():
+    got = g(path)
+    check(path, got == want, json.dumps(got) + ('' if got == want else f' (expected {json.dumps(want)})'))
+check('lean_version', '4.35.0' in r['lean_version'] and 'eb6cafb7' in r['lean_version'], r['lean_version'])
+
+print('--- every other key is as the tranche-3 gate reported it')
+a, b = flat(old), flat(r)
+moved = sorted(k for k in set(a) | set(b) if not k.startswith('axiom_dependencies.') and a.get(k) != b.get(k))
+review = {'named_theorems', 'fault_catalogue_entries', 'pdf_sha256', 'verified_utc',
+          'm3_tranches.tranche2.definition_findings.ambiguous_uses', 'm3_tranches.tranche2.definition_findings.self_uses',
+          'm3_tranches.tranche2.definition_findings.defined_but_unused', 'm3_tranches.tranche2.fault_catalogue_entries',
+          'm3_tranches.tranche3.definition_findings.ungoverned_uses'}
+extra = [k for k in moved if k not in review and not k.startswith('m3_tranches.tranche4.')]
+check('keys that moved are exactly those the review lists', not extra and review <= set(moved), f'{len(moved)} moved, unlisted: {extra}')
+
+print('--- axioms')
+found = axioms(audit_text)
+check('audit covers exactly theorems.json', set(found) == set(names) and len(names) == len(set(names)), f'{len(found)} audited, {len(names)} named')
+bad = {n: x for n, x in found.items() if set(x) - ALLOWED}
+check('standard axioms only', not bad, f'{len(bad)} outside {sorted(ALLOWED)}')
+check('result.json axiom_dependencies equals axioms.log', r['axiom_dependencies'] == found)
+check('no sorryAx, ofReduceBool or trustCompiler in the audit or the build', not re.search(r'sorryAx|ofReduceBool|trustCompiler', audit_text + build))
+dist = {}
+for x in found.values():
+    dist[', '.join(sorted(x)) or '(none)'] = dist.get(', '.join(sorted(x)) or '(none)', 0) + 1
+print('      distribution: ' + json.dumps(dist, sort_keys=True))
+for label, ref in (('tranche-3 gate (734fcbd)', '734fcbd:verification/axioms.log'),
+                   ("crossed review's own build", 'HEAD:verification/review4-12gib-held-axioms.log'),
+                   ("author's audit", 'HEAD:verification/tranche4-axioms.log')):
+    other = axioms(show(ref).decode())
+    shared = set(other) & set(found)
+    differ = [n for n in shared if set(other[n]) != set(found[n])]
+    check(f'same axioms, name by name, as the {label}', not differ and set(other) <= set(found), f'{len(shared)} of {len(other)} shared, {len(differ)} differ')
+
+print('--- build')
+built = re.findall(r'^[✔ℹ] \[\d+/\d+\] Built (\S+)', build, re.M)  # ℹ: Audit, which prints the axiom listing
+lib = sorted('.'.join(os.path.relpath(os.path.join(p, f), ROOT)[:-5].split(os.sep)) for p, _, fs in os.walk(f'{ROOT}/CanadianLaw') for f in fs if f.endswith('.lean')) + ['CanadianLaw']
+check('every module of the library was built in this run', sorted(built) == sorted(lib), f'{len(built)} built, {len(lib)} in the tree')
+check('build completed, no error, no sorry, no replayed module', 'Build completed successfully (100 jobs)' in build
+      and not re.search(r'error:|warning:|declaration uses|✖|⚠|Replayed', build))
+check('clean.log is empty', os.path.getsize(f'{D}/verification/clean.log') == 0)
+
+print('--- paper')
+pdf = open(f'{D}/paper/preprint.pdf', 'rb').read()
+check('pdf_sha256 is that of the PDF', hashlib.sha256(pdf).hexdigest() == r['pdf_sha256'], r['pdf_sha256'])
+
+print(f'\n{"ALL CHECKS HOLD" if not failures else "FAILED: " + "; ".join(failures)} for {D}')
+sys.exit(bool(failures))
+
+--- pdf_compare.py
+#!/usr/bin/env python3
+"""Compare two builds of the paper: every PDF object with its streams decompressed, and the extracted text."""
+import re, subprocess, sys, zlib
+def objects(path):
+    b = open(path, 'rb').read()
+    out = {}
+    for m in re.finditer(rb'(\d+) 0 obj\s*(.*?)\s*endobj', b, re.S):
+        body = m.group(2)
+        s = re.match(rb'(.*?)stream\r?\n(.*?)\r?\nendstream', body, re.S)
+        if s:
+            try: data = zlib.decompress(s.group(2))
+            except zlib.error: data = s.group(2)
+            body = re.sub(rb'/Length \d+', b'/Length N', s.group(1)) + b'STREAM ' + data
+        out[int(m.group(1))] = body
+    return b, out
+(a, A), (b, B) = objects(sys.argv[1]), objects(sys.argv[2])
+print('bytes', len(a), len(b), '| objects', len(A), len(B), '| same object numbers', set(A) == set(B))
+for k in sorted(set(A) | set(B)):
+    if A.get(k) != B.get(k):
+        x, y = A.get(k, b''), B.get(k, b'')
+        i = next((i for i, (p, q) in enumerate(zip(x, y)) if p != q), min(len(x), len(y)))
+        print(f'object {k} differs (len {len(x)} / {len(y)}) at {i}: {x[max(0,i-60):i+60]!r} | {y[max(0,i-60):i+60]!r}')
+t = [subprocess.run(['pdftotext', '-layout', p, '-'], capture_output=True).stdout for p in sys.argv[1:3]]
+print('extracted text identical:', t[0] == t[1], len(t[0].splitlines()), 'lines')
+
+--- probe.py
+#!/usr/bin/env python3
+"""Standalone probe of ONE module in this lane (NOT the gate): what does its compile need?
+
+Runs `lake env lean <module>` with LEAN_NUM_THREADS=1 against build products that already exist, writes no
+build product, and samples the lane's cgroup and the lean process.  Threads and lane tasks are sampled every
+20 ms, memory every 2 s.  It kills only the lean process it started, and only to protect the lane or the host.
+
+usage: probe.py <module.lean> [max seconds]
+"""
+import os, signal, subprocess, sys, threading, time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+CG = '/sys/fs/cgroup' + open('/proc/self/cgroup').read().strip().split('::', 1)[1]
+MODULE = sys.argv[1]
+MAX_S = float(sys.argv[2]) if len(sys.argv) > 2 else 3600
+LANE_CAP_MIB = 11776           # memory.max is 12,288 MiB and memory.oom.group is 1: an OOM kill takes the lane
+HOST_SWAP_FLOOR_MIB = 16384    # leave the host's other work this much free swap
+HOST_AVAIL_FLOOR_MIB = 6144
+
+
+def read(path):
+    try:
+        with open(path) as f:
+            return f.read()
+    except OSError:
+        return ''
+
+
+def cg(name):
+    v = read(f'{CG}/{name}').strip()
+    return int(v) if v.isdigit() else -1
+
+
+def kv(text):
+    return {a: int(b) for a, b in (l.split() for l in text.splitlines() if len(l.split()) == 2)}
+
+
+def status(pid):
+    out = {}
+    for line in read(f'/proc/{pid}/status').splitlines():
+        k, _, v = line.partition(':')
+        v = v.split()
+        if v and v[0].isdigit():
+            out[k] = int(v[0])
+    return out
+
+
+def meminfo():
+    return {l.split(':')[0]: int(l.split()[1]) // 1024 for l in read('/proc/meminfo').splitlines()}
+
+
+def main():
+    env = dict(os.environ, LEAN_NUM_THREADS='1')
+    env['PATH'] = os.path.expanduser('~/.elan/bin') + ':' + env['PATH']
+    before = cg('pids.current')
+    ev0, pe0 = kv(read(f'{CG}/memory.events')), kv(read(f'{CG}/pids.events'))
+    print(f'{time.strftime("%FT%T%z")} probe {MODULE}: lane tasks before {before} (this probe included), pids.max {read(CG + "/pids.max").strip()}, '
+          f'memory.high {cg("memory.high") >> 20} MiB, memory.max {cg("memory.max") >> 20} MiB', flush=True)
+    t0 = time.time()
+    p = subprocess.Popen(['lake', 'env', 'lean', MODULE], cwd=ROOT, env=env, text=True, stdout=subprocess.PIPE,
+                         stderr=subprocess.STDOUT, start_new_session=True)
+    peak = dict(threads=0, tasks=0, anon=0, swap=0, lane=0)
+    out = []
+    reader = threading.Thread(target=lambda: out.extend(p.stdout), daemon=True)
+    reader.start()
+    lean, last, killed = None, 0.0, None
+    while p.poll() is None:
+        if lean is None or not os.path.exists(f'/proc/{lean}'):
+            lean = next((int(d) for d in os.listdir('/proc') if d.isdigit() and read(f'/proc/{d}/comm').strip() == 'lean'
+                         and read(f'/proc/{d}/stat').rsplit(')', 1)[-1].split()[3:4] == [str(p.pid)]), None)
+        st = status(lean) if lean else {}
+        peak['threads'] = max(peak['threads'], st.get('Threads', 0))
+        peak['tasks'] = max(peak['tasks'], cg('pids.current'))
+        now = time.time()
+        if now - last >= 2:
+            last = now
+            anon, swap, lane = st.get('RssAnon', 0) >> 10, st.get('VmSwap', 0) >> 10, cg('memory.current') >> 20
+            peak['anon'], peak['swap'], peak['lane'] = max(peak['anon'], anon), max(peak['swap'], swap), max(peak['lane'], lane)
+            mi, ev = meminfo(), kv(read(f'{CG}/memory.events'))
+            if now - t0 < 30 or int(now - t0) % 10 < 2:
+                print(f'  {now - t0:6.0f}s anon={anon} swap={swap} lane={lane} lane_swap={cg("memory.swap.current") >> 20} '
+                      f'high_ev={ev["high"] - ev0["high"]} threads={st.get("Threads", 0)} host_avail={mi["MemAvailable"]} host_swapfree={mi["SwapFree"]}', flush=True)
+            why = ('lane near memory.max' if lane >= LANE_CAP_MIB and anon > 6000 else
+                   'host swap floor' if mi['SwapFree'] < HOST_SWAP_FLOOR_MIB else
+                   'host memory floor' if mi['MemAvailable'] < HOST_AVAIL_FLOOR_MIB else
+                   'probe time limit' if now - t0 > MAX_S else None)
+            if why and lean and not killed:
+                killed = why
+                os.kill(lean, signal.SIGKILL)
+        time.sleep(0.02)
+    reader.join(5)
+    ev, pe = kv(read(f'{CG}/memory.events')), kv(read(f'{CG}/pids.events'))
+    print(f'  result: exit={p.returncode} wall={time.time() - t0:.1f}s killed_by_probe={killed} peak_lean_threads={peak["threads"]} '
+          f'peak_lane_tasks={peak["tasks"]} pids.events.max +{pe.get("max", 0) - pe0.get("max", 0)} peak_anon={peak["anon"]} MiB '
+          f'peak_swap={peak["swap"]} MiB peak_lane={peak["lane"]} MiB throttle_events +{ev["high"] - ev0["high"]} oom_kill +{ev["oom_kill"] - ev0["oom_kill"]}')
+    text = ''.join(out)
+    print('  output tail: ' + (text[-600:].strip() or '(none)'))
+
+
+if __name__ == '__main__':
+    main()
+

@@ -60,6 +60,10 @@ sites. Tranche~3 adds Parts~V, VI and VII as \MthreePartThreeEnglish{}
 English and \MthreePartThreeFrench{} French nodes over the joined catalogue
 of \MthreePartThreeJoinedNodes{} nodes, with \MthreePartThreeInternalEdges{}
 resolved internal references, and resolves \MthreePartThreeUses{} further use
+sites. Tranche~4 adds Parts~VIII and VIII.1 as \MthreePartFourEnglish{}
+English and \MthreePartFourFrench{} French nodes over the joined catalogue
+of \MthreePartFourJoinedNodes{} nodes, with \MthreePartFourInternalEdges{}
+resolved internal references, and resolves \MthreePartFourUses{} further use
 sites. The
 formalization separates source extraction, provision identity, reference
 resolution, bilingual structural correspondence, and selected semantic
@@ -644,8 +648,12 @@ The findings are exact lists:
 terms fall outside every definition's scope. Most are ``judge'',
 ``place'', ``court'' and ``report'', which the Code defines for named
 Parts or sections only.
-\item \MthreePartTwoAmbiguous{} uses of ``counsel'' resolve both to the
+\item \MthreePartTwoAmbiguousCounsel{} uses of ``counsel'' resolve both to the
 section~2 noun and to the subsection~22(3) verb.
+\item \MthreePartTwoAmbiguousEvidence{} uses of ``evidence'' in section~136
+resolve both to the Part~IV definition of section~118 and to the in-text
+definition of subsection 136(2), which the index reads in ``does not include''
+(a finding of tranche~4's scope rule, next section but one).
 \item \MthreePartTwoConditional{} uses depend only on section~2.1's
 conditional definition.
 \item \MthreePartTwoSelfUses{} uses lie inside a definition of the term
@@ -664,7 +672,8 @@ walks the joined catalogue, and the whole-list theorems compose the chunk
 certificates. The layer is generated under
 \path{CanadianLaw/CriminalCode/Tranche2/}, and the tranche-1 modules are
 unchanged. Two tranche-2 modules are regenerated from corrected tranche-2
-data when tranche~3 is built (next section).
+data when tranche~3 is built, and its \path{Tranche2/Definitions.lean} once
+more when tranche~4 is built (two sections on).
 
 \section{M3 tranche 3: Parts V, VI and VII}
 
@@ -817,6 +826,176 @@ its release: subsection 121.1(1) states no scope for the four terms it
 adopts from another Act, and they carry none. The tranche-1 modules are
 unchanged.
 
+\section{M3 tranche 4: Parts VIII and VIII.1}
+
+Tranche~4 is the fourth tranche of the plan: Part~VIII (offences against
+the person and reputation) and Part~VIII.1 (conveyances), sections
+\MthreePartFourFirstSection{} to \MthreePartFourLastSection{}. Its source,
+census and tranche map are tranche~1's; nothing is re-pinned. The tranche is
+a layer over the joined catalogue of tranches~1 to~3, whose nodes keep their
+positions and whose certificates are reused, never re-checked. The joined
+catalogue has \MthreePartFourJoinedNodes{} nodes:
+\MthreePartFourEnglish{} English and \MthreePartFourFrench{} French nodes
+are new, in \MthreePartFourSections{} section nodes per language,
+\MthreePartFourRepealedSections{} of them sections the consolidation marks
+repealed: the former provisions on motor vehicles and vessels that
+Part~VIII.1 replaced (sections 249 to 261), the earlier regimes for the
+production of records (sections 276.2 to 276.5 and 278.4 to 278.97), and
+sections 230, 287 to 289 and 296. The kernel checks that the new section nodes are exactly the census
+sections of the tranche-4 divisions
+(\texttt{tranche\_four\_sections\_complete}), that no two joined nodes
+share a coordinate, and that every parent resolves.
+
+Pairing is by key, as before: \MthreePartFourPairs{} pairs.
+\MthreePartFourEnglishOnly{} English and \MthreePartFourFrenchOnly{}
+French keys have no partner. Three on each side are the same three repealed
+definitions of section~214 (aircraft, operate and vessel), which both
+versions print under one repeal citation but key differently
+(\path{214/def/aircraft} and \path{214/def/fr-aeronef}): the French
+definitions name no English equivalent, so the source offers no pairing. The
+other two are continued text that the French prints run-in. They fall at
+\MthreePartFourStructureAsymmetries{} places, each a catalogue finding. Pair
+completeness and the exact exception lists are proved as before
+(\texttt{bilingual\_pair\_completeness},
+\texttt{one\_language\_lists\_exact}).
+
+\paragraph{Cross-references.} The citation grammar finds
+\MthreePartFourOccurrencesEnglish{} English and
+\MthreePartFourOccurrencesFrench{} French citation occurrences in
+tranche-4 text. Every occurrence is classified.
+\begin{itemize}
+\item Internal: \MthreePartFourInternalEnglish{} English and
+\MthreePartFourInternalFrench{} French edges go to a built node of the same
+language: almost all within tranche~4;
+\MthreePartFourInternalIntoTrancheThreeEnglish{} English and
+\MthreePartFourInternalIntoTrancheThreeFrench{} French into tranche~3,
+\MthreePartFourInternalIntoTrancheTwoEnglish{} and
+\MthreePartFourInternalIntoTrancheTwoFrench{} into tranche~2, and
+\MthreePartFourInternalIntoTrancheOneEnglish{} and
+\MthreePartFourInternalIntoTrancheOneFrench{} into tranche~1 (section~14,
+cited from subsection 227(4)). The kernel builds them as M1
+\texttt{ResolvedReference} values
+over the joined catalogue, from chunked certificates
+(\texttt{internal\_edges\_checked}).
+\item Promoted: \MthreePartFourPromoted{} of the forward edges of tranches
+1 to~3 pointed into tranche~4 (\MthreePartFourPromotedFromTrancheOne{},
+\MthreePartFourPromotedFromTrancheTwo{} and
+\MthreePartFourPromotedFromTrancheThree{} respectively). They are now
+resolved to joined-catalogue nodes and keep their occurrence ids
+(\texttt{promoted\_occurrences\_exact}).
+\item Forward: \MthreePartFourForwardEnglish{} English and
+\MthreePartFourForwardFrench{} French edges are typed forward references
+into tranches \MthreePartFourForwardFirstTranche{} to
+\MthreePartFourForwardLastTranche{}, each checked against a census row of
+the same language: Parts~XXI to XXIII, the Forms of Part~XXVIII, and
+sections (\texttt{forward\_edges\_checked}).
+\item External: \MthreePartFourExternalEnglish{} occurrence per language
+cites another instrument (section~2 of the \emph{Accessible Canada Act}).
+\item Unresolved: \MthreePartFourUnresolved{} citations, one per language.
+Paragraph 286.1(3)(b) cites subsection 212(4), but the consolidation prints
+section~212 only as its repeal marker, with no unit text. It is recorded
+with its reason and is never given a witness.
+\end{itemize}
+In each language, \MthreePartFourRepealedTargets{} edges from
+\MthreePartFourRepealedSources{} in-force provisions target text the
+consolidation marks repealed: \MthreePartFourRepealedTargetsList{}.
+Paragraph 320.26(b) still lists the repealed sections 253 to 255; the
+continued text of subsection 320(6) cites a range of sections that spans
+repealed ones. They are fault-reported, not dropped, and the exact lists are
+proved (\texttt{internal\_repealed\_targets\_exact},
+\texttt{forward\_repealed\_targets\_exact}). At
+\MthreePartFourCitationAsymmetries{} sections the two versions do not cite
+the same targets. Every one-language citation is listed with its quotation.
+
+\paragraph{Definition graph.} The graph grows to
+\MthreePartFourJoinedTermNodes{} term nodes. The
+\MthreePartFourTermNodesEnglish{} new English term nodes divide as before:
+\begin{itemize}
+\item \MthreePartFourTermNodesDefined{} are defined in tranche~4: the local
+definitions of Part~VIII (section~214; ``duty'', ``weapon'' and
+``consent''; the medical-assistance-in-dying terms that subsection 241.1
+defines and subsections 227(5), 241(7) and 245(3) adopt by incorporation;
+``record'' and ``therapeutic record'' for sections 278.11 to 278.36;
+``hatred'', ``genocide'' and ``identifiable group'', each adopted from one
+section by another) and the Part~VIII.1 definitions of subsection 320.11.
+\item \MthreePartFourTermNodesLater{} is a later-tranche definition that
+reaches tranche~4 by an explicit pointer: section~270.03 cites ``law
+enforcement officer'' as defined in subsection 445.01(4).
+\end{itemize}
+The term sites of tranches~1 to~3 are re-checked against the joined
+catalogue, and every new site against its corpus node or census row
+(\texttt{term\_sites\_checked}). \MthreePartFourEnglishOnlyTermSites{}
+English and \MthreePartFourFrenchOnlyTermSites{} French tranche-4
+definition sites have no term node of the other language at the site
+(\texttt{english\_only\_sites\_exact}, \texttt{french\_only\_sites\_exact}):
+the three section~214 definitions keyed differently in the two versions, and
+the English subsection 273.1(1), whose French parallel carries no defined-term
+markup. Every occurrence of a term-node surface form in tranche-4 English
+text is a use site. There are \MthreePartFourUses{}:
+\begin{itemize}
+\item \MthreePartFourScopeUses{} resolve by stated scope, where a narrower
+scope displaces the Act-wide one;
+\item \MthreePartFourMentionUses{} are named inside a definition citation;
+\item \MthreePartFourPointerUses{} resolve through an explicit pointer;
+\item \MthreePartFourExternalUses{} are followed by a pointer to another
+instrument.
+\end{itemize}
+For every use, the kernel recomputes the governing term nodes from the
+stated scopes and the joined catalogue node's path and Part, in chunks
+(\texttt{uses\_checked}).
+
+The findings are exact lists:
+\begin{itemize}
+\item \MthreePartFourUngoverned{} uses of
+\MthreePartFourUngovernedTerms{} terms fall outside every definition's
+scope. Most are ``offence'', ``judge'', ``evidence'', ``witness'' and
+``court'', which the Code defines for named Parts or sections only.
+\item \MthreePartFourAmbiguous{} uses resolve to two term nodes of
+different meaning: \MthreePartFourAmbiguousCounsel{} of ``counsel'', as in
+tranche~2, and \MthreePartFourAmbiguousGuardian{} of ``guardian'', which
+section~214 defines for Part~VIII and subsection 280(2) again for sections
+280 to 283.
+\item \MthreePartFourConditional{} uses depend only on a conditional
+definition.
+\item \MthreePartFourSelfUses{} uses lie inside a definition of the term
+that governs them.
+\item \MthreePartFourUnused{} tranche-4 definitions govern no tranche-4 use:
+the repealed Part~VIII definition of ``operate'', and subsection 273.1(1),
+which gives ``consent'' for the purposes of sections 271, 272 and 273,
+where the word does not occur.
+\item \MthreePartFourElsewhereSurfaces{} terms that the Code defines only
+for other Parts occur \MthreePartFourElsewhereOccurrences{} times in
+tranche~4.
+\item \MthreePartFourUnmatchedPointers{} uses are followed by an explicit
+pointer to a unit that defines the term nowhere: ``duty'' in subsection
+215(2) and ``victim'' in
+paragraphs 231(5.1)(b) and 236(2)(b). Each pointer is recorded with its
+targets and is never redirected.
+\end{itemize}
+As in tranches~1 to~3, these are catalogue observations: matching is
+textual, and whether an occurrence carries the defined sense is
+interpretation.
+
+Every kernel certificate of the tranche is chunked, as in tranches~2 and~3.
+The layer is generated under
+\path{CanadianLaw/CriminalCode/Tranche4/}. Building it corrects the stated
+scope of three term nodes of tranches~2 and~3. The definition index had read
+every citation of a definition's lead-in as its scope, so a lead-in that
+opens with an exception stated the wrong scope: subsection 273.1(1)
+(``Subject to subsection (2) and subsection 265(3), consent means, for the
+purposes of sections 271, 272 and 273~\ldots''), subsection 153.1(2) and
+subsection 136(2). The index now leaves the citations of an opening
+exception clause out and reads the purpose clause that follows the
+definiendum. \path{Tranche2/Definitions.lean} and
+\path{Tranche3/Definitions.lean} are regenerated: the term node of
+subsection 136(2) states the scope of section~136, and that of subsection
+153.1(2) the scope of section~153.1. With them tranche~2 has
+\MthreePartTwoAmbiguous{} ambiguous uses, \MthreePartTwoSelfUses{}
+self-uses and \MthreePartTwoUnused{} definitions that govern no tranche-2
+use; tranche~3 has \MthreePartThreeUngoverned{} ungoverned uses. No term
+node was added or removed, no id moved, and the tranche-1 modules and data
+are unchanged.
+
 \section{Faults and limits}
 
 The original 21-entry M1 fault catalogue distinguishes legislative or editorial anomalies,
@@ -873,7 +1052,12 @@ bilingual citation and structure asymmetries, and the tranche-2
 definition-graph catalogue. Tranche~3 adds \MthreePartThreeFaults{} more:
 citations of a section repealed in its entirety, citations of repealed text,
 bilingual citation and structure asymmetries, and the tranche-3
-definition-graph catalogue. The M3 series is \MthreeFaultsAll{} findings.
+definition-graph catalogue. Tranche~4 adds \MthreePartFourFaults{} more:
+citations of a section repealed in its entirety, citations of repealed text,
+bilingual citation and structure asymmetries, and the tranche-4
+definition-graph catalogue, with a kind not met before: uses followed by a
+pointer to a unit that defines the term nowhere. The M3 series is
+\MthreeFaultsAll{} findings.
 
 \section{Reproducibility and trust boundary}
 
@@ -888,10 +1072,13 @@ and fails if any was stale, and audits all \NamedTheorems{}
 public named theorems. The \texttt{\#print axioms} read-back reports only subsets of
 \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound};
 some proofs use fewer or none of these axioms. No additional axiom,
-proof placeholder or forbidden proof escape was found. Exact results and
-logs are in \path{verification/result.json} and \path{verification/}.
-This reports actual dependencies rather than artificially making every
-proof depend on all three.
+proof placeholder or forbidden proof escape was found. The gate's last
+completed run at a released head is recorded in
+\path{verification/result.json} and \path{verification/}; at a head whose
+gate has not run, a lane that cannot hold the whole library can still build
+the Criminal Code layer from nothing and audit its named theorems by the
+gate's own rule (\path{tools/layer_audit.py}). This reports actual
+dependencies rather than artificially making every proof depend on all three.
 
 Run \texttt{bash tools/build\_paper.sh} to reproduce this PDF. The script
 locates an existing Tectonic binary and compiles with

@@ -2072,7 +2072,7 @@
    "scope": [
     [
      "unit",
-     "118/def/evidence"
+     "136"
     ]
    ],
    "tranche": 2,
@@ -57783,13 +57783,14 @@
    "quote": "evidence",
    "mode": "scope",
    "governing": [
-    359
+    359,
+    371
    ],
    "pointer": null,
    "pointer_target": [],
    "self_use": false,
    "conditional": false,
-   "ambiguous": false
+   "ambiguous": true
   },
   {
    "id": 3018,
@@ -57819,13 +57820,14 @@
    "quote": "evidence",
    "mode": "scope",
    "governing": [
-    359
+    359,
+    371
    ],
    "pointer": null,
    "pointer_target": [],
    "self_use": false,
    "conditional": false,
-   "ambiguous": false
+   "ambiguous": true
   },
   {
    "id": 3020,
@@ -57837,13 +57839,14 @@
    "quote": "evidence",
    "mode": "scope",
    "governing": [
-    359
+    359,
+    371
    ],
    "pointer": null,
    "pointer_target": [],
    "self_use": false,
    "conditional": false,
-   "ambiguous": false
+   "ambiguous": true
   },
   {
    "id": 3021,
@@ -57855,13 +57858,14 @@
    "quote": "evidence",
    "mode": "scope",
    "governing": [
-    359
+    359,
+    371
    ],
    "pointer": null,
    "pointer_target": [],
    "self_use": false,
    "conditional": false,
-   "ambiguous": false
+   "ambiguous": true
   },
   {
    "id": 3022,
@@ -57941,13 +57945,14 @@
    "quote": "evidence",
    "mode": "scope",
    "governing": [
-    359
+    359,
+    371
    ],
    "pointer": null,
    "pointer_target": [],
    "self_use": false,
    "conditional": false,
-   "ambiguous": false
+   "ambiguous": true
   },
   {
    "id": 3027,
@@ -57977,13 +57982,14 @@
    "quote": "Evidence",
    "mode": "scope",
    "governing": [
-    359
+    359,
+    371
    ],
    "pointer": null,
    "pointer_target": [],
    "self_use": false,
    "conditional": false,
-   "ambiguous": false
+   "ambiguous": true
   },
   {
    "id": 3029,
@@ -57995,13 +58001,14 @@
    "quote": "evidence",
    "mode": "scope",
    "governing": [
-    359
+    359,
+    371
    ],
    "pointer": null,
    "pointer_target": [],
    "self_use": false,
    "conditional": false,
-   "ambiguous": false
+   "ambiguous": true
   },
   {
    "id": 3030,
@@ -58031,13 +58038,14 @@
    "quote": "evidence",
    "mode": "scope",
    "governing": [
-    359
+    359,
+    371
    ],
    "pointer": null,
    "pointer_target": [],
    "self_use": false,
    "conditional": false,
-   "ambiguous": false
+   "ambiguous": true
   },
   {
    "id": 3032,
@@ -58105,13 +58113,14 @@
    "quote": "evidence",
    "mode": "scope",
    "governing": [
-    359
+    359,
+    371
    ],
    "pointer": null,
    "pointer_target": [],
-   "self_use": false,
+   "self_use": true,
    "conditional": false,
-   "ambiguous": false
+   "ambiguous": true
   },
   {
    "id": 3036,
@@ -58159,13 +58168,14 @@
    "quote": "evidence",
    "mode": "scope",
    "governing": [
-    359
+    359,
+    371
    ],
    "pointer": null,
    "pointer_target": [],
    "self_use": false,
    "conditional": false,
-   "ambiguous": false
+   "ambiguous": true
   },
   {
    "id": 3039,
@@ -58177,13 +58187,14 @@
    "quote": "evidence",
    "mode": "scope",
    "governing": [
-    359
+    359,
+    371
    ],
    "pointer": null,
    "pointer_target": [],
    "self_use": false,
    "conditional": false,
-   "ambiguous": false
+   "ambiguous": true
   },
   {
    "id": 3040,
@@ -73865,20 +73876,6 @@
     "status": "inForce",
     "code_occurrences": 1,
     "code_occurrences_in_scope": 0
-   },
-   {
-    "id": 371,
-    "term": "evidence",
-    "site": "CriminalCode/136/2",
-    "scope": [
-     [
-      "unit",
-      "118/def/evidence"
-     ]
-    ],
-    "status": "inForce",
-    "code_occurrences": 727,
-    "code_occurrences_in_scope": 0
    }
   ],
   "used_but_undefined": [
@@ -74726,10 +74723,6 @@
       "scope": [
        [
         "unit",
-        "829/2"
-       ],
-       [
-        "unit",
         "830"
        ],
        [
@@ -75312,7 +75305,7 @@
       "scope": [
        [
         "unit",
-        "153.1/3"
+        "153.1"
        ]
       ]
      },
@@ -75322,11 +75315,15 @@
       "scope": [
        [
         "unit",
-        "273.1/2"
+        "271"
        ],
        [
         "unit",
-        "265/3"
+        "272"
+       ],
+       [
+        "unit",
+        "273"
        ]
       ]
      }
@@ -75347,7 +75344,7 @@
       "scope": [
        [
         "unit",
-        "153.1/3"
+        "153.1"
        ]
       ]
      },
@@ -75357,11 +75354,15 @@
       "scope": [
        [
         "unit",
-        "273.1/2"
+        "271"
        ],
        [
         "unit",
-        "265/3"
+        "272"
+       ],
+       [
+        "unit",
+        "273"
        ]
       ]
      }
@@ -81142,7 +81143,18 @@
   "unmatched_pointers": [],
   "ambiguous_uses": [
    546,
-   915
+   915,
+   3017,
+   3019,
+   3020,
+   3021,
+   3026,
+   3028,
+   3029,
+   3031,
+   3035,
+   3038,
+   3039
   ],
   "self_uses": [
    225,
@@ -81172,7 +81184,8 @@
    2632,
    2817,
    2826,
-   2835
+   2835,
+   3035
   ],
   "double_act_wide": [],
   "incorporations": [
