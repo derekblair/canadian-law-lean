@@ -4372,8 +4372,12 @@ theorem defined_but_unused_exact :
     (unusedNewTerms newTerms uses 565).filterMap (fun i => (terms[i]?).map (·.term)) =
       ["operate", "consent"] := by decide +kernel
 
+/-- Every use resolves to a term node, points to another instrument, or is reported: as ungoverned, or
+as one of the unmatched pointers of `unmatched_uses_exact`, named here by id. Any other pointer or
+mention use without a term node would make this false. -/
 theorem every_use_governed_or_reported :
-    uses.all (fun u => !u.governing.isEmpty || u.mode == .external || u.ungoverned || unmatchedPointer u) = true := by
+    uses.all (fun u => !u.governing.isEmpty || u.mode == .external || u.ungoverned ||
+      [20, 155, 209].contains u.id) = true := by
   decide +kernel
 
 /-- Every incorporation link names another term node of the same language. -/

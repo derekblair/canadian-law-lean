@@ -1501,6 +1501,27 @@ def render_references2(refs, census, plan, joined, out, ns, number):
     return len(edges), len(promoted), len(forward), len(externals), len(unresolved)
 
 
+# The pointer and mention uses that resolve to no term node, by tranche: (provision, word, pointer), each read against
+# the text. The pointer names a unit that defines the word nowhere, and the use is reported (M3-F305), never
+# redirected. A tranche that is not listed has none.
+UNMATCHED_POINTERS = {
+    4: [('215/2', 'duty', 'within the meaning of subsection (1)'),
+        ('231/5.1/b', 'victim', 'within the meaning of section 279.04'),
+        ('236/2/b', 'victim', 'within the meaning of section 279.04')],
+}
+
+
+def check_unmatched_pointers(number, uses, unmatched):
+    """What `every_use_governed_or_reported` states, checked on the data before it is rendered: the pointer and
+    mention uses without a governing term node are exactly the ids `unmatched`, and exactly those that were read
+    (UNMATCHED_POINTERS). A new one stops generation until it has been read and listed there."""
+    unresolved = [u for u in uses if u['mode'] in ('pointer', 'mention') and not u['governing']]
+    assert [u['id'] for u in unresolved] == unmatched, (number, unmatched, unresolved)
+    found = [(u['path'], u['quote'], u['pointer']) for u in unresolved]
+    assert found == UNMATCHED_POINTERS.get(number, []), \
+        (f'tranche {number}: the unresolved pointer uses are not the ones listed in UNMATCHED_POINTERS', found)
+
+
 def render_definitions2(graph, prev_graph, census, joined, out, ns, number):
     base = 'CanadianLaw.CriminalCode'
     prev = previous_namespace(number)
@@ -1557,10 +1578,11 @@ def render_definitions2(graph, prev_graph, census, joined, out, ns, number):
         return f'⟨{q(label)}, {path_literal(u["path"])}, .{u["status"]}, {lean_list([q(x) for x in u["terms"]])}⟩'
 
     earlier = 'tranche 1\'s table' if number == 2 else f'the table of tranches 1 to {number - 1}'
-    # A pointer or mention use whose pointer names no definition of the term resolves to no term node and is
-    # reported (`unmatchedPointer`, tranche 4 on); where there is none, tranche 2's and 3's statement stands.
-    unmatched = graph['findings'].get('unmatched_pointers', [])
-    reported = ' || unmatchedPointer u' if unmatched else ''
+    # Where a pointer or mention use resolves to no term node, `every_use_governed_or_reported` names the exact ids;
+    # where there is none, tranche 2's and 3's statement stands.
+    unmatched = graph['findings']['unmatched_pointers']
+    check_unmatched_pointers(number, uses, unmatched)
+    reported = f' ||\n      {lean_list([str(i) for i in unmatched])}.contains u.id' if unmatched else ''
     lines = tranche_header(f'{ns}.Census', f'{ns}.Support', f'{prev}.Definitions') + [
         f'namespace {ns}', '',
         *(['/-- A pointer or mention use followed by a pointer to a unit that defines the term nowhere: it',
@@ -1620,9 +1642,6 @@ def render_definitions2(graph, prev_graph, census, joined, out, ns, number):
         f'  simp only [uses, List.all_append, {", ".join(c + "_checked" for c in use_chunks)}, Bool.and_self]', '']
     # finding certificates, chunked over the use chunks
     found = graph['findings']
-    unmatched = found.get('unmatched_pointers', [])
-    for u in uses:     # every use is governed, external, ungoverned or an unmatched pointer (the last two: reported)
-        assert u['governing'] or u['mode'] in ('scope', 'external') or u['id'] in unmatched, u
     finding_preds = [('ungoverned', '(·.ungoverned)', found['ungoverned_uses']),
                      ('ambiguous', '(·.ambiguous terms)', found['ambiguous_uses']),
                      ('conditional', '(·.conditional terms)', found['conditional_uses']),
@@ -1658,6 +1677,9 @@ def render_definitions2(graph, prev_graph, census, joined, out, ns, number):
         'theorem defined_but_unused_exact :',
         f'    (unusedNewTerms newTerms uses {len(base_terms)}).filterMap (fun i => (terms[i]?).map (·.term)) =',
         f'      {lean_list([q(x["term"]) for x in found["defined_but_unused"]])} := by decide +kernel', '',
+        *(['/-- Every use resolves to a term node, points to another instrument, or is reported: as ungoverned, or',
+           'as one of the unmatched pointers of `unmatched_uses_exact`, named here by id. Any other pointer or',
+           'mention use without a term node would make this false. -/'] if unmatched else []),
         'theorem every_use_governed_or_reported :',
         f'    uses.all (fun u => !u.governing.isEmpty || u.mode == .external || u.ungoverned{reported}) = true := by',
         '  decide +kernel', '',
