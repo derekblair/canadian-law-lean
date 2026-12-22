@@ -32,17 +32,23 @@ lane) contains **18 pages**; tranche 3's had 15, tranche 2's 13, tranche 1's 11.
 - The TeX log has no overfull, underfull, undefined-reference or
   missing-character warning; no rewording was needed.
 
-Built with `bash tools/build_paper.sh` (Tectonic, `--only-cached`), not by
-`tools/verify.py`. The PDF embeds its creation time, so every rebuild of the
-same text has a new SHA-256; the page renders identify the content, and a gate
-run records its own build's SHA-256 in `verification/result.json`.
+The PDF inspected was built with `bash tools/build_paper.sh` (Tectonic,
+`--only-cached`). The PDF now committed is the one the release gate built on
+bakkie on 2026-12-22, in the run recorded as the gate of record for this branch
+(`REVIEW-criminal-code-tranche4.md`). The PDF embeds its creation time, so every
+rebuild of the same text has a new SHA-256; the page renders identify the
+content. The two files differ only in the creation date and the file ID derived
+from it, their extracted text is the same, and the 18 page renders of the
+gate-built PDF at 110 DPI are byte-identical to the `page_png_sha256` recorded
+at inspection (`pdf-review.json`). The inspection therefore stands for it; no
+page was viewed again.
 
-`verification/result.json` is still the tranche-3 gate's (`734fcbd`, a PASS
-on bakkie at 7,185 named theorems): the gate script runs only where
-`lake build` may use the machine.
+`verification/result.json` is that gate run's, at `02aa374`: 11,555 named
+theorems, and `pdf_sha256` is that of the committed PDF.
 
 This is author-team review, not external legal certification. Earlier
 inspections are in this file's history.
 
-Final PDF SHA-256: `2fea70a7c03ad426a5a956a50153ed673c9b55e6bec903613b06dd50f6add875`.
+Final PDF SHA-256: `25476368a03afe4559c70fd8da289ef8addd43c74e7d14fd39251b3b4ff79544`.
+Inspected PDF SHA-256: `2fea70a7c03ad426a5a956a50153ed673c9b55e6bec903613b06dd50f6add875`.
 Inspected UTC: `2026-12-20T19:31:24+00:00`.

@@ -1,6 +1,71 @@
 # Crossed review — PR #11: M3 tranche 4 (Criminal Code Parts VIII and VIII.1)
 
-**Verdict: PARTIAL.** One item remains: the library-wide clean build and axiom audit
+**Verdict: PASS.** The review left one item open: the library-wide clean build and axiom audit
+(`python3 tools/verify.py`) at this head. A run of the unmodified gate at `02aa374` on bakkie, on
+2026-12-22 from 02:31 to 03:01 PST, closes it. It built all 98 modules from nothing, found all
+11,555 named theorems on standard axioms only, and reported every value the review expected.
+
+The verdict rests on that run, so two facts about it come first:
+
+- **Its exit status was not recorded.** Exit 0 is inferred from its output, not observed.
+- **It did not run in a lane.** The coordinator started it over SSH, with no memory or task
+  bound. It was accepted as the gate of record later that day, on the checks below.
+
+No blocking finding is open. F1 to F3 stand as written; F1 and F2 are to be settled before
+tranche 5.
+
+## The gate of record
+
+The run, in the worktree `criminal-code-gate` on bakkie (times PST):
+
+| | |
+|---|---|
+| Head | `02aa374d0b0ad5459371f3640fc85ca5eefafe70`, checked out at 02:31:10. It adds only the review's own files to `7bef855`, the head reviewed below; no input of the gate differs. |
+| Command | `nohup python3 tools/verify.py > /tmp/cc-t4-gate.log 2>&1 &` at 02:31:18, with `~/.elan/bin` on `PATH`. No option, no skip list, no edited check; Lake's default parallelism. |
+| End | `verification/result.json` written at 03:01:14 (`verified_utc` 2026-12-22T11:01:14Z), then printed to the log. |
+| Exit status | **Not recorded.** Every failed step of the gate raises `SystemExit` before `result.json` is written. Writing it and printing it are the last two statements of `main()`, and the log ends with that JSON, complete. |
+
+It was checked by the gate lane (dispatcher task `58766999c40a497fb0f544dac41928b5`, Claude
+Opus 5.6), which did not start it. The evidence is `verification/tranche4-gate-bakkie.log`.
+
+| Check | Result |
+|---|---|
+| Values | Every value under “What the gate will report” below. No key of `result.json` differs from the tranche-3 gate's except those listed there. |
+| Build | All 98 modules built in the run, “Build completed successfully (100 jobs)”; no error, warning or `sorry` in `build.log`. Lake reports the build products up to date with the sources at `02aa374`. |
+| Axioms | The 11,555 theorems audited are exactly those of `theorems.json`, all within `propext`, `Classical.choice` and `Quot.sound`. Name by name they agree with the tranche-3 gate (7,185), with this review's own audit (11,082) and with the author's (10,856). The lane ran the audit again on the run's build products: exit 0, byte-identical to `axioms.log`. |
+| Forbidden constructs | 0 in 98 Lean files, by the gate's patterns. The word `sorry` occurs in none of them. |
+| Regeneration | The only tracked files the run left changed were the six it writes as output. |
+| PDF | `25476368…`. It differs from the inspected `2fea70a7…` only in the creation date and the file ID derived from it. The text and all 18 page renders are identical, so the page inspection stands (`verification/pdf-review.md`). |
+
+The gate lane did not repeat the clean build.
+
+### Why the gate lane did not run the gate itself
+
+Its brief asked for the run inside a lane capped at 12 GiB, on the understanding that the
+tranche-3 gate had passed on bakkie that way. It had not: that run was started like this one,
+over SSH and unbounded. The lane is throttled at 9 GiB and capped at 256 tasks, about 84 of them
+taken before any build. Three modules, compiled one at a time in it, do not fit:
+
+| Module | In the lane | In the run of record |
+|---|---|---|
+| `CriminalCode.Uniqueness` | Aborts at the task cap, with Lean at 166 threads. | 26 s |
+| `JoinedUniqueness` | Aborts at the task cap, with Lean at 163 threads. Cut to its first 40 to 144 kernel proofs it takes 40 to 125 threads, which extrapolates to about 280 for all 330. | 63 s |
+| `JoinedCorpus` | Levels off at about 25,500 MiB, 16,400 of it swapped out. Stopped unfinished after 3,950 s. | 147 s |
+
+A lane that is to run this gate needs room for about 365 tasks by that estimate (a cap of 512
+would do) and, even at one job, a memory throttle above 25,500 MiB, the size `JoinedCorpus` had
+reached without finishing. It also needs `TECTONIC_CACHE_DIR` set to the existing Tectonic cache:
+a lane redirects `XDG_CACHE_HOME`, and the paper step, the gate's last, then finds no cached
+format and fails.
+
+## The review as it stood at `02aa374`
+
+From here on this is the crossed review as written before the gate of record. Only its verdict
+line and its closing token are edited, to say which moment they belong to. Where it says that no
+gate result exists for this head, that was true then. “What remains”, items 1 to 3, is closed by
+the run above.
+
+**Verdict at that point: PARTIAL.** One item remains: the library-wide clean build and axiom audit
 (`python3 tools/verify.py`) at this head, from nothing to exit 0. The gate was run unmodified
 in this 12 GiB lane on 2026-12-22. Regeneration, the staleness check, the forbidden-construct
 scan and the toolchain and manifest checks passed, and `lake clean` ran. The build then met two
@@ -394,4 +459,6 @@ carries the content.
 
 Then F1 and F2 should be settled before tranche 5. Neither blocks this tranche.
 
-DONE-criminal-code-tranche4-review PARTIAL
+Token at `02aa374`: DONE-criminal-code-tranche4-review PARTIAL. After the gate of record:
+
+DONE-criminal-code-tranche4-gate PASS
