@@ -49,6 +49,6 @@ theorems, and `pdf_sha256` is that of the committed PDF.
 This is author-team review, not external legal certification. Earlier
 inspections are in this file's history.
 
-Final PDF SHA-256: `25476368a03afe4559c70fd8da289ef8addd43c74e7d14fd39251b3b4ff79544`.
+Final PDF SHA-256: `98ce9bcdfa3e79abf04f86b6e418d135dc105d85ee3ec6e3513afaf201bded20`.
 Inspected PDF SHA-256: `2fea70a7c03ad426a5a956a50153ed673c9b55e6bec903613b06dd50f6add875`.
 Inspected UTC: `2026-12-20T19:31:24+00:00`.
