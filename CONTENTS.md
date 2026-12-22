@@ -206,3 +206,6 @@ meaning as in subsection 342.1(2)"), and the `Definitions` modules of tranches
 | [CriminalCode/Tranche5/Census](CanadianLaw/CriminalCode/Tranche5/Census.lean) | The new section nodes are exactly the census sections of the seven Parts. |
 | [CriminalCode/Tranche5/References](CanadianLaw/CriminalCode/Tranche5/References.lean) | 1,550 internal `ResolvedReference`s, 330 promoted edges, 54 forward edges, 62 external and 2 unresolved citations, with the exact repealed-target lists. |
 | [CriminalCode/Tranche5/Definitions](CanadianLaw/CriminalCode/Tranche5/Definitions.lean) | Term sites through tranche 5, 3,316 checked use sites, and the exact tranche-5 finding lists. |
+| [MILESTONE-29.md](MILESTONE-29.md) | The definition index and what its correction changes in tranches 2 to 4, the uses that resolve to a repealed definition, the build in the lane, and what is verified and what is not. |
+| [DONE-canadian-law-m3t5.md](DONE-canadian-law-m3t5.md) | The tranche's DONE token: PARTIAL, on the library-wide gate alone. |
+| [verification/tranche5-build.log](verification/tranche5-build.log), [tranche5-axioms.log](verification/tranche5-axioms.log), [tranche5-regeneration-seeds.log](verification/tranche5-regeneration-seeds.log) | The lane's evidence: the clean build of the Criminal Code layer, its axiom audit, and the regeneration under twelve hash seeds. |
