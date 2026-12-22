@@ -41,12 +41,14 @@ def load():
     register = json.loads(PATH.read_text())
     if [row['id'] for row in register] != [fault_id(n) for n in range(1, len(register) + 1)]:
         raise SystemExit(f'{PATH.name}: the IDs must run from M3-F001 with no gap and no repeat')
+    if len({key(row) for row in register}) != len(register):
+        raise SystemExit(f'{PATH.name}: two rows have the same tranche and title, which identify a finding')
     return register
 
 
-def save(register):
-    """One row to a line, for the people who read, edit and merge it."""
-    PATH.write_text('[\n' + ',\n'.join(' ' + json.dumps(row, ensure_ascii=False) for row in register) + '\n]\n')
+def dump(register):
+    """The text of the register: one row to a line, for the people who read, edit and merge it."""
+    return '[\n' + ',\n'.join(' ' + json.dumps(row, ensure_ascii=False) for row in register) + '\n]\n'
 
 
 def key(row):

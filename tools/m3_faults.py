@@ -862,8 +862,9 @@ def render_ids(register):
         'finding (`formerly`).', '',
         'The records of the tranche-2 release are `DONE-canadian-law-m3t2.md`, `MILESTONE-26.md` and '
         '`REVIEW-criminal-code-tranche2.md`. Those of the tranche-3 release are `DONE-canadian-law-m3t3.md`, '
-        '`MILESTONE-27.md` and `REVIEW-criminal-code-tranche3.md`, which also give the present ID in brackets, and the '
-        'logs `verification/tranche3-*` and `verification/review3-*`, which are left as they were written.', '', end])
+        '`MILESTONE-27.md` and `REVIEW-criminal-code-tranche3.md`, which also give the present ID beside the old one, '
+        'and the logs `verification/tranche3-*` and `verification/review3-*`, which are left as they were written.', '',
+        end])
 
 
 def catalogue(by_tranche, register):
@@ -898,14 +899,15 @@ def main():
     new = fault_ids.admit(register, [(tranche, finding[0]) for tranche, items in by_tranche.items()
                                      for finding in items])
     path = ROOT / 'FAULTS.md'
-    text = path.read_text()
-    updated = with_blocks(text, catalogue(by_tranche, register))
+    outputs = {path: with_blocks(path.read_text(), catalogue(by_tranche, register)),
+               fault_ids.PATH: fault_ids.dump(register)}
     if sys.argv[1:] == ['--check']:
-        if new or updated != text:
-            raise SystemExit('The M3 blocks of FAULTS.md or the ID register are stale')
+        stale = [str(p.relative_to(ROOT)) for p, text in outputs.items() if p.read_text() != text]
+        if stale:
+            raise SystemExit('Stale: ' + ', '.join(stale))
         return
-    fault_ids.save(register)
-    path.write_text(updated)
+    for p, text in outputs.items():
+        p.write_text(text)
     report = ', '.join(f'{len(items)} on tranche {tranche}' for tranche, items in by_tranche.items())
     print(f'FAULTS.md M3 blocks: {report}; {new} newly registered, last ID {register[-1]["id"]}')
 

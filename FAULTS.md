@@ -826,7 +826,7 @@ An ID is final once it is on `main`. The IDs are registered in `data/m3/fault-id
 
 Every other ID names the finding it has named since its release. The register gives the former IDs finding by finding (`formerly`).
 
-The records of the tranche-2 release are `DONE-canadian-law-m3t2.md`, `MILESTONE-26.md` and `REVIEW-criminal-code-tranche2.md`. Those of the tranche-3 release are `DONE-canadian-law-m3t3.md`, `MILESTONE-27.md` and `REVIEW-criminal-code-tranche3.md`, which also give the present ID in brackets, and the logs `verification/tranche3-*` and `verification/review3-*`, which are left as they were written.
+The records of the tranche-2 release are `DONE-canadian-law-m3t2.md`, `MILESTONE-26.md` and `REVIEW-criminal-code-tranche2.md`. Those of the tranche-3 release are `DONE-canadian-law-m3t3.md`, `MILESTONE-27.md` and `REVIEW-criminal-code-tranche3.md`, which also give the present ID beside the old one, and the logs `verification/tranche3-*` and `verification/review3-*`, which are left as they were written.
 
 <!-- end of generated M3 fault IDs -->
 
