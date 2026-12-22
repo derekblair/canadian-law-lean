@@ -332,3 +332,23 @@ run on that branch, whose lane cannot hold it (`REVIEW-criminal-code-tranche4.md
 afterwards, unbounded. Until then `verification/result.json`, `axioms.log`,
 `build.log` and the PDF are those of the gate run at `02aa374`. What the lane did
 check, and the output of each check, is in `verification/f1f3-settlement.log`.
+
+**The gate has since been run at `9b12883`, in a 12 GiB lane, and exited 1.** A lane
+that is not the author's ran the unmodified `tools/verify.py` on bakkie on
+2026-12-22, from 07:44 to 08:40 PST. It is throttled at 9 GiB and allows 256 tasks.
+Two modules failed, and this branch changes neither:
+`CriminalCode.Uniqueness` aborted at the task cap, and the lane's watchdog stopped
+`JoinedCorpus`, still growing into swap after 89 s at the throttle.
+
+- **Passed:** every step before the build, and 61 of the 98 modules from nothing,
+  `Tranche4/Definitions.lean` among them. The other 35 import one of the two,
+  directly or not.
+- **Checked besides, not by the gate:** 11,082 of the 11,555 theorems have the
+  axioms that the gate of record reported. The other 473 rest on 41 modules
+  byte-identical to `02aa374`. The gate's other steps give the committed
+  `result.json`, except `verified_utc` and `pdf_sha256`.
+- **Remains:** one run to exit 0, its exit status recorded, where one Lean process
+  can have about 30 GiB and 512 tasks are allowed.
+
+`verification/f1f3-gate-bakkie.log` holds the evidence, the command for that run, and
+a change, tried and not made, that should let a lane of this size hold the gate.

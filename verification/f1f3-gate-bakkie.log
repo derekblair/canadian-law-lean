@@ -1,0 +1,622 @@
+# The library-wide gate at 9b12883 (draft PR #12, the settlement of F1 to F3), run in a 12 GiB lane on bakkie on 2026-12-22.
+# Read with MILESTONE-28.md, "Corrections after the crossed review (F1 to F3)".
+#
+# RESULT: tools/verify.py, unmodified, EXITED 1 after 3,325 s (07:44:47 to 08:40:12 PST). The gate is still outstanding.
+# verification/result.json, axioms.log, build.log and the PDF remain those of the gate run at 02aa374.
+#
+# It stopped in `lake build`, on two modules, each at a limit of the lane. This branch changes neither.
+#   CriminalCode.Uniqueness  aborted at the lane's 256-task cap, with Lean at 173 threads (exit 134).
+#   JoinedCorpus             was at the lane's 9 GiB throttle for 89 s and still growing, at 9,151 MiB resident and 2,899 MiB swapped,
+#                            when this lane's watchdog stopped it 113 s in (exit 137).
+# Every step before the build passed. 61 of the 98 modules were built from nothing, among them the only one that differs from 02aa374,
+# CriminalCode.Tranche4.Definitions. The other 35 import one of the two, directly or not, and were not attempted.
+#
+# Checked besides, and not the gate: the axioms of 11,082 of the 11,555 named theorems, over that build and a separate compile of
+# CriminalCode.Uniqueness (C); and the gate's other steps, which give the committed result.json except verified_utc and pdf_sha256 (D).
+#
+# WHAT REMAINS (F): one run of the unmodified gate to exit 0, its exit status recorded, where one Lean process can have about 30 GiB and
+# 512 tasks are allowed. A change that should let a 12 GiB lane hold the gate was tried in scratch and is not made here (G).
+#
+# The lane is dispatcher task c84e7d3222b54614b9278d92dcf15c9a, not the author's. Times are PST, memory is in MiB, <worktree> is the lane's own.
+
+======================================================================================================================
+A. Before the gate
+======================================================================================================================
+
+recorded 2026-12-22T07:44:46-0800 on bakkie, before the gate
+HEAD                    9b128835fa1014ea4baf7b707e2646a4ba4e9acd
+origin/criminal-code-f1f3-settlement 9b128835fa1014ea4baf7b707e2646a4ba4e9acd   (asked of the remote now)
+git status --porcelain  []  (empty: the worktree is clean)
+tools/verify.py         blob e29680a311792ba7a1494cc2d49807213f0f96ad, working copy e29680a311792ba7a1494cc2d49807213f0f96ad; at 02aa374 e29680a311792ba7a1494cc2d49807213f0f96ad
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+Python 3.14.10
+
+======================================================================================================================
+B. The gate: python3 tools/verify.py, one job, no option, no skip list, no edited check
+======================================================================================================================
+
+The lane is capped at 12,288 MiB and throttled at 9,216, with swap not capped; memory.oom.group is 1, so an OOM kill would take the whole lane.
+It is capped at 256 tasks, about 73 of them taken by the agent harness before any build. One job: LEAN_NUM_THREADS=1. The driver (H)
+watches, and stops a lean process that passes one of its bounds; it stopped one, JoinedCorpus. TECTONIC_CACHE_DIR names the TeX cache that
+earlier gates used, because a lane redirects XDG_CACHE_HOME.
+
+--- the driver's record: one line per module, at its end; first column, seconds into the run at its start. Of the samples in between, only those of
+--- JoinedCorpus are kept. A bound of 1000000000 s is no bound
+
+== THE GATE: tools/verify.py, unmodified, at 9b128835fa1014ea4baf7b707e2646a4ba4e9acd
+   command: python3 tools/verify.py
+   start 2026-12-22T07:44:47-0800  cwd <worktree>
+   lane fh-lane-c84e7d3222b54614b9278d92dcf15c9a.scope: memory.max 12288 MiB, memory.high 9216 MiB, swap.max max, pids.max 256; tasks before the command 75 (this driver included)
+   environment: LEAN_NUM_THREADS=1 TECTONIC_CACHE_DIR=~/.cache/tectonic PYTHONHASHSEED=None
+   bounds on one lean process: lane swap +3072 MiB, 1000000000 s at the throttle, lane at 11776 MiB, host swap free < 16384 MiB, host memory available < 6144 MiB, 1000000000 s in all
+       56s Provision.lean                                     0.4 s  threads  10  lane tasks  95  resident    79  swapped     0  both    79 MiB
+       56s Semantics.lean                                     1.0 s  threads  13  lane tasks  98  resident   137  swapped     0  both   137 MiB
+       57s UniquenessSupport.lean                             0.2 s  threads  12  lane tasks  93  resident    68  swapped     0  both    68 MiB
+       58s ScheduledData.lean                                 3.4 s  threads  10  lane tasks  91  resident   469  swapped     0  both   469 MiB
+       61s CriminalCode/Tranche4/Data.lean                    8.7 s  threads   7  lane tasks  92  resident   811  swapped     0  both   811 MiB
+       70s CriminalCode/Tranche3/Data.lean                    6.2 s  threads   7  lane tasks  92  resident   642  swapped     0  both   642 MiB
+       76s CriminalCode/Tranche2/Data.lean                    8.5 s  threads   8  lane tasks  93  resident   818  swapped     0  both   818 MiB
+       85s CriminalCode/Data.lean                             2.6 s  threads  12  lane tasks  97  resident   386  swapped     0  both   386 MiB
+       87s Reference.lean                                     0.5 s  threads  10  lane tasks  95  resident    95  swapped     0  both    95 MiB
+       88s CanadaAct1982.lean                                 0.2 s  threads   5  lane tasks  90  resident    48  swapped     0  both    48 MiB
+       88s Constitution1982.lean                              0.9 s  threads  11  lane tasks  96  resident   172  swapped     0  both   172 MiB
+       89s Constitution1867.lean                              0.8 s  threads  12  lane tasks  97  resident   179  swapped     0  both   179 MiB
+       90s CriminalCode/Corpus.lean                          16.4 s  threads  17  lane tasks 102  resident  3532  swapped     0  both  3532 MiB
+      106s CriminalCode/Support.lean                          0.5 s  threads  11  lane tasks  94  resident   103  swapped     0  both   103 MiB
+      107s Corpus.lean                                        2.1 s  threads  13  lane tasks  96  resident   618  swapped     0  both   618 MiB
+      109s CriminalCode/Uniqueness.lean                      38.9 s  threads 173  lane tasks 256  resident   415  swapped     0  both   415 MiB  +4 refused at the task cap
+      149s CriminalCode/Parents.lean                          6.8 s  threads  13  lane tasks  90  resident  2469  swapped     0  both  2469 MiB
+      156s CriminalCode/DefinitionGraph.lean                  0.4 s  threads  13  lane tasks  90  resident   103  swapped     0  both   103 MiB
+      156s CriminalCode/Census.lean                          12.9 s  threads 142  lane tasks 223  resident  1275  swapped     0  both  1275 MiB
+      169s CriminalCode/Bilingual.lean                       46.3 s  threads  17  lane tasks  94  resident  5256  swapped     0  both  5256 MiB
+      216s Uniqueness.lean                                    4.5 s  threads 111  lane tasks 188  resident   589  swapped     0  both   589 MiB
+      242s . JoinedCorpus.lean 22 s: 6822+0 MiB, 15 threads | lane 7998 MiB, swap +-2, tasks 92, throttle +0 | host avail 43501, swap free 62831
+      252s . JoinedCorpus.lean 32 s: 9158+476 MiB, 15 threads | lane 9215 MiB, swap +583, tasks 96, throttle +1949 | host avail 40830, swap free 62247
+      262s . JoinedCorpus.lean 42 s: 9154+1227 MiB, 15 threads | lane 9215 MiB, swap +1359, tasks 92, throttle +6010 | host avail 40979, swap free 61471
+      272s . JoinedCorpus.lean 52 s: 9149+1557 MiB, 15 threads | lane 9215 MiB, swap +1697, tasks 92, throttle +8655 | host avail 41049, swap free 61133
+      282s . JoinedCorpus.lean 62 s: 9151+1825 MiB, 15 threads | lane 9214 MiB, swap +1972, tasks 96, throttle +11123 | host avail 41242, swap free 60857
+      293s . JoinedCorpus.lean 72 s: 9152+2080 MiB, 15 threads | lane 9215 MiB, swap +2233, tasks 92, throttle +13598 | host avail 41111, swap free 60597
+      303s . JoinedCorpus.lean 82 s: 9152+2308 MiB, 15 threads | lane 9215 MiB, swap +2466, tasks 92, throttle +16055 | host avail 40993, swap free 60364
+      313s . JoinedCorpus.lean 92 s: 9150+2517 MiB, 15 threads | lane 9215 MiB, swap +2680, tasks 96, throttle +18447 | host avail 40978, swap free 60149
+      323s . JoinedCorpus.lean 102 s: 9149+2716 MiB, 15 threads | lane 9214 MiB, swap +2879, tasks 92, throttle +20917 | host avail 40984, swap free 59951
+      333s watchdog: JoinedCorpus.lean (pid 2025437) killed: lane swap +3073 MiB > 3072; resident 9151, swapped 2899 MiB, 15 threads; lane 9216 MiB, swap +3073 MiB; throttle events +23224; 113 s into the module
+      333s . JoinedCorpus.lean 113 s: 9151+2899 MiB, 15 threads | lane 9216 MiB, swap +3073, tasks 92, throttle +23224 | host avail 40892, swap free 59756
+      220s JoinedCorpus.lean                                112.6 s  threads  15  lane tasks  96  resident  9159  swapped  2899  both 12050 MiB  THROTTLED 89 s  KILLED: lane swap +3073 MiB > 3072
+      333s SemanticBridge.lean                                3.9 s  threads  16  lane tasks  93  resident   847  swapped     0  both   847 MiB
+      337s Charter.lean                                       0.3 s  threads  11  lane tasks  88  resident   118  swapped     0  both   118 MiB
+      338s ReferenceData/Chunk07.lean                        17.2 s  threads   8  lane tasks  85  resident   166  swapped     0  both   166 MiB
+      355s ReferenceData/Chunk06.lean                        39.5 s  threads  10  lane tasks  93  resident   164  swapped     0  both   164 MiB
+      394s ReferenceData/Chunk05.lean                        34.5 s  threads  10  lane tasks  92  resident   166  swapped     0  both   166 MiB
+      429s ReferenceData/Chunk04.lean                        22.5 s  threads   8  lane tasks  90  resident   168  swapped     0  both   168 MiB
+      451s ReferenceData/Chunk03.lean                        24.2 s  threads  11  lane tasks  88  resident   161  swapped     0  both   161 MiB
+      476s ReferenceData/Chunk02.lean                        18.5 s  threads  11  lane tasks  88  resident   177  swapped     0  both   177 MiB
+      494s ReferenceData/Chunk01.lean                        13.8 s  threads  10  lane tasks  87  resident   154  swapped     0  both   154 MiB
+      508s ReferenceData/Chunk00.lean                        14.3 s  threads  11  lane tasks  88  resident   155  swapped     0  both   155 MiB
+      522s CriminalCode/Tranche2/Support.lean                 0.3 s  threads  12  lane tasks  89  resident    81  swapped     0  both    81 MiB
+      523s CriminalCode/Definitions.lean                     60.6 s  threads  37  lane tasks 114  resident  1482  swapped     0  both  1482 MiB
+      583s CriminalCode/References.lean                      44.0 s  threads  26  lane tasks 103  resident  2736  swapped     0  both  2736 MiB
+      628s References.lean                                    0.5 s  threads  10  lane tasks  87  resident   121  swapped     0  both   121 MiB
+      628s CriminalCode/Tranche2/Corpus.lean                 99.5 s  threads   7  lane tasks  84  resident   574  swapped     0  both   574 MiB
+      728s CriminalCode/Tranche3/Support.lean                 0.2 s  threads   5  lane tasks  82  resident    56  swapped     0  both    56 MiB
+      728s Correspondence.lean                               21.4 s  threads  13  lane tasks  90  resident  5822  swapped     0  both  5822 MiB
+      749s CriminalCode/Tranche2/Bilingual.lean             261.4 s  threads   6  lane tasks  83  resident  1620  swapped     0  both  1620 MiB
+     1011s CriminalCode/Tranche2/Parents.lean                99.4 s  threads   7  lane tasks  90  resident  1202  swapped     0  both  1202 MiB
+     1110s CriminalCode/Tranche2/Uniqueness.lean             58.5 s  threads   7  lane tasks  89  resident  5765  swapped     0  both  5765 MiB
+     1169s CriminalCode/Tranche2/Census.lean                  3.7 s  threads   8  lane tasks  85  resident   222  swapped     0  both   222 MiB
+     1173s CriminalCode/Tranche3/Corpus.lean                 75.3 s  threads   8  lane tasks  85  resident   448  swapped     0  both   448 MiB
+     1248s CriminalCode/Tranche4/Support.lean                 0.1 s  threads   5  lane tasks  82  resident    39  swapped     0  both    39 MiB
+     1248s CriminalCode/Tranche2/References.lean             49.1 s  threads   8  lane tasks  85  resident  1440  swapped     0  both  1440 MiB
+     1298s CriminalCode/Tranche2/Definitions.lean           169.6 s  threads   9  lane tasks  86  resident  3782  swapped     0  both  3782 MiB
+     1467s CriminalCode/Tranche3/Bilingual.lean             111.7 s  threads   7  lane tasks  84  resident   899  swapped     0  both   899 MiB
+     1579s CriminalCode/Tranche3/Parents.lean               214.2 s  threads   7  lane tasks  84  resident  1766  swapped     0  both  1766 MiB
+     1793s CriminalCode/Tranche3/Uniqueness.lean             61.7 s  threads   8  lane tasks  85  resident  2656  swapped     0  both  2656 MiB
+     1855s CriminalCode/Tranche3/Census.lean                  2.6 s  threads   7  lane tasks  84  resident   192  swapped     0  both   192 MiB
+     1858s CriminalCode/Tranche4/Corpus.lean                133.6 s  threads   7  lane tasks  84  resident   675  swapped     0  both   675 MiB
+     1992s CriminalCode/Tranche2.lean                         0.2 s  threads   5  lane tasks  82  resident    60  swapped     0  both    60 MiB
+     1992s CriminalCode/Tranche3/References.lean             29.9 s  threads   8  lane tasks  85  resident  1104  swapped     0  both  1104 MiB
+     2022s CriminalCode/Tranche3/Definitions.lean           159.0 s  threads   9  lane tasks  87  resident  1897  swapped     0  both  1897 MiB
+     2181s CriminalCode/Tranche4/Bilingual.lean             193.0 s  threads   7  lane tasks  84  resident  1214  swapped     0  both  1214 MiB
+     2374s CriminalCode/Tranche4/Parents.lean               496.8 s  threads   7  lane tasks  84  resident  2672  swapped     0  both  2672 MiB
+     2871s CriminalCode/Tranche4/Uniqueness.lean             94.6 s  threads   8  lane tasks  85  resident  4039  swapped     0  both  4039 MiB
+     2966s CriminalCode/Tranche4/Census.lean                  3.6 s  threads   7  lane tasks  84  resident   178  swapped     0  both   178 MiB
+     2969s CriminalCode/Tranche3.lean                         0.2 s  threads   5  lane tasks  82  resident    54  swapped     0  both    54 MiB
+     2970s CriminalCode/Tranche4/References.lean             38.7 s  threads   8  lane tasks  85  resident  1705  swapped     0  both  1705 MiB
+     3008s CriminalCode/Tranche4/Definitions.lean           316.2 s  threads   9  lane tasks  87  resident  4045  swapped     0  both  4045 MiB
+     3325s CriminalCode/Tranche4.lean                         0.2 s  threads   5  lane tasks  82  resident    80  swapped     0  both    80 MiB
+== THE GATE: tools/verify.py, unmodified, at 9b128835fa1014ea4baf7b707e2646a4ba4e9acd: EXIT CODE 1  after 3325 s  end 2026-12-22T08:40:12-0800
+   peaks: lane 9217 MiB, lane swap +3073 MiB, lane tasks 256; events: throttle +23224, memory.max +0, OOM +0, OOM kill +0, task cap +4; killed by the watchdog: ['JoinedCorpus.lean']; monitoring errors: 0
+
+--- verification/build.log as the run left it, verbatim but for <worktree> and ~ (the gate prints the same lines, and nothing after them)
+
+✔ [2/100] Built CanadianLaw.Provision (427ms)
+✔ [3/100] Built CanadianLaw.Semantics (1.1s)
+✔ [4/100] Built CanadianLaw.UniquenessSupport (261ms)
+✔ [5/100] Built CanadianLaw.ScheduledData (3.5s)
+✔ [6/100] Built CanadianLaw.CriminalCode.Tranche4.Data (8.8s)
+✔ [7/100] Built CanadianLaw.CriminalCode.Tranche3.Data (6.3s)
+✔ [8/100] Built CanadianLaw.CriminalCode.Tranche2.Data (8.7s)
+✔ [9/100] Built CanadianLaw.CriminalCode.Data (2.6s)
+✔ [10/100] Built CanadianLaw.Reference (509ms)
+✔ [11/100] Built CanadianLaw.CanadaAct1982 (206ms)
+✔ [12/100] Built CanadianLaw.Constitution1982 (924ms)
+✔ [13/100] Built CanadianLaw.Constitution1867 (923ms)
+✔ [14/100] Built CanadianLaw.CriminalCode.Corpus (16s)
+✔ [15/100] Built CanadianLaw.CriminalCode.Support (518ms)
+✔ [16/100] Built CanadianLaw.Corpus (2.1s)
+✖ [17/100] Building CanadianLaw.CriminalCode.Uniqueness (38s)
+trace: .> LEAN_PATH=<worktree>/.lake/build/lib/lean ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean <worktree>/CanadianLaw/CriminalCode/Uniqueness.lean -o <worktree>/.lake/build/lib/lean/CanadianLaw/CriminalCode/Uniqueness.olean -i <worktree>/.lake/build/lib/lean/CanadianLaw/CriminalCode/Uniqueness.ilean -c <worktree>/.lake/build/ir/CanadianLaw/CriminalCode/Uniqueness.c --setup <worktree>/.lake/build/ir/CanadianLaw/CriminalCode/Uniqueness.setup.json --json
+info: stderr:
+libc++abi: terminating due to uncaught exception of type lean::exception: failed to create thread: Resource temporarily unavailable
+error: Lean exited with code 134
+✔ [18/100] Built CanadianLaw.CriminalCode.Parents (7.0s)
+✔ [19/100] Built CanadianLaw.CriminalCode.DefinitionGraph (458ms)
+✔ [20/100] Built CanadianLaw.CriminalCode.Census (12s)
+✔ [21/100] Built CanadianLaw.CriminalCode.Bilingual (46s)
+✔ [22/100] Built CanadianLaw.Uniqueness (4.6s)
+✖ [23/100] Building CanadianLaw.JoinedCorpus (112s)
+trace: .> LEAN_PATH=<worktree>/.lake/build/lib/lean ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean <worktree>/CanadianLaw/JoinedCorpus.lean -o <worktree>/.lake/build/lib/lean/CanadianLaw/JoinedCorpus.olean -i <worktree>/.lake/build/lib/lean/CanadianLaw/JoinedCorpus.ilean -c <worktree>/.lake/build/ir/CanadianLaw/JoinedCorpus.c --setup <worktree>/.lake/build/ir/CanadianLaw/JoinedCorpus.setup.json --json
+error: Lean exited with code 137
+✔ [24/100] Built CanadianLaw.SemanticBridge (3.0s)
+✔ [25/100] Built CanadianLaw.Charter (359ms)
+✔ [26/100] Built CanadianLaw.ReferenceData.Chunk07 (17s)
+✔ [27/100] Built CanadianLaw.ReferenceData.Chunk06 (39s)
+✔ [28/100] Built CanadianLaw.ReferenceData.Chunk05 (34s)
+✔ [29/100] Built CanadianLaw.ReferenceData.Chunk04 (22s)
+✔ [30/100] Built CanadianLaw.ReferenceData.Chunk03 (24s)
+✔ [31/100] Built CanadianLaw.ReferenceData.Chunk02 (18s)
+✔ [32/100] Built CanadianLaw.ReferenceData.Chunk01 (13s)
+✔ [33/100] Built CanadianLaw.ReferenceData.Chunk00 (14s)
+✔ [65/100] Built CanadianLaw.CriminalCode.Tranche2.Support (351ms)
+✔ [66/100] Built CanadianLaw.CriminalCode.Definitions (60s)
+✔ [67/100] Built CanadianLaw.CriminalCode.References (44s)
+✔ [69/100] Built CanadianLaw.References (531ms)
+✔ [70/100] Built CanadianLaw.CriminalCode.Tranche2.Corpus (99s)
+✔ [71/100] Built CanadianLaw.CriminalCode.Tranche3.Support (177ms)
+✔ [72/100] Built CanadianLaw.Correspondence (21s)
+✔ [73/100] Built CanadianLaw.CriminalCode.Tranche2.Bilingual (261s)
+✔ [74/100] Built CanadianLaw.CriminalCode.Tranche2.Parents (99s)
+✔ [75/100] Built CanadianLaw.CriminalCode.Tranche2.Uniqueness (58s)
+✔ [76/100] Built CanadianLaw.CriminalCode.Tranche2.Census (3.8s)
+✔ [77/100] Built CanadianLaw.CriminalCode.Tranche3.Corpus (75s)
+✔ [78/100] Built CanadianLaw.CriminalCode.Tranche4.Support (176ms)
+✔ [79/100] Built CanadianLaw.CriminalCode.Tranche2.References (49s)
+✔ [80/100] Built CanadianLaw.CriminalCode.Tranche2.Definitions (169s)
+✔ [81/100] Built CanadianLaw.CriminalCode.Tranche3.Bilingual (111s)
+✔ [82/100] Built CanadianLaw.CriminalCode.Tranche3.Parents (214s)
+✔ [83/100] Built CanadianLaw.CriminalCode.Tranche3.Uniqueness (61s)
+✔ [84/100] Built CanadianLaw.CriminalCode.Tranche3.Census (2.6s)
+✔ [85/100] Built CanadianLaw.CriminalCode.Tranche4.Corpus (133s)
+✔ [86/100] Built CanadianLaw.CriminalCode.Tranche2 (195ms)
+✔ [87/100] Built CanadianLaw.CriminalCode.Tranche3.References (29s)
+✔ [88/100] Built CanadianLaw.CriminalCode.Tranche3.Definitions (159s)
+✔ [89/100] Built CanadianLaw.CriminalCode.Tranche4.Bilingual (193s)
+✔ [90/100] Built CanadianLaw.CriminalCode.Tranche4.Parents (496s)
+✔ [91/100] Built CanadianLaw.CriminalCode.Tranche4.Uniqueness (94s)
+✔ [92/100] Built CanadianLaw.CriminalCode.Tranche4.Census (3.7s)
+✔ [93/100] Built CanadianLaw.CriminalCode.Tranche3 (225ms)
+✔ [94/100] Built CanadianLaw.CriminalCode.Tranche4.References (38s)
+✔ [95/100] Built CanadianLaw.CriminalCode.Tranche4.Definitions (316s)
+✔ [96/100] Built CanadianLaw.CriminalCode.Tranche4 (233ms)
+Some required targets logged failures:
+- CanadianLaw.CriminalCode.Uniqueness
+- CanadianLaw.JoinedCorpus
+error: build failed
+
+======================================================================================================================
+C. What it built, checked
+======================================================================================================================
+
+1. The modules
+   in the library 98; built 61; failed 2: CriminalCode.Uniqueness, JoinedCorpus; not attempted 35, exactly those that import a failed one, directly or not: True
+   build products the run left: 61, exactly those of the modules built: True; the oldest is from 07:45:43, after the gate began: True
+   replayed modules, warnings or sorry in its build log: 0
+   the word sorry in the 98 Lean files: 0 files
+2. What differs from 02aa374
+   Lean files: CriminalCode.Tranche4.Definitions  (built by this run: True)
+   lean-toolchain same, lakefile.toml same, lake-manifest.json same, tools/verify.py same, tools/build_paper.sh same
+3. This lane's axiom audit against the gate of record's (verification/axioms.log), entry by entry
+   named theorems 11555, all in the record: True; audited here 11082, entry identical for 11082
+   axioms outside propext, Classical.choice, Quot.sound: none; sorryAx, ofReduceBool or trustCompiler in the output: False
+   the changed theorem, CanadianLaw.CriminalCode.Tranche4.every_use_governed_or_reported: axioms none
+4. The 473 theorems not audited here: JoinedCorpus 6, JoinedReferences 4, JoinedUniqueness 444, ScheduleInventory 13, ScheduledParents 2, ScheduledSemantics 4
+   those 6 modules import 41 modules in all, themselves included; byte-identical to 02aa374: 41. The gate of record built and audited them there.
+
+The audit of point 3 is tools/layer_audit.py, unmodified, over the 42 modules with named theorems outside the cone of JoinedCorpus. Its output has
+SHA-256 44527987fe38ba6d10d5b9045993962315e67edae0e86243dd16a281c441d2ba and is not committed: every entry is in verification/axioms.log.
+One of the 42, CriminalCode.Uniqueness, is not the gate's work: it was compiled afterwards by Lake's own command plus -DElab.async=false.
+
+    CriminalCode.Uniqueness, as a supplement     12.4 s     9 threads    801 MiB resident  exit 0
+    11082 named theorems in 42 modules: exit 0
+    4796  none
+    3086  propext
+    2145  Classical.choice + Quot.sound + propext
+    1055  Quot.sound + propext
+
+======================================================================================================================
+D. The gate's other steps at this head: a DRY RUN, not the gate
+======================================================================================================================
+
+The gate's own main(), in a scratch copy of the committed tree. The generators, the staleness check, the forbidden-construct scan, the paper
+build and pdfinfo ran for real. `lake clean` and `lake build` were left out, and the audit was answered with this lane's text for the 11,082
+theorems and the gate of record's for the 473 (dryrun.py, H). So it shows what the gate reports if the library builds
+and those 473 keep the axioms of record. It does not show that the library builds.
+
+main() returned: exit 0, 56 s
+
+ok    result.json: the only values that differ are verified_utc and pdf_sha256: 11852 compared, differing: ['pdf_sha256', 'verified_utc']
+ok    11,555 named theorems, 370 catalogue entries, 0 forbidden constructs
+ok    every axiom list is within the three standard axioms
+ok    pdf_sha256 is that of the PDF: 7b13dd4997ac3894002c355ad21a26e6bbc1a23d57c5c89decbada911e9b6a1a
+ok    the PDF's text is the committed PDF's: 883 lines
+ALL HOLD
+
+The 18 page renders of its PDF at 110 DPI are identical to the page_png_sha256 recorded at the inspection (verification/pdf-review.json).
+
+======================================================================================================================
+E. Why the lane cannot hold the gate (probes of single modules, NOT the gate)
+======================================================================================================================
+
+Tasks. Lean elaborates each kernel proof of these modules on a thread of its own, and all of them wait for the ones before.
+
+    CriminalCode.Uniqueness (174 kernel proofs)                   38.4 s   177 threads    413 MiB resident  4 threads refused at the task cap, exit 134
+    the same with -DElab.async=false                              11.9 s     9 threads    784 MiB resident  exit 0
+    JoinedUniqueness (330), against the scratch module of G       40.4 s   181 threads    417 MiB resident  2 threads refused at the task cap, exit 134
+
+Memory. JoinedCorpus does not fit with -DElab.async=false either:
+
+    the whole module                                              98.0 s     6 threads   9153 MiB resident + 2758 swapped  stopped by the watchdog (lane swap +3077 MiB > 3072), 73 s at the throttle
+
+One theorem is the cause. scheduled_source_records_present decides `p.sha256.toUTF8.size == 64` for all 1,744 nodes in a single kernel proof.
+Each heavy theorem alone, in a scratch copy:
+
+    scheduled_corpus_size                                          0.2 s     6 threads     64 MiB resident  exit 0
+    joined_corpus_size                                             0.3 s     6 threads    113 MiB resident  exit 0
+    scheduled_all_keys_qualified                                   6.7 s     6 threads   2218 MiB resident  exit 0
+    scheduled_source_records_present                              25.2 s     6 threads   9156 MiB resident + 539 swapped  stopped by the watchdog (lane swap +589 MiB > 512), 6 s at the throttle
+
+The same proof over the first n nodes:
+
+    n = 0                                                          0.2 s     5 threads     60 MiB resident  exit 0
+    n = 100                                                        5.0 s     6 threads   1881 MiB resident  exit 0
+    n = 200                                                        9.8 s     6 threads   3626 MiB resident  exit 0
+    n = 300                                                       15.2 s     6 threads   5335 MiB resident  exit 0
+    n = 400                                                       19.3 s     6 threads   6941 MiB resident  exit 0
+    n = 500                                                       23.5 s     6 threads   8489 MiB resident  exit 0
+
+It grows by 15.5 to 18.2 MiB a node. Carried on to 1,744 nodes, that is 27,700 (at the last rate) to 29,500 MiB (at the mean rate): an estimate,
+not a measurement. The tranche-4 gate lane saw the module at 25,500 MiB, unfinished after 3,950 s (tranche4-gate-bakkie.log, section F).
+
+The tranche-3 and tranche-4 gates on this host did not run in a lane: both were started over SSH, with no bound (the same log, section A).
+They do not show that a lane of this size can hold the gate.
+
+======================================================================================================================
+F. What remains
+======================================================================================================================
+
+One run of the unmodified gate at the head of criminal-code-f1f3-settlement, to exit 0, with its exit status recorded. The commit that adds this log
+changes no input of the gate. The run needs
+
+    memory   about 30 GiB for one Lean process (E). In a lane, a throttle of about 34 GiB, for the harness, Lake and the page cache.
+    tasks    about 365 in a lane: the harness's 73, Lake, and the 280 threads estimated for JoinedUniqueness in REVIEW-criminal-code-tranche4.md.
+             A cap of 512 would do.
+    TeX      in a lane, TECTONIC_CACHE_DIR=~/.cache/tectonic.
+
+Outside a lane, as the last two were run (tranche 4's took 30 minutes), but keeping the exit status:
+
+    export PATH=$HOME/.elan/bin:$PATH; mkdir -p .work; git status --porcelain      # must print nothing
+    nohup sh -c 'python3 tools/verify.py > .work/gate.log 2>&1; echo $? > .work/gate.exit' > /dev/null 2>&1 &
+
+Then .work/gate.exit must hold 0, and compare.py (H), run as `python3 compare.py .` before anything is committed, must end in ALL HOLD: every value of
+result.json as committed except verified_utc and pdf_sha256, 98 modules built, axioms.log byte-identical. It was tried on the dry run, where the
+five checks that apply hold, and on a tampered copy (sorryAx in one axiom list, one theorem fewer, this lane's build log), where 7 of the 8 fail. The PDF gets a
+new hash, so pdf-review.json and pdf-review.md must take it too, once its pages have been compared.
+
+======================================================================================================================
+G. A change that should let a 12 GiB lane hold the gate: tried in scratch, NOT MADE
+======================================================================================================================
+
+Three modules older than tranche 2 lack what the generator has done since. No public statement changes, and tools/generate_audit.py
+lists the same 11,555 names in the same order.
+
+    JoinedCorpus             (tools/generate_m2_lean.py, render_joined)       prove scheduled_source_records_present in chunks of 64 nodes, with
+                             chunked_all, as the tranche corpora do for their source records; the certificates private, so not counted
+    JoinedUniqueness         (tools/generate_m2_lean.py, render_uniqueness)   set_option Elab.async false, as tranches 2 to 4 have
+    CriminalCode.Uniqueness  (tools/m3_generate_lean.py)                      the same
+
+Measured in this lane, with the full kernel check:
+
+    JoinedCorpus, that proof in 28 chunks (fixgen.py, H)          94.8 s     7 threads   2223 MiB resident  exit 0
+    JoinedUniqueness, with -DElab.async=false                     25.9 s     8 threads   2245 MiB resident  exit 0
+    CriminalCode.Uniqueness, with -DElab.async=false              12.4 s     9 threads    801 MiB resident  exit 0
+
+and the modules behind JoinedCorpus as they are committed, compiled against that scratch module:
+
+    ScheduleInventory                                             30.4 s    22 threads    855 MiB resident  exit 0
+    ScheduledParents                                              20.2 s    10 threads   8150 MiB resident  exit 0, 4 s at the throttle
+    ScheduledSemantics                                             9.4 s    12 threads   1663 MiB resident  exit 0
+    JoinedReferenceData.Chunk26 (the smallest file)               71.0 s    10 threads    203 MiB resident  exit 0
+    JoinedReferenceData.Chunk17 (the slowest in build.log)       211.8 s    12 threads    228 MiB resident  exit 0
+    JoinedReferenceData.Chunk23 (the largest file)               169.0 s     8 threads    198 MiB resident  exit 0
+
+ScheduledParents is the tightest: it took the lane to its throttle, though not into swap. Not tried: the other 24 chunks, JoinedReferences, the
+umbrella modules, the audit, and the gate as a whole.
+The change belongs to an author's branch, and that branch would need the gate itself.
+
+======================================================================================================================
+H. The scripts, verbatim
+======================================================================================================================
+
+--- driver.py
+#!/usr/bin/env python3
+"""Run one command in this lane, watch it, and record its exit status.
+
+It changes nothing about the command.  It samples the lane's cgroup and the `lean` processes the command starts,
+about 20 times a second, and records each module's peaks.  When a bound is met it kills that one `lean` process,
+which this command started; never the command itself, never anything else in the lane.
+
+usage: driver.py LABEL OUTFILE [--swap MIB] [--throttled S] [--max S] -- command ...
+"""
+import json, os, signal, subprocess, sys, time
+
+args, command = sys.argv[1:sys.argv.index('--')], sys.argv[sys.argv.index('--') + 1:]
+LABEL, OUTFILE = args[:2]
+opt = dict(zip(args[2::2], map(float, args[3::2])))
+SWAP_CAP, THROTTLED_CAP, MAX_S = opt.get('--swap', 3072), opt.get('--throttled', 1e9), opt.get('--max', 1e9)
+LANE_CAP = 11776                         # memory.max is 12,288 MiB and memory.oom.group is 1: an OOM kill takes the lane
+HOST_SWAP_FLOOR, HOST_AVAIL_FLOOR = 16384, 6144                                  # what the host's other work keeps
+CG = '/sys/fs/cgroup' + open('/proc/self/cgroup').read().strip().split('::', 1)[1]
+
+
+def read(path):
+    try:
+        with open(path) as f: return f.read()
+    except OSError: return ''
+def cg(name):
+    v = read(f'{CG}/{name}').strip()
+    return int(v) if v.isdigit() else -1
+def kv(text): return {w[0].rstrip(':'): int(w[1]) for w in map(str.split, text.splitlines()) if len(w) > 1 and w[1].isdigit()}
+def host(): return {k: v >> 10 for k, v in kv(read('/proc/meminfo')).items()}
+def stamp(): return time.strftime('%FT%T%z')
+def say(*a): print(*a, flush=True)
+def events():
+    m, p = kv(read(f'{CG}/memory.events')), kv(read(f'{CG}/pids.events'))
+    return dict(high=m['high'], max=m['max'], oom=m['oom'], oom_kill=m['oom_kill'], pids_max=p['max'])
+def leans(root):
+    """The `lean` processes that descend from the command (pid root)."""
+    found = {}
+    for pid in read(f'{CG}/cgroup.procs').split():
+        if read(f'/proc/{pid}/comm').strip() != 'lean': continue
+        up = pid
+        while up not in ('0', '1', '') and int(up) != root: up = read(f'/proc/{up}/stat').rsplit(')', 1)[-1].split()[1:2] and read(f'/proc/{up}/stat').rsplit(')', 1)[-1].split()[1]
+        if up and int(up) == root: found[int(pid)] = None
+    return found
+def module(pid):
+    argv = read(f'/proc/{pid}/cmdline').split('\0')
+    return next((a.split('CanadianLaw/', 1)[-1] if 'CanadianLaw/' in a else a for a in argv[1:] if a.endswith('.lean')), ' '.join(argv)[:80])
+
+
+base, ev0, swap0, h0 = cg('pids.current'), events(), cg('memory.swap.current') >> 20, host()
+say(f'== {LABEL}\n   command: {" ".join(command)}\n   start {stamp()}  cwd {os.getcwd()}')
+say(f'   lane {CG.rsplit("/", 1)[-1]}: memory.max {cg("memory.max") >> 20} MiB, memory.high {cg("memory.high") >> 20} MiB, swap.max {read(CG + "/memory.swap.max").strip()}, '
+    f'pids.max {read(CG + "/pids.max").strip()}; tasks before the command {base} (this driver included)')
+say(f'   environment: LEAN_NUM_THREADS={os.environ.get("LEAN_NUM_THREADS")} TECTONIC_CACHE_DIR={os.environ.get("TECTONIC_CACHE_DIR")} PYTHONHASHSEED={os.environ.get("PYTHONHASHSEED")}')
+say(f'   bounds on one lean process: lane swap +{SWAP_CAP:.0f} MiB, {THROTTLED_CAP:.0f} s at the throttle, lane at {LANE_CAP} MiB, host swap free < {HOST_SWAP_FLOOR} MiB, host memory available < {HOST_AVAIL_FLOOR} MiB, {MAX_S:.0f} s in all')
+t0 = time.time()
+p = subprocess.Popen(command, stdout=open(OUTFILE, 'w'), stderr=subprocess.STDOUT, start_new_session=True)
+live, rows, peak, last, last_say = {}, [], dict(tasks=0, lane=0, swap=0), 0.0, 0.0
+
+
+def close(pid):
+    r = live.pop(pid)
+    r['wall_s'] = round(r.pop('seen') - r['at'], 1)
+    rows.append(r)
+    say(f'  {r["at"] - t0:7.0f}s {r["module"]:<46} {r["wall_s"]:7.1f} s  threads {r["threads"]:3}  lane tasks {r["tasks"]:3}  resident {r["anon"]:5}  swapped {r["swap"]:5}  both {r["both"]:5} MiB'
+        + (f'  THROTTLED {r["throttled_s"]:.0f} s' if r['throttled_s'] >= 1 else '') + (f'  +{r["pids_max"]} refused at the task cap' if r['pids_max'] else '') + (f'  KILLED: {r["killed"]}' if r['killed'] else ''))
+
+
+def tick():
+    global last, last_say
+    now, tasks = time.time(), cg('pids.current')
+    peak['tasks'] = max(peak['tasks'], tasks)
+    found = leans(p.pid)
+    for pid in [q for q in live if q not in found]: close(pid)
+    for pid in found:
+        if pid not in live: live[pid] = dict(module=module(pid), at=now, seen=now, threads=0, tasks=0, anon=0, swap=0, both=0, throttled_s=0.0, killed=None, pids0=events()['pids_max'], pids_max=0)
+        r, s = live[pid], kv(read(f'/proc/{pid}/status').replace('kB', ''))
+        if 'Threads' not in s: continue
+        a, w = s.get('RssAnon', 0) >> 10, s.get('VmSwap', 0) >> 10
+        if r['module'].startswith('/') or not r['module'].endswith('.lean'): r['module'] = module(pid)
+        r.update(seen=now, threads=max(r['threads'], s['Threads']), tasks=max(r['tasks'], tasks), anon=max(r['anon'], a), swap=max(r['swap'], w), both=max(r['both'], a + w), now=(a, w, s['Threads']))
+    if now - last >= 1:
+        step, last = now - last if last else 0, now
+        lane, swap, ev, h = cg('memory.current') >> 20, (cg('memory.swap.current') >> 20) - swap0, events(), host()
+        peak['lane'], peak['swap'] = max(peak['lane'], lane), max(peak['swap'], swap)
+        throttled = ev['high'] > peak.get('high', ev0['high']); peak['high'] = ev['high']
+        for pid, r in live.items():
+            r['pids_max'] = ev['pids_max'] - r['pids0']
+            if throttled: r['throttled_s'] += step
+            a, w, n = r.get('now', (0, 0, 0))
+            why = (f'lane at {lane} MiB' if lane >= LANE_CAP and a > 6000 else f'lane swap +{swap} MiB > {SWAP_CAP:.0f}' if swap > SWAP_CAP and w > 512 else
+                   f'{r["throttled_s"]:.0f} s at the throttle' if r['throttled_s'] > THROTTLED_CAP else f'host swap free {h["SwapFree"]} MiB' if h['SwapFree'] < HOST_SWAP_FLOOR else
+                   f'host memory available {h["MemAvailable"]} MiB' if h['MemAvailable'] < HOST_AVAIL_FLOOR else f'{now - t0:.0f} s in all' if now - t0 > MAX_S else None)
+            if why and not r['killed']:
+                r['killed'] = why
+                say(f'  {now - t0:7.0f}s watchdog: {r["module"]} (pid {pid}) killed: {why}; resident {a}, swapped {w} MiB, {n} threads; lane {lane} MiB, swap +{swap} MiB; throttle events +{ev["high"] - ev0["high"]}; {now - r["at"]:.0f} s into the module')
+                os.kill(pid, signal.SIGKILL)
+        if now - last_say >= (10 if swap > 64 or throttled else 60):
+            last_say = now
+            say(f'  {now - t0:7.0f}s . {", ".join(f"{r["module"]} {now - r["at"]:.0f} s: {r["now"][0]}+{r["now"][1]} MiB, {r["now"][2]} threads" for r in live.values() if "now" in r) or "no lean process"}'
+                f' | lane {lane} MiB, swap +{swap}, tasks {tasks}, throttle +{ev["high"] - ev0["high"]} | host avail {h["MemAvailable"]}, swap free {h["SwapFree"]}')
+
+
+errors = 0
+while p.poll() is None:
+    try: tick()
+    except Exception as e:                                   # never let the monitoring end the wait for the exit status
+        errors += 1
+        if errors <= 20: say(f'  monitoring error {errors}: {type(e).__name__}: {e}')
+    time.sleep(0.05)
+code, t1, ev = p.wait(), time.time(), events()
+for pid in list(live): close(pid)
+say(f'== {LABEL}: EXIT CODE {code}  after {t1 - t0:.0f} s  end {stamp()}')
+say(f'   peaks: lane {peak["lane"]} MiB, lane swap +{peak["swap"]} MiB, lane tasks {peak["tasks"]}; events: throttle +{ev["high"] - ev0["high"]}, memory.max +{ev["max"] - ev0["max"]}, OOM +{ev["oom"] - ev0["oom"]}, '
+    f'OOM kill +{ev["oom_kill"] - ev0["oom_kill"]}, task cap +{ev["pids_max"] - ev0["pids_max"]}; killed by the watchdog: {[r["module"] for r in rows if r["killed"]] or "none"}; monitoring errors: {errors}')
+json.dump(dict(label=LABEL, command=command, exit_code=code, start=t0, end=t1, peaks=peak, rows=[{k: v for k, v in r.items() if k not in ('now', 'pids0')} for r in rows]), open(OUTFILE + '.json', 'w'), indent=1)
+sys.exit(code if code >= 0 else 128 - code)
+
+--- checks.py
+#!/usr/bin/env python3
+"""What the failed gate run built, and what the rest rests on.  Reads only; run from the worktree."""
+import collections, datetime, json, pathlib, re, subprocess
+W = pathlib.Path('.work/f1f3-gate')
+RECORD = '02aa374'                                                                       # the last head the whole gate ran at
+blob = lambda rev, p: subprocess.run(['git', 'rev-parse', f'{rev}:{p}'], capture_output=True, text=True).stdout.strip()
+files = {'.'.join(p.with_suffix('').parts): p for p in [pathlib.Path('CanadianLaw.lean'), *pathlib.Path('CanadianLaw').rglob('*.lean')]}
+imports = {m: re.findall(r'^import (CanadianLaw\S*)', p.read_text(), re.M) for m, p in files.items()}
+short = lambda ms: ', '.join(sorted(m.replace('CanadianLaw.', '') for m in ms)) or 'none'
+
+
+def reach(start, step):
+    seen, todo = set(start), list(start)
+    while todo:
+        for m in step(todo.pop()):
+            if m not in seen: seen.add(m); todo.append(m)
+    return seen
+
+
+print('1. The modules')
+run, build = json.load(open(W / 'gate.out.json')), (W / 'gate-run/build.log').read_text()
+built, failed = set(re.findall(r'^[✔ℹ] \[\d+/\d+\] Built (\S+)', build, re.M)), set(re.findall(r'^✖ \[\d+/\d+\] Building (\S+)', build, re.M))
+behind = reach(failed, lambda m: [n for n, i in imports.items() if m in i]) - failed
+print(f'   in the library {len(files)}; built {len(built)}; failed {len(failed)}: {short(failed)}; not attempted {len(files) - len(built) - len(failed)}, exactly those that import a failed one, directly or not: {set(files) - built - failed == behind}')
+oleans = lambda lib: {'.'.join(p.relative_to(lib).with_suffix('').parts): p.stat().st_mtime for p in lib.rglob('*.olean')}
+products, kept = oleans(pathlib.Path('.lake/build/lib/lean')), set(oleans(W / 'gate-run/lib'))   # kept: the names, copied before the supplement was added
+print(f'   build products the run left: {len(kept)}, exactly those of the modules built: {kept == built}; the oldest is from {datetime.datetime.fromtimestamp(min(products[m] for m in kept)):%H:%M:%S}, after the gate began: {min(products[m] for m in kept) > run["start"]}')
+print(f'   replayed modules, warnings or sorry in its build log: {len(re.findall(r"Replayed|warning:|declaration uses", build))}')
+print(f'   the word sorry in the {len(files)} Lean files: {sum(bool(re.search(r"\bsorry\b", p.read_text())) for p in files.values())} files')
+
+print(f'2. What differs from {RECORD}')
+print(f'   Lean files: {short(m for m, p in files.items() if blob(RECORD, p) != blob("HEAD", p))}  (built by this run: {all(m in built for m, p in files.items() if blob(RECORD, p) != blob("HEAD", p))})')
+print('   ' + ', '.join(f'{f} {"same" if blob(RECORD, f) == blob("HEAD", f) else "DIFFERS"}' for f in ('lean-toolchain', 'lakefile.toml', 'lake-manifest.json', 'tools/verify.py', 'tools/build_paper.sh')))
+
+print("3. This lane's axiom audit against the gate of record's (verification/axioms.log), entry by entry")
+ENTRY = re.compile(r"'([^']+)' (?:does not depend on any axioms|depends on axioms:\s*\[([^\]]*)\])", re.S)
+entries = lambda t: {m.group(1): (m.group(0), {a.strip() for a in (m.group(2) or '').split(',') if a.strip()}) for m in ENTRY.finditer(t)}
+text = (W / 'f1f3-gate-held-axioms.log').read_text()
+here, record = entries(text), entries(pathlib.Path('verification/axioms.log').read_text())
+where = {t['name']: t['module'] for t in json.load(open('verification/theorems.json'))}
+rest = collections.Counter(where[n] for n in set(where) - set(here))
+print(f'   named theorems {len(where)}, all in the record: {set(record) == set(where)}; audited here {len(here)}, entry identical for {sum(here[n][0] == record[n][0] for n in here)}')
+print(f'   axioms outside propext, Classical.choice, Quot.sound: {sorted({a for _, x in here.values() for a in x} - {"propext", "Classical.choice", "Quot.sound"}) or "none"}; sorryAx, ofReduceBool or trustCompiler in the output: {bool(re.search("sorryAx|ofReduceBool|trustCompiler", text))}')
+name = 'CanadianLaw.CriminalCode.Tranche4.every_use_governed_or_reported'
+print(f'   the changed theorem, {name}: axioms {sorted(here[name][1]) or "none"}')
+closure = reach(rest, imports.get)
+print(f'4. The {sum(rest.values())} theorems not audited here: ' + ', '.join(f'{m.replace("CanadianLaw.", "")} {n}' for m, n in sorted(rest.items())))
+print(f'   those {len(rest)} modules import {len(closure)} modules in all, themselves included; byte-identical to {RECORD}: {sum(blob(RECORD, files[m]) == blob("HEAD", files[m]) for m in closure)}. The gate of record built and audited them there.')
+
+--- dryrun.py
+#!/usr/bin/env python3
+"""DRY RUN, not the gate: what would tools/verify.py report at this head once the library is built?
+
+Run inside a scratch copy of the committed tree.  It calls the gate's own main(), unmodified.  Every generator, the
+staleness check, the forbidden-construct scan, `lean --version`, the paper build and pdfinfo run for real.  Only three
+steps are replaced, because this lane cannot do them: `lake clean` and `lake build` do nothing, and the audit returns
+this lane's own audit text for the theorems it built, plus the gate of record's text for the 473 it could not build.
+So `clean_build_exit_code` 0 in its output is a literal of the script and is NOT established here.
+"""
+import re, sys
+sys.path.insert(0, 'tools')
+import verify
+
+HELD, RECORD = sys.argv[1:3]
+ENTRY = re.compile(r"'([^']+)' (?:does not depend on any axioms|depends on axioms:\s*\[[^\]]*\])", re.S)
+held = {m.group(1): m.group(0) for m in ENTRY.finditer(open(HELD).read())}
+record = {m.group(1): m.group(0) for m in ENTRY.finditer(open(RECORD).read())}
+inner, ran, stubbed = verify.run, [], []
+
+
+def run(args, log=None):
+    if args[0] != 'lake':
+        ran.append(' '.join(args))
+        return inner(args, log)
+    stubbed.append(' '.join(args))
+    if args[1] != 'env': return ''
+    return '\n'.join([*held.values(), *(t for n, t in record.items() if n not in held)])
+
+
+verify.run = run
+verify.main()
+print(f'== dry run: main() returned; {len(ran)} commands run for real, replaced: {stubbed}; audit text: {len(held)} from this lane, {len(set(record) - set(held))} from the gate of record', file=sys.stderr)
+
+--- compare.py
+#!/usr/bin/env python3
+"""Compare the outputs of a gate run with the committed ones; exit 0 only if every check holds.
+
+usage, from the worktree: compare.py TREE [--dry]
+TREE is the tree the gate ran in ('.' for the worktree itself, before anything is committed).  --dry is for the dry
+run, which builds nothing: the checks of build.log and axioms.log are left out.
+"""
+import hashlib, json, os, re, subprocess, sys
+
+tree, dry, failed = sys.argv[1], '--dry' in sys.argv, []
+committed = lambda p: subprocess.run(['git', 'show', f'HEAD:{p}'], capture_output=True, check=True).stdout
+ran = lambda p: open(f'{tree}/{p}', 'rb').read()
+
+
+def check(what, ok, detail=''):
+    print(('ok    ' if ok else 'FAIL  ') + what + (f': {detail}' if detail != '' else ''))
+    if not ok: failed.append(what)
+
+
+def flat(d, p=''):
+    out = {}
+    for k, v in d.items(): out.update(flat(v, f'{p}{k}/') if isinstance(v, dict) and v else {p + k: v})
+    return out
+
+
+was, now = (flat(json.loads(f('verification/result.json'))) for f in (committed, ran))
+moved = sorted(k for k in was.keys() | now.keys() if was.get(k) != now.get(k))
+check('result.json: the only values that differ are verified_utc and pdf_sha256', moved == ['pdf_sha256', 'verified_utc'], f'{len(was.keys() | now.keys())} compared, differing: {moved}')
+check('11,555 named theorems, 370 catalogue entries, 0 forbidden constructs', (now['named_theorems'], now['fault_catalogue_entries'], now['forbidden_proof_count']) == (11555, 370, 0))
+check('every axiom list is within the three standard axioms', all(set(v) <= {'propext', 'Classical.choice', 'Quot.sound'} for k, v in now.items() if k.startswith('axiom_dependencies/')))
+pdf = ran('paper/preprint.pdf')
+check('pdf_sha256 is that of the PDF', hashlib.sha256(pdf).hexdigest() == now['pdf_sha256'], now['pdf_sha256'])
+text = [subprocess.run(['pdftotext', '-layout', '-', '-'], input=b, capture_output=True, check=True).stdout for b in (pdf, committed('paper/preprint.pdf'))]
+check("the PDF's text is the committed PDF's", text[0] == text[1] != b'', f'{len(text[0].splitlines())} lines')
+if not dry:
+    build, library = ran('verification/build.log').decode(), subprocess.run(['git', 'ls-files', 'CanadianLaw.lean', 'CanadianLaw/*.lean'], capture_output=True, text=True, check=True).stdout.split()
+    built = re.findall(r'^[✔ℹ] \[\d+/\d+\] Built (\S+)', build, re.M)
+    check('every module of the library was built in the run', sorted(built) == sorted(p[:-5].replace('/', '.') for p in library), f'{len(built)} of {len(library)}')
+    check('the build completed, with no error, warning, sorry or replayed module', 'Build completed successfully' in build and not re.search(r'error:|warning:|declaration uses|✖|⚠|Replayed', build))
+    check("axioms.log is byte-identical to the committed one", ran('verification/axioms.log') == committed('verification/axioms.log'))
+print('ALL HOLD' if not failed else f'{len(failed)} FAILED')
+sys.exit(bool(failed))
+
+--- fixgen.py
+#!/usr/bin/env python3
+"""SCRATCH, not part of the library: JoinedCorpus.lean with one proof in chunks, by the generator's own chunked_all.
+
+The statement of scheduled_source_records_present is unchanged; its 28 certificates of 64 nodes are private.  The module is
+elaborated synchronously, as those of tranches 2 to 4 are.  Usage, from the worktree: fixgen.py OUTFILE
+"""
+import re, sys
+sys.path.insert(0, 'tools')
+from m3_generate_lean import ASYNC_NOTE, chunked_all
+src = open('CanadianLaw/JoinedCorpus.lean').read()
+old = re.search(r'theorem scheduled_source_records_present :\n    scheduledCorpus\.toList\.all \((.*?)\) = true := by\n  decide \+kernel\n', src, re.S)
+lines = []
+chunked_all(lines, 'scheduledSource', 'scheduledCorpus.toList', old.group(1), 1744)
+lines = [re.sub(r'^theorem ', 'private theorem ', l) for l in lines]
+lemma = '''private theorem all_of_take_drop {α : Type} {xs : List α} {P : α → Bool} {n : Nat}
+    (h1 : (xs.take n).all P = true) (h2 : (xs.drop n).all P = true) : xs.all P = true := by
+  rw [← List.take_append_drop n xs, List.all_append, h1, h2]
+  rfl
+'''
+doc = '/-- These are recorded file paths and normalized-text hash strings; file hashing is external. -/\n'
+new = src.replace(old.group(0), old.group(0).replace(' := by\n  decide +kernel\n', ' :=\n  scheduledSource_checked\n'))
+new = new.replace(doc, lemma + '\n' + '\n'.join(lines) + '\n' + doc)
+new = new.replace('set_option maxRecDepth 100000', '\n'.join(ASYNC_NOTE[1:]) + '\n\nset_option maxRecDepth 100000', 1)
+open(sys.argv[1], 'w').write(new)
+statements = lambda t: re.findall(r'^theorem .*?(?= :=\s)', t, re.M | re.S)
+print('public statements unchanged:', statements(src) == statements(new), len(statements(new)), '; private certificates:', len(re.findall(r'^private theorem scheduledSource\d', new, re.M)))
