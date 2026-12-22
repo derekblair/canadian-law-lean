@@ -20,6 +20,7 @@ import re
 import sys
 
 import m3_fault_ids as fault_ids
+from m3_citations import NO_UNITS, components
 from m3_manifest import html_currency
 from m3_xml import ACT, ROOT
 
@@ -148,6 +149,19 @@ REVIEWED = {
         'ones share one repeal citation with the four English ones, so the source offers no one-to-one pairing: the '
         'French nodes keep `fr-` keys. The eight nodes are therefore reported as one-language units above, and are '
         'kept as marked repealed nodes.'),
+    '462.3/1': (
+        [('en', '462.3/1/def/designated-substance-offence', 'designated substance offence[Repealed, 2001, c. 32, s. 12]'),
+         ('en', '462.3/1/def/enterprise-crime-offence', 'enterprise crime offence[Repealed, 2001, c. 32, s. 12]'),
+         ('fr', '462.3/1/def/fr-infraction-de-criminalite-organisee',
+          'infraction de criminalité organisée[Abrogée, 2001, ch. 32, art. 12]'),
+         ('en', '462.3/1/def/designated-drug-offence', 'designated drug offence[Repealed, 1996, c. 19, s. 68]'),
+         ('fr', '462.3/1/def/designated-drug-offence', 'infraction désignée en matière de drogue[Abrogée, 1996, ch. 19, art. 68]')],
+        'Subsection 462.3(1) still prints definitions that are repealed. Those repealed by 2001, c. 32, s. 12 are two '
+        'in English (“designated substance offence”, “enterprise crime offence”) and one in French (“infraction de '
+        'criminalité organisée”). The French one names no English equivalent, so the source does not say which of '
+        'the two it answers: the French node keeps an `fr-` key, and the three nodes are reported as one-language '
+        'units above and kept as marked repealed nodes. “Designated drug offence” (repealed 1996, c. 19, s. 68) '
+        'pairs, because one definition in each version carries that repeal citation.'),
 }
 # Section 214 prints three repealed definitions in each version (2018, c. 21, s. 13): aircraft, operate and
 # vessel in English; aéronef, bateau and conduire in French. The French ones name no English equivalent and all six
@@ -171,12 +185,28 @@ for _root in ('214/def/aircraft', '214/def/operate', '214/def/vessel', '214/def 
     REVIEWED[_root] = (_GUARDS_214, _SECTION_214)
 
 
+# Reviewed remarks on the citation differences of one section, guarded in the same way.
+REVIEWED_CITATIONS = {
+    '462.33': (
+        [('en', '462.33/1', 'make an application in accordance with subsection (2) for a restraint order under subsection (3)'),
+         ('en', '462.33/3.01', 'A restraint order issued under subsection (1) has effect throughout Canada'),
+         ('en', '462.33/8', 'an order made by a judge under subsection (3)'),
+         ('en', '462.33/9', 'an order made under subsection (3)'),
+         ('en', '462.33/10', 'An order made under subsection (3) remains in effect'),
+         ('fr', '462.33/3.01', 'L’ordonnance de blocage a effet partout au Canada')],
+        'The English text does not name the order consistently: subsection (3.01) begins “A restraint order issued '
+        'under subsection (1)”, but subsection (1) provides for the application, and subsections (1), (8), (9) and (10) '
+        'place the order under subsection (3). The French of subsection (3.01) cites no subsection. The English '
+        'citation is recorded as printed.'),
+}
+
+
 def node_text(nodes, language, path):
     return nodes[(language, f'{ACT}/{path}')]['text']
 
 
-def reviewed(nodes, root):
-    guards, note = REVIEWED[root]
+def reviewed(nodes, root, notes=REVIEWED):
+    guards, note = notes[root]
     for language, path, quote in guards:
         if quote not in node_text(nodes, language, path):
             raise SystemExit(f'Reviewed note for {root} is stale: {quote!r} not in {language} {path}')
@@ -294,6 +324,7 @@ def scope_text(scope):
 # of the conditional-definition finding (none where no review was made), and
 # `conditional_tail` closes that finding.
 TRANCHE_ONE = dict(scope='Part I', name='tranche-1', part='I', term_counts_note='', data_file='data/m3/definitions.json',
+                   self_use_example=', e.g. “day … of the same day”',
                    conditional_note=' They occur in the law-enforcement justification provisions, where the '
                                     'condition appears unmet;',
                    conditional_tail='the kernel records the conditional link and does not evaluate the condition.')
@@ -334,7 +365,41 @@ TRANCHE_FOUR = dict(scope='tranche 4', name='tranche-4', part='VIII', data_file=
                                  '“victim” for the whole Act; whether these pointers narrow that meaning is '
                                  'interpretation and is left to the reader.',
                     conditional_note='', conditional_tail='The kernel records the conditional link and does not evaluate the condition.')
-WORDINGS = {1: TRANCHE_ONE, 2: TRANCHE_TWO, 3: TRANCHE_THREE, 4: TRANCHE_FOUR}
+# Reviewed remarks on tranche 5: its unused definitions, its one bare “counsel”, the sites of the
+# conditional-definition finding, and the word a definition reaches only in part of its section.
+TRANCHE_FIVE = dict(scope='tranche 5', name='tranche-5', part='IX', data_file='data/m3/tranche5/definitions.json',
+                    term_counts_note=', or only one version has a term node at the site (the one-language '
+                                    'finding lists those)',
+                    unused_note=' Both entries are repealed definitions of subsection 462.3(1), and neither term '
+                                'occurs anywhere else in the English text.',
+                    counsel_note=' The word is the verb here (“persons who counsel other persons to commit offences”),',
+                    ungoverned_notes={
+                        'vessel': ' Subsection 335(2) defines the word “for the purposes of subsection (1)” only; '
+                                  'subsection (1.1), the exception to subsection (1), uses it three times.'},
+                    guards=[('en', '464', 'persons who counsel other persons to commit offences'),
+                            ('en', '335/2', 'For the purposes of subsection (1), vessel'),
+                            ('en', '335/1.1', 'Subsection (1) does not apply to an occupant of a motor vehicle or vessel'),
+                            ('en', '321/def/revenue-paper', 'used to make stamps, licences or permits'),
+                            ('en', '353/5/def/licence', 'licence includes any authorization'),
+                            ('en', '394/1', 'lease or licence issued under an Act relating to the mining of valuable minerals'),
+                            ('en', '402.1', 'driver’s licence number'),
+                            ('en', '445.2/3/c', 'the best interests of the cetacean’s welfare pursuant to a licence'),
+                            ('en', '445.2/3.1', 'conducting scientific research pursuant to a licence'),
+                            ('en', '445.2/4', 'authorized under a licence issued by the Lieutenant Governor in Council'),
+                            ('en', '457/2/c', 'under a contract or licence from the Bank of Canada')],
+                    conditional_note=' They are the licences made of revenue paper (section 321), the authorization '
+                                     'that a licence for automobile master keys includes (subsection 353(5)), mining '
+                                     'licences (section 394), a driver’s licence number (section 402.1), licences for '
+                                     'cetaceans (section 445.2) and a licence to reproduce bank notes (section 457): '
+                                     'none relates a word or expression to the firearm terms of subsection 84(1), so '
+                                     'the condition appears unmet;',
+                    conditional_tail='the kernel records the conditional link and does not evaluate the condition.')
+WORDINGS = {1: TRANCHE_ONE, 2: TRANCHE_TWO, 3: TRANCHE_THREE, 4: TRANCHE_FOUR, 5: TRANCHE_FIVE}
+
+
+def resolve(items):
+    """“3 uses resolve”, “1 use resolves”: the subject and verb of a homonym finding."""
+    return f'{len(items)} use{"s resolve" if len(items) > 1 else " resolves"}'
 
 
 def counsel_homonym(ambiguous, uses, terms, homonyms, context, note=None):
@@ -345,7 +410,7 @@ def counsel_homonym(ambiguous, uses, terms, homonyms, context, note=None):
             'ambiguous use (reported, not decided)', f'{ACT}/22/3',
             f'Both definitions at {sites} apply to the whole Act. The verb forms (counsels, counselled, '
             'counselling) belong to s. 22(3) alone, but the bare form “counsel” is both, so '
-            f'{len(ambiguous)} uses resolve to two term nodes of different meaning: ' +
+            f'{resolve(ambiguous)} to two term nodes of different meaning: ' +
             '; '.join(f'`{u["path"]}` “…{context(u, 40)}…”' for u in ambiguous) +
             '.' + (note or ' Grammar suggests the noun in each,') + ' but choosing is interpretation and is left to the reader.')
 
@@ -409,8 +474,92 @@ def guardian_homonym(ambiguous, uses, terms, homonyms, context):
             'would refine the stated rule; that is left to the reader, and the uses are reported, not decided.')
 
 
+def property_homonym(ambiguous, uses, terms, homonyms, context):
+    """Tranche 5: “property” is defined for Part XI (section 428) and again for subsection 430(4.1)
+    (subsection 430(4.101)). Both scopes are local; the stated rule displaces an Act-wide definition by a local
+    one and ranks nothing else, so a use in subsection 430(4.1) resolves to both term nodes."""
+    sites = sorted({terms[i]['site'] for i in {t for u in ambiguous for t in u['governing']}})
+    assert [short(x) for x in sites] == ['428', '430/4.101'], sites
+    assert [u['path'] for u in ambiguous] == ['430/4.1'], ambiguous
+    return ('Two local definitions of “property”: section 428 (for Part XI) and subsection 430(4.101) (for subsection 430(4.1))',
+            'ambiguous use (reported, not decided)', f'{ACT}/430/4.101',
+            'Section 428 defines “property” for the purposes of Part XI (“real or personal corporeal property”), and '
+            'subsection 430(4.101) defines it again for the purposes of subsection 430(4.1) (the buildings, structures, '
+            'objects and cemeteries of its paragraphs (a) to (d)). Both stated scopes are local, and the resolution '
+            'rule displaces an Act-wide definition by a local one without ranking two local scopes, so '
+            f'{resolve(ambiguous)} to two term nodes of different meaning: ' +
+            '; '.join(f'`{u["path"]}` “…{context(u, 60)}…”' for u in ambiguous) +
+            '. The text itself describes the property by paragraphs (4.101)(a) to (d), and that definition is the '
+            'narrower one, but ranking a subsection scope above a Part scope would refine the stated rule; that is '
+            'left to the reader, and the use is reported, not decided.')
+
+
+def designated_substance_offence_homonym(ambiguous, uses, terms, homonyms, context):
+    """Tranche 5: subsection 462.3(1) (Part XII.2) still prints “designated substance offence” as repealed, and
+    subsection 462.48(1) defines it for section 462.48. The rule reads scope and not status, so a use in section
+    462.48 resolves to both term nodes, though only one definition is in force."""
+    sites = {short(terms[i]['site']): terms[i]['status'] for i in {t for u in ambiguous for t in u['governing']}}
+    assert sites == {'462.3/1/def/designated-substance-offence': 'repealed', '462.48/1': 'inForce'}, sites
+    return ('“designated substance offence”: a repealed definition beside the one in force',
+            'ambiguous use (reported, not decided)', f'{ACT}/462.48/1',
+            'Subsection 462.3(1) still prints “designated substance offence” for Part XII.2, as a repeal marker '
+            '(2001, c. 32, s. 12), and subsection 462.48(1) defines the term for the purposes of section 462.48. The '
+            'resolution rule reads the scope a definition states and not its status, and it ranks nothing between two '
+            f'local scopes, so {resolve(ambiguous)} to two term nodes: ' +
+            '; '.join(f'`{u["path"]}` “…{context(u, 40)}…”' for u in ambiguous) +
+            '. Only subsection 462.48(1) is in force, so the two do not compete as law; the rule is not refined here, '
+            'and the use is reported.')
+
+
 HOMONYMS = {'counsel': counsel_homonym, 'public place': public_place_homonym,
-            'evidence': evidence_homonym, 'guardian': guardian_homonym}
+            'evidence': evidence_homonym, 'guardian': guardian_homonym, 'property': property_homonym,
+            'designated substance offence': designated_substance_offence_homonym}
+
+
+def reach(unused):
+    """What the scopes of a tranche's unused term nodes say, in one clause."""
+    act_wide = sum(any(kind == 'act' for kind, _ in x['scope']) for x in unused)
+    if act_wide * 2 > len(unused):
+        return 'Most serve other Parts (their Act-wide scope reaches them)'
+    unstated = sum(not x['scope'] for x in unused)
+    counts = [(n, one, many) for n, one, many in (
+        (act_wide, 'applies to the whole Act', 'apply to the whole Act'),
+        (len(unused) - act_wide - unstated, 'applies only within the scope its text states',
+         'apply only within the scope their text states'),
+        (unstated, 'states no scope', 'state no scope')) if n]
+    if len(counts) == 1:
+        return f'Each {counts[0][1]}'
+    return 'Of these, ' + ' and '.join(f'{n} {one if n == 1 else many}' for n, one, many in counts)
+
+
+def repealed_note(status):
+    return ', repealed' if status == 'repealed' else ''
+
+
+def repealed_definition_finding(items, terms, text_of, scope):
+    """The uses that the resolution rule gives to a definition printed only as its repeal marker."""
+    by_node = defaultdict(list)
+    for u in items:
+        for i in u['governing']:
+            if terms[i]['status'] == 'repealed':
+                by_node[i].append(u)
+    rows = []
+    for i, uses in sorted(by_node.items()):
+        # one answer for the row: the other definitions that govern are the same for each of its uses
+        in_force, = {tuple(sorted(short(terms[j]['site']) for j in u['governing'] if terms[j]['status'] != 'repealed'))
+                     for u in uses}
+        paths = Counter(u['path'] for u in uses)
+        rows.append([terms[i]['term'], f'`{short(terms[i]["site"])}`', f'“{text_of(terms[i]["site"])}”', len(uses),
+                     ', '.join(f'`{path}`' + (f' ×{n}' if n > 1 else '') for path, n in paths.items()),
+                     ', '.join(f'`{x}`' for x in in_force) or 'none'])
+    return ('Uses that resolve to a repealed definition', 'use resolved to a repealed definition (reported, not decided)',
+            terms[min(by_node)]['site'],
+            f'{len(items)} uses in {scope} text resolve to a term node whose definition the consolidation prints only as '
+            'its repeal marker. The resolution rule reads the scope a definition states and not its status, and the '
+            'lead-in the marker stands under still states one. A repealed definition gives the word no meaning: where '
+            'the last column has no definition in force, the word bears its ordinary meaning unless a reader decides '
+            'otherwise. The uses are listed (`repealed_uses_exact`), and the rule is not changed.\n\n' +
+            table(['Term', 'Repealed definition', 'As printed', 'Uses', 'Provisions', 'Definition in force that also governs'], rows))
 
 
 def definition_findings(graph, nodes, index, terms, homonyms, wording):
@@ -433,8 +582,8 @@ def definition_findings(graph, nodes, index, terms, homonyms, wording):
     unused = f['defined_but_unused']
     nowhere = [x for x in unused if x['code_occurrences'] == 0 and x['status'] != 'repealed']
     found.append((f'{scope} definitions used nowhere in {scope}', 'defined-but-unused (catalogue)', f'{ACT}/2',
-                  f'{len(unused)} {name} English term nodes govern no use in {scope} text. Most serve other '
-                  'Parts (their Act-wide scope reaches them); the last columns count occurrences of their '
+                  f'{len(unused)} {name} English term nodes govern no use in {scope} text. {reach(unused)}; '
+                  'the last columns count occurrences of their '
                   f'surface forms in the whole Code and within the stated scope.{wording.get("unused_note", "")}\n\n' +
                   table(['Term', 'Definition', 'Status', 'Code occurrences', 'In scope'],
                         [[x['term'], f'`{x["site"][len(ACT) + 1:]}`', x['status'], x['code_occurrences'],
@@ -452,7 +601,7 @@ def definition_findings(graph, nodes, index, terms, homonyms, wording):
         by_quote[lemma].append(u)
     for lemma, items in sorted(by_quote.items()):
         defs = [d for d in index['en'] if lemma in d['terms']]
-        where = '; '.join(f'`{d["path"]}` (scope: {scope_text(d["scope"])})' for d in defs)
+        where = '; '.join(f'`{d["path"]}` (scope: {scope_text(d["scope"])}{repealed_note(d["status"])})' for d in defs)
         sites = ', '.join(f'`{u["path"]}`' for u in items)
         own = [u for u in items if any(u['path'] == d['path'] or u['path'].startswith(d['path'] + '/')
                                        for d in defs)]
@@ -462,7 +611,8 @@ def definition_findings(graph, nodes, index, terms, homonyms, wording):
                       items[0]['source_key'],
                       f'{len(items)} occurrence{"s" if len(items) > 1 else ""} at {sites}. The Code defines “{lemma}” at {where}; no stated '
                       f'scope reaches these sites, so no definition governs them and the word bears its ordinary '
-                      f'meaning unless a reader decides otherwise.{note} Contexts: ' +
+                      f'meaning unless a reader decides otherwise.{note}'
+                      f'{wording.get("ungoverned_notes", {}).get(lemma, "")} Contexts: ' +
                       ' / '.join(f'“…{context(u)}…”' for u in items[:4]) + ('' if len(items) <= 4 else ' / …')))
     elsewhere = f['used_but_undefined']
     found.append((f'Terms the Code defines only for other Parts, used in {scope}', 'used-but-undefined (catalogue)',
@@ -516,6 +666,9 @@ def definition_findings(graph, nodes, index, terms, homonyms, wording):
                       'governed only by this conditional definition: ' +
                       '; '.join(f'`{u["path"]}` “…{context(u, 40)}…”' for u in conditional) +
                       '.' + wording['conditional_note'] + ' ' + wording['conditional_tail']))
+    repealed = [uses[i] for i in f['repealed_uses']]
+    if repealed:
+        found.append(repealed_definition_finding(repealed, terms, lambda site: nodes[('en', site)]['text'], scope))
     consistent = [d for d in f.get('double_act_wide', []) if d['consistent']]
     if consistent:
         found.append(('Terms defined for the whole Act twice, consistently by incorporation',
@@ -527,8 +680,9 @@ def definition_findings(graph, nodes, index, terms, homonyms, wording):
                       'nodes, which the incorporation link proves carry one meaning; the redundancy is recorded.'))
     self_uses = [uses[i] for i in f['self_uses']]
     found.append(('Definitions whose own text uses the defined term', 'self-use (catalogue)', f'{ACT}/2',
-                  f'{len(self_uses)} uses lie inside a definition of the term that governs them, e.g. “day … of '
-                  'the same day”. The mechanical resolution is circular there; the word in the definiens bears '
+                  f'{len(self_uses)} uses lie inside a definition of the term that governs them'
+                  f'{wording.get("self_use_example", "")}. The mechanical resolution is circular there; the word '
+                  'in the definiens bears '
                   'its ordinary sense, which is interpretation.\n\n' +
                   table(['Definition text', 'Surface', 'Context'],
                         [[f'`{u["path"]}`', u['quote'], f'…{context(u, 30)}…'] for u in self_uses])))
@@ -557,7 +711,7 @@ def definition_findings(graph, nodes, index, terms, homonyms, wording):
 # The pin and census findings are whole-Code and stay in tranche 1's block.
 
 # The block markers of each later built tranche. tools/verify.py takes them from here.
-TRANCHE_BLOCK_MARKERS = {number: markers(f'M3 tranche-{number} findings') for number in (2, 3, 4)}
+TRANCHE_BLOCK_MARKERS = {number: markers(f'M3 tranche-{number} findings') for number in (2, 3, 4, 5)}
 TWO_BEGIN = TRANCHE_BLOCK_MARKERS[2][0]
 
 
@@ -578,7 +732,6 @@ def in_code_order(keys):
                                        for x in section_of(k).split('.')[:1]] + [short(k)])
 
 
-NO_UNITS = 'unit of a section the consolidation prints as repealed, without units'
 
 
 def unresolved_without_units(refs, nodes, census):
@@ -618,11 +771,43 @@ def unresolved_without_units(refs, nodes, census):
     return found
 
 
-def unresolved_findings(refs, nodes):
-    found = []
+def unresolved_in_both(refs, nodes, census):
+    """Citations that both versions make of a designator neither consolidation has, because the cited section is
+    divided one level deeper: “paragraph 462.43(a)”, where paragraph (a) stands under subsection 462.43(1). The unit
+    is looked up in the census and named; the citation stays unresolved."""
+    by_citation = defaultdict(dict)
     for u in refs['unresolved']:
-        if u['reason'] == NO_UNITS:
-            continue                      # the subsections of a repealed section: unresolved_without_units
+        if u['reason'] != NO_UNITS:
+            section, parts = components(u['label'], u['language'])
+            by_citation[(u['source_key'], section, tuple(parts))][u['language']] = u
+    found = []
+    for (source, section, parts), pair in by_citation.items():
+        if set(pair) != {'en', 'fr'}:
+            continue                      # one version only: unresolved_findings
+        under = {}
+        for language, u in pair.items():
+            assert nodes[(language, source)]['text'][u['start']:u['end']] == u['quote']
+            row = next(x for x in census['languages'][language]['sections'] if x['label'] == section)
+            paths = [x['path'] for x in row['units'] if x['kind'] == u['form']]
+            assert '/'.join([section, *parts]) not in paths
+            under[language] = [x for x in paths if x.split('/')[-len(parts):] == list(parts)]
+        assert under['en'] == under['fr'] and len(under['en']) == 1, (source, under)
+        found.append((f'Section {section_of(source)}: “{pair["en"]["quote"]}” names no unit of the consolidation',
+                      'unresolved citation (source defect; nothing guessed)', source,
+                      f'EN “{pair["en"]["quote"]}”; FR “{pair["fr"]["quote"]}”. In both versions section {section} is '
+                      f'divided into subsections, and the only {pair["en"]["form"]} ({parts[-1]}) in it is '
+                      f'`{under["en"][0]}`: the citation leaves the subsection out. It is not completed here: in '
+                      'each language it is recorded as unresolved with its reason and is never given a Code witness.'))
+    return found
+
+
+def unresolved_findings(refs, nodes):
+    """Citations that only the French version makes of a designator its consolidation does not have."""
+    found = []
+    english = {u['source_key'] for u in refs['unresolved'] if u['language'] == 'en'}
+    for u in refs['unresolved']:
+        if u['reason'] == NO_UNITS or u['source_key'] in english:
+            continue                      # unresolved_without_units; unresolved_in_both
         assert nodes[(u['language'], u['source_key'])]['text'][u['start']:u['end']] == u['quote']
         parallel = [e for e in refs['internal'] + refs['forward'] if e['language'] == 'en'
                     and e['source_key'] == ACT + '/' + short(u['source_key']) and e['form'] == u['form']]
@@ -630,14 +815,14 @@ def unresolved_findings(refs, nodes):
         en = parallel[0]
         container = f'{ACT}/{en["address"].rsplit("/", 1)[0]}'
         assert container in {k for l, k in nodes if l == 'fr'}
-        english = sorted(short(k) for l, k in nodes if l == 'en' and k.startswith(container + '/'))
-        assert english and not any(l == 'fr' and k.startswith(container + '/') for l, k in nodes)
+        units = sorted(short(k) for l, k in nodes if l == 'en' and k.startswith(container + '/'))
+        assert units and not any(l == 'fr' and k.startswith(container + '/') for l, k in nodes)
         found.append((f'Section {section_of(u["source_key"])}: the French designator “{u["label"]}” is not in the consolidation',
                       'unresolved citation (source defect; nothing guessed)', u['source_key'],
                       f'The French text of `{short(u["source_key"])}` cites “{u["quote"]}”. The English parallel '
                       f'cites “{en["quote"]}”, which resolves to `{en["address"]}`. The French consolidation prints '
                       f'`{short(container)}` as one unit with nothing under it, where the English has '
-                      + ', '.join(f'`{k}`' for k in english) + '. The designator is therefore not in the French '
+                      + ', '.join(f'`{k}`' for k in units) + '. The designator is therefore not in the French '
                       'census, and no target is guessed: the citation is recorded as unresolved with its reason '
                       'and is never given a Code witness.'))
     return found
@@ -673,7 +858,7 @@ def numbered_edges(refs):
             if not e['form'].startswith('self-') and e['scope'] != 'external']
 
 
-def bilingual_citation_findings(refs):
+def bilingual_citation_findings(refs, nodes):
     """One finding per section whose two versions cite different targets (every
     target with unequal counts, its citing units on each side), and a table where
     only the placement inside the section differs. The stored comparison of
@@ -716,7 +901,8 @@ def bilingual_citation_findings(refs):
                       'target with a different number of citations; the citing units are listed per version, '
                       'each unit once per citation.\n\n' + '\n'.join(rows) +
                       '\n\nThe citation graph differs between the authoritative versions at this point. Both '
-                      'edge sets are recorded as written.'))
+                      'edge sets are recorded as written.' +
+                      (' ' + reviewed(nodes, section, REVIEWED_CITATIONS) if section in REVIEWED_CITATIONS else '')))
     placed = [d for d in stored['node_differences'] if section_of(d['key']) not in differing]
     assert all(len(d['english_only'] + d['french_only']) > 0 for d in placed)
     if placed:
@@ -795,8 +981,10 @@ def tranche_findings(number):
     for earlier in range(2, number + 1):
         terms += load_tranche(earlier, 'definitions.json')['terms']
     homonyms = [d for d in base['findings']['double_act_wide'] if not d['consistent']]
-    return (unresolved_findings(refs, nodes) + unresolved_without_units(refs, nodes, load('census.json')) +
-            repealed_target_findings(refs, nodes) + bilingual_citation_findings(refs) +
+    census = load('census.json')
+    return (unresolved_findings(refs, nodes) + unresolved_in_both(refs, nodes, census) +
+            unresolved_without_units(refs, nodes, census) +
+            repealed_target_findings(refs, nodes) + bilingual_citation_findings(refs, nodes) +
             structure_findings(nodes, kinds=True) +
             definition_findings(graph, nodes, base['index'], terms, homonyms, WORDINGS[number]) +
             one_language_term_sites_findings(graph, nodes, base['index'], number))
@@ -826,6 +1014,11 @@ INTROS = {
                   '`data/m3/tranche4/`: the nodes, citations and definition graph of Parts VIII and VIII.1 over the '
                   'joined catalogue. They are catalogue observations about the pinned consolidation and its '
                   'encoding, not conclusions about the validity or meaning of any provision.'),
+    'tranche 5': ('## M3 tranche-5 findings (Criminal Code)',
+                  'M3 tranche 5 adds **{count} findings** ({ids}), generated from '
+                  '`data/m3/tranche5/`: the nodes, citations and definition graph of Parts IX, X, XI, XII, XII.1, '
+                  'XII.2 and XIII over the joined catalogue. They are catalogue observations about the pinned '
+                  'consolidation and its encoding, not conclusions about the validity or meaning of any provision.'),
     'tranche 2': ('## M3 tranche-2 findings (Criminal Code)',
                   'M3 tranche 2 adds **{count} findings** ({ids}), generated from '
                   '`data/m3/tranche2/`: the nodes, citations and definition graph of Parts II, II.1, III and IV '

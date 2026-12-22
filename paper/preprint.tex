@@ -64,6 +64,10 @@ sites. Tranche~4 adds Parts~VIII and VIII.1 as \MthreePartFourEnglish{}
 English and \MthreePartFourFrench{} French nodes over the joined catalogue
 of \MthreePartFourJoinedNodes{} nodes, with \MthreePartFourInternalEdges{}
 resolved internal references, and resolves \MthreePartFourUses{} further use
+sites. Tranche~5 adds Parts~IX to XIII as \MthreePartFiveEnglish{} English
+and \MthreePartFiveFrench{} French nodes over the joined catalogue of
+\MthreePartFiveJoinedNodes{} nodes, with \MthreePartFiveInternalEdges{}
+resolved internal references, and resolves \MthreePartFiveUses{} further use
 sites. The
 formalization separates source extraction, provision identity, reference
 resolution, bilingual structural correspondence, and selected semantic
@@ -673,7 +677,8 @@ certificates. The layer is generated under
 \path{CanadianLaw/CriminalCode/Tranche2/}, and the tranche-1 modules are
 unchanged. Two tranche-2 modules are regenerated from corrected tranche-2
 data when tranche~3 is built, and its \path{Tranche2/Definitions.lean} once
-more when tranche~4 is built (two sections on).
+more when tranche~4 is built and again when tranche~5 is (the next three
+sections).
 
 \section{M3 tranche 3: Parts V, VI and VII}
 
@@ -820,11 +825,9 @@ introduced by a parent unit, so \path{Tranche2/References.lean} states
 \MthreePartTwoInternalEdges{} internal edges and
 \MthreePartTwoForwardEnglish{} forward edges per language, more than at its
 release. The definition index now reads the plural ``have the same meanings
-as'', so \path{Tranche2/Definitions.lean} states
-\MthreePartTwoTermNodesEnglish{} new English term nodes, four more than at
-its release: subsection 121.1(1) states no scope for the four terms it
-adopts from another Act, and they carry none. The tranche-1 modules are
-unchanged.
+as'', so \path{Tranche2/Definitions.lean} gains four English term nodes:
+subsection 121.1(1) states no scope for the four terms it adopts from another
+Act, and they carry none. The tranche-1 modules are unchanged.
 
 \section{M3 tranche 4: Parts VIII and VIII.1}
 
@@ -915,12 +918,14 @@ the same targets. Every one-language citation is listed with its quotation.
 definitions of Part~VIII (section~214; ``duty'', ``weapon'' and
 ``consent''; the medical-assistance-in-dying terms that subsection 241.1
 defines and subsections 227(5), 241(7) and 245(3) adopt by incorporation;
+``document'', which subsection 241.4(4) adopts from section~321;
 ``record'' and ``therapeutic record'' for sections 278.11 to 278.36;
 ``hatred'', ``genocide'' and ``identifiable group'', each adopted from one
 section by another) and the Part~VIII.1 definitions of subsection 320.11.
-\item \MthreePartFourTermNodesLater{} is a later-tranche definition that
-reaches tranche~4 by an explicit pointer: section~270.03 cites ``law
-enforcement officer'' as defined in subsection 445.01(4).
+\item \MthreePartFourTermNodesLater{} are later-tranche definitions that
+reach tranche~4: that of ``document'' in section~321, by incorporation, and
+that of ``law enforcement officer'' in subsection 445.01(4), which
+section~270.03 cites by an explicit pointer.
 \end{itemize}
 The term sites of tranches~1 to~3 are re-checked against the joined
 catalogue, and every new site against its corpus node or census row
@@ -955,6 +960,10 @@ different meaning: \MthreePartFourAmbiguousCounsel{} of ``counsel'', as in
 tranche~2, and \MthreePartFourAmbiguousGuardian{} of ``guardian'', which
 section~214 defines for Part~VIII and subsection 280(2) again for sections
 280 to 283.
+\item \MthreePartFourRepealedUses{} uses resolve to a definition of
+section~214 that the consolidation prints only as its repeal marker:
+``child'', ``aircraft'' and ``vessel'' (reported from tranche~5 on, next
+section).
 \item \MthreePartFourConditional{} uses depend only on a conditional
 definition.
 \item \MthreePartFourSelfUses{} uses lie inside a definition of the term
@@ -993,8 +1002,172 @@ subsection 136(2) states the scope of section~136, and that of subsection
 \MthreePartTwoAmbiguous{} ambiguous uses, \MthreePartTwoSelfUses{}
 self-uses and \MthreePartTwoUnused{} definitions that govern no tranche-2
 use; tranche~3 has \MthreePartThreeUngoverned{} ungoverned uses. No term
-node was added or removed, no id moved, and the tranche-1 modules and data
-are unchanged.
+node was added or removed, no id moved, and the tranche-1 modules are
+unchanged.
+
+\section{M3 tranche 5: Parts IX to XIII}
+
+Tranche~5 is the fifth tranche of the plan: Part~IX (offences against rights
+of property), Part~X (fraudulent transactions relating to contracts and
+trade), Part~XI (wilful and forbidden acts in respect of certain property),
+Part~XII (offences relating to currency), Part~XII.1 (repealed),
+Part~XII.2 (proceeds of crime) and Part~XIII (attempts, conspiracies and
+accessories), sections \MthreePartFiveFirstSection{} to
+\MthreePartFiveLastSection{}. Its source, census and tranche map are
+tranche~1's; nothing is re-pinned. The tranche is a layer over the joined
+catalogue of tranches~1 to~4, whose nodes keep their positions and whose
+certificates are reused, never re-checked. The joined catalogue has
+\MthreePartFiveJoinedNodes{} nodes: \MthreePartFiveEnglish{} English and
+\MthreePartFiveFrench{} French nodes are new, in \MthreePartFiveSections{}
+section nodes per language, \MthreePartFiveRepealedSections{} of them
+sections the consolidation marks repealed. The kernel checks that the new
+section nodes are exactly the census sections of the tranche-5 divisions
+(\texttt{tranche\_five\_sections\_complete}), that no two joined nodes share
+a coordinate, and that every parent resolves.
+
+Pairing is by key, as before: \MthreePartFivePairs{} pairs.
+\MthreePartFiveEnglishOnly{} English and \MthreePartFiveFrenchOnly{} French
+keys have no partner. Three are repealed definitions of subsection 462.3(1):
+under one repeal citation the English prints two and the French one, which
+names no English equivalent, so the source offers no pairing. The others are
+paragraphs, subparagraphs and continued text that one version sets apart and
+the other runs in, most of them in Part~XII.2. They fall at
+\MthreePartFiveStructureAsymmetries{} places, each a catalogue finding. Pair
+completeness and the exact exception lists are proved as before
+(\texttt{bilingual\_pair\_completeness},
+\texttt{one\_language\_lists\_exact}).
+
+\paragraph{Cross-references.} The citation grammar finds
+\MthreePartFiveOccurrencesEnglish{} English and
+\MthreePartFiveOccurrencesFrench{} French citation occurrences in
+tranche-5 text. Every occurrence is classified.
+\begin{itemize}
+\item Internal: \MthreePartFiveInternalEnglish{} English and
+\MthreePartFiveInternalFrench{} French edges go to a built node of the same
+language: almost all within tranche~5;
+\MthreePartFiveInternalIntoTrancheFourEnglish{} English and
+\MthreePartFiveInternalIntoTrancheFourFrench{} French into tranche~4,
+\MthreePartFiveInternalIntoTrancheTwoEnglish{} and
+\MthreePartFiveInternalIntoTrancheTwoFrench{} into tranche~2,
+\MthreePartFiveInternalIntoTrancheOneEnglish{} and
+\MthreePartFiveInternalIntoTrancheOneFrench{} into tranche~1, and none into
+tranche~3. The kernel builds them as M1 \texttt{ResolvedReference} values
+over the joined catalogue, from chunked certificates
+(\texttt{internal\_edges\_checked}).
+\item Promoted: \MthreePartFivePromoted{} of the forward edges of tranches
+1 to~4 pointed into tranche~5 (\MthreePartFivePromotedFromTrancheOne{},
+\MthreePartFivePromotedFromTrancheTwo{},
+\MthreePartFivePromotedFromTrancheThree{} and
+\MthreePartFivePromotedFromTrancheFour{} respectively). They are now
+resolved to joined-catalogue nodes and keep their occurrence ids
+(\texttt{promoted\_occurrences\_exact}).
+\item Forward: \MthreePartFiveForwardEnglish{} English and
+\MthreePartFiveForwardFrench{} French edges are typed forward references
+into tranches \MthreePartFiveForwardFirstTranche{} to
+\MthreePartFiveForwardLastTranche{}, each checked against a census row of
+the same language: Parts~XXI and XXVII, the Forms of Part~XXVIII, and
+sections and subsections (\texttt{forward\_edges\_checked}).
+\item External: \MthreePartFiveExternalEnglish{} occurrences per language
+cite another instrument, most of them another Act of Parliament.
+\item Unresolved: \MthreePartFiveUnresolved{} citations, one per language.
+Paragraph 462.33(10)(a) cites ``paragraph 462.43(a)'', but section~462.43 is
+divided into subsections in both versions, and its only paragraph~(a) stands
+under subsection~(1). The citation is not completed: it is recorded with its
+reason and is never given a witness.
+\end{itemize}
+In each language, \MthreePartFiveRepealedTargets{} edge targets text the
+consolidation marks repealed: subsection 429(2) cites ``sections 430 to
+446'', a range that spans the repealed section~444. It is fault-reported, not
+dropped, and the exact list is proved
+(\texttt{internal\_repealed\_targets\_exact}). At
+\MthreePartFiveCitationAsymmetries{} sections the two versions do not cite
+the same targets. Every one-language citation is listed with its quotation.
+
+\paragraph{Definition graph.} The graph grows to
+\MthreePartFiveJoinedTermNodes{} term nodes. The
+\MthreePartFiveTermNodesEnglish{} new English term nodes are all defined in
+tranche~5, for one Part (section~321 for Part~IX, 379 for Part~X, 428 for
+Part~XI, 448 for Part~XII, subsection 462.3(1) for Part~XII.2) or for named
+sections and subsections. No later-tranche definition is needed. The term
+sites of tranches~1 to~4 are re-checked against the joined catalogue, and
+every new site against its corpus node (\texttt{term\_sites\_checked}).
+\MthreePartFiveEnglishOnlyTermSites{} English and
+\MthreePartFiveFrenchOnlyTermSites{} French tranche-5 definition sites have
+no term node of the other language at the site
+(\texttt{english\_only\_sites\_exact}, \texttt{french\_only\_sites\_exact}):
+the three repealed definitions of subsection 462.3(1), and three sites that
+only one version marks as definitions (``cheque'' in subsections 362(5) and
+364(3), in English; \emph{faux semblant} in subsection 361(1), in French).
+Every occurrence of a term-node surface form in tranche-5 English text is a
+use site. There are \MthreePartFiveUses{}:
+\begin{itemize}
+\item \MthreePartFiveScopeUses{} resolve by stated scope, where a narrower
+scope displaces the Act-wide one;
+\item \MthreePartFiveMentionUses{} are named inside a definition citation;
+\item \MthreePartFivePointerUses{} resolve through an explicit pointer;
+\item \MthreePartFiveExternalUses{} is followed by a pointer to another
+instrument (``property as defined in Article~1 of the Convention'',
+subsection 430(4.2)).
+\end{itemize}
+For every use, the kernel recomputes the governing term nodes from the
+stated scopes and the joined catalogue node's path and Part, in chunks
+(\texttt{uses\_checked}).
+
+The findings are exact lists:
+\begin{itemize}
+\item \MthreePartFiveUngoverned{} uses of
+\MthreePartFiveUngovernedTerms{} terms fall outside every definition's
+scope. Most are ``offence'', ``order'', ``court'', ``interest'' and
+``place'', which the Code defines for named Parts or sections only.
+\item \MthreePartFiveAmbiguous{} uses resolve to two term nodes:
+``counsel'' in section~464, where the word is the verb; ``property'' in
+subsection 430(4.1), which section~428 defines for Part~XI and subsection
+430(4.101) again for that subsection; and ``designated substance offence'' in
+paragraph 462.48(1.1)(a), which subsection 462.48(1) defines and subsection
+462.3(1) still prints as repealed.
+\item \MthreePartFiveRepealedUses{} uses resolve to a definition that is
+repealed: that one, and ``data'' in the definition of ``computer service'' in
+subsection 342.1(2).
+\item \MthreePartFiveConditional{} uses depend only on section~2.1's
+conditional definition of ``licence'' and ``authorization''. None concerns
+firearms.
+\item \MthreePartFiveSelfUses{} uses lie inside a definition of the term
+that governs them.
+\item \MthreePartFiveUnused{} tranche-5 definitions govern no tranche-5 use:
+the repealed definitions of ``designated drug offence'' and ``enterprise
+crime offence'' in subsection 462.3(1).
+\item \MthreePartFiveElsewhereSurfaces{} terms that the Code defines only
+for other Parts occur \MthreePartFiveElsewhereOccurrences{} times in
+tranche~5.
+\end{itemize}
+As in tranches~1 to~4, these are catalogue observations: matching is
+textual, and whether an occurrence carries the defined sense is
+interpretation.
+
+Every kernel certificate of the tranche is chunked, as before. The layer is
+generated under \path{CanadianLaw/CriminalCode/Tranche5/}. Building it
+corrects the definition index and adds one list.
+
+\emph{The index.} It had read only the terms the source marks as defined.
+Where a provision adopts another definition, the source may mark the term as a
+reference instead: ``In this section, computer data has the same meaning as in
+subsection 342.1(2)'' (subsection 430(8)). Six provisions do so in both
+versions: subsections 57(5), 241.4(4), 335(2), 430(8), 729.1(2) and 811.1(2).
+The index now reads them, and the French of subsection 462.48(1), which puts
+its defining words before the term. Without them, ``vessel'' in subsection
+335(1) and ``computer data'' in section~430 would have been reported as
+governed by no definition. \path{Tranche2/Definitions.lean} gains ``passport''
+(section~57) and \path{Tranche4/Definitions.lean} ``document'' (section
+241.4, with the definition of section~321 it adopts); the ids of the term
+nodes after them move, so \path{Tranche3/Definitions.lean} is regenerated
+too. No use that was resolved before is resolved differently.
+
+\emph{The list.} The resolution rule reads the scope a definition states, not
+its status, and a repealed definition still stands under a lead-in that states
+one. The uses it is given are now listed exactly
+(\texttt{repealed\_uses\_exact}): \MthreePartFourRepealedUses{} in tranche~4
+and \MthreePartFiveRepealedUses{} in tranche~5, none in the others. The rule
+is unchanged.
 
 \section{Faults and limits}
 
@@ -1056,8 +1229,13 @@ definition-graph catalogue. Tranche~4 adds \MthreePartFourFaults{} more:
 citations of a section repealed in its entirety, citations of repealed text,
 bilingual citation and structure asymmetries, and the tranche-4
 definition-graph catalogue, with a kind not met before: uses followed by a
-pointer to a unit that defines the term nowhere. The M3 series is
-\MthreeFaultsAll{} findings.
+pointer to a unit that defines the term nowhere. Tranche~5 adds
+\MthreePartFiveFaults{} more: a citation of a paragraph the consolidation
+prints one level deeper, a citation of repealed text, bilingual citation and
+structure asymmetries, and the tranche-5 definition-graph catalogue, with
+another new kind: uses that resolve to a repealed definition. Building it
+also adds \MthreeFaultsLater{} findings on tranches~2 and~4, numbered after
+its own. The M3 series is \MthreeFaultsAll{} findings.
 
 \section{Reproducibility and trust boundary}
 

@@ -51,15 +51,25 @@ OTHER_TERM = {'en': 'DefinedTermFr', 'fr': 'DefinedTermEn'}
 REFERENCE_LEAD = {'en': re.compile(r'definition (?:of )?$'), 'fr': re.compile(r'définition (?:de |d’)$')}
 DEFINING = {'en': re.compile(r'\b(?:means|includes?|has the same meanings?|have the same meanings?)\b'),
             'fr': re.compile(r'(?:s’entend|s’entendent|désigne|désignent|comprend|vise|se dit)\b')}
+# French also puts the defining words before the term ("on entend par infraction désignée … :").
+# English has no such form: (?!) matches nothing.
+DEFINING_BEFORE = {'en': re.compile(r'(?!)'), 'fr': re.compile(r'\bon entend par $')}
+# A definition that adopts another's meaning may carry the source's reference markup instead
+# ("In this section, computer data has the same meaning as in subsection 342.1(2)"): a DefinitionRef
+# that the adopting words follow directly is the term defined, not a citation of a definition.
+ADOPTING = {'en': re.compile(r' (?:has|have) the same meanings? as '),
+            'fr': re.compile(r' s’entend(?:ent)? au sens ')}
 
 
 def in_text_terms(text, spans, language):
-    """Own-language defined-term spans of a non-Definition unit that define (not cite) a term."""
+    """The spans of a non-Definition unit that mark a term it defines (not one it cites)."""
     own = [s for s in spans if s['tag'] == OWN_TERM[language]
            and not REFERENCE_LEAD[language].search(text[:s['start']])]
-    if not own or not DEFINING[language].search(text, own[0]['end']):
-        return []
-    return own
+    if own and (DEFINING[language].search(text, own[0]['end'])
+                or DEFINING_BEFORE[language].search(text[:own[0]['start']])):
+        return own
+    return [s for s in spans if s['tag'] == 'DefinitionRef' and ADOPTING[language].match(text, s['end'])
+            and not REFERENCE_LEAD[language].search(text[:s['start']])]
 
 
 # --- definitions -----------------------------------------------------------

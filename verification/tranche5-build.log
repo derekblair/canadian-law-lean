@@ -1,0 +1,228 @@
+# M3 tranche 5: the clean build of the Criminal Code layer, in the lane that built the tranche.
+#
+# `lake clean`, then `lake build CanadianLaw.CriminalCode`, at 936c4bc: exit 0, 55 jobs, 86 minutes. All 51 modules of the layer
+# (umbrellas included) and the 3 M1 modules they import were compiled from nothing, with the full kernel check, no skip list and no warning.
+# Commits after 936c4bc change records only: no Lean source, generator, data file or paper source.
+#
+# Lake drives, one job and one thread (LEAN_NUM_THREADS=1). A driver outside the branch (.work/driver.py) samples the lane and stops a lean process that
+# passes one of its bounds; it stopped none. Memory is in MiB. The library-wide build of tools/verify.py was not run (DONE-canadian-law-m3t5.md).
+#
+# Runs before this one, in the same worktree; `lake clean` removed what they built:
+#   11:25  CriminalCode.Uniqueness alone, from the sources of main: exit 1, at the lane's 256-task cap (A). The generator now elaborates it synchronously.
+#   11:28  the same module with that option, alone: exit 0, 12 s, 7 threads.
+#   11:28  tranches 1 to 4: stopped by the lane's own agent when the definition index was corrected.
+#   11:55  the layer: stopped by the lane's own agent, to correct a comment in Tranche5/Support.lean.
+#
+# ---- A: the run that met the task cap ----
+       19s CriminalCode/Uniqueness.lean                      37.9 s  threads 178  lane tasks 256  resident   414  swapped     0  both   414 MiB  +2 refused at the task cap
+== base build 0: CriminalCode.Uniqueness and its imports, alone: EXIT CODE 1  after 58 s  end 2026-12-22T11:26:57-0800
+   peaks: lane 4165 MiB, lane swap +0 MiB, lane tasks 256; events: throttle +0, memory.max +0, OOM +0, OOM kill +0, task cap +2; killed by the watchdog: none; monitoring errors: 0
+libc++abi: terminating due to uncaught exception of type lean::exception: failed to create thread: Resource temporarily unavailable
+error: Lean exited with code 134
+#
+# ---- B: the clean build, driver log ----
+== clean build of the Criminal Code layer at 936c4bc, after lake clean (one job)
+   command: lake build CanadianLaw.CriminalCode
+   start 2026-12-22T12:06:19-0800  cwd <worktree>
+   lane fh-lane-2393062e22ad42e6b52aad830fb6d6e6.scope: memory.max 12288 MiB, memory.high 9216 MiB, swap.max max, pids.max 256; tasks before the command 74 (this driver included)
+   environment: LEAN_NUM_THREADS=1 TECTONIC_CACHE_DIR=None PYTHONHASHSEED=None
+   bounds on one lean process: lane swap +3072 MiB, 1000000000 s at the throttle, lane at 11776 MiB, host swap free < 16384 MiB, host memory available < 6144 MiB, 1000000000 s in all
+        0s . no lean process | lane 1940 MiB, swap +0, tasks 76, throttle +0 | host avail 47371, swap free 62357
+        0s Provision.lean                                     0.5 s  threads  10  lane tasks  96  resident    76  swapped     0  both    76 MiB
+        1s CriminalCode/Data.lean                             3.5 s  threads  12  lane tasks 107  resident   367  swapped     0  both   367 MiB
+        4s UniquenessSupport.lean                             0.3 s  threads  11  lane tasks  93  resident    70  swapped     0  both    70 MiB
+        4s CriminalCode/Corpus.lean                          19.9 s  threads  16  lane tasks 100  resident  3531  swapped     0  both  3531 MiB
+       24s CriminalCode/Uniqueness.lean                      15.4 s  threads   9  lane tasks  91  resident   797  swapped     0  both   797 MiB
+       40s Reference.lean                                     0.5 s  threads  10  lane tasks  92  resident    94  swapped     0  both    94 MiB
+       40s CriminalCode/Support.lean                          0.5 s  threads  11  lane tasks  93  resident    97  swapped     0  both    97 MiB
+       41s CriminalCode/Census.lean                          15.8 s  threads 129  lane tasks 213  resident  1238  swapped     0  both  1238 MiB
+       61s . CriminalCode/Bilingual.lean 4 s: 1148+0 MiB, 15 threads | lane 3297 MiB, swap +0, tasks 97, throttle +0 | host avail 46052, swap free 62357
+       57s CriminalCode/Bilingual.lean                       53.3 s  threads  15  lane tasks 101  resident  5257  swapped     0  both  5257 MiB
+      110s CriminalCode/Parents.lean                          7.2 s  threads  14  lane tasks  96  resident  2462  swapped     0  both  2462 MiB
+      121s . CriminalCode/References.lean 4 s: 772+0 MiB, 26 threads | lane 3027 MiB, swap +0, tasks 108, throttle +0 | host avail 46551, swap free 62357
+      118s CriminalCode/References.lean                      46.7 s  threads  26  lane tasks 126  resident  2737  swapped     0  both  2737 MiB
+      164s CriminalCode/DefinitionGraph.lean                  0.5 s  threads  11  lane tasks  94  resident    96  swapped     0  both    96 MiB
+      182s . CriminalCode/Definitions.lean 17 s: 315+0 MiB, 37 threads | lane 2813 MiB, swap +0, tasks 118, throttle +0 | host avail 47102, swap free 62357
+      165s CriminalCode/Definitions.lean                     67.9 s  threads  37  lane tasks 122  resident  1482  swapped     0  both  1482 MiB
+      233s CriminalCode/Tranche2/Support.lean                 0.3 s  threads  11  lane tasks  94  resident    99  swapped     0  both    99 MiB
+      242s . CriminalCode/Tranche2/Data.lean 9 s: 795+0 MiB, 8 threads | lane 2955 MiB, swap +0, tasks 91, throttle +0 | host avail 46680, swap free 62357
+      233s CriminalCode/Tranche2/Data.lean                   10.4 s  threads   8  lane tasks  92  resident   810  swapped     0  both   810 MiB
+      303s . CriminalCode/Tranche2/Corpus.lean 59 s: 360+0 MiB, 7 threads | lane 2688 MiB, swap +0, tasks 91, throttle +0 | host avail 46983, swap free 62358
+      244s CriminalCode/Tranche2/Corpus.lean                119.0 s  threads   7  lane tasks  92  resident   578  swapped     0  both   578 MiB
+      363s . CriminalCode/Tranche2/Parents.lean 0 s: 80+0 MiB, 6 threads | lane 2305 MiB, swap +0, tasks 90, throttle +0 | host avail 47331, swap free 62358
+      424s . CriminalCode/Tranche2/Parents.lean 61 s: 830+0 MiB, 7 threads | lane 3204 MiB, swap +0, tasks 91, throttle +0 | host avail 46516, swap free 62358
+      363s CriminalCode/Tranche2/Parents.lean               118.9 s  threads   7  lane tasks  92  resident  1204  swapped     0  both  1204 MiB
+      485s . CriminalCode/Tranche2/Uniqueness.lean 2 s: 172+0 MiB, 6 threads | lane 2406 MiB, swap +0, tasks 90, throttle +0 | host avail 47288, swap free 62358
+      545s . CriminalCode/Tranche2/Uniqueness.lean 63 s: 5765+0 MiB, 7 threads | lane 8143 MiB, swap +0, tasks 91, throttle +0 | host avail 42185, swap free 62358
+      482s CriminalCode/Tranche2/Uniqueness.lean             70.4 s  threads   7  lane tasks  91  resident  5765  swapped     0  both  5765 MiB
+      606s . CriminalCode/Tranche2/Bilingual.lean 53 s: 473+0 MiB, 6 threads | lane 2881 MiB, swap +0, tasks 90, throttle +0 | host avail 47299, swap free 62358
+      666s . CriminalCode/Tranche2/Bilingual.lean 114 s: 680+0 MiB, 6 threads | lane 3097 MiB, swap +0, tasks 90, throttle +0 | host avail 46702, swap free 62358
+      727s . CriminalCode/Tranche2/Bilingual.lean 174 s: 1356+0 MiB, 6 threads | lane 3892 MiB, swap +0, tasks 91, throttle +0 | host avail 46409, swap free 62358
+      787s . CriminalCode/Tranche2/Bilingual.lean 235 s: 445+0 MiB, 6 threads | lane 2864 MiB, swap +0, tasks 91, throttle +0 | host avail 47278, swap free 62359
+      848s . CriminalCode/Tranche2/Bilingual.lean 295 s: 305+0 MiB, 6 threads | lane 2799 MiB, swap +0, tasks 91, throttle +0 | host avail 47494, swap free 62359
+      553s CriminalCode/Tranche2/Bilingual.lean             303.0 s  threads   6  lane tasks  92  resident  1619  swapped     0  both  1619 MiB
+      856s CriminalCode/Tranche2/Census.lean                  4.4 s  threads   6  lane tasks  86  resident   220  swapped     0  both   220 MiB
+      909s . CriminalCode/Tranche2/References.lean 48 s: 594+0 MiB, 8 threads | lane 2980 MiB, swap +0, tasks 93, throttle +0 | host avail 47033, swap free 62359
+      860s CriminalCode/Tranche2/References.lean             58.7 s  threads   8  lane tasks  94  resident  1439  swapped     0  both  1439 MiB
+      969s . CriminalCode/Tranche2/Definitions.lean 50 s: 296+0 MiB, 9 threads | lane 2745 MiB, swap +0, tasks 94, throttle +0 | host avail 47513, swap free 62386
+     1030s . CriminalCode/Tranche2/Definitions.lean 111 s: 455+0 MiB, 9 threads | lane 2915 MiB, swap +0, tasks 94, throttle +0 | host avail 47367, swap free 62387
+     1090s . CriminalCode/Tranche2/Definitions.lean 171 s: 493+0 MiB, 9 threads | lane 2967 MiB, swap +0, tasks 94, throttle +0 | host avail 47532, swap free 62388
+      919s CriminalCode/Tranche2/Definitions.lean           203.4 s  threads   9  lane tasks  95  resident  3787  swapped     0  both  3787 MiB
+     1122s CriminalCode/Tranche2.lean                         0.2 s  threads   5  lane tasks  86  resident    48  swapped     0  both    48 MiB
+     1123s CriminalCode/Tranche3/Support.lean                 0.2 s  threads   5  lane tasks  86  resident    56  swapped     0  both    56 MiB
+     1123s CriminalCode/Tranche3/Data.lean                    6.3 s  threads   7  lane tasks  87  resident   629  swapped     0  both   629 MiB
+     1151s . CriminalCode/Tranche3/Corpus.lean 22 s: 215+0 MiB, 7 threads | lane 2778 MiB, swap +0, tasks 91, throttle +0 | host avail 47302, swap free 62388
+     1211s . CriminalCode/Tranche3/Corpus.lean 82 s: 259+0 MiB, 7 threads | lane 2802 MiB, swap +0, tasks 86, throttle +0 | host avail 46665, swap free 62389
+     1129s CriminalCode/Tranche3/Corpus.lean                 84.5 s  threads   7  lane tasks  93  resident   448  swapped     0  both   448 MiB
+     1272s . CriminalCode/Tranche3/Parents.lean 58 s: 1037+0 MiB, 7 threads | lane 3686 MiB, swap +0, tasks 92, throttle +0 | host avail 46601, swap free 62389
+     1332s . CriminalCode/Tranche3/Parents.lean 119 s: 677+0 MiB, 7 threads | lane 3197 MiB, swap +0, tasks 92, throttle +0 | host avail 46834, swap free 62389
+     1393s . CriminalCode/Tranche3/Parents.lean 179 s: 1657+0 MiB, 7 threads | lane 4161 MiB, swap +0, tasks 86, throttle +0 | host avail 46038, swap free 62389
+     1454s . CriminalCode/Tranche3/Parents.lean 240 s: 487+0 MiB, 7 threads | lane 3423 MiB, swap +0, tasks 92, throttle +0 | host avail 47037, swap free 62389
+     1214s CriminalCode/Tranche3/Parents.lean               248.2 s  threads   7  lane tasks  93  resident  1766  swapped     0  both  1766 MiB
+     1514s . CriminalCode/Tranche3/Uniqueness.lean 52 s: 1380+0 MiB, 6 threads | lane 3938 MiB, swap +0, tasks 90, throttle +0 | host avail 45715, swap free 62389
+     1462s CriminalCode/Tranche3/Uniqueness.lean             78.9 s  threads   8  lane tasks  93  resident  2646  swapped     0  both  2646 MiB
+     1575s . CriminalCode/Tranche3/Bilingual.lean 34 s: 611+0 MiB, 6 threads | lane 3361 MiB, swap +0, tasks 91, throttle +0 | host avail 47165, swap free 62390
+     1635s . CriminalCode/Tranche3/Bilingual.lean 94 s: 337+0 MiB, 6 threads | lane 3119 MiB, swap +0, tasks 91, throttle +0 | host avail 47423, swap free 62390
+     1541s CriminalCode/Tranche3/Bilingual.lean             129.1 s  threads   6  lane tasks  92  resident   886  swapped     0  both   886 MiB
+     1670s CriminalCode/Tranche3/Census.lean                  2.9 s  threads   6  lane tasks  91  resident   191  swapped     0  both   191 MiB
+     1696s . CriminalCode/Tranche3/References.lean 23 s: 411+0 MiB, 8 threads | lane 3070 MiB, swap +0, tasks 93, throttle +0 | host avail 47692, swap free 62390
+     1673s CriminalCode/Tranche3/References.lean             32.9 s  threads   8  lane tasks  94  resident  1086  swapped     0  both  1086 MiB
+     1756s . CriminalCode/Tranche3/Definitions.lean 50 s: 160+0 MiB, 6 threads | lane 2888 MiB, swap +0, tasks 91, throttle +0 | host avail 47647, swap free 62390
+     1817s . CriminalCode/Tranche3/Definitions.lean 111 s: 415+0 MiB, 9 threads | lane 3148 MiB, swap +0, tasks 94, throttle +0 | host avail 47062, swap free 62390
+     1878s . CriminalCode/Tranche3/Definitions.lean 171 s: 363+0 MiB, 9 threads | lane 3125 MiB, swap +0, tasks 94, throttle +0 | host avail 47486, swap free 62390
+     1706s CriminalCode/Tranche3/Definitions.lean           186.7 s  threads   9  lane tasks  95  resident  1896  swapped     0  both  1896 MiB
+     1893s CriminalCode/Tranche3.lean                         0.2 s  threads   7  lane tasks  92  resident    78  swapped     0  both    78 MiB
+     1893s CriminalCode/Tranche4/Support.lean                 0.2 s  threads   5  lane tasks  90  resident    62  swapped     0  both    62 MiB
+     1893s CriminalCode/Tranche4/Data.lean                   10.5 s  threads   7  lane tasks  92  resident   805  swapped     0  both   805 MiB
+     1938s . CriminalCode/Tranche4/Corpus.lean 34 s: 260+0 MiB, 7 threads | lane 3078 MiB, swap +0, tasks 92, throttle +0 | host avail 47712, swap free 62390
+     1999s . CriminalCode/Tranche4/Corpus.lean 95 s: 340+0 MiB, 7 threads | lane 3197 MiB, swap +0, tasks 92, throttle +0 | host avail 47685, swap free 62390
+     1904s CriminalCode/Tranche4/Corpus.lean                154.3 s  threads   7  lane tasks  94  resident   675  swapped     0  both   675 MiB
+     2059s . CriminalCode/Tranche4/Parents.lean 1 s: 124+0 MiB, 6 threads | lane 2960 MiB, swap +0, tasks 92, throttle +0 | host avail 47924, swap free 62390
+     2120s . CriminalCode/Tranche4/Parents.lean 61 s: 1162+0 MiB, 7 threads | lane 4017 MiB, swap +0, tasks 93, throttle +0 | host avail 46173, swap free 62390
+     2180s . CriminalCode/Tranche4/Parents.lean 122 s: 1348+0 MiB, 7 threads | lane 4250 MiB, swap +0, tasks 93, throttle +0 | host avail 45973, swap free 62390
+     2241s . CriminalCode/Tranche4/Parents.lean 182 s: 1306+0 MiB, 7 threads | lane 4154 MiB, swap +0, tasks 93, throttle +0 | host avail 46194, swap free 62391
+     2302s . CriminalCode/Tranche4/Parents.lean 243 s: 1799+0 MiB, 7 threads | lane 4660 MiB, swap +0, tasks 93, throttle +0 | host avail 45995, swap free 62391
+     2362s . CriminalCode/Tranche4/Parents.lean 304 s: 1805+0 MiB, 7 threads | lane 4656 MiB, swap +0, tasks 93, throttle +0 | host avail 46097, swap free 62391
+     2423s . CriminalCode/Tranche4/Parents.lean 364 s: 2218+0 MiB, 7 threads | lane 5079 MiB, swap +0, tasks 93, throttle +0 | host avail 45163, swap free 62391
+     2483s . CriminalCode/Tranche4/Parents.lean 425 s: 2179+0 MiB, 7 threads | lane 5038 MiB, swap +0, tasks 93, throttle +0 | host avail 45448, swap free 62391
+     2544s . CriminalCode/Tranche4/Parents.lean 485 s: 1573+0 MiB, 7 threads | lane 4329 MiB, swap +0, tasks 89, throttle +0 | host avail 46217, swap free 62391
+     2059s CriminalCode/Tranche4/Parents.lean               542.3 s  threads   7  lane tasks  94  resident  2672  swapped     0  both  2672 MiB
+     2604s . CriminalCode/Tranche4/Uniqueness.lean 3 s: 162+0 MiB, 6 threads | lane 2933 MiB, swap +0, tasks 88, throttle +0 | host avail 47671, swap free 62391
+     2665s . CriminalCode/Tranche4/Uniqueness.lean 64 s: 2412+0 MiB, 6 threads | lane 5248 MiB, swap +0, tasks 88, throttle +0 | host avail 45866, swap free 62391
+     2601s CriminalCode/Tranche4/Uniqueness.lean             92.4 s  threads   7  lane tasks  89  resident  4003  swapped     0  both  4003 MiB
+     2725s . CriminalCode/Tranche4/Bilingual.lean 32 s: 1153+0 MiB, 7 threads | lane 4267 MiB, swap +0, tasks 89, throttle +0 | host avail 46793, swap free 62391
+     2786s . CriminalCode/Tranche4/Bilingual.lean 92 s: 316+0 MiB, 7 threads | lane 3439 MiB, swap +0, tasks 89, throttle +0 | host avail 47562, swap free 62392
+     2846s . CriminalCode/Tranche4/Bilingual.lean 153 s: 296+0 MiB, 7 threads | lane 3504 MiB, swap +0, tasks 89, throttle +0 | host avail 47416, swap free 62392
+     2693s CriminalCode/Tranche4/Bilingual.lean             198.4 s  threads   7  lane tasks  89  resident  1213  swapped     0  both  1213 MiB
+     2892s CriminalCode/Tranche4/Census.lean                  3.4 s  threads   6  lane tasks  88  resident   175  swapped     0  both   175 MiB
+     2907s . CriminalCode/Tranche4/References.lean 11 s: 267+0 MiB, 8 threads | lane 3262 MiB, swap +0, tasks 90, throttle +0 | host avail 47946, swap free 62393
+     2895s CriminalCode/Tranche4/References.lean             39.3 s  threads   8  lane tasks  90  resident  1705  swapped     0  both  1705 MiB
+     2967s . CriminalCode/Tranche4/Definitions.lean 33 s: 2601+0 MiB, 6 threads | lane 5756 MiB, swap +0, tasks 88, throttle +0 | host avail 45482, swap free 62393
+     3028s . CriminalCode/Tranche4/Definitions.lean 93 s: 1778+0 MiB, 6 threads | lane 4855 MiB, swap +0, tasks 82, throttle +0 | host avail 46345, swap free 62393
+     3088s . CriminalCode/Tranche4/Definitions.lean 154 s: 433+0 MiB, 9 threads | lane 3508 MiB, swap +0, tasks 85, throttle +0 | host avail 47229, swap free 62393
+     3149s . CriminalCode/Tranche4/Definitions.lean 214 s: 571+0 MiB, 9 threads | lane 3629 MiB, swap +0, tasks 91, throttle +0 | host avail 47481, swap free 62393
+     3209s . CriminalCode/Tranche4/Definitions.lean 275 s: 654+0 MiB, 9 threads | lane 3729 MiB, swap +0, tasks 91, throttle +0 | host avail 47526, swap free 62393
+     3270s . CriminalCode/Tranche4/Definitions.lean 335 s: 4113+0 MiB, 9 threads | lane 7331 MiB, swap +0, tasks 85, throttle +0 | host avail 43933, swap free 62394
+     2935s CriminalCode/Tranche4/Definitions.lean           346.6 s  threads   9  lane tasks  92  resident  4126  swapped     0  both  4126 MiB
+     3282s CriminalCode/Tranche4.lean                         0.2 s  threads   5  lane tasks  88  resident    60  swapped     0  both    60 MiB
+     3282s CriminalCode/Tranche5/Support.lean                 0.2 s  threads   5  lane tasks  88  resident    58  swapped     0  both    58 MiB
+     3282s CriminalCode/Tranche5/Data.lean                    8.3 s  threads   8  lane tasks  94  resident   779  swapped     0  both   779 MiB
+     3330s . CriminalCode/Tranche5/Corpus.lean 40 s: 337+0 MiB, 8 threads | lane 3543 MiB, swap +0, tasks 90, throttle +0 | host avail 47216, swap free 62394
+     3391s . CriminalCode/Tranche5/Corpus.lean 101 s: 396+0 MiB, 8 threads | lane 3584 MiB, swap +0, tasks 91, throttle +0 | host avail 47358, swap free 62394
+     3452s . CriminalCode/Tranche5/Corpus.lean 161 s: 386+0 MiB, 8 threads | lane 3579 MiB, swap +0, tasks 90, throttle +0 | host avail 47253, swap free 62394
+     3290s CriminalCode/Tranche5/Corpus.lean                164.7 s  threads   8  lane tasks  91  resident  1002  swapped     0  both  1002 MiB
+     3512s . CriminalCode/Tranche5/Parents.lean 57 s: 1269+0 MiB, 8 threads | lane 4468 MiB, swap +0, tasks 90, throttle +0 | host avail 46995, swap free 62394
+     3573s . CriminalCode/Tranche5/Parents.lean 117 s: 1184+0 MiB, 8 threads | lane 4379 MiB, swap +0, tasks 90, throttle +0 | host avail 46745, swap free 62394
+     3633s . CriminalCode/Tranche5/Parents.lean 178 s: 820+0 MiB, 8 threads | lane 4023 MiB, swap +0, tasks 90, throttle +0 | host avail 46985, swap free 62394
+     3694s . CriminalCode/Tranche5/Parents.lean 238 s: 1719+0 MiB, 8 threads | lane 4918 MiB, swap +0, tasks 91, throttle +0 | host avail 46391, swap free 62395
+     3754s . CriminalCode/Tranche5/Parents.lean 299 s: 1961+0 MiB, 8 threads | lane 5168 MiB, swap +0, tasks 84, throttle +0 | host avail 46081, swap free 62395
+     3815s . CriminalCode/Tranche5/Parents.lean 359 s: 1565+0 MiB, 8 threads | lane 4766 MiB, swap +0, tasks 90, throttle +0 | host avail 46554, swap free 62395
+     3875s . CriminalCode/Tranche5/Parents.lean 420 s: 2825+0 MiB, 8 threads | lane 6061 MiB, swap +0, tasks 90, throttle +0 | host avail 45495, swap free 62396
+     3936s . CriminalCode/Tranche5/Parents.lean 480 s: 2037+0 MiB, 8 threads | lane 5259 MiB, swap +0, tasks 84, throttle +0 | host avail 45417, swap free 62398
+     3996s . CriminalCode/Tranche5/Parents.lean 541 s: 1682+0 MiB, 8 threads | lane 4892 MiB, swap +0, tasks 89, throttle +0 | host avail 45876, swap free 62398
+     4057s . CriminalCode/Tranche5/Parents.lean 601 s: 2598+0 MiB, 8 threads | lane 5804 MiB, swap +0, tasks 90, throttle +0 | host avail 45021, swap free 62398
+     4117s . CriminalCode/Tranche5/Parents.lean 662 s: 1416+0 MiB, 8 threads | lane 4613 MiB, swap +0, tasks 90, throttle +0 | host avail 46859, swap free 62398
+     4178s . CriminalCode/Tranche5/Parents.lean 722 s: 2727+0 MiB, 8 threads | lane 5928 MiB, swap +0, tasks 89, throttle +0 | host avail 45390, swap free 62399
+     4238s . CriminalCode/Tranche5/Parents.lean 783 s: 2003+0 MiB, 8 threads | lane 5205 MiB, swap +0, tasks 89, throttle +0 | host avail 45706, swap free 62399
+     4299s . CriminalCode/Tranche5/Parents.lean 843 s: 2372+0 MiB, 8 threads | lane 5680 MiB, swap +0, tasks 90, throttle +0 | host avail 45396, swap free 62399
+     3455s CriminalCode/Tranche5/Parents.lean               889.3 s  threads   8  lane tasks  91  resident  3612  swapped     0  both  3612 MiB
+     4359s . CriminalCode/Tranche5/Uniqueness.lean 15 s: 386+0 MiB, 6 threads | lane 3629 MiB, swap +0, tasks 86, throttle +0 | host avail 47524, swap free 62399
+     4420s . CriminalCode/Tranche5/Uniqueness.lean 75 s: 2584+0 MiB, 6 threads | lane 5876 MiB, swap +0, tasks 88, throttle +0 | host avail 45416, swap free 62399
+     4345s CriminalCode/Tranche5/Uniqueness.lean            128.9 s  threads   7  lane tasks  89  resident  5622  swapped     0  both  5622 MiB
+     4480s . CriminalCode/Tranche5/Bilingual.lean 6 s: 464+0 MiB, 6 threads | lane 4165 MiB, swap +0, tasks 87, throttle +0 | host avail 47289, swap free 62399
+     4541s . CriminalCode/Tranche5/Bilingual.lean 67 s: 902+0 MiB, 6 threads | lane 4597 MiB, swap +0, tasks 87, throttle +0 | host avail 46534, swap free 62400
+     4601s . CriminalCode/Tranche5/Bilingual.lean 127 s: 335+0 MiB, 6 threads | lane 4039 MiB, swap +0, tasks 88, throttle +0 | host avail 47244, swap free 62400
+     4662s . CriminalCode/Tranche5/Bilingual.lean 188 s: 486+0 MiB, 6 threads | lane 4261 MiB, swap +0, tasks 87, throttle +0 | host avail 47177, swap free 62400
+     4474s CriminalCode/Tranche5/Bilingual.lean             196.6 s  threads   6  lane tasks  88  resident  1203  swapped     0  both  1203 MiB
+     4670s CriminalCode/Tranche5/Census.lean                  4.5 s  threads   6  lane tasks  87  resident   301  swapped     0  both   301 MiB
+     4675s CriminalCode/Tranche5/References.lean             27.4 s  threads   7  lane tasks  89  resident  1031  swapped     0  both  1031 MiB
+     4722s . CriminalCode/Tranche5/Definitions.lean 20 s: 2522+0 MiB, 6 threads | lane 6105 MiB, swap +0, tasks 82, throttle +0 | host avail 45583, swap free 62400
+     4783s . CriminalCode/Tranche5/Definitions.lean 80 s: 602+0 MiB, 6 threads | lane 4188 MiB, swap +0, tasks 88, throttle +0 | host avail 47277, swap free 62400
+     4843s . CriminalCode/Tranche5/Definitions.lean 141 s: 1561+0 MiB, 6 threads | lane 5138 MiB, swap +0, tasks 88, throttle +0 | host avail 46239, swap free 62400
+     4904s . CriminalCode/Tranche5/Definitions.lean 201 s: 512+0 MiB, 9 threads | lane 4084 MiB, swap +0, tasks 90, throttle +0 | host avail 47308, swap free 62400
+     4964s . CriminalCode/Tranche5/Definitions.lean 262 s: 338+0 MiB, 9 threads | lane 3913 MiB, swap +0, tasks 90, throttle +0 | host avail 47091, swap free 62400
+     5025s . CriminalCode/Tranche5/Definitions.lean 322 s: 551+0 MiB, 9 threads | lane 4142 MiB, swap +0, tasks 90, throttle +0 | host avail 47557, swap free 62400
+     5085s . CriminalCode/Tranche5/Definitions.lean 383 s: 614+0 MiB, 9 threads | lane 4193 MiB, swap +0, tasks 91, throttle +0 | host avail 47307, swap free 62430
+     5146s . CriminalCode/Tranche5/Definitions.lean 443 s: 620+0 MiB, 9 threads | lane 4318 MiB, swap +0, tasks 91, throttle +0 | host avail 47184, swap free 62430
+     4703s CriminalCode/Tranche5/Definitions.lean           477.7 s  threads   9  lane tasks  91  resident  4060  swapped     0  both  4060 MiB
+     5180s CriminalCode/Tranche5.lean                         0.2 s  threads   5  lane tasks  87  resident    72  swapped     0  both    72 MiB
+     5181s CriminalCode.lean                                  0.3 s  threads   5  lane tasks  87  resident    98  swapped     0  both    98 MiB
+== clean build of the Criminal Code layer at 936c4bc, after lake clean (one job): EXIT CODE 0  after 5181 s  end 2026-12-22T13:32:40-0800
+   peaks: lane 8953 MiB, lane swap +0 MiB, lane tasks 213; events: throttle +0, memory.max +0, OOM +0, OOM kill +0, task cap +0; killed by the watchdog: none; monitoring errors: 0
+#
+# ---- C: the clean build, Lake's output ----
+✔ [1/6] Built CanadianLaw.Provision (540ms)
+✔ [2/6] Built CanadianLaw.CriminalCode.Data (3.6s)
+✔ [3/6] Built CanadianLaw.UniquenessSupport (319ms)
+✔ [4/6] Built CanadianLaw.CriminalCode.Corpus (19s)
+✔ [5/10] Built CanadianLaw.CriminalCode.Uniqueness (15s)
+✔ [6/11] Built CanadianLaw.Reference (569ms)
+✔ [7/12] Built CanadianLaw.CriminalCode.Support (578ms)
+✔ [8/12] Built CanadianLaw.CriminalCode.Census (15s)
+✔ [9/12] Built CanadianLaw.CriminalCode.Bilingual (53s)
+✔ [10/14] Built CanadianLaw.CriminalCode.Parents (7.3s)
+✔ [11/14] Built CanadianLaw.CriminalCode.References (46s)
+✔ [12/15] Built CanadianLaw.CriminalCode.DefinitionGraph (577ms)
+✔ [13/15] Built CanadianLaw.CriminalCode.Definitions (67s)
+✔ [14/18] Built CanadianLaw.CriminalCode.Tranche2.Support (388ms)
+✔ [15/19] Built CanadianLaw.CriminalCode.Tranche2.Data (10s)
+✔ [16/20] Built CanadianLaw.CriminalCode.Tranche2.Corpus (119s)
+✔ [17/20] Built CanadianLaw.CriminalCode.Tranche2.Parents (119s)
+✔ [18/21] Built CanadianLaw.CriminalCode.Tranche2.Uniqueness (70s)
+✔ [19/22] Built CanadianLaw.CriminalCode.Tranche2.Bilingual (303s)
+✔ [20/24] Built CanadianLaw.CriminalCode.Tranche2.Census (4.5s)
+✔ [21/24] Built CanadianLaw.CriminalCode.Tranche2.References (58s)
+✔ [22/25] Built CanadianLaw.CriminalCode.Tranche2.Definitions (203s)
+✔ [23/25] Built CanadianLaw.CriminalCode.Tranche2 (197ms)
+✔ [24/28] Built CanadianLaw.CriminalCode.Tranche3.Support (178ms)
+✔ [25/29] Built CanadianLaw.CriminalCode.Tranche3.Data (6.4s)
+✔ [26/30] Built CanadianLaw.CriminalCode.Tranche3.Corpus (84s)
+✔ [27/30] Built CanadianLaw.CriminalCode.Tranche3.Parents (248s)
+✔ [28/31] Built CanadianLaw.CriminalCode.Tranche3.Uniqueness (79s)
+✔ [29/32] Built CanadianLaw.CriminalCode.Tranche3.Bilingual (129s)
+✔ [30/34] Built CanadianLaw.CriminalCode.Tranche3.Census (2.9s)
+✔ [31/34] Built CanadianLaw.CriminalCode.Tranche3.References (32s)
+✔ [32/35] Built CanadianLaw.CriminalCode.Tranche3.Definitions (186s)
+✔ [33/35] Built CanadianLaw.CriminalCode.Tranche3 (241ms)
+✔ [34/37] Built CanadianLaw.CriminalCode.Tranche4.Support (204ms)
+✔ [35/39] Built CanadianLaw.CriminalCode.Tranche4.Data (10s)
+✔ [36/40] Built CanadianLaw.CriminalCode.Tranche4.Corpus (154s)
+✔ [37/41] Built CanadianLaw.CriminalCode.Tranche4.Parents (542s)
+✔ [38/41] Built CanadianLaw.CriminalCode.Tranche4.Uniqueness (92s)
+✔ [39/42] Built CanadianLaw.CriminalCode.Tranche4.Bilingual (198s)
+✔ [40/44] Built CanadianLaw.CriminalCode.Tranche4.Census (3.5s)
+✔ [41/44] Built CanadianLaw.CriminalCode.Tranche4.References (39s)
+✔ [42/45] Built CanadianLaw.CriminalCode.Tranche4.Definitions (346s)
+✔ [43/45] Built CanadianLaw.CriminalCode.Tranche4 (227ms)
+✔ [44/48] Built CanadianLaw.CriminalCode.Tranche5.Support (179ms)
+✔ [45/49] Built CanadianLaw.CriminalCode.Tranche5.Data (8.4s)
+✔ [46/50] Built CanadianLaw.CriminalCode.Tranche5.Corpus (164s)
+✔ [47/50] Built CanadianLaw.CriminalCode.Tranche5.Parents (889s)
+✔ [48/51] Built CanadianLaw.CriminalCode.Tranche5.Uniqueness (129s)
+✔ [49/52] Built CanadianLaw.CriminalCode.Tranche5.Bilingual (196s)
+✔ [51/55] Built CanadianLaw.CriminalCode.Tranche5.Census (4.6s)
+✔ [52/55] Built CanadianLaw.CriminalCode.Tranche5.References (27s)
+✔ [53/55] Built CanadianLaw.CriminalCode.Tranche5.Definitions (477s)
+✔ [54/55] Built CanadianLaw.CriminalCode.Tranche5 (244ms)
+✔ [55/55] Built CanadianLaw.CriminalCode (292ms)
+Build completed successfully (55 jobs).

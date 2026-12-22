@@ -1,8 +1,8 @@
 {
  "counts": {
   "index_sites": {
-   "en": 523,
-   "fr": 518
+   "en": 529,
+   "fr": 525
   },
   "unscoped_index_sites": {
    "en": 2,
@@ -24748,6 +24748,7 @@
    "end": 195,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -24779,6 +24780,7 @@
    "end": 398,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -24838,6 +24840,7 @@
    "end": 279,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -25389,7 +25392,8 @@
    "quote": "vessel",
    "defined_at": [
     "214/def/vessel",
-    "320.11/def/vessel"
+    "320.11/def/vessel",
+    "335/2"
    ]
   },
   {
@@ -25427,7 +25431,8 @@
    "quote": "vessel",
    "defined_at": [
     "214/def/vessel",
-    "320.11/def/vessel"
+    "320.11/def/vessel",
+    "335/2"
    ]
   },
   {
@@ -26255,7 +26260,8 @@
    "quote": "vessel",
    "defined_at": [
     "214/def/vessel",
-    "320.11/def/vessel"
+    "320.11/def/vessel",
+    "335/2"
    ]
   },
   {
@@ -26265,7 +26271,8 @@
    "quote": "vessel",
    "defined_at": [
     "214/def/vessel",
-    "320.11/def/vessel"
+    "320.11/def/vessel",
+    "335/2"
    ]
   },
   {
@@ -26275,7 +26282,8 @@
    "quote": "vessel",
    "defined_at": [
     "214/def/vessel",
-    "320.11/def/vessel"
+    "320.11/def/vessel",
+    "335/2"
    ]
   },
   {
@@ -26285,7 +26293,8 @@
    "quote": "vessel",
    "defined_at": [
     "214/def/vessel",
-    "320.11/def/vessel"
+    "320.11/def/vessel",
+    "335/2"
    ]
   },
   {
@@ -26307,6 +26316,7 @@
    "end": 27,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -26930,6 +26940,7 @@
    "end": 57,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -26962,6 +26973,7 @@
    "end": 86,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -26994,6 +27006,7 @@
    "end": 48,
    "quote": "documents",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -32600,6 +32613,16 @@
     ],
     "defined_at": [
      {
+      "site": "CriminalCode/241.4/4",
+      "division": "VIII",
+      "scope": [
+       [
+        "unit",
+        "241.4/2"
+       ]
+      ]
+     },
+     {
       "site": "CriminalCode/321/def/document",
       "division": "IX",
       "scope": [
@@ -32734,6 +32757,16 @@
      ]
     ],
     "defined_at": [
+     {
+      "site": "CriminalCode/241.4/4",
+      "division": "VIII",
+      "scope": [
+       [
+        "unit",
+        "241.4/2"
+       ]
+      ]
+     },
      {
       "site": "CriminalCode/321/def/document",
       "division": "IX",
@@ -36156,6 +36189,16 @@
         "VIII.1"
        ]
       ]
+     },
+     {
+      "site": "CriminalCode/335/2",
+      "division": "IX",
+      "scope": [
+       [
+        "unit",
+        "335/1"
+       ]
+      ]
      }
     ]
    },
@@ -36437,6 +36480,7 @@
    699,
    700
   ],
+  "repealed_uses": [],
   "unmatched_pointers": [],
   "ambiguous_uses": [
    125,
@@ -39448,6 +39492,27 @@
      [
       "unit",
       "56.1"
+     ]
+    ]
+   },
+   {
+    "language": "en",
+    "section": "57",
+    "division": "II",
+    "tranche": 2,
+    "path": "57/5",
+    "key": "CriminalCode/57/5",
+    "form": "in-text",
+    "terms": [
+     "passport"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "In this section, ",
+    "scope": [
+     [
+      "unit",
+      "57"
      ]
     ]
    },
@@ -42704,6 +42769,27 @@
    },
    {
     "language": "en",
+    "section": "241.4",
+    "division": "VIII",
+    "tranche": 4,
+    "path": "241.4/4",
+    "key": "CriminalCode/241.4/4",
+    "form": "in-text",
+    "terms": [
+     "document"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "In subsection (2), ",
+    "scope": [
+     [
+      "unit",
+      "241.4/2"
+     ]
+    ]
+   },
+   {
+    "language": "en",
     "section": "244.2",
     "division": "VIII",
     "tranche": 4,
@@ -44040,6 +44126,27 @@
    },
    {
     "language": "en",
+    "section": "335",
+    "division": "IX",
+    "tranche": 5,
+    "path": "335/2",
+    "key": "CriminalCode/335/2",
+    "form": "in-text",
+    "terms": [
+     "vessel"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "For the purposes of subsection (1), ",
+    "scope": [
+     [
+      "unit",
+      "335/1"
+     ]
+    ]
+   },
+   {
+    "language": "en",
     "section": "339",
     "division": "IX",
     "tranche": 5,
@@ -45097,6 +45204,27 @@
      [
       "unit",
       "430/4.1"
+     ]
+    ]
+   },
+   {
+    "language": "en",
+    "section": "430",
+    "division": "XI",
+    "tranche": 5,
+    "path": "430/8",
+    "key": "CriminalCode/430/8",
+    "form": "in-text",
+    "terms": [
+     "computer data"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "In this section, ",
+    "scope": [
+     [
+      "unit",
+      "430"
      ]
     ]
    },
@@ -51798,6 +51926,27 @@
    },
    {
     "language": "en",
+    "section": "729.1",
+    "division": "XXIII",
+    "tranche": 10,
+    "path": "729.1/2",
+    "key": "CriminalCode/729.1/2",
+    "form": "in-text",
+    "terms": [
+     "analyst"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "In this section, ",
+    "scope": [
+     [
+      "unit",
+      "729.1"
+     ]
+    ]
+   },
+   {
+    "language": "en",
     "section": "732.1",
     "division": "XXIII",
     "tranche": 10,
@@ -52501,6 +52650,27 @@
      [
       "unit",
       "810.011"
+     ]
+    ]
+   },
+   {
+    "language": "en",
+    "section": "811.1",
+    "division": "XXVII",
+    "tranche": 11,
+    "path": "811.1/2",
+    "key": "CriminalCode/811.1/2",
+    "form": "in-text",
+    "terms": [
+     "analyst"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "In this section, ",
+    "scope": [
+     [
+      "unit",
+      "811.1"
      ]
     ]
    },
@@ -55531,6 +55701,27 @@
      [
       "unit",
       "56.1"
+     ]
+    ]
+   },
+   {
+    "language": "fr",
+    "section": "57",
+    "division": "II",
+    "tranche": 2,
+    "path": "57/5",
+    "key": "CriminalCode/57/5",
+    "form": "in-text",
+    "terms": [
+     "passeport"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "Au présent article, ",
+    "scope": [
+     [
+      "unit",
+      "57"
      ]
     ]
    },
@@ -58697,6 +58888,27 @@
    },
    {
     "language": "fr",
+    "section": "241.4",
+    "division": "VIII",
+    "tranche": 4,
+    "path": "241.4/4",
+    "key": "CriminalCode/241.4/4",
+    "form": "in-text",
+    "terms": [
+     "document"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "Au paragraphe (2), ",
+    "scope": [
+     [
+      "unit",
+      "241.4/2"
+     ]
+    ]
+   },
+   {
+    "language": "fr",
     "section": "244.2",
     "division": "VIII",
     "tranche": 4,
@@ -60004,6 +60216,27 @@
    },
    {
     "language": "fr",
+    "section": "335",
+    "division": "IX",
+    "tranche": 5,
+    "path": "335/2",
+    "key": "CriminalCode/335/2",
+    "form": "in-text",
+    "terms": [
+     "bateau"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "Pour l’application du paragraphe (1), ",
+    "scope": [
+     [
+      "unit",
+      "335/1"
+     ]
+    ]
+   },
+   {
+    "language": "fr",
     "section": "339",
     "division": "IX",
     "tranche": 5,
@@ -61033,6 +61266,27 @@
    },
    {
     "language": "fr",
+    "section": "430",
+    "division": "XI",
+    "tranche": 5,
+    "path": "430/8",
+    "key": "CriminalCode/430/8",
+    "form": "in-text",
+    "terms": [
+     "données informatiques"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "Au présent article, ",
+    "scope": [
+     [
+      "unit",
+      "430"
+     ]
+    ]
+   },
+   {
+    "language": "fr",
     "section": "431.2",
     "division": "XI",
     "tranche": 5,
@@ -61480,6 +61734,27 @@
      [
       "unit",
       "462.371"
+     ]
+    ]
+   },
+   {
+    "language": "fr",
+    "section": "462.48",
+    "division": "XII.2",
+    "tranche": 5,
+    "path": "462.48/1",
+    "key": "CriminalCode/462.48/1",
+    "form": "in-text",
+    "terms": [
+     "infraction désignée (drogues et autres substances)"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "Au présent article, on entend par ",
+    "scope": [
+     [
+      "unit",
+      "462.48"
      ]
     ]
    },
@@ -67883,6 +68158,27 @@
    },
    {
     "language": "fr",
+    "section": "729.1",
+    "division": "XXIII",
+    "tranche": 10,
+    "path": "729.1/2",
+    "key": "CriminalCode/729.1/2",
+    "form": "in-text",
+    "terms": [
+     "analyste"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "Au présent article, ",
+    "scope": [
+     [
+      "unit",
+      "729.1"
+     ]
+    ]
+   },
+   {
+    "language": "fr",
     "section": "732.1",
     "division": "XXIII",
     "tranche": 10,
@@ -68623,6 +68919,27 @@
      [
       "unit",
       "810.011"
+     ]
+    ]
+   },
+   {
+    "language": "fr",
+    "section": "811.1",
+    "division": "XXVII",
+    "tranche": 11,
+    "path": "811.1/2",
+    "key": "CriminalCode/811.1/2",
+    "form": "in-text",
+    "terms": [
+     "analyste"
+    ],
+    "equivalents": [],
+    "status": "inForce",
+    "lead": "Au présent article, ",
+    "scope": [
+     [
+      "unit",
+      "811.1"
      ]
     ]
    },

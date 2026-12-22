@@ -204,6 +204,11 @@ class Citation:
     self_level: str = None
 
 
+# Why a designator resolves to no unit. The references data records one of these, word for word.
+NO_UNITS = 'unit of a section the consolidation prints as repealed, without units'
+NOT_IN_CENSUS = 'designator not in the census'
+
+
 def components(text, language):
     """Split a designator into (section number or None, [components])."""
     if text == 'premier':
@@ -649,9 +654,9 @@ class CodeIndex:
             row = self.units.get(section) if section and parts else None
             if row and row['status'] == 'repealed' and not self.children.get(section):
                 # e.g. subsection 212(1): the consolidation prints section 212 as repealed, without its units
-                out.append(self.unresolved('unit of a section the consolidation prints as repealed, without units', p))
+                out.append(self.unresolved(NO_UNITS, p))
             else:
-                out.append(self.unresolved('designator not in the census', p))
+                out.append(self.unresolved(NOT_IN_CENSUS, p))
         return out
 
     def self_target(self, level, context):
