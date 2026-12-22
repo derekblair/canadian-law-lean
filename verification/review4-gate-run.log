@@ -1,0 +1,2118 @@
+# Crossed review of PR #11 — the library-wide gate in the 12 GiB lane criminal-code-review4 (nibbles), 2026-12-22
+#
+# Review head for every run below: 7bef8554f8f3cf6428a93ff5bd72bbd32fd78884 (the head of draft PR #11; origin/criminal-code-tranche4
+# had not moved when the lane began, nor when this file was written). tools/verify.py, tools/layer_audit.py, the rest of tools/ and
+# the sources are unmodified: the only change in this lane is the review's own evidence. The helper scripts are in .work/review4/
+# (gitignored, not in the branch) and are reproduced verbatim below.
+#
+# The lane (systemd scope fh-lane-9c3dc3be9abd46b88f0dbe4a86757849, dispatcher task 9c3dc3be9abd46b88f0dbe4a86757849, Claude Opus
+# 5.5): memory.max 12 GiB, memory.high 9 GiB (the throttle), swap not capped for the lane, memory.oom.group 1, pids.max 256 (threads
+# count against it). The host: 32 GB RAM and 16 GiB of swap, shared with other lanes.
+#
+# How each run was made: through .work/review4/driver.py, which starts the command with LEAN_NUM_THREADS=1 (lean's thread count and
+# the job count of Lake 5.0.0, which has no jobs option) and ~/.elan/bin first on PATH, changes nothing else (PYTHONHASHSEED unset),
+# samples the lane's cgroup and every lean process every 5 s, and kills one lean process, never the lane, on the rules its start line
+# prints. Its memory figures are MiB (the kernel's kB divided by 1,024), labelled MB. Its closing line reads "summary: gate exit=..."
+# for every run it supervises; the label on its start line says which run it was.
+#
+# RESULT: the gate did not exit 0 in this lane (section B). CanadianLaw.CriminalCode.Uniqueness (tranche 1, unchanged since main)
+# aborted at the lane's task cap: Lean's asynchronous elaboration asks for about 172 threads for it, beside about 80 resident tasks
+# (sections A and C). CanadianLaw.JoinedCorpus (M2, unchanged since main) was stopped by the watchdog at the 9 GiB throttle with
+# 2,056 MB swapped out and rising. The gate wrote no result.json, axioms.log or PDF; verification/build.log, rewritten by the stopped
+# run, is preserved in section B and was restored from the head (it is not committed).
+# What the lane did hold: the 63 modules outside the dependency cone of JoinedCorpus, built from nothing with the full kernel check
+# (section D, NOT the gate), and their 11,082 named theorems, audited with the gate's rule: standard axioms only, identical name by
+# name to the author's audit and to the tranche-3 gate's (section E; verification/review4-12gib-held-axioms.log). The other 473
+# named theorems lie in six modules whose whole import closure is byte-identical to 734fcbd, where the tranche-3 gate passed on
+# bakkie. The gate's own main(), with its Lean and paper steps replaced by those results, runs to its end and computes the DONE
+# record's values (section G, NOT a gate result).
+#
+# A. The lane: its cgroup and the tasks of its processes, recorded at the time (UTC).
+# B. The unmodified gate, 00:29:43-00:38:55 PST: the driver's log, the gate's stdout, and the build.log it wrote.
+# C. The task cap: three standalone probes of CanadianLaw.CriminalCode.Uniqueness, after the gate was stopped.
+# D. The supplementary build, 00:42:53-01:57:07 PST: 63 modules, exit 0, 4,449 s. Its five-second samples are shown one in six
+#    (every 30 s); every event line is kept.
+# E. The axiom audit of what D built (tools/layer_audit.py, unmodified), and its comparison with two independent audits.
+# F. Finding F2: .work/review4/tautology.lean, compiled against the modules D built.
+# G. The gate's main(), dry run: three attempts, the first two stopped in the harness before any check.
+# H. The paper: the committed PDF against a scratch rebuild of the same sources.
+# I. The helper scripts, verbatim.
+# J. The earlier reviewer lane e0dbf0b6 (GLM), 2026-12-20: its own records, verbatim, for the measurement the review cites.
+#
+# Times are PST (UTC-8) unless marked Z or UTC.
+
+======================================================================================================================
+A. The lane
+======================================================================================================================
+
+--- recorded at the time (UTC); the lane cgroup and the tasks of its processes
+-- 2026-12-22T08:23:30.515Z the lane cgroup (read at the start of the review)
+0::/user.slice/user-1000.slice/user@1000.service/app.slice/fh-lane-9c3dc3be9abd46b88f0dbe4a86757849.scope
+cg=/user.slice/user-1000.slice/user@1000.service/app.slice/fh-lane-9c3dc3be9abd46b88f0dbe4a86757849.scope
+memory.max: 12884901888 
+memory.high: 9663676416 
+memory.swap.max: max 
+memory.swap.high: max 
+memory.current: 333209600 
+memory.swap.current: 0 
+memory.peak: 412897280 
+memory.events: low 0 high 0 max 0 oom 0 oom_kill 0 oom_group_kill 0 sock_throttled 0 
+memory.oom.group: 1 
+cpu.max: max 100000 
+pids.max: 256 
+--- parent chain:
+/user.slice/user-1000.slice/user@1000.service/app.slice/fh-lane-9c3dc3be9abd46b88f0dbe4a86757849.scope  max=12884901888 high=9663676416 swapmax=max
+/user.slice/user-1000.slice/user@1000.service/app.slice  max=max high=max swapmax=max
+/user.slice/user-1000.slice/user@1000.service  max=max high=max swapmax=max
+/user.slice/user-1000.slice  max=max high=max swapmax=max
+/user.slice  max=max high=max swapmax=max
+
+-- 2026-12-22T08:38:02.127Z the lane while gate attempt 1 was still building (lean is the gate's compile of the moment), tasks per process
+pids.current=101 pids.max=256 pids.peak=256 events: max 4 
+/bin/bash: line 1: /proc/2334084/cmdline: No such file or directory
+  31 threads  2004253 /home/derekblair/.local/share/claude/versions/2.1.353 --model claude-opus-5-5 --effort max --permission-mode a
+  11 threads  2004464 node /home/derekblair/.cache/fh-sandbox/canadian-law-lean/npm/_npx/eea2bd7412d4593b/node_modules/.bin/context7
+  11 threads  2004400 npm exec @coding-solo/godot-mcp                                     
+  11 threads  2004399 npm exec @upstash/context7-mcp                                     
+  10 threads  2333907 /home/derekblair/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /home/derekblair/projects/canadian-law-
+   7 threads  2322507 /home/derekblair/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lake build 
+   7 threads  2004452 node /home/derekblair/.cache/fh-sandbox/canadian-law-lean/npm/_npx/6e568f649a25892d/node_modules/.bin/godot-mc
+   4 threads  2004398 /home/derekblair/.local/share/uv/tools/blender-mcp/bin/python3 /home/derekblair/.local/bin/blender-mcp 
+   2 threads  2321391 python3 -I .work/review4/driver.py 
+   1 threads  2334083 head -20 
+   1 threads  2334082 sort -rn 
+   1 threads  2334081 /bin/bash -c source /home/derekblair/.claude/shell-snapshots/snapshot-bash-mkkxzonfoxhl.sh 2>/dev/null || true
+   1 threads  2334071 /bin/bash -c source /home/derekblair/.claude/shell-snapshots/snapshot-bash-mkkxzonfoxhl.sh 2>/dev/null || true
+   1 threads  2321396 python3 tools/verify.py 
+   1 threads  2321389 /bin/bash -c source /home/derekblair/.claude/shell-snapshots/snapshot-bash-mkkxzonfoxhl.sh 2>/dev/null || true
+   1 threads  2004463 sh -c 'context7-mcp' 
+   1 threads  2004451 sh -c 'godot-mcp' 
+   1 threads  2004252 /usr/bin/python3 -I /home/derekblair/.local/share/fleet-harness-tools/releases/7655abeaab84d5cc04586fa10c3b887
+   0 threads  2334084
+
+
+======================================================================================================================
+B. The unmodified gate, 2026-12-22 00:29:43-00:38:55 PST: python3 tools/verify.py through driver.py
+======================================================================================================================
+
+--- driver.py log (samples every 5 s; module start/end; the watchdog)
+== start 2026-12-22T00:29:43-0800 label=release gate, unmodified, crossed review of PR #11 cwd=/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4
+   command: ['python3', 'tools/verify.py']  env: LEAN_NUM_THREADS=1, PATH += ~/.elan/bin, PYTHONHASHSEED unset; nothing else changed
+   head: 7bef8554f8f3cf6428a93ff5bd72bbd32fd78884  tree: clean
+   lane cgroup fh-lane-9c3dc3be9abd46b88f0dbe4a86757849.scope: memory.max 12884901888 memory.high 9663676416 swap.max max oom.group 1
+   kill rules (one lean process only): swap>=2048 MB while the throttle fires, or >=4096 MB; lane memory.current>=11776 MiB with lean anon>=6 GB; host SwapFree<2500 or MemAvailable<1500 MB with lean anon>=4 GB or swap>=256 MB; module wall>10800 s; run cap 43200 s
+   host at start: MemAvailable=18229 MB SwapFree=8312 MB SwapTotal=16383 MB
+  00:29:48 cg_cur=943MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18320 host_swapfree=8215 elapsed=5 | (no lean) 
+  00:29:53 cg_cur=1042MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18170 host_swapfree=8193 elapsed=10 | (no lean) 
+  00:29:58 cg_cur=1150MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18203 host_swapfree=8184 elapsed=15 | (no lean) 
+  00:30:03 cg_cur=963MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18347 host_swapfree=8149 elapsed=20 | (no lean) 
+  00:30:08 cg_cur=1024MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18397 host_swapfree=8132 elapsed=25 | (no lean) 
+  00:30:13 cg_cur=1022MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18046 host_swapfree=8116 elapsed=30 | (no lean) 
+  00:30:18 cg_cur=1021MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17827 host_swapfree=8103 elapsed=35 | (no lean) 
+  00:30:23 cg_cur=1021MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17804 host_swapfree=8101 elapsed=40 | (no lean) 
+  00:30:28 cg_cur=1024MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17828 host_swapfree=8045 elapsed=45 | (no lean) 
+  00:30:33 cg_cur=1038MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18304 host_swapfree=8036 elapsed=50 | (no lean) 
+  00:30:38 cg_cur=1041MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18390 host_swapfree=8034 elapsed=55 | (no lean) 
+  00:30:43 cg_cur=1040MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18343 host_swapfree=8011 elapsed=60 | (no lean) 
+  00:30:48 cg_cur=1041MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17936 host_swapfree=7989 elapsed=65 | (no lean) 
+  00:30:53 cg_cur=1045MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17862 host_swapfree=7989 elapsed=70 | (no lean) 
+  00:30:58 cg_cur=1100MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18272 host_swapfree=7982 elapsed=75 | Provision.lean anon=71 swap=0 cpu=1 majflt=28 wall=2
+  00:30:59 gate| ✔ [2/100] Built CanadianLaw.Provision (951ms)
+  00:31:01 gate| ✔ [3/100] Built CanadianLaw.Semantics (2.2s)
+  00:31:01 gate| ✔ [4/100] Built CanadianLaw.UniquenessSupport (470ms)
+  00:31:03 done| CanadianLaw/Provision.lean: wall~8 s cpu 1 s peak_rss 743 MB peak_anon 71 MB peak_swap 0 MB majflt 28
+  00:31:03 cg_cur=1220MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18397 host_swapfree=7933 elapsed=80 | ScheduledData.lean anon=179 swap=0 cpu=4 majflt=1 wall=2
+  00:31:08 cg_cur=1410MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18172 host_swapfree=7896 elapsed=85 | ScheduledData.lean anon=352 swap=0 cpu=12 majflt=1 wall=8
+  00:31:09 gate| ✔ [5/100] Built CanadianLaw.ScheduledData (7.9s)
+  00:31:13 done| CanadianLaw/ScheduledData.lean: wall~13 s cpu 12 s peak_rss 1101 MB peak_anon 352 MB peak_swap 0 MB majflt 1
+  00:31:13 cg_cur=1330MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18361 host_swapfree=7857 elapsed=90 | CriminalCode/Tranche4/Data.lean anon=250 swap=0 cpu=4 majflt=0 wall=2
+  00:31:18 cg_cur=1545MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17645 host_swapfree=7827 elapsed=95 | CriminalCode/Tranche4/Data.lean anon=464 swap=0 cpu=10 majflt=0 wall=8
+  00:31:23 cg_cur=1732MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17683 host_swapfree=7827 elapsed=100 | CriminalCode/Tranche4/Data.lean anon=653 swap=0 cpu=15 majflt=0 wall=13
+  00:31:28 gate| ✔ [6/100] Built CanadianLaw.CriminalCode.Tranche4.Data (19s)
+  00:31:29 done| CanadianLaw/CriminalCode/Tranche4/Data.lean: wall~18 s cpu 15 s peak_rss 1321 MB peak_anon 653 MB peak_swap 0 MB majflt 0
+  00:31:29 cg_cur=1131MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18134 host_swapfree=7827 elapsed=105 | CriminalCode/Tranche3/Data.lean anon=12 swap=0 cpu=0 majflt=0 wall=2
+  00:31:34 cg_cur=1390MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17386 host_swapfree=7827 elapsed=110 | CriminalCode/Tranche3/Data.lean anon=254 swap=0 cpu=6 majflt=0 wall=8
+  00:31:39 cg_cur=1656MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18110 host_swapfree=7827 elapsed=115 | CriminalCode/Tranche3/Data.lean anon=511 swap=0 cpu=11 majflt=0 wall=13
+  00:31:41 gate| ✔ [7/100] Built CanadianLaw.CriminalCode.Tranche3.Data (12s)
+  00:31:44 done| CanadianLaw/CriminalCode/Tranche3/Data.lean: wall~18 s cpu 11 s peak_rss 1179 MB peak_anon 511 MB peak_swap 0 MB majflt 0
+  00:31:44 cg_cur=1377MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18452 host_swapfree=7826 elapsed=120 | CriminalCode/Tranche2/Data.lean anon=204 swap=0 cpu=2 majflt=0 wall=2
+  00:31:49 cg_cur=1716MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17928 host_swapfree=7826 elapsed=125 | CriminalCode/Tranche2/Data.lean anon=547 swap=0 cpu=8 majflt=0 wall=8
+  00:31:54 cg_cur=1868MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17440 host_swapfree=7826 elapsed=131 | CriminalCode/Tranche2/Data.lean anon=675 swap=0 cpu=13 majflt=0 wall=13
+  00:31:55 gate| ✔ [8/100] Built CanadianLaw.CriminalCode.Tranche2.Data (13s)
+  00:31:59 done| CanadianLaw/CriminalCode/Tranche2/Data.lean: wall~18 s cpu 13 s peak_rss 1468 MB peak_anon 675 MB peak_swap 0 MB majflt 0
+  00:31:59 cg_cur=1431MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17639 host_swapfree=7826 elapsed=136 | CriminalCode/Data.lean anon=211 swap=0 cpu=8 majflt=0 wall=2
+  00:32:02 gate| ✔ [9/100] Built CanadianLaw.CriminalCode.Data (7.7s)
+  00:32:04 done| CanadianLaw/CriminalCode/Data.lean: wall~8 s cpu 8 s peak_rss 878 MB peak_anon 211 MB peak_swap 0 MB majflt 0
+  00:32:04 cg_cur=1298MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18536 host_swapfree=7826 elapsed=141 | Reference.lean anon=72 swap=0 cpu=2 majflt=0 wall=2
+  00:32:04 gate| ✔ [10/100] Built CanadianLaw.Reference (1.8s)
+  00:32:05 gate| ✔ [11/100] Built CanadianLaw.CanadaAct1982 (724ms)
+  00:32:07 gate| ✔ [12/100] Built CanadianLaw.Constitution1982 (2.2s)
+  00:32:09 done| CanadianLaw/Reference.lean: wall~8 s cpu 2 s peak_rss 744 MB peak_anon 72 MB peak_swap 0 MB majflt 0
+  00:32:09 cg_cur=1379MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18270 host_swapfree=7826 elapsed=146 | Constitution1867.lean anon=152 swap=0 cpu=3 majflt=0 wall=2
+  00:32:09 gate| ✔ [13/100] Built CanadianLaw.Constitution1867 (2.4s)
+  00:32:14 done| CanadianLaw/Constitution1867.lean: wall~8 s cpu 3 s peak_rss 820 MB peak_anon 152 MB peak_swap 0 MB majflt 0
+  00:32:14 cg_cur=2120MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17259 host_swapfree=7826 elapsed=151 | CriminalCode/Corpus.lean anon=887 swap=0 cpu=4 majflt=0 wall=2
+  00:32:19 cg_cur=2805MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17103 host_swapfree=7826 elapsed=156 | CriminalCode/Corpus.lean anon=1563 swap=0 cpu=9 majflt=0 wall=8
+  00:32:24 cg_cur=2447MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17541 host_swapfree=7826 elapsed=161 | CriminalCode/Corpus.lean anon=1211 swap=0 cpu=14 majflt=0 wall=13
+  00:32:29 cg_cur=3736MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=16286 host_swapfree=7826 elapsed=166 | CriminalCode/Corpus.lean anon=2496 swap=0 cpu=19 majflt=0 wall=18
+  00:32:34 cg_cur=4765MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=15165 host_swapfree=7826 elapsed=171 | CriminalCode/Corpus.lean anon=3512 swap=0 cpu=24 majflt=0 wall=23
+  00:32:37 gate| ✔ [14/100] Built CanadianLaw.CriminalCode.Corpus (27s)
+  00:32:37 gate| ✔ [15/100] Built CanadianLaw.CriminalCode.Support (651ms)
+  00:32:39 done| CanadianLaw/CriminalCode/Corpus.lean: wall~28 s cpu 24 s peak_rss 4188 MB peak_anon 3512 MB peak_swap 0 MB majflt 0
+  00:32:39 cg_cur=1574MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18153 host_swapfree=7826 elapsed=176 | Corpus.lean anon=328 swap=0 cpu=2 majflt=0 wall=2
+  00:32:42 gate| ✔ [16/100] Built CanadianLaw.Corpus (4.5s)
+  00:32:44 done| CanadianLaw/Corpus.lean: wall~8 s cpu 2 s peak_rss 999 MB peak_anon 328 MB peak_swap 0 MB majflt 0
+  00:32:44 cg_cur=1527MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18419 host_swapfree=7826 elapsed=181 | CriminalCode/Uniqueness.lean anon=203 swap=0 cpu=5 majflt=0 wall=2
+  00:32:49 done| CanadianLaw/CriminalCode/Uniqueness.lean: wall~8 s cpu 5 s peak_rss 927 MB peak_anon 203 MB peak_swap 0 MB majflt 0
+  00:32:49 cg_cur=1797MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18242 host_swapfree=7826 elapsed=186 | CriminalCode/Parents.lean anon=549 swap=0 cpu=3 majflt=0 wall=2
+  00:32:54 cg_cur=2799MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=16659 host_swapfree=7786 elapsed=191 | CriminalCode/Parents.lean anon=1545 swap=0 cpu=8 majflt=0 wall=8
+  00:32:59 cg_cur=3714MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=16329 host_swapfree=7746 elapsed=196 | CriminalCode/Parents.lean anon=2456 swap=0 cpu=13 majflt=0 wall=13
+  00:33:01 gate| ✔ [18/100] Built CanadianLaw.CriminalCode.Parents (14s)
+  00:33:02 gate| ✔ [19/100] Built CanadianLaw.CriminalCode.DefinitionGraph (714ms)
+  00:33:04 done| CanadianLaw/CriminalCode/Parents.lean: wall~18 s cpu 13 s peak_rss 3130 MB peak_anon 2456 MB peak_swap 0 MB majflt 0
+  00:33:04 cg_cur=1570MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18336 host_swapfree=7737 elapsed=201 | CriminalCode/Census.lean anon=305 swap=0 cpu=5 majflt=0 wall=2
+  00:33:09 cg_cur=1772MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18268 host_swapfree=7707 elapsed=206 | CriminalCode/Census.lean anon=505 swap=0 cpu=20 majflt=0 wall=8
+  00:33:14 cg_cur=2150MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17591 host_swapfree=7670 elapsed=211 | CriminalCode/Census.lean anon=902 swap=0 cpu=33 majflt=0 wall=13
+  00:33:19 cg_cur=2197MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17897 host_swapfree=7659 elapsed=216 | CriminalCode/Census.lean anon=946 swap=0 cpu=39 majflt=0 wall=18
+  00:33:23 gate| ✔ [20/100] Built CanadianLaw.CriminalCode.Census (21s)
+  00:33:24 done| CanadianLaw/CriminalCode/Census.lean: wall~23 s cpu 39 s peak_rss 1872 MB peak_anon 946 MB peak_swap 0 MB majflt 0
+  00:33:24 cg_cur=1424MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18651 host_swapfree=7657 elapsed=221 | CriminalCode/Bilingual.lean anon=102 swap=0 cpu=1 majflt=0 wall=2
+  00:33:29 cg_cur=2548MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17656 host_swapfree=7657 elapsed=226 | CriminalCode/Bilingual.lean anon=1221 swap=0 cpu=6 majflt=0 wall=8
+  00:33:34 cg_cur=3190MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17010 host_swapfree=7657 elapsed=231 | CriminalCode/Bilingual.lean anon=1867 swap=0 cpu=11 majflt=0 wall=13
+  00:33:39 cg_cur=4346MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=15532 host_swapfree=7657 elapsed=236 | CriminalCode/Bilingual.lean anon=3021 swap=0 cpu=16 majflt=0 wall=18
+  00:33:44 cg_cur=4954MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=14994 host_swapfree=7657 elapsed=241 | CriminalCode/Bilingual.lean anon=3625 swap=0 cpu=21 majflt=0 wall=23
+  00:33:49 cg_cur=1933MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18347 host_swapfree=7454 elapsed=246 | CriminalCode/Bilingual.lean anon=608 swap=0 cpu=26 majflt=0 wall=28
+  00:33:54 cg_cur=2447MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17782 host_swapfree=7454 elapsed=251 | CriminalCode/Bilingual.lean anon=1117 swap=0 cpu=31 majflt=0 wall=33
+  00:33:59 cg_cur=3295MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17016 host_swapfree=7439 elapsed=256 | CriminalCode/Bilingual.lean anon=1968 swap=0 cpu=36 majflt=0 wall=38
+  00:34:04 cg_cur=4470MiB cg_swap=2MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=15873 host_swapfree=7439 elapsed=261 | CriminalCode/Bilingual.lean anon=3140 swap=0 cpu=41 majflt=0 wall=43
+  00:34:09 cg_cur=4758MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=15653 host_swapfree=7086 elapsed=266 | CriminalCode/Bilingual.lean anon=3598 swap=0 cpu=46 majflt=0 wall=48
+  00:34:14 cg_cur=2308MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17992 host_swapfree=7038 elapsed=271 | CriminalCode/Bilingual.lean anon=1165 swap=0 cpu=51 majflt=0 wall=53
+  00:34:19 cg_cur=3252MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17259 host_swapfree=6946 elapsed=276 | CriminalCode/Bilingual.lean anon=2166 swap=0 cpu=56 majflt=0 wall=58
+  00:34:24 cg_cur=4193MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=16254 host_swapfree=6905 elapsed=281 | CriminalCode/Bilingual.lean anon=3114 swap=0 cpu=61 majflt=0 wall=63
+  00:34:29 cg_cur=5187MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=15411 host_swapfree=6864 elapsed=286 | CriminalCode/Bilingual.lean anon=4123 swap=0 cpu=66 majflt=0 wall=68
+  00:34:34 cg_cur=5612MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=14360 host_swapfree=6835 elapsed=291 | CriminalCode/Bilingual.lean anon=4549 swap=0 cpu=71 majflt=0 wall=73
+  00:34:39 cg_cur=1820MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18240 host_swapfree=6776 elapsed=296 | CriminalCode/Bilingual.lean anon=761 swap=0 cpu=76 majflt=0 wall=78
+  00:34:44 cg_cur=2519MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17558 host_swapfree=6694 elapsed=301 | CriminalCode/Bilingual.lean anon=1555 swap=0 cpu=81 majflt=0 wall=83
+  00:34:49 cg_cur=3374MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=16892 host_swapfree=6627 elapsed=306 | CriminalCode/Bilingual.lean anon=2430 swap=0 cpu=86 majflt=0 wall=88
+  00:34:54 cg_cur=4369MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=15623 host_swapfree=6480 elapsed=311 | CriminalCode/Bilingual.lean anon=3450 swap=0 cpu=91 majflt=0 wall=93
+  00:34:59 cg_cur=5365MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=14863 host_swapfree=6413 elapsed=316 | CriminalCode/Bilingual.lean anon=4467 swap=0 cpu=96 majflt=0 wall=98
+  00:35:04 cg_cur=6122MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=14125 host_swapfree=6347 elapsed=321 | CriminalCode/Bilingual.lean anon=5238 swap=0 cpu=101 majflt=0 wall=103
+  00:35:09 cg_cur=4876MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=15822 host_swapfree=6331 elapsed=326 | CriminalCode/Bilingual.lean anon=3995 swap=0 cpu=106 majflt=0 wall=108
+  00:35:10 gate| ✔ [21/100] Built CanadianLaw.CriminalCode.Bilingual (106s)
+  00:35:14 done| CanadianLaw/CriminalCode/Bilingual.lean: wall~113 s cpu 106 s peak_rss 5914 MB peak_anon 5238 MB peak_swap 0 MB majflt 0
+  00:35:14 cg_cur=1156MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=19003 host_swapfree=6298 elapsed=331 | Uniqueness.lean anon=325 swap=0 cpu=10 majflt=1 wall=2
+  00:35:19 cg_cur=1358MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18865 host_swapfree=6290 elapsed=336 | Uniqueness.lean anon=501 swap=0 cpu=18 majflt=1 wall=8
+  00:35:20 gate| ✔ [22/100] Built CanadianLaw.Uniqueness (10s)
+  00:35:24 done| CanadianLaw/Uniqueness.lean: wall~13 s cpu 18 s peak_rss 1173 MB peak_anon 501 MB peak_swap 0 MB majflt 1
+  00:35:24 cg_cur=1708MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18980 host_swapfree=6261 elapsed=341 | JoinedCorpus.lean anon=878 swap=0 cpu=4 majflt=1 wall=2
+  00:35:29 cg_cur=2546MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18017 host_swapfree=6186 elapsed=346 | JoinedCorpus.lean anon=1737 swap=0 cpu=9 majflt=1 wall=8
+  00:35:34 cg_cur=3033MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17459 host_swapfree=6112 elapsed=351 | JoinedCorpus.lean anon=2232 swap=0 cpu=14 majflt=1 wall=13
+  00:35:39 cg_cur=1443MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18906 host_swapfree=6077 elapsed=356 | JoinedCorpus.lean anon=642 swap=0 cpu=19 majflt=1 wall=18
+  00:35:44 cg_cur=2464MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=18529 host_swapfree=5962 elapsed=361 | JoinedCorpus.lean anon=1681 swap=0 cpu=24 majflt=1 wall=23
+  00:35:49 cg_cur=3074MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=17959 host_swapfree=5939 elapsed=366 | JoinedCorpus.lean anon=2298 swap=0 cpu=29 majflt=1 wall=28
+  00:35:54 cg_cur=4044MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=16391 host_swapfree=5911 elapsed=371 | JoinedCorpus.lean anon=3284 swap=0 cpu=34 majflt=1 wall=33
+  00:36:00 cg_cur=4802MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=15686 host_swapfree=5890 elapsed=376 | JoinedCorpus.lean anon=4062 swap=0 cpu=39 majflt=1 wall=38
+  00:36:05 cg_cur=5510MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=14935 host_swapfree=5858 elapsed=381 | JoinedCorpus.lean anon=4785 swap=0 cpu=44 majflt=1 wall=43
+  00:36:10 cg_cur=6248MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=14497 host_swapfree=5820 elapsed=386 | JoinedCorpus.lean anon=5540 swap=0 cpu=49 majflt=1 wall=48
+  00:36:15 cg_cur=7020MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=13307 host_swapfree=5797 elapsed=391 | JoinedCorpus.lean anon=6330 swap=0 cpu=54 majflt=1 wall=53
+  00:36:20 cg_cur=7943MiB cg_swap=176MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=12535 host_swapfree=5777 elapsed=396 | JoinedCorpus.lean anon=7278 swap=0 cpu=59 majflt=1 wall=58
+  00:36:25 cg_cur=8671MiB cg_swap=181MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=11710 host_swapfree=5464 elapsed=401 | JoinedCorpus.lean anon=8021 swap=0 cpu=64 majflt=1 wall=63
+  00:36:30 cg_cur=9083MiB cg_swap=193MiB high_ev=0 max_ev=0 oom=0 oom_kill=0 host_avail=12253 host_swapfree=5364 elapsed=407 | JoinedCorpus.lean anon=8445 swap=0 cpu=69 majflt=1 wall=68
+  00:36:35 cg_cur=9215MiB cg_swap=368MiB high_ev=1005 max_ev=0 oom=0 oom_kill=0 host_avail=11845 host_swapfree=5168 elapsed=412 | JoinedCorpus.lean anon=8936 swap=36 cpu=74 majflt=69 wall=73
+  00:36:40 cg_cur=9215MiB cg_swap=475MiB high_ev=2062 max_ev=0 oom=0 oom_kill=0 host_avail=11271 host_swapfree=5045 elapsed=417 | JoinedCorpus.lean anon=9093 swap=142 cpu=80 majflt=33616 wall=78
+  00:36:45 cg_cur=9215MiB cg_swap=699MiB high_ev=2739 max_ev=0 oom=0 oom_kill=0 host_avail=11486 host_swapfree=4816 elapsed=422 | JoinedCorpus.lean anon=9099 swap=360 cpu=85 majflt=38594 wall=83
+  00:36:50 cg_cur=9215MiB cg_swap=1110MiB high_ev=4169 max_ev=0 oom=0 oom_kill=0 host_avail=11567 host_swapfree=4398 elapsed=427 | JoinedCorpus.lean anon=9091 swap=774 cpu=90 majflt=39585 wall=88
+  00:36:55 cg_cur=9215MiB cg_swap=1521MiB high_ev=5597 max_ev=0 oom=0 oom_kill=0 host_avail=11232 host_swapfree=3980 elapsed=432 | JoinedCorpus.lean anon=9089 swap=1189 cpu=95 majflt=40787 wall=93
+  00:37:00 cg_cur=9215MiB cg_swap=1970MiB high_ev=7113 max_ev=0 oom=0 oom_kill=0 host_avail=10998 host_swapfree=3522 elapsed=437 | JoinedCorpus.lean anon=9087 swap=1638 cpu=100 majflt=42245 wall=98
+  00:37:05 KILL| pid 2330585 CanadianLaw/JoinedCorpus.lean: swap 2056 MB >= 2048 MB while the lane memory.high throttle fires (high events 8546); anon 9062 MB swap 2056 MB cpu 105 s wall 103 s majflt 45098
+  00:37:05 cg_cur=9215MiB cg_swap=2361MiB high_ev=8546 max_ev=0 oom=0 oom_kill=0 host_avail=10917 host_swapfree=3125 elapsed=442 | JoinedCorpus.lean anon=9062 swap=2056 cpu=105 majflt=45098 wall=103
+  00:37:10 done| CanadianLaw/JoinedCorpus.lean: wall~108 s cpu 105 s peak_rss 9770 MB peak_anon 9099 MB peak_swap 2056 MB majflt 45098 KILLED(swap 2056 MB >= 2048 MB while the lane memory.high throttle fires (high events 8546))
+  00:37:10 cg_cur=716MiB cg_swap=291MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19958 host_swapfree=5203 elapsed=447 | SemanticBridge.lean anon=568 swap=0 cpu=4 majflt=54 wall=2
+  00:37:13 gate| ✔ [24/100] Built CanadianLaw.SemanticBridge (7.6s)
+  00:37:14 gate| ✔ [25/100] Built CanadianLaw.Charter (874ms)
+  00:37:15 done| CanadianLaw/SemanticBridge.lean: wall~8 s cpu 4 s peak_rss 1240 MB peak_anon 568 MB peak_swap 0 MB majflt 54
+  00:37:15 cg_cur=210MiB cg_swap=291MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20592 host_swapfree=5202 elapsed=452 | ReferenceData/Chunk07.lean anon=68 swap=0 cpu=1 majflt=3 wall=2
+  00:37:20 cg_cur=332MiB cg_swap=290MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20334 host_swapfree=5203 elapsed=457 | ReferenceData/Chunk07.lean anon=155 swap=0 cpu=9 majflt=4 wall=8
+  00:37:25 cg_cur=325MiB cg_swap=290MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20395 host_swapfree=5204 elapsed=462 | ReferenceData/Chunk07.lean anon=155 swap=0 cpu=17 majflt=4 wall=13
+  00:37:30 cg_cur=328MiB cg_swap=290MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20007 host_swapfree=5275 elapsed=467 | ReferenceData/Chunk07.lean anon=158 swap=0 cpu=24 majflt=4 wall=18
+  00:37:35 cg_cur=323MiB cg_swap=290MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19970 host_swapfree=5275 elapsed=472 | ReferenceData/Chunk07.lean anon=146 swap=0 cpu=32 majflt=4 wall=23
+  00:37:40 cg_cur=295MiB cg_swap=290MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20015 host_swapfree=5276 elapsed=477 | ReferenceData/Chunk07.lean anon=122 swap=0 cpu=41 majflt=4 wall=28
+  00:37:45 cg_cur=291MiB cg_swap=289MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19931 host_swapfree=5276 elapsed=482 | ReferenceData/Chunk07.lean anon=122 swap=0 cpu=51 majflt=4 wall=33
+  00:37:50 gate| ✔ [26/100] Built CanadianLaw.ReferenceData.Chunk07 (35s)
+  00:37:50 done| CanadianLaw/ReferenceData/Chunk07.lean: wall~38 s cpu 51 s peak_rss 836 MB peak_anon 158 MB peak_swap 0 MB majflt 4
+  00:37:50 cg_cur=193MiB cg_swap=286MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19915 host_swapfree=5282 elapsed=487 | ReferenceData/Chunk06.lean anon=42 swap=0 cpu=0 majflt=0 wall=2
+  00:37:55 cg_cur=319MiB cg_swap=286MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19841 host_swapfree=5283 elapsed=492 | ReferenceData/Chunk06.lean anon=149 swap=0 cpu=9 majflt=0 wall=8
+  00:38:00 cg_cur=271MiB cg_swap=285MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19895 host_swapfree=5283 elapsed=497 | ReferenceData/Chunk06.lean anon=97 swap=0 cpu=16 majflt=0 wall=13
+  00:38:05 cg_cur=288MiB cg_swap=285MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19870 host_swapfree=5283 elapsed=502 | ReferenceData/Chunk06.lean anon=110 swap=0 cpu=24 majflt=0 wall=18
+  00:38:10 cg_cur=340MiB cg_swap=285MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19748 host_swapfree=5285 elapsed=507 | ReferenceData/Chunk06.lean anon=160 swap=0 cpu=32 majflt=0 wall=23
+  00:38:15 cg_cur=335MiB cg_swap=285MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19784 host_swapfree=5285 elapsed=512 | ReferenceData/Chunk06.lean anon=157 swap=0 cpu=40 majflt=0 wall=28
+  00:38:20 cg_cur=320MiB cg_swap=285MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19828 host_swapfree=5286 elapsed=517 | ReferenceData/Chunk06.lean anon=138 swap=0 cpu=46 majflt=0 wall=33
+  00:38:25 cg_cur=328MiB cg_swap=285MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19726 host_swapfree=5287 elapsed=522 | ReferenceData/Chunk06.lean anon=151 swap=0 cpu=52 majflt=0 wall=38
+  00:38:30 cg_cur=327MiB cg_swap=285MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19788 host_swapfree=5287 elapsed=527 | ReferenceData/Chunk06.lean anon=150 swap=0 cpu=60 majflt=0 wall=43
+  00:38:35 cg_cur=282MiB cg_swap=285MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19784 host_swapfree=5287 elapsed=532 | ReferenceData/Chunk06.lean anon=99 swap=0 cpu=66 majflt=0 wall=48
+  00:38:40 cg_cur=316MiB cg_swap=285MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19679 host_swapfree=5287 elapsed=537 | ReferenceData/Chunk06.lean anon=140 swap=0 cpu=72 majflt=0 wall=53
+  00:38:45 cg_cur=324MiB cg_swap=285MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19665 host_swapfree=5287 elapsed=542 | ReferenceData/Chunk06.lean anon=145 swap=0 cpu=79 majflt=0 wall=58
+  00:38:50 cg_cur=341MiB cg_swap=285MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19711 host_swapfree=5288 elapsed=547 | ReferenceData/Chunk06.lean anon=128 swap=0 cpu=88 majflt=0 wall=63
+  00:38:55 done| CanadianLaw/ReferenceData/Chunk06.lean: wall~68 s cpu 88 s peak_rss 836 MB peak_anon 160 MB peak_swap 0 MB majflt 0
+  00:38:55 cg_cur=127MiB cg_swap=250MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19910 host_swapfree=5323 elapsed=552 | (no lean) ✔ [26/100] Built CanadianLaw.ReferenceData.Chunk07 (35s)
+   summary: gate exit=-15 end=2026-12-22T00:38:55-0800 elapsed_s=552 lean compiles=19 killed=1 peak_lane_mem=9215 MiB lane memory.events: {'low': 0, 'high': 8551, 'max': 0, 'oom': 0, 'oom_kill': 0, 'oom_group_kill': 0, 'sock_throttled': 0} min_host_swapfree=3125 MB min_host_avail=10917 MB
+   killed: CanadianLaw/JoinedCorpus.lean: swap 2056 MB >= 2048 MB while the lane memory.high throttle fires (high events 8546) (anon 9062 MB, swap 2056 MB, cpu 105 s, wall 103 s)
+   largest compiles by peak RSS: JoinedCorpus.lean 9770 MB; CriminalCode/Bilingual.lean 5914 MB; CriminalCode/Corpus.lean 4188 MB; CriminalCode/Parents.lean 3130 MB; CriminalCode/Census.lean 1872 MB; CriminalCode/Tranche2/Data.lean 1468 MB; CriminalCode/Tranche4/Data.lean 1321 MB; SemanticBridge.lean 1240 MB
+
+--- the gate's stdout
+Running clean lake build...
+✔ [2/100] Built CanadianLaw.Provision (951ms)
+✔ [3/100] Built CanadianLaw.Semantics (2.2s)
+✔ [4/100] Built CanadianLaw.UniquenessSupport (470ms)
+✔ [5/100] Built CanadianLaw.ScheduledData (7.9s)
+✔ [6/100] Built CanadianLaw.CriminalCode.Tranche4.Data (19s)
+✔ [7/100] Built CanadianLaw.CriminalCode.Tranche3.Data (12s)
+✔ [8/100] Built CanadianLaw.CriminalCode.Tranche2.Data (13s)
+✔ [9/100] Built CanadianLaw.CriminalCode.Data (7.7s)
+✔ [10/100] Built CanadianLaw.Reference (1.8s)
+✔ [11/100] Built CanadianLaw.CanadaAct1982 (724ms)
+✔ [12/100] Built CanadianLaw.Constitution1982 (2.2s)
+✔ [13/100] Built CanadianLaw.Constitution1867 (2.4s)
+✔ [14/100] Built CanadianLaw.CriminalCode.Corpus (27s)
+✔ [15/100] Built CanadianLaw.CriminalCode.Support (651ms)
+✔ [16/100] Built CanadianLaw.Corpus (4.5s)
+✔ [18/100] Built CanadianLaw.CriminalCode.Parents (14s)
+✔ [19/100] Built CanadianLaw.CriminalCode.DefinitionGraph (714ms)
+✔ [20/100] Built CanadianLaw.CriminalCode.Census (21s)
+✔ [21/100] Built CanadianLaw.CriminalCode.Bilingual (106s)
+✔ [22/100] Built CanadianLaw.Uniqueness (10s)
+✔ [24/100] Built CanadianLaw.SemanticBridge (7.6s)
+✔ [25/100] Built CanadianLaw.Charter (874ms)
+✔ [26/100] Built CanadianLaw.ReferenceData.Chunk07 (35s)
+
+--- verification/build.log as the stopped gate run wrote it (restored from the head afterwards; not committed)
+✔ [2/100] Built CanadianLaw.Provision (951ms)
+✔ [3/100] Built CanadianLaw.Semantics (2.2s)
+✔ [4/100] Built CanadianLaw.UniquenessSupport (470ms)
+✔ [5/100] Built CanadianLaw.ScheduledData (7.9s)
+✔ [6/100] Built CanadianLaw.CriminalCode.Tranche4.Data (19s)
+✔ [7/100] Built CanadianLaw.CriminalCode.Tranche3.Data (12s)
+✔ [8/100] Built CanadianLaw.CriminalCode.Tranche2.Data (13s)
+✔ [9/100] Built CanadianLaw.CriminalCode.Data (7.7s)
+✔ [10/100] Built CanadianLaw.Reference (1.8s)
+✔ [11/100] Built CanadianLaw.CanadaAct1982 (724ms)
+✔ [12/100] Built CanadianLaw.Constitution1982 (2.2s)
+✔ [13/100] Built CanadianLaw.Constitution1867 (2.4s)
+✔ [14/100] Built CanadianLaw.CriminalCode.Corpus (27s)
+✔ [15/100] Built CanadianLaw.CriminalCode.Support (651ms)
+✔ [16/100] Built CanadianLaw.Corpus (4.5s)
+✖ [17/100] Building CanadianLaw.CriminalCode.Uniqueness (4.4s)
+trace: .> LEAN_PATH=/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/.lake/build/lib/lean /home/derekblair/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/CanadianLaw/CriminalCode/Uniqueness.lean -o /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/.lake/build/lib/lean/CanadianLaw/CriminalCode/Uniqueness.olean -i /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/.lake/build/lib/lean/CanadianLaw/CriminalCode/Uniqueness.ilean -c /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/.lake/build/ir/CanadianLaw/CriminalCode/Uniqueness.c --setup /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/.lake/build/ir/CanadianLaw/CriminalCode/Uniqueness.setup.json --json
+info: stderr:
+libc++abi: terminating due to uncaught exception of type lean::exception: failed to create thread: Resource temporarily unavailable
+error: Lean exited with code 134
+✔ [18/100] Built CanadianLaw.CriminalCode.Parents (14s)
+✔ [19/100] Built CanadianLaw.CriminalCode.DefinitionGraph (714ms)
+✔ [20/100] Built CanadianLaw.CriminalCode.Census (21s)
+✔ [21/100] Built CanadianLaw.CriminalCode.Bilingual (106s)
+✔ [22/100] Built CanadianLaw.Uniqueness (10s)
+✖ [23/100] Building CanadianLaw.JoinedCorpus (105s)
+trace: .> LEAN_PATH=/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/.lake/build/lib/lean /home/derekblair/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/CanadianLaw/JoinedCorpus.lean -o /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/.lake/build/lib/lean/CanadianLaw/JoinedCorpus.olean -i /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/.lake/build/lib/lean/CanadianLaw/JoinedCorpus.ilean -c /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/.lake/build/ir/CanadianLaw/JoinedCorpus.c --setup /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/.lake/build/ir/CanadianLaw/JoinedCorpus.setup.json --json
+error: Lean exited with code 137
+✔ [24/100] Built CanadianLaw.SemanticBridge (7.6s)
+✔ [25/100] Built CanadianLaw.Charter (874ms)
+✔ [26/100] Built CanadianLaw.ReferenceData.Chunk07 (35s)
+
+======================================================================================================================
+C. The task cap: standalone probes of CanadianLaw.CriminalCode.Uniqueness, after the gate was stopped
+======================================================================================================================
+
+--- results, recorded at the time (UTC)
+-- 2026-12-22T08:39:18.246Z threadprobe.py: lake env lean [options] <module> with lean threads and lane tasks sampled every 10 ms
+   $ python3 -I .work/review4/threadprobe.py CanadianLaw/CriminalCode/Uniqueness.lean LEAN_NUM_THREADS=1
+CanadianLaw/CriminalCode/Uniqueness.lean env=['LEAN_NUM_THREADS=1'] exit=134 wall=4.3s peak_lean_threads=172 peak_lane_tasks=256 pids.events=['max', '8']
+libc++abi: terminating due to uncaught exception of type lean::exception: failed to create thread: Resource temporarily unavailable
+
+-- 2026-12-22T08:40:00.971Z threadprobe.py: lake env lean [options] <module> with lean threads and lane tasks sampled every 10 ms
+   $ python3 -I .work/review4/threadprobe.py CanadianLaw/CriminalCode/Uniqueness.lean
+CanadianLaw/CriminalCode/Uniqueness.lean env=[] exit=134 wall=4.5s peak_lean_threads=171 peak_lane_tasks=256 pids.events=['max', '9']
+libc++abi: terminating due to uncaught exception of type lean::exception: failed to create thread: Resource temporarily unavailable
+
+-- 2026-12-22T08:40:30.282Z threadprobe.py: lake env lean [options] <module> with lean threads and lane tasks sampled every 10 ms
+   $ python3 -I .work/review4/threadprobe.py CanadianLaw/CriminalCode/Uniqueness.lean LEAN_NUM_THREADS=1 -DElab.async=false
+   (the probe prints only the KEY=VALUE arguments as env=; -DElab.async=false was passed to lean)
+CanadianLaw/CriminalCode/Uniqueness.lean env=['LEAN_NUM_THREADS=1'] exit=0 wall=24.4s peak_lean_threads=9 peak_lane_tasks=94 pids.events=['max', '9']
+
+--- threadprobe.py
+import os, subprocess, sys, time
+ROOT='/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4'
+CG='/sys/fs/cgroup'+open('/proc/self/cgroup').read().strip().split('::',1)[1]
+env=dict(os.environ); env['PATH']=os.path.expanduser('~/.elan/bin')+':'+env['PATH']
+for k,v in (a.split('=',1) for a in sys.argv[2:]): env[k]=v
+extra=[a for a in sys.argv[2:] if a.startswith('-')]; sys.argv=[a for a in sys.argv if not a.startswith('-')]
+p=subprocess.Popen(['lake','env','lean',*extra,sys.argv[1]],cwd=ROOT,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
+peak_thr=0; peak_pids=0; t0=time.time()
+def lean_threads():
+    tot=0
+    for d in os.listdir('/proc'):
+        if d.isdigit():
+            try:
+                if open(f'/proc/{d}/comm').read().strip()=='lean' and os.getsid(int(d))==os.getsid(0):
+                    tot+=len(os.listdir(f'/proc/{d}/task'))
+            except OSError: pass
+    return tot
+while p.poll() is None:
+    peak_thr=max(peak_thr,lean_threads())
+    try: peak_pids=max(peak_pids,int(open(CG+'/pids.current').read()))
+    except OSError: pass
+    time.sleep(0.01)
+out=p.stdout.read()
+print(f'{sys.argv[1]} env={sys.argv[2:]} exit={p.returncode} wall={time.time()-t0:.1f}s peak_lean_threads={peak_thr} peak_lane_tasks={peak_pids} pids.events={open(CG+"/pids.events").read().split()}')
+print(out[-600:])
+
+======================================================================================================================
+D. Supplementary build from nothing of the 63 modules outside the cone of CanadianLaw.JoinedCorpus (NOT the gate)
+======================================================================================================================
+
+--- driver.py log (samples every 5 s, shown every 30 s; every event line kept)
+== start 2026-12-22T00:42:53-0800 label=sbuild (NOT the gate) crossed review of PR #11 cwd=/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4
+   command: ['python3', '-I', '.work/review4/sbuild.py']  env: LEAN_NUM_THREADS=1, PATH += ~/.elan/bin, PYTHONHASHSEED unset; nothing else changed
+   head: 7bef8554f8f3cf6428a93ff5bd72bbd32fd78884  tree: DIRTY
+   lane cgroup fh-lane-9c3dc3be9abd46b88f0dbe4a86757849.scope: memory.max 12884901888 memory.high 9663676416 swap.max max oom.group 1
+   kill rules (one lean process only): swap>=2048 MB while the throttle fires, or >=4096 MB; lane memory.current>=11776 MiB with lean anon>=6 GB; host SwapFree<2500 or MemAvailable<1500 MB with lean anon>=4 GB or swap>=256 MB; module wall>10800 s; run cap 43200 s
+   host at start: MemAvailable=21480 MB SwapFree=5609 MB SwapTotal=16383 MB
+  00:42:54 gate| ✔ [1/63] Built CanadianLaw.Provision (0.5s)
+  00:42:55 gate| ✔ [2/63] Built CanadianLaw.Constitution1867 (1.3s)
+  00:42:57 gate| ✔ [3/63] Built CanadianLaw.Constitution1982 (1.3s)
+  00:42:57 gate| ✔ [4/63] Built CanadianLaw.CanadaAct1982 (0.3s)
+  00:42:58 cg_cur=737MiB cg_swap=243MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20916 host_swapfree=5613 elapsed=5 | Corpus.lean anon=485 swap=0 cpu=1 majflt=0 wall=2
+  00:42:59 gate| ✔ [5/63] Built CanadianLaw.Corpus (2.3s)
+  00:43:00 gate| ✔ [6/63] Built CanadianLaw.Reference (0.6s)
+  00:43:03 done| CanadianLaw/Corpus.lean: wall~8 s cpu 1 s peak_rss 1158 MB peak_anon 485 MB peak_swap 0 MB majflt 0
+  00:43:25 gate| ✔ [7/63] Built CanadianLaw.ReferenceData.Chunk00 (24.9s)
+  00:43:28 done| CanadianLaw/ReferenceData/Chunk00.lean: wall~28 s cpu 24 s peak_rss 780 MB peak_anon 104 MB peak_swap 0 MB majflt 0
+  00:43:28 cg_cur=338MiB cg_swap=243MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21018 host_swapfree=5625 elapsed=35 | ReferenceData/Chunk01.lean anon=98 swap=0 cpu=4 majflt=0 wall=2
+  00:43:51 gate| ✔ [8/63] Built CanadianLaw.ReferenceData.Chunk01 (26.5s)
+  00:43:54 done| CanadianLaw/ReferenceData/Chunk01.lean: wall~28 s cpu 24 s peak_rss 778 MB peak_anon 104 MB peak_swap 0 MB majflt 0
+  00:43:59 cg_cur=386MiB cg_swap=243MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21100 host_swapfree=5639 elapsed=65 | ReferenceData/Chunk02.lean anon=69 swap=0 cpu=7 majflt=0 wall=8
+  00:44:29 cg_cur=380MiB cg_swap=243MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21012 host_swapfree=5684 elapsed=95 | ReferenceData/Chunk02.lean anon=82 swap=0 cpu=37 majflt=0 wall=38
+  00:44:37 gate| ✔ [9/63] Built CanadianLaw.ReferenceData.Chunk02 (45.9s)
+  00:44:39 done| CanadianLaw/ReferenceData/Chunk02.lean: wall~48 s cpu 42 s peak_rss 796 MB peak_anon 113 MB peak_swap 0 MB majflt 0
+  00:44:59 cg_cur=403MiB cg_swap=243MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21002 host_swapfree=5691 elapsed=125 | ReferenceData/Chunk03.lean anon=111 swap=0 cpu=22 majflt=0 wall=23
+  00:45:29 cg_cur=429MiB cg_swap=243MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20958 host_swapfree=5695 elapsed=155 | ReferenceData/Chunk03.lean anon=121 swap=0 cpu=52 majflt=0 wall=53
+  00:45:37 gate| ✔ [10/63] Built CanadianLaw.ReferenceData.Chunk03 (59.4s)
+  00:45:39 done| CanadianLaw/ReferenceData/Chunk03.lean: wall~63 s cpu 57 s peak_rss 801 MB peak_anon 121 MB peak_swap 0 MB majflt 0
+  00:45:59 cg_cur=411MiB cg_swap=243MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20928 host_swapfree=5703 elapsed=186 | ReferenceData/Chunk04.lean anon=102 swap=0 cpu=22 majflt=0 wall=23
+  00:46:19 gate| ✔ [11/63] Built CanadianLaw.ReferenceData.Chunk04 (42.3s)
+  00:46:19 done| CanadianLaw/ReferenceData/Chunk04.lean: wall~43 s cpu 38 s peak_rss 791 MB peak_anon 112 MB peak_swap 0 MB majflt 0
+  00:46:29 cg_cur=408MiB cg_swap=243MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20929 host_swapfree=5709 elapsed=216 | ReferenceData/Chunk05.lean anon=113 swap=0 cpu=10 majflt=0 wall=13
+  00:46:59 cg_cur=418MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20891 host_swapfree=5781 elapsed=246 | ReferenceData/Chunk05.lean anon=118 swap=0 cpu=40 majflt=0 wall=43
+  00:47:29 cg_cur=443MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20627 host_swapfree=5784 elapsed=276 | ReferenceData/Chunk05.lean anon=126 swap=0 cpu=70 majflt=0 wall=73
+  00:47:44 gate| ✔ [12/63] Built CanadianLaw.ReferenceData.Chunk05 (84.8s)
+  00:47:44 done| CanadianLaw/ReferenceData/Chunk05.lean: wall~88 s cpu 81 s peak_rss 805 MB peak_anon 126 MB peak_swap 0 MB majflt 0
+  00:47:59 cg_cur=385MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20560 host_swapfree=5786 elapsed=306 | ReferenceData/Chunk06.lean anon=70 swap=0 cpu=16 majflt=0 wall=18
+  00:48:30 cg_cur=429MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20804 host_swapfree=5792 elapsed=336 | ReferenceData/Chunk06.lean anon=118 swap=0 cpu=46 majflt=0 wall=48
+  00:49:00 cg_cur=445MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20794 host_swapfree=5799 elapsed=366 | ReferenceData/Chunk06.lean anon=133 swap=0 cpu=76 majflt=0 wall=78
+  00:49:15 gate| ✔ [13/63] Built CanadianLaw.ReferenceData.Chunk06 (91.7s)
+  00:49:20 done| CanadianLaw/ReferenceData/Chunk06.lean: wall~98 s cpu 91 s peak_rss 806 MB peak_anon 133 MB peak_swap 0 MB majflt 0
+  00:49:30 cg_cur=436MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20814 host_swapfree=5801 elapsed=396 | ReferenceData/Chunk07.lean anon=117 swap=0 cpu=14 majflt=0 wall=13
+  00:50:00 cg_cur=402MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20841 host_swapfree=5805 elapsed=426 | ReferenceData/Chunk07.lean anon=77 swap=0 cpu=45 majflt=0 wall=43
+  00:50:10 gate| ✔ [14/63] Built CanadianLaw.ReferenceData.Chunk07 (54.9s)
+  00:50:12 gate| ✔ [15/63] Built CanadianLaw.References (1.7s)
+  00:50:13 gate| ✔ [16/63] Built CanadianLaw.Charter (1.0s)
+  00:50:15 done| CanadianLaw/ReferenceData/Chunk07.lean: wall~58 s cpu 54 s peak_rss 793 MB peak_anon 118 MB peak_swap 0 MB majflt 0
+  00:50:30 cg_cur=2358MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19285 host_swapfree=5803 elapsed=457 | Correspondence.lean anon=2037 swap=0 cpu=17 majflt=0 wall=18
+  00:50:59 gate| ✔ [17/63] Built CanadianLaw.Correspondence (46.1s)
+  00:51:00 done| CanadianLaw/Correspondence.lean: wall~48 s cpu 42 s peak_rss 6484 MB peak_anon 5804 MB peak_swap 0 MB majflt 0
+  00:51:00 cg_cur=742MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20961 host_swapfree=5745 elapsed=487 | Semantics.lean anon=132 swap=0 cpu=1 majflt=0 wall=2
+  00:51:01 gate| ✔ [18/63] Built CanadianLaw.Semantics (1.7s)
+  00:51:05 done| CanadianLaw/Semantics.lean: wall~8 s cpu 1 s peak_rss 807 MB peak_anon 132 MB peak_swap 0 MB majflt 0
+  00:51:05 gate| ✔ [19/63] Built CanadianLaw.SemanticBridge (4.9s)
+  00:51:06 gate| ✔ [20/63] Built CanadianLaw.CriminalCode.Support (0.7s)
+  00:51:10 done| CanadianLaw/SemanticBridge.lean: wall~8 s cpu 4 s peak_rss 1491 MB peak_anon 816 MB peak_swap 0 MB majflt 0
+  00:51:13 gate| ✔ [21/63] Built CanadianLaw.CriminalCode.Data (7.1s)
+  00:51:15 done| CanadianLaw/CriminalCode/Data.lean: wall~8 s cpu 4 s peak_rss 917 MB peak_anon 247 MB peak_swap 0 MB majflt 0
+  00:51:30 cg_cur=2264MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19255 host_swapfree=5684 elapsed=517 | CriminalCode/Corpus.lean anon=1632 swap=0 cpu=17 majflt=0 wall=18
+  00:51:49 gate| ✔ [22/63] Built CanadianLaw.CriminalCode.Corpus (35.4s)
+  00:51:50 done| CanadianLaw/CriminalCode/Corpus.lean: wall~38 s cpu 32 s peak_rss 4169 MB peak_anon 3494 MB peak_swap 0 MB majflt 0
+  00:52:00 cg_cur=2874MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19248 host_swapfree=5650 elapsed=547 | CriminalCode/Bilingual.lean anon=2239 swap=0 cpu=11 majflt=0 wall=13
+  00:52:30 cg_cur=1678MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20356 host_swapfree=5674 elapsed=577 | CriminalCode/Bilingual.lean anon=1039 swap=0 cpu=42 majflt=0 wall=43
+  00:53:00 cg_cur=2018MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19749 host_swapfree=5686 elapsed=607 | CriminalCode/Bilingual.lean anon=1367 swap=0 cpu=72 majflt=0 wall=73
+  00:53:24 gate| ✔ [23/63] Built CanadianLaw.CriminalCode.Bilingual (95.4s)
+  00:53:25 gate| ✔ [24/63] Built CanadianLaw.UniquenessSupport (0.3s)
+  00:53:26 done| CanadianLaw/CriminalCode/Bilingual.lean: wall~98 s cpu 92 s peak_rss 5894 MB peak_anon 5218 MB peak_swap 0 MB majflt 0
+  00:53:31 cg_cur=917MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20998 host_swapfree=5693 elapsed=637 | CriminalCode/Census.lean anon=260 swap=0 cpu=6 majflt=0 wall=8
+  00:53:53 gate| ✔ [25/63] Built CanadianLaw.CriminalCode.Census (28.2s)
+  00:53:54 gate| ✔ [26/63] Built CanadianLaw.CriminalCode.DefinitionGraph (1.1s)
+  00:53:56 done| CanadianLaw/CriminalCode/Census.lean: wall~33 s cpu 26 s peak_rss 1820 MB peak_anon 736 MB peak_swap 0 MB majflt 0
+  00:54:01 cg_cur=1546MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20425 host_swapfree=5687 elapsed=667 | CriminalCode/Definitions.lean anon=873 swap=0 cpu=7 majflt=0 wall=8
+  00:54:31 cg_cur=1425MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20528 host_swapfree=5747 elapsed=697 | CriminalCode/Definitions.lean anon=758 swap=0 cpu=37 majflt=0 wall=38
+  00:55:01 cg_cur=1776MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20257 host_swapfree=5715 elapsed=727 | CriminalCode/Definitions.lean anon=1153 swap=0 cpu=67 majflt=5 wall=68
+  00:55:21 gate| ✔ [27/63] Built CanadianLaw.CriminalCode.Definitions (86.8s)
+  00:55:21 done| CanadianLaw/CriminalCode/Definitions.lean: wall~88 s cpu 82 s peak_rss 2115 MB peak_anon 1153 MB peak_swap 0 MB majflt 5
+  00:55:31 cg_cur=2512MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19511 host_swapfree=5881 elapsed=758 | CriminalCode/Parents.lean anon=1973 swap=0 cpu=10 majflt=2 wall=13
+  00:55:36 gate| ✔ [28/63] Built CanadianLaw.CriminalCode.Parents (15.5s)
+  00:55:41 done| CanadianLaw/CriminalCode/Parents.lean: wall~23 s cpu 15 s peak_rss 3121 MB peak_anon 2445 MB peak_swap 0 MB majflt 5
+  00:56:01 cg_cur=1363MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20623 host_swapfree=5828 elapsed=788 | CriminalCode/References.lean anon=987 swap=0 cpu=25 majflt=6 wall=23
+  00:56:31 cg_cur=1436MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20506 host_swapfree=5809 elapsed=818 | CriminalCode/References.lean anon=1144 swap=0 cpu=55 majflt=21 wall=53
+  00:56:46 gate| ✔ [29/63] Built CanadianLaw.CriminalCode.References (69.9s)
+  00:56:46 done| CanadianLaw/CriminalCode/References.lean: wall~68 s cpu 65 s peak_rss 3330 MB peak_anon 2643 MB peak_swap 0 MB majflt 21
+  00:56:47 gate| ✔ [30/63] Built CanadianLaw.CriminalCode.Tranche2.Support (0.7s)
+  00:56:51 done| CanadianLaw/CriminalCode/Tranche2/Support.lean: wall~8 s cpu 0 s peak_rss 200 MB peak_anon 16 MB peak_swap 0 MB majflt 0
+  00:57:01 cg_cur=1458MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20692 host_swapfree=5829 elapsed=848 | CriminalCode/Tranche2/Data.lean anon=686 swap=0 cpu=15 majflt=0 wall=13
+  00:57:02 gate| ✔ [31/63] Built CanadianLaw.CriminalCode.Tranche2.Data (14.9s)
+  00:57:06 done| CanadianLaw/CriminalCode/Tranche2/Data.lean: wall~18 s cpu 15 s peak_rss 1488 MB peak_anon 686 MB peak_swap 0 MB majflt 0
+  00:57:31 cg_cur=1007MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20597 host_swapfree=5831 elapsed=878 | CriminalCode/Tranche2/Corpus.lean anon=185 swap=0 cpu=30 majflt=58 wall=28
+  00:58:01 cg_cur=1104MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20715 host_swapfree=5833 elapsed=908 | CriminalCode/Tranche2/Corpus.lean anon=220 swap=0 cpu=60 majflt=58 wall=58
+  00:58:32 cg_cur=1228MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20643 host_swapfree=5839 elapsed=938 | CriminalCode/Tranche2/Corpus.lean anon=339 swap=0 cpu=90 majflt=58 wall=88
+  00:59:02 cg_cur=1201MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20751 host_swapfree=5842 elapsed=968 | CriminalCode/Tranche2/Corpus.lean anon=302 swap=0 cpu=120 majflt=58 wall=118
+  00:59:25 gate| ✔ [32/63] Built CanadianLaw.CriminalCode.Tranche2.Corpus (143.2s)
+  00:59:27 done| CanadianLaw/CriminalCode/Tranche2/Corpus.lean: wall~143 s cpu 140 s peak_rss 1280 MB peak_anon 371 MB peak_swap 0 MB majflt 59
+  00:59:32 cg_cur=1294MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20572 host_swapfree=5842 elapsed=998 | CriminalCode/Tranche2/Bilingual.lean anon=493 swap=0 cpu=7 majflt=7 wall=8
+  01:00:02 cg_cur=1511MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20862 host_swapfree=5845 elapsed=1028 | CriminalCode/Tranche2/Bilingual.lean anon=685 swap=0 cpu=37 majflt=7 wall=38
+  01:00:32 cg_cur=1298MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20844 host_swapfree=5847 elapsed=1059 | CriminalCode/Tranche2/Bilingual.lean anon=467 swap=0 cpu=67 majflt=7 wall=68
+  01:01:02 cg_cur=1806MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20375 host_swapfree=5849 elapsed=1089 | CriminalCode/Tranche2/Bilingual.lean anon=965 swap=0 cpu=97 majflt=7 wall=98
+  01:01:32 cg_cur=1797MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20444 host_swapfree=5833 elapsed=1119 | CriminalCode/Tranche2/Bilingual.lean anon=961 swap=0 cpu=127 majflt=7 wall=128
+  01:02:02 cg_cur=1579MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20801 host_swapfree=5835 elapsed=1149 | CriminalCode/Tranche2/Bilingual.lean anon=739 swap=0 cpu=157 majflt=7 wall=158
+  01:02:32 cg_cur=2232MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20077 host_swapfree=5835 elapsed=1179 | CriminalCode/Tranche2/Bilingual.lean anon=1373 swap=0 cpu=187 majflt=7 wall=188
+  01:03:02 cg_cur=1379MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21461 host_swapfree=5928 elapsed=1209 | CriminalCode/Tranche2/Bilingual.lean anon=553 swap=0 cpu=217 majflt=7 wall=218
+  01:03:32 cg_cur=1164MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21204 host_swapfree=5930 elapsed=1239 | CriminalCode/Tranche2/Bilingual.lean anon=326 swap=0 cpu=247 majflt=7 wall=248
+  01:04:03 cg_cur=1037MiB cg_swap=242MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21597 host_swapfree=5930 elapsed=1269 | CriminalCode/Tranche2/Bilingual.lean anon=205 swap=0 cpu=278 majflt=7 wall=278
+  01:04:33 cg_cur=1323MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21129 host_swapfree=5930 elapsed=1299 | CriminalCode/Tranche2/Bilingual.lean anon=419 swap=0 cpu=308 majflt=7 wall=308
+  01:05:03 cg_cur=1166MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20351 host_swapfree=5932 elapsed=1329 | CriminalCode/Tranche2/Bilingual.lean anon=269 swap=0 cpu=338 majflt=7 wall=338
+  01:05:04 gate| ✔ [33/63] Built CanadianLaw.CriminalCode.Tranche2.Bilingual (339.5s)
+  01:05:08 done| CanadianLaw/CriminalCode/Tranche2/Bilingual.lean: wall~343 s cpu 338 s peak_rss 2302 MB peak_anon 1589 MB peak_swap 0 MB majflt 7
+  01:05:09 gate| ✔ [34/63] Built CanadianLaw.CriminalCode.Tranche2.Census (4.8s)
+  01:05:13 done| CanadianLaw/CriminalCode/Tranche2/Census.lean: wall~8 s cpu 3 s peak_rss 808 MB peak_anon 111 MB peak_swap 0 MB majflt 0
+  01:05:33 cg_cur=1130MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19150 host_swapfree=5922 elapsed=1359 | CriminalCode/Tranche2/Definitions.lean anon=294 swap=0 cpu=24 majflt=51 wall=23
+  01:06:03 cg_cur=1182MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21323 host_swapfree=5925 elapsed=1389 | CriminalCode/Tranche2/Definitions.lean anon=339 swap=0 cpu=54 majflt=52 wall=53
+  01:06:33 cg_cur=1277MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21218 host_swapfree=5927 elapsed=1420 | CriminalCode/Tranche2/Definitions.lean anon=385 swap=0 cpu=84 majflt=52 wall=83
+  01:07:03 cg_cur=1237MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21313 host_swapfree=5930 elapsed=1450 | CriminalCode/Tranche2/Definitions.lean anon=399 swap=0 cpu=114 majflt=52 wall=113
+  01:07:33 cg_cur=1366MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21237 host_swapfree=5931 elapsed=1480 | CriminalCode/Tranche2/Definitions.lean anon=526 swap=0 cpu=145 majflt=52 wall=143
+  01:08:03 cg_cur=2085MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20773 host_swapfree=5959 elapsed=1510 | CriminalCode/Tranche2/Definitions.lean anon=1207 swap=0 cpu=175 majflt=52 wall=173
+  01:08:33 cg_cur=2918MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=18916 host_swapfree=5959 elapsed=1540 | CriminalCode/Tranche2/Definitions.lean anon=2041 swap=0 cpu=205 majflt=52 wall=203
+  01:08:42 gate| ✔ [35/63] Built CanadianLaw.CriminalCode.Tranche2.Definitions (212.4s)
+  01:08:43 done| CanadianLaw/CriminalCode/Tranche2/Definitions.lean: wall~213 s cpu 210 s peak_rss 4479 MB peak_anon 3764 MB peak_swap 0 MB majflt 52
+  01:09:03 cg_cur=1441MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21357 host_swapfree=5960 elapsed=1570 | CriminalCode/Tranche2/Parents.lean anon=570 swap=0 cpu=22 majflt=6 wall=23
+  01:09:33 cg_cur=1468MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21230 host_swapfree=5961 elapsed=1600 | CriminalCode/Tranche2/Parents.lean anon=602 swap=0 cpu=52 majflt=6 wall=53
+  01:10:03 cg_cur=1895MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20978 host_swapfree=5961 elapsed=1630 | CriminalCode/Tranche2/Parents.lean anon=838 swap=0 cpu=82 majflt=6 wall=83
+  01:10:32 gate| ✔ [36/63] Built CanadianLaw.CriminalCode.Tranche2.Parents (110.4s)
+  01:10:33 done| CanadianLaw/CriminalCode/Tranche2/Parents.lean: wall~113 s cpu 107 s peak_rss 1888 MB peak_anon 1167 MB peak_swap 0 MB majflt 6
+  01:10:33 cg_cur=1023MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21643 host_swapfree=5990 elapsed=1660 | CriminalCode/Tranche2/References.lean anon=145 swap=0 cpu=1 majflt=0 wall=2
+  01:11:04 cg_cur=1497MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21322 host_swapfree=5991 elapsed=1690 | CriminalCode/Tranche2/References.lean anon=578 swap=0 cpu=32 majflt=0 wall=33
+  01:11:25 gate| ✔ [37/63] Built CanadianLaw.CriminalCode.Tranche2.References (53.1s)
+  01:11:29 done| CanadianLaw/CriminalCode/Tranche2/References.lean: wall~58 s cpu 53 s peak_rss 2137 MB peak_anon 1437 MB peak_swap 0 MB majflt 0
+  01:11:34 cg_cur=1143MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21533 host_swapfree=5991 elapsed=1720 | CriminalCode/Tranche2/Uniqueness.lean anon=227 swap=0 cpu=8 majflt=0 wall=8
+  01:12:04 cg_cur=2200MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20773 host_swapfree=5993 elapsed=1750 | CriminalCode/Tranche2/Uniqueness.lean anon=1270 swap=0 cpu=39 majflt=0 wall=38
+  01:12:34 cg_cur=6466MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=16072 host_swapfree=5993 elapsed=1780 | CriminalCode/Tranche2/Uniqueness.lean anon=5534 swap=0 cpu=69 majflt=0 wall=68
+  01:12:43 gate| ✔ [38/63] Built CanadianLaw.CriminalCode.Tranche2.Uniqueness (78.0s)
+  01:12:43 gate| ✔ [39/63] Built CanadianLaw.CriminalCode.Tranche2 (0.2s)
+  01:12:44 gate| ✔ [40/63] Built CanadianLaw.CriminalCode.Tranche3.Support (0.2s)
+  01:12:44 done| CanadianLaw/CriminalCode/Tranche2/Uniqueness.lean: wall~78 s cpu 74 s peak_rss 6440 MB peak_anon 5534 MB peak_swap 0 MB majflt 0
+  01:12:51 gate| ✔ [41/63] Built CanadianLaw.CriminalCode.Tranche3.Data (7.3s)
+  01:12:54 done| CanadianLaw/CriminalCode/Tranche3/Data.lean: wall~13 s cpu 5 s peak_rss 1139 MB peak_anon 469 MB peak_swap 0 MB majflt 0
+  01:13:04 cg_cur=1316MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21395 host_swapfree=5994 elapsed=1810 | CriminalCode/Tranche3/Corpus.lean anon=285 swap=0 cpu=13 majflt=0 wall=13
+  01:13:34 cg_cur=1433MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21138 host_swapfree=6020 elapsed=1841 | CriminalCode/Tranche3/Corpus.lean anon=392 swap=0 cpu=43 majflt=0 wall=43
+  01:14:04 cg_cur=1313MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20999 host_swapfree=6054 elapsed=1871 | CriminalCode/Tranche3/Corpus.lean anon=266 swap=0 cpu=73 majflt=0 wall=73
+  01:14:19 gate| ✔ [42/63] Built CanadianLaw.CriminalCode.Tranche3.Corpus (87.7s)
+  01:14:19 done| CanadianLaw/CriminalCode/Tranche3/Corpus.lean: wall~88 s cpu 83 s peak_rss 1192 MB peak_anon 399 MB peak_swap 0 MB majflt 0
+  01:14:34 cg_cur=1728MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20794 host_swapfree=6054 elapsed=1901 | CriminalCode/Tranche3/Bilingual.lean anon=704 swap=0 cpu=15 majflt=0 wall=18
+  01:15:04 cg_cur=1523MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21206 host_swapfree=6060 elapsed=1931 | CriminalCode/Tranche3/Bilingual.lean anon=509 swap=0 cpu=46 majflt=0 wall=48
+  01:15:34 cg_cur=1406MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21099 host_swapfree=6060 elapsed=1961 | CriminalCode/Tranche3/Bilingual.lean anon=359 swap=0 cpu=76 majflt=0 wall=78
+  01:16:04 cg_cur=1322MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21112 host_swapfree=6063 elapsed=1991 | CriminalCode/Tranche3/Bilingual.lean anon=262 swap=0 cpu=106 majflt=0 wall=108
+  01:16:29 gate| ✔ [43/63] Built CanadianLaw.CriminalCode.Tranche3.Bilingual (130.3s)
+  01:16:29 done| CanadianLaw/CriminalCode/Tranche3/Bilingual.lean: wall~133 s cpu 126 s peak_rss 1582 MB peak_anon 775 MB peak_swap 0 MB majflt 0
+  01:16:32 gate| ✔ [44/63] Built CanadianLaw.CriminalCode.Tranche3.Census (3.1s)
+  01:16:34 done| CanadianLaw/CriminalCode/Tranche3/Census.lean: wall~8 s cpu 0 s peak_rss 784 MB peak_anon 84 MB peak_swap 0 MB majflt 0
+  01:16:34 cg_cur=1949MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20613 host_swapfree=6063 elapsed=2021 | CriminalCode/Tranche3/Definitions.lean anon=932 swap=0 cpu=2 majflt=0 wall=2
+  01:17:05 cg_cur=2490MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20591 host_swapfree=6067 elapsed=2051 | CriminalCode/Tranche3/Definitions.lean anon=1466 swap=0 cpu=32 majflt=0 wall=33
+  01:17:35 cg_cur=2197MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20855 host_swapfree=6067 elapsed=2081 | CriminalCode/Tranche3/Definitions.lean anon=1166 swap=0 cpu=63 majflt=0 wall=63
+  01:18:05 cg_cur=1362MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20989 host_swapfree=6088 elapsed=2111 | CriminalCode/Tranche3/Definitions.lean anon=335 swap=0 cpu=93 majflt=0 wall=93
+  01:18:35 cg_cur=1341MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20832 host_swapfree=6089 elapsed=2141 | CriminalCode/Tranche3/Definitions.lean anon=313 swap=0 cpu=123 majflt=0 wall=123
+  01:19:05 cg_cur=1319MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21048 host_swapfree=6089 elapsed=2171 | CriminalCode/Tranche3/Definitions.lean anon=286 swap=0 cpu=153 majflt=0 wall=153
+  01:19:35 cg_cur=2419MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20039 host_swapfree=6089 elapsed=2202 | CriminalCode/Tranche3/Definitions.lean anon=1342 swap=0 cpu=184 majflt=0 wall=183
+  01:19:50 gate| ✔ [45/63] Built CanadianLaw.CriminalCode.Tranche3.Definitions (197.8s)
+  01:19:50 done| CanadianLaw/CriminalCode/Tranche3/Definitions.lean: wall~198 s cpu 194 s peak_rss 2619 MB peak_anon 1784 MB peak_swap 0 MB majflt 0
+  01:20:05 cg_cur=1713MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20793 host_swapfree=6090 elapsed=2232 | CriminalCode/Tranche3/Parents.lean anon=553 swap=0 cpu=15 majflt=0 wall=18
+  01:20:35 cg_cur=1777MiB cg_swap=241MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20644 host_swapfree=6090 elapsed=2262 | CriminalCode/Tranche3/Parents.lean anon=724 swap=0 cpu=45 majflt=0 wall=48
+  01:21:05 cg_cur=1691MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20155 host_swapfree=6123 elapsed=2292 | CriminalCode/Tranche3/Parents.lean anon=632 swap=0 cpu=75 majflt=0 wall=78
+  01:21:35 cg_cur=2326MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20287 host_swapfree=6155 elapsed=2322 | CriminalCode/Tranche3/Parents.lean anon=1264 swap=0 cpu=105 majflt=0 wall=108
+  01:22:05 cg_cur=2302MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20076 host_swapfree=6163 elapsed=2352 | CriminalCode/Tranche3/Parents.lean anon=1234 swap=0 cpu=135 majflt=0 wall=138
+  01:22:36 cg_cur=2330MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19176 host_swapfree=6167 elapsed=2382 | CriminalCode/Tranche3/Parents.lean anon=1027 swap=0 cpu=166 majflt=0 wall=168
+  01:23:06 cg_cur=1915MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19525 host_swapfree=6170 elapsed=2412 | CriminalCode/Tranche3/Parents.lean anon=835 swap=0 cpu=196 majflt=0 wall=198
+  01:23:36 cg_cur=2735MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=18727 host_swapfree=6170 elapsed=2442 | CriminalCode/Tranche3/Parents.lean anon=1654 swap=0 cpu=226 majflt=0 wall=228
+  01:24:06 cg_cur=2441MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19081 host_swapfree=6171 elapsed=2472 | CriminalCode/Tranche3/Parents.lean anon=1373 swap=0 cpu=256 majflt=0 wall=258
+  01:24:36 cg_cur=1654MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19783 host_swapfree=6171 elapsed=2503 | CriminalCode/Tranche3/Parents.lean anon=599 swap=0 cpu=286 majflt=0 wall=288
+  01:24:57 gate| ✔ [46/63] Built CanadianLaw.CriminalCode.Tranche3.Parents (306.7s)
+  01:25:01 done| CanadianLaw/CriminalCode/Tranche3/Parents.lean: wall~313 s cpu 306 s peak_rss 2456 MB peak_anon 1654 MB peak_swap 0 MB majflt 0
+  01:25:06 cg_cur=1332MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20017 host_swapfree=6171 elapsed=2533 | CriminalCode/Tranche3/References.lean anon=252 swap=0 cpu=10 majflt=0 wall=8
+  01:25:32 gate| ✔ [47/63] Built CanadianLaw.CriminalCode.Tranche3.References (35.8s)
+  01:25:36 done| CanadianLaw/CriminalCode/Tranche3/References.lean: wall~38 s cpu 35 s peak_rss 1795 MB peak_anon 1071 MB peak_swap 0 MB majflt 0
+  01:25:36 cg_cur=1251MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20176 host_swapfree=6171 elapsed=2563 | CriminalCode/Tranche3/Uniqueness.lean anon=160 swap=0 cpu=4 majflt=0 wall=2
+  01:26:06 cg_cur=1787MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19701 host_swapfree=6172 elapsed=2593 | CriminalCode/Tranche3/Uniqueness.lean anon=669 swap=0 cpu=34 majflt=0 wall=33
+  01:26:36 cg_cur=3105MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=18431 host_swapfree=6172 elapsed=2623 | CriminalCode/Tranche3/Uniqueness.lean anon=1981 swap=0 cpu=64 majflt=0 wall=63
+  01:26:51 gate| ✔ [48/63] Built CanadianLaw.CriminalCode.Tranche3.Uniqueness (78.2s)
+  01:26:51 gate| ✔ [49/63] Built CanadianLaw.CriminalCode.Tranche3 (0.2s)
+  01:26:51 gate| ✔ [50/63] Built CanadianLaw.CriminalCode.Tranche4.Support (0.2s)
+  01:26:51 done| CanadianLaw/CriminalCode/Tranche3/Uniqueness.lean: wall~78 s cpu 74 s peak_rss 3228 MB peak_anon 2417 MB peak_swap 0 MB majflt 0
+  01:27:02 gate| ✔ [51/63] Built CanadianLaw.CriminalCode.Tranche4.Data (10.6s)
+  01:27:06 done| CanadianLaw/CriminalCode/Tranche4/Data.lean: wall~18 s cpu 11 s peak_rss 1483 MB peak_anon 687 MB peak_swap 0 MB majflt 0
+  01:27:06 cg_cur=1676MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19902 host_swapfree=6173 elapsed=2653 | CriminalCode/Tranche4/Corpus.lean anon=465 swap=0 cpu=5 majflt=0 wall=2
+  01:27:36 cg_cur=1540MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19894 host_swapfree=6173 elapsed=2683 | CriminalCode/Tranche4/Corpus.lean anon=284 swap=0 cpu=35 majflt=0 wall=33
+  01:28:07 cg_cur=1712MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19678 host_swapfree=6174 elapsed=2713 | CriminalCode/Tranche4/Corpus.lean anon=404 swap=0 cpu=65 majflt=0 wall=63
+  01:28:37 cg_cur=1621MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19563 host_swapfree=6174 elapsed=2743 | CriminalCode/Tranche4/Corpus.lean anon=308 swap=0 cpu=95 majflt=0 wall=93
+  01:29:07 cg_cur=1656MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19529 host_swapfree=6147 elapsed=2773 | CriminalCode/Tranche4/Corpus.lean anon=344 swap=0 cpu=125 majflt=0 wall=123
+  01:29:37 cg_cur=1647MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19549 host_swapfree=6143 elapsed=2803 | CriminalCode/Tranche4/Corpus.lean anon=347 swap=0 cpu=155 majflt=0 wall=153
+  01:29:52 gate| ✔ [52/63] Built CanadianLaw.CriminalCode.Tranche4.Corpus (170.7s)
+  01:29:57 done| CanadianLaw/CriminalCode/Tranche4/Corpus.lean: wall~173 s cpu 170 s peak_rss 1426 MB peak_anon 481 MB peak_swap 0 MB majflt 0
+  01:30:07 cg_cur=1633MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19773 host_swapfree=6143 elapsed=2834 | CriminalCode/Tranche4/Bilingual.lean anon=407 swap=0 cpu=15 majflt=21 wall=13
+  01:30:37 cg_cur=2537MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=18940 host_swapfree=6143 elapsed=2864 | CriminalCode/Tranche4/Bilingual.lean anon=1165 swap=0 cpu=45 majflt=21 wall=43
+  01:31:07 cg_cur=1907MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19514 host_swapfree=6143 elapsed=2894 | CriminalCode/Tranche4/Bilingual.lean anon=572 swap=0 cpu=75 majflt=21 wall=73
+  01:31:37 cg_cur=1574MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19766 host_swapfree=6146 elapsed=2924 | CriminalCode/Tranche4/Bilingual.lean anon=308 swap=0 cpu=105 majflt=21 wall=103
+  01:32:07 cg_cur=1587MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19667 host_swapfree=6170 elapsed=2954 | CriminalCode/Tranche4/Bilingual.lean anon=338 swap=0 cpu=135 majflt=21 wall=133
+  01:32:37 cg_cur=1461MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19768 host_swapfree=6170 elapsed=2984 | CriminalCode/Tranche4/Bilingual.lean anon=212 swap=0 cpu=165 majflt=21 wall=163
+  01:33:08 cg_cur=1763MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19350 host_swapfree=6171 elapsed=3014 | CriminalCode/Tranche4/Bilingual.lean anon=422 swap=0 cpu=195 majflt=21 wall=193
+  01:33:37 gate| ✔ [53/63] Built CanadianLaw.CriminalCode.Tranche4.Bilingual (224.7s)
+  01:33:38 done| CanadianLaw/CriminalCode/Tranche4/Bilingual.lean: wall~223 s cpu 220 s peak_rss 1905 MB peak_anon 1171 MB peak_swap 0 MB majflt 21
+  01:33:38 cg_cur=1328MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21365 host_swapfree=6172 elapsed=3044 | CriminalCode/Tranche4/Census.lean anon=88 swap=0 cpu=1 majflt=0 wall=2
+  01:33:41 gate| ✔ [54/63] Built CanadianLaw.CriminalCode.Tranche4.Census (4.1s)
+  01:33:43 done| CanadianLaw/CriminalCode/Tranche4/Census.lean: wall~8 s cpu 1 s peak_rss 796 MB peak_anon 88 MB peak_swap 0 MB majflt 0
+  01:34:08 cg_cur=3003MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19898 host_swapfree=6249 elapsed=3074 | CriminalCode/Tranche4/Definitions.lean anon=1753 swap=0 cpu=26 majflt=0 wall=28
+  01:34:38 cg_cur=4105MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=18738 host_swapfree=6250 elapsed=3104 | CriminalCode/Tranche4/Definitions.lean anon=2848 swap=0 cpu=56 majflt=0 wall=58
+  01:35:08 cg_cur=1888MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20845 host_swapfree=6251 elapsed=3134 | CriminalCode/Tranche4/Definitions.lean anon=642 swap=0 cpu=86 majflt=0 wall=88
+  01:35:38 cg_cur=2511MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20502 host_swapfree=6252 elapsed=3165 | CriminalCode/Tranche4/Definitions.lean anon=1247 swap=0 cpu=116 majflt=0 wall=118
+  01:36:08 cg_cur=2853MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20204 host_swapfree=6252 elapsed=3195 | CriminalCode/Tranche4/Definitions.lean anon=1589 swap=0 cpu=146 majflt=0 wall=148
+  01:36:38 cg_cur=1688MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20653 host_swapfree=6252 elapsed=3225 | CriminalCode/Tranche4/Definitions.lean anon=422 swap=0 cpu=176 majflt=0 wall=178
+  01:37:08 cg_cur=1688MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21134 host_swapfree=6247 elapsed=3255 | CriminalCode/Tranche4/Definitions.lean anon=417 swap=0 cpu=206 majflt=0 wall=208
+  01:37:38 cg_cur=1672MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21041 host_swapfree=6245 elapsed=3285 | CriminalCode/Tranche4/Definitions.lean anon=407 swap=0 cpu=237 majflt=0 wall=238
+  01:38:08 cg_cur=1668MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21102 host_swapfree=6245 elapsed=3315 | CriminalCode/Tranche4/Definitions.lean anon=402 swap=0 cpu=267 majflt=0 wall=268
+  01:38:38 cg_cur=1837MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21116 host_swapfree=6246 elapsed=3345 | CriminalCode/Tranche4/Definitions.lean anon=563 swap=0 cpu=298 majflt=0 wall=298
+  01:39:09 cg_cur=1797MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21011 host_swapfree=6246 elapsed=3375 | CriminalCode/Tranche4/Definitions.lean anon=527 swap=0 cpu=328 majflt=0 wall=328
+  01:39:39 cg_cur=1817MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21215 host_swapfree=6246 elapsed=3405 | CriminalCode/Tranche4/Definitions.lean anon=545 swap=0 cpu=359 majflt=0 wall=359
+  01:40:09 cg_cur=1806MiB cg_swap=237MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21132 host_swapfree=6246 elapsed=3435 | CriminalCode/Tranche4/Definitions.lean anon=527 swap=0 cpu=389 majflt=0 wall=389
+  01:40:39 cg_cur=4866MiB cg_swap=259MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=17564 host_swapfree=6175 elapsed=3465 | CriminalCode/Tranche4/Definitions.lean anon=4038 swap=0 cpu=419 majflt=0 wall=419
+  01:41:00 gate| ✔ [55/63] Built CanadianLaw.CriminalCode.Tranche4.Definitions (439.0s)
+  01:41:04 done| CanadianLaw/CriminalCode/Tranche4/Definitions.lean: wall~444 s cpu 439 s peak_rss 4785 MB peak_anon 4038 MB peak_swap 0 MB majflt 2
+  01:41:09 cg_cur=1004MiB cg_swap=259MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21149 host_swapfree=6141 elapsed=3496 | CriminalCode/Tranche4/Parents.lean anon=533 swap=0 cpu=9 majflt=37 wall=8
+  01:41:39 cg_cur=1271MiB cg_swap=259MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21013 host_swapfree=6120 elapsed=3526 | CriminalCode/Tranche4/Parents.lean anon=925 swap=0 cpu=39 majflt=37 wall=38
+  01:42:09 cg_cur=1069MiB cg_swap=309MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20964 host_swapfree=6037 elapsed=3556 | CriminalCode/Tranche4/Parents.lean anon=777 swap=0 cpu=69 majflt=37 wall=68
+  01:42:39 cg_cur=941MiB cg_swap=338MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21304 host_swapfree=5892 elapsed=3586 | CriminalCode/Tranche4/Parents.lean anon=737 swap=0 cpu=99 majflt=37 wall=98
+  01:43:09 cg_cur=1184MiB cg_swap=336MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21112 host_swapfree=5867 elapsed=3616 | CriminalCode/Tranche4/Parents.lean anon=967 swap=0 cpu=129 majflt=38 wall=128
+  01:43:39 cg_cur=1298MiB cg_swap=334MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21098 host_swapfree=5860 elapsed=3646 | CriminalCode/Tranche4/Parents.lean anon=1083 swap=0 cpu=159 majflt=39 wall=158
+  01:44:10 cg_cur=1265MiB cg_swap=334MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20576 host_swapfree=5635 elapsed=3676 | CriminalCode/Tranche4/Parents.lean anon=996 swap=0 cpu=189 majflt=41 wall=188
+  01:44:40 cg_cur=1428MiB cg_swap=334MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20524 host_swapfree=5581 elapsed=3706 | CriminalCode/Tranche4/Parents.lean anon=1218 swap=0 cpu=219 majflt=41 wall=218
+  01:45:10 cg_cur=1597MiB cg_swap=334MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20647 host_swapfree=5858 elapsed=3736 | CriminalCode/Tranche4/Parents.lean anon=1382 swap=0 cpu=249 majflt=42 wall=248
+  01:45:40 cg_cur=906MiB cg_swap=334MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21064 host_swapfree=5856 elapsed=3767 | CriminalCode/Tranche4/Parents.lean anon=684 swap=0 cpu=280 majflt=42 wall=278
+  01:46:10 cg_cur=1986MiB cg_swap=334MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20251 host_swapfree=5810 elapsed=3797 | CriminalCode/Tranche4/Parents.lean anon=1765 swap=0 cpu=310 majflt=42 wall=309
+  01:46:40 cg_cur=1164MiB cg_swap=334MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21080 host_swapfree=5788 elapsed=3827 | CriminalCode/Tranche4/Parents.lean anon=950 swap=0 cpu=340 majflt=43 wall=339
+  01:47:10 cg_cur=1756MiB cg_swap=334MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20550 host_swapfree=5815 elapsed=3857 | CriminalCode/Tranche4/Parents.lean anon=1541 swap=0 cpu=370 majflt=43 wall=369
+  01:47:40 cg_cur=1139MiB cg_swap=334MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21144 host_swapfree=5817 elapsed=3887 | CriminalCode/Tranche4/Parents.lean anon=933 swap=0 cpu=400 majflt=43 wall=399
+  01:48:10 cg_cur=2355MiB cg_swap=381MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19978 host_swapfree=5730 elapsed=3917 | CriminalCode/Tranche4/Parents.lean anon=2232 swap=31 cpu=430 majflt=50 wall=429
+  01:48:41 cg_cur=1580MiB cg_swap=381MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20617 host_swapfree=5691 elapsed=3947 | CriminalCode/Tranche4/Parents.lean anon=1459 swap=31 cpu=460 majflt=60 wall=459
+  01:49:11 cg_cur=1604MiB cg_swap=380MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20574 host_swapfree=5658 elapsed=3977 | CriminalCode/Tranche4/Parents.lean anon=1482 swap=31 cpu=490 majflt=64 wall=489
+  01:49:41 cg_cur=1699MiB cg_swap=380MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20501 host_swapfree=5626 elapsed=4007 | CriminalCode/Tranche4/Parents.lean anon=1566 swap=31 cpu=520 majflt=69 wall=519
+  01:50:11 cg_cur=2559MiB cg_swap=380MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19660 host_swapfree=5588 elapsed=4037 | CriminalCode/Tranche4/Parents.lean anon=2432 swap=31 cpu=550 majflt=70 wall=549
+  01:50:41 cg_cur=1918MiB cg_swap=380MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20269 host_swapfree=5577 elapsed=4068 | CriminalCode/Tranche4/Parents.lean anon=1786 swap=31 cpu=580 majflt=71 wall=579
+  01:51:11 cg_cur=1731MiB cg_swap=380MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20466 host_swapfree=5566 elapsed=4098 | CriminalCode/Tranche4/Parents.lean anon=1595 swap=31 cpu=610 majflt=73 wall=610
+  01:51:41 cg_cur=1146MiB cg_swap=379MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21048 host_swapfree=5550 elapsed=4128 | CriminalCode/Tranche4/Parents.lean anon=1018 swap=31 cpu=640 majflt=74 wall=640
+  01:52:11 cg_cur=2357MiB cg_swap=378MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=19842 host_swapfree=5544 elapsed=4158 | CriminalCode/Tranche4/Parents.lean anon=2225 swap=31 cpu=670 majflt=78 wall=670
+  01:52:41 cg_cur=588MiB cg_swap=375MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21582 host_swapfree=5546 elapsed=4188 | CriminalCode/Tranche4/Parents.lean anon=468 swap=28 cpu=701 majflt=823 wall=700
+  01:53:11 cg_cur=1444MiB cg_swap=358MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20566 host_swapfree=5567 elapsed=4218 | CriminalCode/Tranche4/Parents.lean anon=1303 swap=23 cpu=731 majflt=2118 wall=730
+  01:53:41 cg_cur=1493MiB cg_swap=357MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20680 host_swapfree=5608 elapsed=4248 | CriminalCode/Tranche4/Parents.lean anon=608 swap=22 cpu=761 majflt=2297 wall=760
+  01:53:49 gate| ✔ [56/63] Built CanadianLaw.CriminalCode.Tranche4.Parents (768.6s)
+  01:53:51 done| CanadianLaw/CriminalCode/Tranche4/Parents.lean: wall~770 s cpu 766 s peak_rss 3323 MB peak_anon 2590 MB peak_swap 31 MB majflt 3616
+  01:54:12 cg_cur=547MiB cg_swap=332MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21612 host_swapfree=5644 elapsed=4278 | CriminalCode/Tranche4/References.lean anon=313 swap=0 cpu=23 majflt=430 wall=23
+  01:54:37 gate| ✔ [57/63] Built CanadianLaw.CriminalCode.Tranche4.References (48.5s)
+  01:54:42 done| CanadianLaw/CriminalCode/Tranche4/References.lean: wall~53 s cpu 49 s peak_rss 2429 MB peak_anon 1085 MB peak_swap 0 MB majflt 453
+  01:54:42 cg_cur=383MiB cg_swap=331MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21769 host_swapfree=5648 elapsed=4308 | CriminalCode/Tranche4/Uniqueness.lean anon=155 swap=0 cpu=4 majflt=0 wall=2
+  01:55:12 cg_cur=907MiB cg_swap=331MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21350 host_swapfree=5651 elapsed=4338 | CriminalCode/Tranche4/Uniqueness.lean anon=654 swap=0 cpu=35 majflt=0 wall=33
+  01:55:42 cg_cur=1915MiB cg_swap=331MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=20604 host_swapfree=5656 elapsed=4368 | CriminalCode/Tranche4/Uniqueness.lean anon=1644 swap=0 cpu=65 majflt=0 wall=63
+  01:56:12 cg_cur=3382MiB cg_swap=331MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=18848 host_swapfree=5656 elapsed=4398 | CriminalCode/Tranche4/Uniqueness.lean anon=3107 swap=0 cpu=95 majflt=0 wall=93
+  01:56:32 gate| ✔ [58/63] Built CanadianLaw.CriminalCode.Tranche4.Uniqueness (115.0s)
+  01:56:33 gate| ✔ [59/63] Built CanadianLaw.CriminalCode.Tranche4 (0.5s)
+  01:56:37 done| CanadianLaw/CriminalCode/Tranche4/Uniqueness.lean: wall~118 s cpu 115 s peak_rss 4761 MB peak_anon 3755 MB peak_swap 0 MB majflt 0
+  01:56:42 cg_cur=673MiB cg_swap=299MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=21594 host_swapfree=5694 elapsed=4429 | CriminalCode/Uniqueness.lean anon=204 swap=0 cpu=9 majflt=0 wall=8
+  01:56:49 gate| ✔ [60/63] Built CanadianLaw.CriminalCode.Uniqueness (16.0s)
+  01:56:49 gate| ✔ [61/63] Built CanadianLaw.CriminalCode (0.3s)
+  01:56:52 done| CanadianLaw/CriminalCode/Uniqueness.lean: wall~18 s cpu 14 s peak_rss 1285 MB peak_anon 609 MB peak_swap 0 MB majflt 0
+  01:56:55 gate| ✔ [62/63] Built CanadianLaw.ScheduledData (6.1s)
+  01:56:57 done| CanadianLaw/ScheduledData.lean: wall~8 s cpu 3 s peak_rss 935 MB peak_anon 265 MB peak_swap 0 MB majflt 0
+  01:57:03 gate| ✔ [63/63] Built CanadianLaw.Uniqueness (7.4s)
+  01:57:03 gate| summary: built 63, failed 0 [], skipped 0; 4449 s
+  01:57:07 done| CanadianLaw/Uniqueness.lean: wall~13 s cpu 7 s peak_rss 1087 MB peak_anon 412 MB peak_swap 0 MB majflt 20
+   summary: gate exit=0 end=2026-12-22T01:57:07-0800 elapsed_s=4454 lean compiles=47 killed=0 peak_lane_mem=6466 MiB lane memory.events: {'low': 0, 'high': 8551, 'max': 0, 'oom': 0, 'oom_kill': 0, 'oom_group_kill': 0, 'sock_throttled': 0} min_host_swapfree=5542 MB min_host_avail=15482 MB
+   largest compiles by peak RSS: Correspondence.lean 6484 MB; CriminalCode/Tranche2/Uniqueness.lean 6440 MB; CriminalCode/Bilingual.lean 5894 MB; CriminalCode/Tranche4/Definitions.lean 4785 MB; CriminalCode/Tranche4/Uniqueness.lean 4761 MB; CriminalCode/Tranche2/Definitions.lean 4479 MB; CriminalCode/Corpus.lean 4169 MB; CriminalCode/References.lean 3330 MB
+
+--- sbuild.py's stdout
+98 modules; 35 in the cone of CanadianLaw.JoinedCorpus (not built here); 63 to build from nothing; lean /home/derekblair/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean; extra options ['-DElab.async=false']
+✔ [1/63] Built CanadianLaw.Provision (0.5s)
+✔ [2/63] Built CanadianLaw.Constitution1867 (1.3s)
+✔ [3/63] Built CanadianLaw.Constitution1982 (1.3s)
+✔ [4/63] Built CanadianLaw.CanadaAct1982 (0.3s)
+✔ [5/63] Built CanadianLaw.Corpus (2.3s)
+✔ [6/63] Built CanadianLaw.Reference (0.6s)
+✔ [7/63] Built CanadianLaw.ReferenceData.Chunk00 (24.9s)
+✔ [8/63] Built CanadianLaw.ReferenceData.Chunk01 (26.5s)
+✔ [9/63] Built CanadianLaw.ReferenceData.Chunk02 (45.9s)
+✔ [10/63] Built CanadianLaw.ReferenceData.Chunk03 (59.4s)
+✔ [11/63] Built CanadianLaw.ReferenceData.Chunk04 (42.3s)
+✔ [12/63] Built CanadianLaw.ReferenceData.Chunk05 (84.8s)
+✔ [13/63] Built CanadianLaw.ReferenceData.Chunk06 (91.7s)
+✔ [14/63] Built CanadianLaw.ReferenceData.Chunk07 (54.9s)
+✔ [15/63] Built CanadianLaw.References (1.7s)
+✔ [16/63] Built CanadianLaw.Charter (1.0s)
+✔ [17/63] Built CanadianLaw.Correspondence (46.1s)
+✔ [18/63] Built CanadianLaw.Semantics (1.7s)
+✔ [19/63] Built CanadianLaw.SemanticBridge (4.9s)
+✔ [20/63] Built CanadianLaw.CriminalCode.Support (0.7s)
+✔ [21/63] Built CanadianLaw.CriminalCode.Data (7.1s)
+✔ [22/63] Built CanadianLaw.CriminalCode.Corpus (35.4s)
+✔ [23/63] Built CanadianLaw.CriminalCode.Bilingual (95.4s)
+✔ [24/63] Built CanadianLaw.UniquenessSupport (0.3s)
+✔ [25/63] Built CanadianLaw.CriminalCode.Census (28.2s)
+✔ [26/63] Built CanadianLaw.CriminalCode.DefinitionGraph (1.1s)
+✔ [27/63] Built CanadianLaw.CriminalCode.Definitions (86.8s)
+✔ [28/63] Built CanadianLaw.CriminalCode.Parents (15.5s)
+✔ [29/63] Built CanadianLaw.CriminalCode.References (69.9s)
+✔ [30/63] Built CanadianLaw.CriminalCode.Tranche2.Support (0.7s)
+✔ [31/63] Built CanadianLaw.CriminalCode.Tranche2.Data (14.9s)
+✔ [32/63] Built CanadianLaw.CriminalCode.Tranche2.Corpus (143.2s)
+✔ [33/63] Built CanadianLaw.CriminalCode.Tranche2.Bilingual (339.5s)
+✔ [34/63] Built CanadianLaw.CriminalCode.Tranche2.Census (4.8s)
+✔ [35/63] Built CanadianLaw.CriminalCode.Tranche2.Definitions (212.4s)
+✔ [36/63] Built CanadianLaw.CriminalCode.Tranche2.Parents (110.4s)
+✔ [37/63] Built CanadianLaw.CriminalCode.Tranche2.References (53.1s)
+✔ [38/63] Built CanadianLaw.CriminalCode.Tranche2.Uniqueness (78.0s)
+✔ [39/63] Built CanadianLaw.CriminalCode.Tranche2 (0.2s)
+✔ [40/63] Built CanadianLaw.CriminalCode.Tranche3.Support (0.2s)
+✔ [41/63] Built CanadianLaw.CriminalCode.Tranche3.Data (7.3s)
+✔ [42/63] Built CanadianLaw.CriminalCode.Tranche3.Corpus (87.7s)
+✔ [43/63] Built CanadianLaw.CriminalCode.Tranche3.Bilingual (130.3s)
+✔ [44/63] Built CanadianLaw.CriminalCode.Tranche3.Census (3.1s)
+✔ [45/63] Built CanadianLaw.CriminalCode.Tranche3.Definitions (197.8s)
+✔ [46/63] Built CanadianLaw.CriminalCode.Tranche3.Parents (306.7s)
+✔ [47/63] Built CanadianLaw.CriminalCode.Tranche3.References (35.8s)
+✔ [48/63] Built CanadianLaw.CriminalCode.Tranche3.Uniqueness (78.2s)
+✔ [49/63] Built CanadianLaw.CriminalCode.Tranche3 (0.2s)
+✔ [50/63] Built CanadianLaw.CriminalCode.Tranche4.Support (0.2s)
+✔ [51/63] Built CanadianLaw.CriminalCode.Tranche4.Data (10.6s)
+✔ [52/63] Built CanadianLaw.CriminalCode.Tranche4.Corpus (170.7s)
+✔ [53/63] Built CanadianLaw.CriminalCode.Tranche4.Bilingual (224.7s)
+✔ [54/63] Built CanadianLaw.CriminalCode.Tranche4.Census (4.1s)
+✔ [55/63] Built CanadianLaw.CriminalCode.Tranche4.Definitions (439.0s)
+✔ [56/63] Built CanadianLaw.CriminalCode.Tranche4.Parents (768.6s)
+✔ [57/63] Built CanadianLaw.CriminalCode.Tranche4.References (48.5s)
+✔ [58/63] Built CanadianLaw.CriminalCode.Tranche4.Uniqueness (115.0s)
+✔ [59/63] Built CanadianLaw.CriminalCode.Tranche4 (0.5s)
+✔ [60/63] Built CanadianLaw.CriminalCode.Uniqueness (16.0s)
+✔ [61/63] Built CanadianLaw.CriminalCode (0.3s)
+✔ [62/63] Built CanadianLaw.ScheduledData (6.1s)
+✔ [63/63] Built CanadianLaw.Uniqueness (7.4s)
+summary: built 63, failed 0 [], skipped 0; 4449 s
+
+--- exit status
+0
+
+--- olean_check.py: what the audit below imports was written by this build
+supplementary build began 2026-12-22T00:42:53-0800; modules it built: 63
+built modules whose .olean predates the build: none
+modules of the JoinedCorpus cone (35) with an .olean: none
+.olean files under .lake/build/lib/lean: 63; not written by this build: none
+
+======================================================================================================================
+E. Axiom audit of the built modules: tools/layer_audit.py (unmodified), the gate's rule
+======================================================================================================================
+
+--- driver.py log
+== start 2026-12-22T01:57:09-0800 label=layeraudit (NOT the gate) crossed review of PR #11 cwd=/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4
+   command: ['python3', 'tools/layer_audit.py', 'CanadianLaw.CanadaAct1982,CanadianLaw.Charter,CanadianLaw.Constitution1867,CanadianLaw.Constitution1982,CanadianLaw.Corpus,CanadianLaw.Correspondence,CanadianLaw.CriminalCode.Bilingual,CanadianLaw.CriminalCode.Census,CanadianLaw.CriminalCode.Corpus,CanadianLaw.CriminalCode.Definitions,CanadianLaw.CriminalCode.Parents,CanadianLaw.CriminalCode.References,CanadianLaw.CriminalCode.Support,CanadianLaw.CriminalCode.Tranche2.Bilingual,CanadianLaw.CriminalCode.Tranche2.Census,CanadianLaw.CriminalCode.Tranche2.Corpus,CanadianLaw.CriminalCode.Tranche2.Definitions,CanadianLaw.CriminalCode.Tranche2.Parents,CanadianLaw.CriminalCode.Tranche2.References,CanadianLaw.CriminalCode.Tranche2.Support,CanadianLaw.CriminalCode.Tranche2.Uniqueness,CanadianLaw.CriminalCode.Tranche3.Bilingual,CanadianLaw.CriminalCode.Tranche3.Census,CanadianLaw.CriminalCode.Tranche3.Corpus,CanadianLaw.CriminalCode.Tranche3.Definitions,CanadianLaw.CriminalCode.Tranche3.Parents,CanadianLaw.CriminalCode.Tranche3.References,CanadianLaw.CriminalCode.Tranche3.Uniqueness,CanadianLaw.CriminalCode.Tranche4.Bilingual,CanadianLaw.CriminalCode.Tranche4.Census,CanadianLaw.CriminalCode.Tranche4.Corpus,CanadianLaw.CriminalCode.Tranche4.Definitions,CanadianLaw.CriminalCode.Tranche4.Parents,CanadianLaw.CriminalCode.Tranche4.References,CanadianLaw.CriminalCode.Tranche4.Uniqueness,CanadianLaw.CriminalCode.Uniqueness,CanadianLaw.Reference,CanadianLaw.References,CanadianLaw.SemanticBridge,CanadianLaw.Semantics,CanadianLaw.Uniqueness,CanadianLaw.UniquenessSupport', 'review4-12gib-held']  env: LEAN_NUM_THREADS=1, PATH += ~/.elan/bin, PYTHONHASHSEED unset; nothing else changed
+   head: 7bef8554f8f3cf6428a93ff5bd72bbd32fd78884  tree: DIRTY
+   lane cgroup fh-lane-9c3dc3be9abd46b88f0dbe4a86757849.scope: memory.max 12884901888 memory.high 9663676416 swap.max max oom.group 1
+   kill rules (one lean process only): swap>=2048 MB while the throttle fires, or >=4096 MB; lane memory.current>=11776 MiB with lean anon>=6 GB; host SwapFree<2500 or MemAvailable<1500 MB with lean anon>=4 GB or swap>=256 MB; module wall>10800 s; run cap 43200 s
+   host at start: MemAvailable=21868 MB SwapFree=6184 MB SwapTotal=16383 MB
+  01:57:14 cg_cur=543MiB cg_swap=248MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=22065 host_swapfree=6184 elapsed=5 | (no lean)    1055  Quot.sound + propext
+   summary: gate exit=0 end=2026-12-22T01:57:14-0800 elapsed_s=5 lean compiles=0 killed=0 peak_lane_mem=543 MiB lane memory.events: {'low': 0, 'high': 8551, 'max': 0, 'oom': 0, 'oom_kill': 0, 'oom_group_kill': 0, 'sock_throttled': 0} min_host_swapfree=6184 MB min_host_avail=21868 MB
+   largest compiles by peak RSS: 
+
+--- stdout (the #print axioms output itself is verification/review4-12gib-held-axioms.log)
+verification/review4-12gib-held-axioms.log: 11082 named theorems in 42 modules (CanadianLaw.CanadaAct1982, CanadianLaw.Charter, CanadianLaw.Constitution1867, CanadianLaw.Constitution1982, CanadianLaw.Corpus, CanadianLaw.Correspondence, CanadianLaw.CriminalCode.Bilingual, CanadianLaw.CriminalCode.Census, CanadianLaw.CriminalCode.Corpus, CanadianLaw.CriminalCode.Definitions, CanadianLaw.CriminalCode.Parents, CanadianLaw.CriminalCode.References, CanadianLaw.CriminalCode.Support, CanadianLaw.CriminalCode.Tranche2.Bilingual, CanadianLaw.CriminalCode.Tranche2.Census, CanadianLaw.CriminalCode.Tranche2.Corpus, CanadianLaw.CriminalCode.Tranche2.Definitions, CanadianLaw.CriminalCode.Tranche2.Parents, CanadianLaw.CriminalCode.Tranche2.References, CanadianLaw.CriminalCode.Tranche2.Support, CanadianLaw.CriminalCode.Tranche2.Uniqueness, CanadianLaw.CriminalCode.Tranche3.Bilingual, CanadianLaw.CriminalCode.Tranche3.Census, CanadianLaw.CriminalCode.Tranche3.Corpus, CanadianLaw.CriminalCode.Tranche3.Definitions, CanadianLaw.CriminalCode.Tranche3.Parents, CanadianLaw.CriminalCode.Tranche3.References, CanadianLaw.CriminalCode.Tranche3.Uniqueness, CanadianLaw.CriminalCode.Tranche4.Bilingual, CanadianLaw.CriminalCode.Tranche4.Census, CanadianLaw.CriminalCode.Tranche4.Corpus, CanadianLaw.CriminalCode.Tranche4.Definitions, CanadianLaw.CriminalCode.Tranche4.Parents, CanadianLaw.CriminalCode.Tranche4.References, CanadianLaw.CriminalCode.Tranche4.Uniqueness, CanadianLaw.CriminalCode.Uniqueness, CanadianLaw.Reference, CanadianLaw.References, CanadianLaw.SemanticBridge, CanadianLaw.Semantics, CanadianLaw.Uniqueness, CanadianLaw.UniquenessSupport) depend only on subsets of ['Classical.choice', 'Quot.sound', 'propext'].
+      2  CanadianLaw.CanadaAct1982
+      2  CanadianLaw.Charter
+      1  CanadianLaw.Constitution1867
+      2  CanadianLaw.Constitution1982
+      3  CanadianLaw.Corpus
+      5  CanadianLaw.Correspondence
+      7  CanadianLaw.CriminalCode.Bilingual
+    295  CanadianLaw.CriminalCode.Census
+      9  CanadianLaw.CriminalCode.Corpus
+     31  CanadianLaw.CriminalCode.Definitions
+      4  CanadianLaw.CriminalCode.Parents
+     24  CanadianLaw.CriminalCode.References
+      3  CanadianLaw.CriminalCode.Support
+    419  CanadianLaw.CriminalCode.Tranche2.Bilingual
+     55  CanadianLaw.CriminalCode.Tranche2.Census
+    529  CanadianLaw.CriminalCode.Tranche2.Corpus
+   1049  CanadianLaw.CriminalCode.Tranche2.Definitions
+     78  CanadianLaw.CriminalCode.Tranche2.Parents
+    193  CanadianLaw.CriminalCode.Tranche2.References
+      9  CanadianLaw.CriminalCode.Tranche2.Support
+    768  CanadianLaw.CriminalCode.Tranche2.Uniqueness
+    302  CanadianLaw.CriminalCode.Tranche3.Bilingual
+     40  CanadianLaw.CriminalCode.Tranche3.Census
+    386  CanadianLaw.CriminalCode.Tranche3.Corpus
+    656  CanadianLaw.CriminalCode.Tranche3.Definitions
+    114  CanadianLaw.CriminalCode.Tranche3.Parents
+    131  CanadianLaw.CriminalCode.Tranche3.References
+   1148  CanadianLaw.CriminalCode.Tranche3.Uniqueness
+    426  CanadianLaw.CriminalCode.Tranche4.Bilingual
+     56  CanadianLaw.CriminalCode.Tranche4.Census
+    539  CanadianLaw.CriminalCode.Tranche4.Corpus
+   1308  CanadianLaw.CriminalCode.Tranche4.Definitions
+    164  CanadianLaw.CriminalCode.Tranche4.Parents
+    189  CanadianLaw.CriminalCode.Tranche4.References
+   1688  CanadianLaw.CriminalCode.Tranche4.Uniqueness
+    236  CanadianLaw.CriminalCode.Uniqueness
+      2  CanadianLaw.Reference
+      3  CanadianLaw.References
+      7  CanadianLaw.SemanticBridge
+     40  CanadianLaw.Semantics
+    156  CanadianLaw.Uniqueness
+      3  CanadianLaw.UniquenessSupport
+   4796  none
+   3086  propext
+   2145  Classical.choice + Quot.sound + propext
+   1055  Quot.sound + propext
+
+--- exit status
+0
+
+--- compare_audits.py: this audit against the author's and the tranche-3 gate's, name by name
+names: mine 11082, author 10856, bakkie 7185; theorems.json 11555
+mine vs author: 10856 names in both, 10856 identical, 0 differ
+mine vs bakkie: 6712 names in both, 6712 identical, 0 differ
+names in mine and in neither other audit: 0
+Criminal Code theorems in mine: 10856; shapes: {'none': 4684, 'propext': 3066, 'propext+Quot.sound': 1042, 'all three': 2064}
+author log == Criminal Code names of mine: True
+
+--- compare_audits.py
+#!/usr/bin/env python3
+"""Compare this review's layer audit, name by name, with two independent audits (crossed review of PR #11).
+
+  mine    verification/review4-12gib-held-axioms.log  (this lane: modules built from nothing here)
+  author  verification/tranche4-axioms.log            (the author's lane, tranche-4 head)
+  bakkie  git show 734fcbd:verification/axioms.log     (the tranche-3 gate on bakkie, exit 0)
+"""
+import collections, json, re, subprocess
+from pathlib import Path
+
+ROOT = Path('/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4')
+
+
+def parse(text):
+    out = {}
+    for n in re.findall(r"'([^']+)' does not depend on any axioms", text):
+        out[n] = ()
+    for n, body in re.findall(r"'([^']+)' depends on axioms:\s*\[([^\]]*)\]", text, re.S):
+        out[n] = tuple(sorted(s.strip() for s in body.split(',') if s.strip()))
+    return out
+
+
+mine = parse((ROOT / 'verification/review4-12gib-held-axioms.log').read_text())
+author = parse((ROOT / 'verification/tranche4-axioms.log').read_text())
+bakkie = parse(subprocess.run(['git', 'show', '734fcbd:verification/axioms.log'], cwd=ROOT, text=True,
+                              capture_output=True, check=True).stdout)
+theorems = json.loads((ROOT / 'verification/theorems.json').read_text())
+module = {t['name']: t['module'] for t in theorems}
+print(f'names: mine {len(mine)}, author {len(author)}, bakkie {len(bakkie)}; theorems.json {len(module)}')
+assert set(mine) <= set(module)
+for other_name, other in (('author', author), ('bakkie', bakkie)):
+    both = set(mine) & set(other)
+    differ = sorted(n for n in both if mine[n] != other[n])
+    print(f'mine vs {other_name}: {len(both)} names in both, {len(both) - len(differ)} identical, {len(differ)} differ'
+          + (f': {differ[:10]}' if differ else ''))
+neither = sorted(set(mine) - set(author) - set(bakkie))
+print(f'names in mine and in neither other audit: {len(neither)}' + (f': {neither[:10]}' if neither else ''))
+cc = {n: a for n, a in mine.items() if module[n].startswith('CanadianLaw.CriminalCode')}
+shape = collections.Counter({(): 'none', ('propext',): 'propext', ('Quot.sound', 'propext'): 'propext+Quot.sound',
+                             ('Classical.choice', 'Quot.sound', 'propext'): 'all three'}.get(a, repr(a)) for a in cc.values())
+print(f'Criminal Code theorems in mine: {len(cc)}; shapes: {dict(shape)}')
+print(f'author log == Criminal Code names of mine: {set(author) == set(cc)}')
+
+======================================================================================================================
+F. Finding F2: Tranche4.every_use_governed_or_reported holds of any list
+======================================================================================================================
+
+--- .work/review4/tautology.lean
+-- Crossed review of PR #11 (not part of the library; compiled against the modules built from nothing in
+-- this lane): the tranche-4 statement `CanadianLaw.CriminalCode.Tranche4.every_use_governed_or_reported`
+-- holds of ANY list of use sites, so it says nothing about the data.
+import CanadianLaw.CriminalCode.Tranche4.Definitions
+
+open CanadianLaw.CriminalCode
+
+/-- The predicate of `Tranche4.every_use_governed_or_reported`, for one use site: true of every use site.
+For an empty governing set the last three disjuncts cover the four constructors of `UseMode`. -/
+theorem review4_governed_or_reported_any_use (u : UseSite) :
+    (!u.governing.isEmpty || u.mode == .external || u.ungoverned || Tranche4.unmatchedPointer u) = true := by
+  unfold UseSite.ungoverned Tranche4.unmatchedPointer
+  generalize u.governing.isEmpty = b
+  generalize u.mode = m
+  cases b <;> cases m <;> decide
+
+/-- Hence the statement of `Tranche4.every_use_governed_or_reported`, over any list whatever. -/
+theorem review4_governed_or_reported_any_list (us : List UseSite) :
+    us.all (fun u => !u.governing.isEmpty || u.mode == .external || u.ungoverned || Tranche4.unmatchedPointer u) = true :=
+  List.all_eq_true.mpr fun u _ => review4_governed_or_reported_any_use u
+
+/-- The library's theorem is this instance, with `Tranche4.uses` never evaluated (proof irrelevance). -/
+example : @Tranche4.every_use_governed_or_reported = review4_governed_or_reported_any_list Tranche4.uses := rfl
+
+/-- For contrast: tranche 3's statement (without the `unmatchedPointer` disjunct) is false of some list, so it
+carried content: no pointer or mention use is left without a governing term node. -/
+theorem review4_tranche3_form_not_trivial :
+    ∃ us : List UseSite, us.all (fun u => !u.governing.isEmpty || u.mode == .external || u.ungoverned) = false := by
+  refine ⟨[{ id := 0, source := 0, sourceKey := "", surface := 0, startOffset := 0, endOffset := 0,
+             mode := .pointer, targets := [], governing := [], selfUse := false }], ?_⟩
+  decide
+
+/-- What carries that content for tranche 4 is the exact list, `unmatched_uses_exact`. -/
+example : (Tranche4.uses.filter Tranche4.unmatchedPointer).map (·.id) = [20, 155, 209] :=
+  Tranche4.unmatched_uses_exact
+
+#print axioms review4_governed_or_reported_any_list
+#print axioms review4_tranche3_form_not_trivial
+
+--- driver.py log
+== start 2026-12-22T01:57:14-0800 label=tautology (NOT the gate) crossed review of PR #11 cwd=/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4
+   command: ['env', 'LEAN_PATH=/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/.lake/build/lib/lean', '/home/derekblair/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean', '-DElab.async=false', '.work/review4/tautology.lean']  env: LEAN_NUM_THREADS=1, PATH += ~/.elan/bin, PYTHONHASHSEED unset; nothing else changed
+   head: 7bef8554f8f3cf6428a93ff5bd72bbd32fd78884  tree: DIRTY
+   lane cgroup fh-lane-9c3dc3be9abd46b88f0dbe4a86757849.scope: memory.max 12884901888 memory.high 9663676416 swap.max max oom.group 1
+   kill rules (one lean process only): swap>=2048 MB while the throttle fires, or >=4096 MB; lane memory.current>=11776 MiB with lean anon>=6 GB; host SwapFree<2500 or MemAvailable<1500 MB with lean anon>=4 GB or swap>=256 MB; module wall>10800 s; run cap 43200 s
+   host at start: MemAvailable=22056 MB SwapFree=6184 MB SwapTotal=16383 MB
+  01:57:19 cg_cur=543MiB cg_swap=248MiB high_ev=8551 max_ev=0 oom=0 oom_kill=0 host_avail=22014 host_swapfree=6184 elapsed=5 | ? anon=0 swap=0 cpu=0 majflt=0 wall=2
+   summary: gate exit=0 end=2026-12-22T01:57:19-0800 elapsed_s=5 lean compiles=1 killed=0 peak_lane_mem=543 MiB lane memory.events: {'low': 0, 'high': 8551, 'max': 0, 'oom': 0, 'oom_kill': 0, 'oom_group_kill': 0, 'sock_throttled': 0} min_host_swapfree=6184 MB min_host_avail=22014 MB
+   largest compiles by peak RSS: ? 0 MB
+
+--- lean output
+'review4_governed_or_reported_any_list' depends on axioms: [propext, Quot.sound]
+'review4_tranche3_form_not_trivial' does not depend on any axioms
+
+--- exit status
+0
+
+======================================================================================================================
+G. The gate's main(), dry run: tools/verify.py imported unmodified, its run() helper replaced (NOT a gate result)
+======================================================================================================================
+
+--- gate_dryrun.py (as run in attempts 2 and 3; before attempt 2 only its docstring changed, to say where the output directory must be)
+#!/usr/bin/env python3
+"""Dry run of the release gate's own main() for the tranche-4 crossed review.  NOT a gate run.
+
+tools/verify.py is imported unmodified; only its `run` helper is replaced:
+  - `lean --version` and `pdfinfo` run for real;
+  - `lake env lean CanadianLaw/Audit.lean` returns an audit text assembled from real `#print axioms`
+    read-backs: this review's layer audit of the modules built from nothing in this lane (argv[2]) and,
+    for the theorems of the modules behind CanadianLaw.JoinedCorpus (byte-identical since 734fcbd), the
+    lines of the tranche-3 gate's own audit on bakkie (`git show 734fcbd:verification/axioms.log`);
+  - every other command (the generators, `lake clean`, `lake build`, tools/build_paper.sh) is a no-op:
+    the unmodified gate ran the generators at this head and they left the tree byte-identical.
+The gate's output directory is redirected to argv[1], a gitignored directory inside the worktree
+(verify.py hashes its generated files by their path relative to the worktree, its own output folder's
+theorems.json among them; a first attempt with argv[1] outside the worktree stopped there with a
+ValueError), so nothing under verification/ is written.  What this shows: the gate's checks after the
+build (complete audit, allowed axioms) and the values its reporting tail computes at this head.
+"""
+import importlib.util
+import json
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+
+ROOT = Path('/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4')
+SCRATCH = Path(sys.argv[1])
+HELD_LOG = Path(sys.argv[2])
+SCRATCH.mkdir(parents=True, exist_ok=True)
+sys.path.insert(0, str(ROOT / 'tools'))
+spec = importlib.util.spec_from_file_location('verify', ROOT / 'tools' / 'verify.py')
+verify = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(verify)
+shutil.copy(ROOT / 'verification' / 'theorems.json', SCRATCH / 'theorems.json')
+verify.OUT = SCRATCH
+
+theorems = json.loads((ROOT / 'verification' / 'theorems.json').read_text())
+cone = set(sys.argv[3].split(','))
+cone_names = {t['name'] for t in theorems if t['module'] in cone}
+bakkie = subprocess.run(['git', 'show', '734fcbd:verification/axioms.log'], cwd=ROOT, text=True,
+                        capture_output=True, check=True).stdout
+# one entry per theorem: its first line and the continuation lines of a long axiom list (" Classical.choice,")
+entries = re.split(r"\n(?=')", bakkie.strip('\n'))
+picked = [e for e in entries
+          if (m := re.match(r"'([^']+)' (?:does not depend|depends on axioms)", e)) and m.group(1) in cone_names]
+held = HELD_LOG.read_text()
+held_names = set(re.findall(r"'([^']+)' (?:does not depend|depends on axioms)", held))
+assert not (held_names & cone_names), 'a cone theorem was audited here?'
+assert len(picked) == len(cone_names), (len(picked), len(cone_names))
+print(f'audit text: {len(held_names)} names from this lane\'s layer audit + {len(picked)} entries for the '
+      f'{len(cone_names)} cone theorems from the bakkie gate\'s axioms.log at 734fcbd')
+audit_text = held + '\n' + '\n'.join(picked) + '\n'
+
+real_run = verify.run
+calls = []
+
+
+def stub(args, log=None):
+    calls.append(' '.join(args))
+    if args[:2] == ['lean', '--version'] or args[0] == 'pdfinfo':
+        return real_run(args, log)
+    if args[:4] == ['lake', 'env', 'lean', 'CanadianLaw/Audit.lean']:
+        (SCRATCH / log).write_text(audit_text)
+        return audit_text
+    if log:
+        (SCRATCH / log).write_text('')
+    return ''
+
+
+verify.run = stub
+verify.main()
+print(f'{len(calls)} commands; stubbed: {[c for c in calls if not c.startswith(("lean --version", "pdfinfo"))][-6:]}')
+
+--- attempt 1, post_build.sh step 4 (output directory in the session scratch, outside the worktree): output
+audit text: 11082 names from this lane's layer audit + 473 entries for the 473 cone theorems from the bakkie gate's axioms.log at 734fcbd
+Traceback (most recent call last):
+  File "/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/.work/review4/gate_dryrun.py", line 69, in <module>
+    verify.main()
+  File "/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/tools/verify.py", line 54, in main
+    before={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in generated}
+                ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: '/tmp/fh-canadian-law-lean-n44wbvzn/claude-1000/s/366940917876/scratchpad/dryrun/theorems.json' is not in the subpath of '/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4'
+
+--- attempt 1: exit status
+exit 1
+
+--- attempt 2, by hand (output directory .work/review4/dryrun, given as a relative path): command
+# rerun by hand, 2026-12-22T02:00:02-08:00, cwd /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4, after rm -rf .work/review4/dryrun
+PATH=$HOME/.elan/bin:$PATH python3 -I .work/review4/gate_dryrun.py .work/review4/dryrun verification/review4-12gib-held-axioms.log "$(cat .work/review4/cone-modules.txt)"
+
+--- attempt 2: output
+audit text: 11082 names from this lane's layer audit + 473 entries for the 473 cone theorems from the bakkie gate's axioms.log at 734fcbd
+Traceback (most recent call last):
+  File "/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/.work/review4/gate_dryrun.py", line 71, in <module>
+    verify.main()
+  File "/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4/tools/verify.py", line 54, in main
+    before={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in generated}
+                ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: '.work/review4/dryrun/theorems.json' is not in the subpath of '/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4'
+
+--- attempt 2: exit status
+exit 1
+
+--- attempt 3, by hand (the same directory, given as an absolute path): command
+# rerun by hand, 2026-12-22T02:00:11-08:00, cwd /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4, after rm -rf .work/review4/dryrun
+PATH=$HOME/.elan/bin:$PATH python3 -I .work/review4/gate_dryrun.py "$PWD/.work/review4/dryrun" verification/review4-12gib-held-axioms.log "$(cat .work/review4/cone-modules.txt)"
+
+--- attempt 3: output
+audit text: 11082 names from this lane's layer audit + 473 entries for the 473 cone theorems from the bakkie gate's axioms.log at 734fcbd
+Running clean lake build...
+{
+  "verified_utc": "2026-12-22T10:00:12.415558+00:00",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "clean_build_exit_code": 0,
+  "forbidden_proof_count": 0,
+  "named_theorems": 11555,
+  "axiom_audit": "PASS: all dependencies are permitted standard axioms",
+  "provision_instances": 889,
+  "section_instances": 293,
+  "unique_sections": 224,
+  "internal_occurrences": 358,
+  "resolved_reference_edges": 485,
+  "external_occurrences": 277,
+  "fault_catalogue_entries": 370,
+  "m2_inventory": {
+    "schedule_rows": 30,
+    "m1_schedule_documents": 1,
+    "additional_closed_documents": 29,
+    "pending_documents": 0,
+    "included_document_identities": 32,
+    "m2_nodes": 1744,
+    "joined_nodes": 2633
+  },
+  "m2_provision_instances": 1744,
+  "joined_provision_instances": 2633,
+  "joined_references": {
+    "m1_edges": 485,
+    "promoted_m1_occurrences": 192,
+    "new_occurrences": 616,
+    "new_edges": 1038,
+    "joined_occurrences": 1166,
+    "joined_edges": 1715,
+    "external_occurrences": 355,
+    "pending_document_mentions": 0,
+    "target_statuses": {
+      "inForce": 1622,
+      "spent": 37,
+      "repealed": 56
+    }
+  },
+  "completeness_theorem": "CanadianLaw.ScheduledCoverage.section52_ab_full_document_coverage",
+  "coverage_scope": "M1 plus 29 source-closed additions; 0 pending documents explicitly excluded",
+  "m3_tranche1": {
+    "nodes": {
+      "en": 708,
+      "fr": 681
+    },
+    "references": {
+      "occurrences": {
+        "en": 307,
+        "fr": 306
+      },
+      "internal": {
+        "en": 223,
+        "fr": 223
+      },
+      "forward": {
+        "en": 220,
+        "fr": 220
+      },
+      "external": {
+        "en": 64,
+        "fr": 63
+      },
+      "unresolved": {},
+      "repealed_targets": {
+        "en": 1,
+        "fr": 1
+      },
+      "forward_by_tranche": {
+        "en": {
+          "2": 77,
+          "3": 13,
+          "4": 62,
+          "5": 34,
+          "7": 6,
+          "8": 5,
+          "9": 2,
+          "10": 11,
+          "11": 10
+        },
+        "fr": {
+          "2": 77,
+          "3": 13,
+          "4": 62,
+          "5": 34,
+          "7": 6,
+          "8": 5,
+          "9": 2,
+          "10": 11,
+          "11": 10
+        }
+      },
+      "forward_by_kind": {
+        "en": {
+          "form": 5,
+          "paragraph": 19,
+          "part": 3,
+          "section": 173,
+          "subsection": 20
+        },
+        "fr": {
+          "form": 5,
+          "paragraph": 19,
+          "part": 3,
+          "section": 173,
+          "subsection": 20
+        }
+      }
+    },
+    "definition_graph": {
+      "index_sites": {
+        "en": 523,
+        "fr": 518
+      },
+      "unscoped_index_sites": {
+        "en": 2,
+        "fr": 3
+      },
+      "term_nodes": {
+        "en-tranche-1": 127,
+        "en-tranche-2": 20,
+        "en-tranche-5": 2,
+        "en-tranche-7": 1,
+        "en-tranche-8": 1,
+        "fr-tranche-1": 136,
+        "fr-tranche-2": 20,
+        "fr-tranche-5": 2,
+        "fr-tranche-7": 1,
+        "fr-tranche-8": 1
+      },
+      "uses": 831,
+      "modes": {
+        "external": 1,
+        "mention": 12,
+        "pointer": 4,
+        "scope": 814
+      },
+      "elsewhere": 637
+    },
+    "definition_findings": {
+      "defined_but_unused": 42,
+      "used_but_undefined": 72,
+      "ungoverned_uses": 16,
+      "conditional_uses": 5,
+      "unmatched_pointers": 0,
+      "ambiguous_uses": 3,
+      "self_uses": 36,
+      "double_act_wide": 3,
+      "incorporations": 8,
+      "bilingual_term_counts": 9
+    },
+    "fault_catalogue_entries": 34
+  },
+  "m3_tranches": {
+    "tranche2": {
+      "nodes": {
+        "en": 1640,
+        "fr": 1549
+      },
+      "joined_nodes": 4578,
+      "references": {
+        "occurrences": {
+          "en": 866,
+          "fr": 810
+        },
+        "internal": {
+          "en": 1050,
+          "fr": 988
+        },
+        "forward": {
+          "en": 308,
+          "fr": 308
+        },
+        "external": {
+          "en": 88,
+          "fr": 87
+        },
+        "unresolved": {
+          "fr": 1
+        },
+        "repealed_targets": {
+          "en": 21,
+          "fr": 21
+        },
+        "forward_by_tranche": {
+          "en": {
+            "4": 23,
+            "5": 32,
+            "6": 4,
+            "7": 11,
+            "9": 61,
+            "10": 5,
+            "11": 172
+          },
+          "fr": {
+            "4": 23,
+            "5": 32,
+            "6": 4,
+            "7": 11,
+            "9": 61,
+            "10": 5,
+            "11": 172
+          }
+        },
+        "forward_by_kind": {
+          "en": {
+            "definition": 1,
+            "paragraph": 1,
+            "part": 9,
+            "section": 271,
+            "subsection": 26
+          },
+          "fr": {
+            "definition": 1,
+            "paragraph": 1,
+            "part": 9,
+            "section": 271,
+            "subsection": 26
+          }
+        },
+        "internal_by_tranche": {
+          "en": {
+            "1": 11,
+            "2": 1039
+          },
+          "fr": {
+            "1": 11,
+            "2": 977
+          }
+        },
+        "promoted": {
+          "en": 77,
+          "fr": 77
+        }
+      },
+      "definition_graph": {
+        "term_nodes": {
+          "en-tranche-2": 62,
+          "en-tranche-4": 2,
+          "en-tranche-5": 5,
+          "fr-tranche-2": 58,
+          "fr-tranche-4": 2,
+          "fr-tranche-5": 5
+        },
+        "uses": 3206,
+        "modes": {
+          "external": 2,
+          "mention": 6,
+          "pointer": 3,
+          "scope": 3195
+        },
+        "elsewhere": 1298
+      },
+      "definition_findings": {
+        "defined_but_unused": 5,
+        "used_but_undefined": 56,
+        "ungoverned_uses": 356,
+        "conditional_uses": 43,
+        "unmatched_pointers": 0,
+        "ambiguous_uses": 13,
+        "self_uses": 29,
+        "double_act_wide": 0,
+        "incorporations": 10,
+        "bilingual_term_counts": 8
+      },
+      "fault_catalogue_entries": 125
+    },
+    "tranche3": {
+      "nodes": {
+        "en": 1138,
+        "fr": 1135
+      },
+      "joined_nodes": 6851,
+      "references": {
+        "occurrences": {
+          "en": 641,
+          "fr": 636
+        },
+        "internal": {
+          "en": 651,
+          "fr": 639
+        },
+        "forward": {
+          "en": 248,
+          "fr": 252
+        },
+        "external": {
+          "en": 64,
+          "fr": 64
+        },
+        "unresolved": {
+          "en": 4,
+          "fr": 4
+        },
+        "repealed_targets": {
+          "en": 3,
+          "fr": 3
+        },
+        "forward_by_tranche": {
+          "en": {
+            "4": 90,
+            "5": 78,
+            "6": 35,
+            "7": 7,
+            "9": 31,
+            "10": 7
+          },
+          "fr": {
+            "4": 94,
+            "5": 78,
+            "6": 35,
+            "7": 7,
+            "9": 31,
+            "10": 7
+          }
+        },
+        "forward_by_kind": {
+          "en": {
+            "part": 3,
+            "section": 204,
+            "subsection": 41
+          },
+          "fr": {
+            "part": 3,
+            "section": 208,
+            "subsection": 41
+          }
+        },
+        "internal_by_tranche": {
+          "en": {
+            "1": 2,
+            "2": 71,
+            "3": 578
+          },
+          "fr": {
+            "1": 2,
+            "2": 71,
+            "3": 566
+          }
+        },
+        "promoted": {
+          "en": 13,
+          "fr": 13
+        }
+      },
+      "definition_graph": {
+        "term_nodes": {
+          "en-tranche-3": 59,
+          "en-tranche-7": 1,
+          "fr-tranche-3": 59,
+          "fr-tranche-7": 1
+        },
+        "uses": 1933,
+        "modes": {
+          "mention": 3,
+          "pointer": 17,
+          "scope": 1913
+        },
+        "elsewhere": 468
+      },
+      "definition_findings": {
+        "defined_but_unused": 8,
+        "used_but_undefined": 56,
+        "ungoverned_uses": 507,
+        "conditional_uses": 12,
+        "unmatched_pointers": 0,
+        "ambiguous_uses": 3,
+        "self_uses": 40,
+        "double_act_wide": 0,
+        "incorporations": 2,
+        "bilingual_term_counts": 10
+      },
+      "fault_catalogue_entries": 76
+    },
+    "tranche4": {
+      "nodes": {
+        "en": 1618,
+        "fr": 1616
+      },
+      "joined_nodes": 10085,
+      "references": {
+        "occurrences": {
+          "en": 699,
+          "fr": 681
+        },
+        "internal": {
+          "en": 1129,
+          "fr": 1108
+        },
+        "forward": {
+          "en": 76,
+          "fr": 76
+        },
+        "external": {
+          "en": 1,
+          "fr": 1
+        },
+        "unresolved": {
+          "en": 1,
+          "fr": 1
+        },
+        "repealed_targets": {
+          "en": 5,
+          "fr": 5
+        },
+        "forward_by_tranche": {
+          "en": {
+            "5": 21,
+            "9": 44,
+            "10": 3,
+            "11": 8
+          },
+          "fr": {
+            "5": 21,
+            "9": 44,
+            "10": 3,
+            "11": 8
+          }
+        },
+        "forward_by_kind": {
+          "en": {
+            "form": 4,
+            "part": 3,
+            "section": 64,
+            "subsection": 5
+          },
+          "fr": {
+            "form": 4,
+            "part": 3,
+            "section": 64,
+            "subsection": 5
+          }
+        },
+        "internal_by_tranche": {
+          "en": {
+            "1": 1,
+            "2": 16,
+            "3": 100,
+            "4": 1012
+          },
+          "fr": {
+            "1": 1,
+            "2": 16,
+            "3": 100,
+            "4": 991
+          }
+        },
+        "promoted": {
+          "en": 175,
+          "fr": 179
+        }
+      },
+      "definition_graph": {
+        "term_nodes": {
+          "en-tranche-4": 62,
+          "en-tranche-5": 1,
+          "fr-tranche-4": 61,
+          "fr-tranche-5": 1
+        },
+        "uses": 3328,
+        "modes": {
+          "pointer": 12,
+          "scope": 3316
+        },
+        "elsewhere": 574
+      },
+      "definition_findings": {
+        "defined_but_unused": 2,
+        "used_but_undefined": 31,
+        "ungoverned_uses": 1142,
+        "conditional_uses": 0,
+        "unmatched_pointers": 3,
+        "ambiguous_uses": 17,
+        "self_uses": 6,
+        "double_act_wide": 0,
+        "incorporations": 7,
+        "bilingual_term_counts": 7
+      },
+      "fault_catalogue_entries": 73
+    }
+  },
+  "pdf_sha256": "2fea70a7c03ad426a5a956a50153ed673c9b55e6bec903613b06dd50f6add875",
+  "reproducibility": "PASS"
+}
+47 commands; stubbed: ['python3 tools/m3_report.py', 'python3 tools/pdf_inventory.py --html-inventory data/section-inventory.json', 'lake clean', 'lake build', 'lake env lean CanadianLaw/Audit.lean', 'bash tools/build_paper.sh']
+
+--- attempt 3: exit status
+exit 0
+
+======================================================================================================================
+H. The paper: the committed PDF against a scratch rebuild of the same sources
+======================================================================================================================
+
+--- paper_check.py output
+paper/preprint.pdf: 99331 bytes, 18 pages, CreationDate Sun Dec 20 11:30:14 2026 PST, sha256 2fea70a7c03ad426a5a956a50153ed673c9b55e6bec903613b06dd50f6add875
+rebuild: 99331 bytes, 18 pages, CreationDate Tue Dec 22 00:43:41 2026 PST, sha256 4adf155b5e2859912ad768dd8ec111cc583c8b62a6399dfe9b79d12ca94308c8
+pdftotext -layout: identical: True (882 lines)
+stream objects: 37 and 37, same numbers: True
+stream objects whose decompressed content differs: [12]
+  object 12: lengths 24063 and 24063; 7 bytes differ, b"dvipdfmx \\(0.1\\))/CreationDate(D:20261220193014-00'00'" -> b"dvipdfmx \\(0.1\\))/CreationDate(D:20261222084341-00'00'"
+bytes outside the streams identical, apart from the trailer /ID: True
+trailer /ID: e5e27abcb6ed4475a0bbfce63a408fef -> 39b405a867d745e2e5082b03230ab87d
+pdftoppm -r 110 of the committed PDF: 18 pages; identical to the page_png_sha256 recorded in verification/pdf-review.json: 18 of 18; differing: []
+
+--- paper_check.py
+#!/usr/bin/env python3
+r"""Compare the committed paper/preprint.pdf with a scratch rebuild of the same sources (crossed review of PR #11).
+
+The rebuild was made in a scratch directory, with the binary and flags tools/build_paper.sh selects (2026-12-22 00:43 PST):
+    cp paper/preprint.tex paper/m2b-statistics.tex paper/m3-statistics.tex <scratch>/   (the only \input files)
+    cd <scratch> && ~/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/tectonic --only-cached --keep-logs preprint.tex
+    -> exit 0 (Tectonic 0.17.0; no network: --only-cached)
+Usage: paper_check.py <rebuilt preprint.pdf>
+"""
+import hashlib
+import re
+import subprocess
+import sys
+import zlib
+
+COMMITTED = 'paper/preprint.pdf'
+REBUILT = sys.argv[1]
+
+
+def sh(*args):
+    return subprocess.run(args, capture_output=True, text=True).stdout
+
+
+def streams(buf):
+    out = {}
+    for m in re.finditer(rb'(\d+) 0 obj\s*<<(.*?)>>\s*stream\r?\n', buf, re.S):
+        d = m.group(2)
+        length = re.search(rb'/Length (\d+)', d)
+        if length:
+            raw = buf[m.end():m.end() + int(length.group(1))]
+            out[int(m.group(1))] = zlib.decompress(raw) if b'/FlateDecode' in d else raw
+    return out
+
+
+def mask(buf):
+    buf = re.sub(rb'(stream\r?\n).*?(endstream)', rb'\1\2', buf, flags=re.S)
+    return re.sub(rb'/ID\[<[0-9a-f]+><[0-9a-f]+>\]', b'/ID[]', buf)
+
+
+a, b = open(COMMITTED, 'rb').read(), open(REBUILT, 'rb').read()
+for name, buf in ((COMMITTED, a), ('rebuild', b)):
+    info = sh('pdfinfo', COMMITTED if buf is a else REBUILT)
+    pages = re.search(r'^Pages:\s+(\d+)', info, re.M).group(1)
+    created = re.search(r'^CreationDate:\s+(.*)$', info, re.M).group(1)
+    print(f'{name}: {len(buf)} bytes, {pages} pages, CreationDate {created}, sha256 {hashlib.sha256(buf).hexdigest()}')
+ta, tb = sh('pdftotext', '-layout', COMMITTED, '-'), sh('pdftotext', '-layout', REBUILT, '-')
+print(f'pdftotext -layout: identical: {ta == tb} ({ta.count(chr(10))} lines)')
+sa, sb = streams(a), streams(b)
+print(f'stream objects: {len(sa)} and {len(sb)}, same numbers: {sorted(sa) == sorted(sb)}')
+differing = [k for k in sa if sa[k] != sb.get(k)]
+print(f'stream objects whose decompressed content differs: {differing}')
+for k in differing:
+    x, y = sa[k], sb[k]
+    pos = [i for i in range(min(len(x), len(y))) if x[i] != y[i]]
+    print(f'  object {k}: lengths {len(x)} and {len(y)}; {len(pos)} bytes differ, '
+          f'{x[pos[0] - 40:pos[-1] + 8]!r} -> {y[pos[0] - 40:pos[-1] + 8]!r}')
+print(f'bytes outside the streams identical, apart from the trailer /ID: {mask(a) == mask(b)}')
+ids = [re.search(rb'/ID\[<([0-9a-f]+)>', buf).group(1).decode() for buf in (a, b)]
+print(f'trailer /ID: {ids[0]} -> {ids[1]}')
+
+# The page renders the author inspected (verification/pdf-review.json): render the committed PDF the same way.
+import json, pathlib, tempfile
+recorded = json.loads(open('verification/pdf-review.json').read())['page_png_sha256']
+with tempfile.TemporaryDirectory() as tmp:
+    subprocess.run(['pdftoppm', '-r', str(json.loads(open('verification/pdf-review.json').read())['render_dpi']), '-png',
+                    COMMITTED, f'{tmp}/p'], check=True)
+    renders = {str(int(re.search(r'-(\d+)\.png$', p.name).group(1))): hashlib.sha256(p.read_bytes()).hexdigest()
+               for p in pathlib.Path(tmp).glob('p-*.png')}
+same = [k for k in renders if renders[k] == recorded.get(k)]
+print(f'pdftoppm -r 110 of the committed PDF: {len(renders)} pages; identical to the page_png_sha256 recorded in '
+      f'verification/pdf-review.json: {len(same)} of {len(recorded)}; differing: {[k for k in renders if k not in same]}')
+
+======================================================================================================================
+I. Helper scripts (in .work/review4/, not in the branch)
+======================================================================================================================
+
+--- driver.py
+#!/usr/bin/env python3
+"""Bounded, monitored run of the UNMODIFIED release gate, for the tranche-4 crossed review.
+
+Runs `python3 tools/verify.py` in the worktree, its own session, environment unchanged except
+LEAN_NUM_THREADS=1 (one Lean thread; Lake 5.0.0 has no jobs option and runs one compile at a time
+with it).  Samples every SAMPLE_S seconds and logs one line per sample.
+
+It never touches Lake or the gate.  It kills (SIGKILL) only a single `lean` process, and only when
+that compile endangers the lane or the host:
+  swap  : the process has >= SWAP_CAP_MB swapped out while the lane's memory.high throttle is firing,
+          or >= SWAP_HARD_MB swapped out in any case (the 9 GiB throttle pages its working set out)
+  lane  : the lane's memory.current >= LANE_CAP_MB while the process holds >= 6 GB anonymous memory
+          (memory.max is 12 GiB and the lane's memory.oom.group=1 would kill the whole lane)
+  host  : host SwapFree < HOST_SWAP_FLOOR_MB or MemAvailable < HOST_AVAIL_FLOOR_MB while the process
+          holds >= 4 GB anonymous memory or >= 256 MB of swap
+  time  : one module compiling for more than MODULE_MAX_S seconds
+Lake 5.0.0 (no --fail-fast) then keeps scheduling every job that does not depend on the killed
+module, so one gate run builds from nothing everything the lane can hold; the gate itself then exits
+non-zero, as it must.
+A whole-run cap (RUN_MAX_S) kills the gate's session as a last resort.
+"""
+import os, re, signal, subprocess, sys, threading, time
+
+ROOT = '/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4'
+OUTDIR = os.path.join(ROOT, '.work', 'review4')
+LABEL = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] != '--' else 'gate'
+CMD = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else ['python3', 'tools/verify.py']
+LOG = os.path.join(OUTDIR, 'driver.log' if LABEL == 'gate' else f'{LABEL}-driver.log')
+STDOUT_LOG = os.path.join(OUTDIR, 'gate-stdout.log' if LABEL == 'gate' else f'{LABEL}-stdout.log')
+SAMPLE_S = 5
+SWAP_CAP_MB = 2048
+SWAP_HARD_MB = 4096
+LANE_CAP_MB = 11776          # memory.max is 12288 MiB
+HOST_SWAP_FLOOR_MB = 2500
+HOST_AVAIL_FLOOR_MB = 1500
+MODULE_MAX_S = 3 * 3600
+RUN_MAX_S = 12 * 3600
+
+CG = '/sys/fs/cgroup' + open('/proc/self/cgroup').read().strip().split('::', 1)[1]
+
+
+def now():
+    return time.strftime('%Y-%m-%dT%H:%M:%S%z')
+
+
+def log(line):
+    with open(LOG, 'a') as f:
+        f.write(line + '\n')
+
+
+def read(path, default=''):
+    try:
+        with open(path) as f:
+            return f.read()
+    except OSError:
+        return default
+
+
+def cg_int(name):
+    v = read(os.path.join(CG, name)).strip()
+    return int(v) if v.isdigit() else -1
+
+
+def cg_events():
+    out = {}
+    for line in read(os.path.join(CG, 'memory.events')).splitlines():
+        k, v = line.split()
+        out[k] = int(v)
+    return out
+
+
+def meminfo():
+    out = {}
+    for line in read('/proc/meminfo').splitlines():
+        k, v = line.split(':', 1)
+        out[k] = int(v.split()[0]) // 1024   # MB (MiB)
+    return out
+
+
+def status(pid):
+    out = {}
+    for line in read(f'/proc/{pid}/status').splitlines():
+        if ':' in line:
+            k, v = line.split(':', 1)
+            if v.strip().endswith('kB'):
+                out[k] = int(v.split()[0]) // 1024
+    return out
+
+
+def stat_cpu(pid):
+    s = read(f'/proc/{pid}/stat')
+    if not s:
+        return 0.0, 0
+    fields = s[s.rfind(')') + 2:].split()
+    # fields[0] is state (field 3); majflt is field 12, utime 14, stime 15
+    majflt = int(fields[9])
+    tck = os.sysconf('SC_CLK_TCK')
+    return (int(fields[11]) + int(fields[12])) / tck, majflt
+
+
+def lean_procs(sid):
+    procs = {}
+    for d in os.listdir('/proc'):
+        if not d.isdigit():
+            continue
+        pid = int(d)
+        if read(f'/proc/{pid}/comm').strip() != 'lean':
+            continue
+        try:
+            if os.getsid(pid) != sid:
+                continue
+        except OSError:
+            continue
+        args = read(f'/proc/{pid}/cmdline').split('\0')
+        module = next((a for a in args if a.endswith('.lean')), '?')
+        if module.startswith(ROOT + '/'):
+            module = module[len(ROOT) + 1:]
+        procs[pid] = module
+    return procs
+
+
+def main():
+    os.makedirs(OUTDIR, exist_ok=True)
+    env = dict(os.environ)
+    env['PATH'] = os.path.expanduser('~/.elan/bin') + ':' + env.get('PATH', '')
+    env['LEAN_NUM_THREADS'] = '1'
+    env.pop('PYTHONHASHSEED', None)
+    cmd = CMD
+    m0 = meminfo()
+    log(f'== start {now()} label={LABEL}' + (' (release gate, unmodified)' if cmd == ['python3', 'tools/verify.py'] else ' (NOT the gate)') + f' crossed review of PR #11 cwd={ROOT}')
+    log(f'   command: {cmd}  env: LEAN_NUM_THREADS=1, PATH += ~/.elan/bin, PYTHONHASHSEED unset; nothing else changed')
+    log(f'   head: {subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True).stdout.strip()}'
+        f'  tree: {"clean" if not subprocess.run(["git", "status", "--porcelain"], cwd=ROOT, text=True, capture_output=True).stdout.strip() else "DIRTY"}')
+    log(f'   lane cgroup {os.path.basename(CG)}: memory.max {read(os.path.join(CG, "memory.max")).strip()} '
+        f'memory.high {read(os.path.join(CG, "memory.high")).strip()} swap.max {read(os.path.join(CG, "memory.swap.max")).strip()} '
+        f'oom.group {read(os.path.join(CG, "memory.oom.group")).strip()}')
+    log(f'   kill rules (one lean process only): swap>={SWAP_CAP_MB} MB while the throttle fires, or >={SWAP_HARD_MB} MB; '
+        f'lane memory.current>={LANE_CAP_MB} MiB with lean anon>=6 GB; host SwapFree<{HOST_SWAP_FLOOR_MB} or '
+        f'MemAvailable<{HOST_AVAIL_FLOOR_MB} MB with lean anon>=4 GB or swap>=256 MB; module wall>{MODULE_MAX_S} s; run cap {RUN_MAX_S} s')
+    log(f'   host at start: MemAvailable={m0.get("MemAvailable")} MB SwapFree={m0.get("SwapFree")} MB SwapTotal={m0.get("SwapTotal")} MB')
+
+    out = open(STDOUT_LOG, 'w')
+    gate = subprocess.Popen(cmd, cwd=ROOT, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                            text=True, start_new_session=True)
+    sid = gate.pid
+    last_line = ['']
+
+    def pump():
+        for line in gate.stdout:
+            out.write(line); out.flush()
+            if line.strip():
+                last_line[0] = line.rstrip()[:160]
+                if 'Built' in line or 'error' in line.lower() or 'Build completed' in line or line.startswith(('✖', '- [', 'summary')):
+                    log(f'  {time.strftime("%H:%M:%S")} gate| {line.rstrip()[:300]}')
+    t = threading.Thread(target=pump, daemon=True)
+    t.start()
+
+    start = time.time()
+    tracked = {}      # pid -> dict
+    finished = []
+    kills = []
+    high_hist = []    # (time, high events)
+    peak_cg = 0
+    min_swapfree = m0.get('SwapFree', 0)
+    min_avail = m0.get('MemAvailable', 0)
+    while gate.poll() is None:
+        time.sleep(SAMPLE_S)
+        tnow = time.time()
+        ev = cg_events()
+        high_hist.append((tnow, ev.get('high', 0)))
+        high_hist = [(a, b) for a, b in high_hist if tnow - a <= 30]
+        throttling = len(high_hist) > 1 and high_hist[-1][1] > high_hist[0][1]
+        cur = cg_int('memory.current') // (1 << 20)
+        cswap = cg_int('memory.swap.current') // (1 << 20)
+        peak_cg = max(peak_cg, cur)
+        mi = meminfo()
+        min_swapfree = min(min_swapfree, mi.get('SwapFree', 0))
+        min_avail = min(min_avail, mi.get('MemAvailable', 0))
+        procs = lean_procs(sid)
+        for pid, module in procs.items():
+            st = status(pid)
+            cpu, majflt = stat_cpu(pid)
+            rec = tracked.setdefault(pid, dict(module=module, start=tnow - SAMPLE_S / 2, peak_rss=0, peak_anon=0,
+                                               peak_swap=0, cpu=0.0, majflt=0))
+            rec['peak_rss'] = max(rec['peak_rss'], st.get('VmHWM', 0), st.get('VmRSS', 0))
+            rec['peak_anon'] = max(rec['peak_anon'], st.get('RssAnon', 0))
+            rec['peak_swap'] = max(rec['peak_swap'], st.get('VmSwap', 0))
+            rec['cpu'], rec['majflt'], rec['last'] = cpu, majflt, st
+        for pid in [p for p in tracked if p not in procs]:
+            rec = tracked.pop(pid)
+            wall = tnow - rec['start']
+            finished.append((rec['module'], wall, rec))
+            log(f'  {time.strftime("%H:%M:%S")} done| {rec["module"]}: wall~{wall:.0f} s cpu {rec["cpu"]:.0f} s '
+                f'peak_rss {rec["peak_rss"]} MB peak_anon {rec["peak_anon"]} MB peak_swap {rec["peak_swap"]} MB majflt {rec["majflt"]}'
+                + (f' KILLED({rec["killed"]})' if rec.get('killed') else ''))
+        parts = []
+        for pid, rec in tracked.items():
+            st = rec.get('last', {})
+            anon, swap = st.get('RssAnon', 0), st.get('VmSwap', 0)
+            wall = tnow - rec['start']
+            parts.append(f'{rec["module"].replace("CanadianLaw/", "")} anon={anon} swap={swap} cpu={rec["cpu"]:.0f} '
+                         f'majflt={rec["majflt"]} wall={wall:.0f}')
+            reason = None
+            if swap >= SWAP_HARD_MB:
+                reason = f'swap {swap} MB >= {SWAP_HARD_MB} MB'
+            elif swap >= SWAP_CAP_MB and throttling:
+                reason = f'swap {swap} MB >= {SWAP_CAP_MB} MB while the lane memory.high throttle fires (high events {ev.get("high")})'
+            elif cur >= LANE_CAP_MB and anon >= 6000:
+                reason = f'lane memory.current {cur} MiB >= {LANE_CAP_MB} MiB with anon {anon} MB'
+            elif (mi.get('SwapFree', 1 << 30) < HOST_SWAP_FLOOR_MB or mi.get('MemAvailable', 1 << 30) < HOST_AVAIL_FLOOR_MB) \
+                    and (anon >= 4000 or swap >= 256):
+                reason = f'host SwapFree {mi.get("SwapFree")} MB / MemAvailable {mi.get("MemAvailable")} MB below floor with anon {anon} swap {swap}'
+            elif wall > MODULE_MAX_S:
+                reason = f'module wall {wall:.0f} s > {MODULE_MAX_S} s'
+            if reason and not rec.get('killed'):
+                try:
+                    os.kill(pid, signal.SIGKILL)
+                    rec['killed'] = reason
+                    kills.append((rec['module'], reason, anon, swap, rec['cpu'], wall))
+                    log(f'  {time.strftime("%H:%M:%S")} KILL| pid {pid} {rec["module"]}: {reason}; anon {anon} MB swap {swap} MB '
+                        f'cpu {rec["cpu"]:.0f} s wall {wall:.0f} s majflt {rec["majflt"]}')
+                except ProcessLookupError:
+                    pass
+        log(f'  {time.strftime("%H:%M:%S")} cg_cur={cur}MiB cg_swap={cswap}MiB high_ev={ev.get("high")} max_ev={ev.get("max")} '
+            f'oom={ev.get("oom")} oom_kill={ev.get("oom_kill")} host_avail={mi.get("MemAvailable")} host_swapfree={mi.get("SwapFree")} '
+            f'elapsed={tnow - start:.0f} | ' + ('; '.join(parts) if parts else f'(no lean) {last_line[0][:100]}'))
+        if tnow - start > RUN_MAX_S:
+            log(f'  {time.strftime("%H:%M:%S")} RUN CAP: killing the gate session')
+            os.killpg(sid, signal.SIGKILL)
+    t.join(timeout=30)
+    out.close()
+    code = gate.returncode
+    ev = cg_events()
+    tnow = time.time()
+    for pid, rec in tracked.items():
+        finished.append((rec['module'], tnow - rec['start'], rec))
+    log(f'   summary: gate exit={code} end={now()} elapsed_s={tnow - start:.0f} lean compiles={len(finished)} '
+        f'killed={len(kills)} peak_lane_mem={peak_cg} MiB lane memory.events: {ev} min_host_swapfree={min_swapfree} MB '
+        f'min_host_avail={min_avail} MB')
+    for module, reason, anon, swap, cpu, wall in kills:
+        log(f'   killed: {module}: {reason} (anon {anon} MB, swap {swap} MB, cpu {cpu:.0f} s, wall {wall:.0f} s)')
+    top = sorted(finished, key=lambda x: -x[2]['peak_rss'])[:8]
+    log('   largest compiles by peak RSS: ' + '; '.join(f'{m.replace("CanadianLaw/", "")} {r["peak_rss"]} MB' for m, w, r in top))
+    with open(os.path.join(OUTDIR, f'{LABEL}-exit.txt'), 'w') as f:
+        f.write(f'{code}\n')
+    sys.exit(0)
+
+
+if __name__ == '__main__':
+    main()
+
+--- sbuild.py
+#!/usr/bin/env python3
+"""Supplementary from-nothing build for the tranche-4 crossed review.  NOT the release gate.
+
+Compiles, in import order and one module at a time, every module of the library's default target
+that lies outside the dependency cone of CanadianLaw.JoinedCorpus (which no 12 GiB lane on this
+host can hold), with the toolchain's own `lean`, the full kernel check, LEAN_NUM_THREADS=1, and one
+option the gate does not pass: -DElab.async=false (synchronous elaboration).  Lean 4.35's default
+asynchronous elaboration spawns more than 170 threads compiling CanadianLaw.CriminalCode.Uniqueness,
+which exceeds what this lane's pids.max (256 tasks, shared with the agent harness) leaves; with
+synchronous elaboration the same module peaks at 9 threads.  The option changes when proofs are
+elaborated, not what the kernel checks: every declaration is still added to the environment
+through the kernel.
+
+Outputs go where Lake puts them (.lake/build/lib/lean/<Module>.olean and .ilean), so
+`lake env lean` (tools/layer_audit.py) imports exactly these.  A failed module's dependents are
+skipped; the run exits 1 if anything failed or was skipped.
+"""
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import time
+
+ROOT = Path('/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4')
+LEAN = Path.home() / '.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean'
+LIB = ROOT / '.lake/build/lib/lean'
+EXCLUDE_CONE_OF = 'CanadianLaw.JoinedCorpus'
+EXTRA = ['-DElab.async=false']
+
+
+def modules():
+    mods = {}
+    for p in [ROOT / 'CanadianLaw.lean'] + sorted((ROOT / 'CanadianLaw').rglob('*.lean')):
+        name = '.'.join(p.relative_to(ROOT).with_suffix('').parts)
+        mods[name] = [i for i in re.findall(r'^import\s+(\S+)', p.read_text(), re.M)]
+    return mods
+
+
+def main():
+    mods = modules()
+    for m, imps in mods.items():
+        for i in imps:
+            if i not in mods and i.split('.')[0] not in ('Init', 'Std', 'Lean'):
+                raise SystemExit(f'{m} imports {i}, which is neither a module of the library nor of the toolchain')
+        mods[m] = [i for i in imps if i in mods]   # toolchain modules come prebuilt with the toolchain
+
+    def closure(m, seen=None):
+        seen = set() if seen is None else seen
+        if m not in seen:
+            seen.add(m)
+            for i in mods[m]:
+                closure(i, seen)
+        return seen
+    cone = {m for m in mods if EXCLUDE_CONE_OF in closure(m)}
+    order, done = [], set()
+
+    def visit(m):
+        if m in done:
+            return
+        done.add(m)
+        for i in mods[m]:
+            visit(i)
+        order.append(m)
+    for m in sorted(mods):
+        visit(m)
+    targets = [m for m in order if m not in cone]
+    print(f'{len(mods)} modules; {len(cone)} in the cone of {EXCLUDE_CONE_OF} (not built here); '
+          f'{len(targets)} to build from nothing; lean {LEAN}; extra options {EXTRA}', flush=True)
+    env = dict(os.environ)
+    env['LEAN_PATH'] = str(LIB)
+    env['LEAN_NUM_THREADS'] = '1'
+    failed, skipped, built = [], [], []
+    t_all = time.time()
+    for n, m in enumerate(targets, 1):
+        bad = [i for i in mods[m] if i in failed or i in skipped]
+        if bad:
+            skipped.append(m)
+            print(f'- [{n}/{len(targets)}] Skipped {m}: depends on {", ".join(bad)}', flush=True)
+            continue
+        rel = Path(*m.split('.'))
+        src = ROOT / rel.with_suffix('.lean')
+        olean = LIB / rel.with_suffix('.olean')
+        ilean = LIB / rel.with_suffix('.ilean')
+        olean.parent.mkdir(parents=True, exist_ok=True)
+        t0 = time.time()
+        run = subprocess.run([str(LEAN), *EXTRA, str(src), '-o', str(olean), '-i', str(ilean)], cwd=ROOT, env=env,
+                             text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+        dt = time.time() - t0
+        if run.returncode:
+            failed.append(m)
+            print(f'✖ [{n}/{len(targets)}] {m} ({dt:.1f}s): lean exited {run.returncode}\n{run.stdout[-4000:]}', flush=True)
+        else:
+            built.append(m)
+            warn = run.stdout.count('warning:')
+            print(f'✔ [{n}/{len(targets)}] Built {m} ({dt:.1f}s)' + (f' [{warn} warnings]' if warn else ''), flush=True)
+            if run.stdout.strip():
+                print('\n'.join('    ' + line for line in run.stdout.strip().splitlines()[:40]), flush=True)
+    print(f'summary: built {len(built)}, failed {len(failed)} {failed}, skipped {len(skipped)}; '
+          f'{time.time() - t_all:.0f} s', flush=True)
+    sys.exit(1 if failed or skipped else 0)
+
+
+if __name__ == '__main__':
+    main()
+
+--- olean_check.py
+#!/usr/bin/env python3
+"""After the supplementary build: every module it built has a fresh .olean (written after the build began), and no
+module of the JoinedCorpus cone has one (so nothing audited here can import a product of the stopped gate run)."""
+import os, re, sys
+from pathlib import Path
+ROOT = Path('/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4')
+LIB = ROOT / '.lake/build/lib/lean'
+log = (ROOT / '.work/review4/sbuild-driver.log').read_text()
+start = re.search(r'== start (\S+)', log).group(1)
+import datetime
+t0 = datetime.datetime.strptime(start, '%Y-%m-%dT%H:%M:%S%z').timestamp()
+built = re.findall(r'✔ \[\d+/\d+\] Built (\S+)', (ROOT / '.work/review4/sbuild-stdout.log').read_text())
+cone = (ROOT / '.work/review4/cone-modules.txt').read_text().strip().split(',')
+stale = [m for m in built if (LIB / (m.replace('.', '/') + '.olean')).stat().st_mtime < t0]
+cone_oleans = [m for m in cone if (LIB / (m.replace('.', '/') + '.olean')).exists()]
+all_oleans = sorted(str(p.relative_to(LIB)) for p in LIB.rglob('*.olean'))
+print(f'supplementary build began {start}; modules it built: {len(built)}')
+print(f'built modules whose .olean predates the build: {stale or "none"}')
+print(f'modules of the JoinedCorpus cone ({len(cone)}) with an .olean: {cone_oleans or "none"}')
+print(f'.olean files under .lake/build/lib/lean: {len(all_oleans)}; not written by this build: '
+      f'{[p for p in all_oleans if (LIB / p).stat().st_mtime < t0] or "none"}')
+
+--- post_build.sh (sections D-G after the build)
+#!/usr/bin/env bash
+# Crossed review of PR #11: the steps after the supplementary build, run one after another (not the gate).
+set -u
+cd /home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4 || exit 2
+R=.work/review4
+S=/tmp/fh-canadian-law-lean-n44wbvzn/claude-1000/s/366940917876/scratchpad
+LEANBIN=$HOME/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean
+echo "== $(date -Iseconds) 1. olean freshness"
+python3 -I $R/olean_check.py > $R/olean-check.log 2>&1; echo "exit $?"; cat $R/olean-check.log
+echo "== $(date -Iseconds) 2. layer audit (tools/layer_audit.py, unmodified) of every built module with named theorems"
+python3 -I $R/driver.py layeraudit -- python3 tools/layer_audit.py "$(cat $R/held-modules.txt)" review4-12gib-held
+echo "driver exit $?"; cat $R/layeraudit-exit.txt; tail -60 $R/layeraudit-stdout.log
+echo "== $(date -Iseconds) 3. F2: the tranche-4 statement holds of any list"
+python3 -I $R/driver.py tautology -- env LEAN_PATH=$PWD/.lake/build/lib/lean "$LEANBIN" -DElab.async=false $R/tautology.lean
+echo "driver exit $?"; cat $R/tautology-exit.txt; cat $R/tautology-stdout.log
+echo "== $(date -Iseconds) 4. the gate's main(), dry run"
+rm -rf "$S/dryrun"
+PATH=$HOME/.elan/bin:$PATH python3 -I $R/gate_dryrun.py "$S/dryrun" verification/review4-12gib-held-axioms.log "$(cat $R/cone-modules.txt)" > $R/dryrun-stdout.log 2>&1
+echo "exit $?" | tee $R/dryrun-exit.txt; tail -c 3000 $R/dryrun-stdout.log
+echo "== $(date -Iseconds) done"
+
+======================================================================================================================
+J. The earlier reviewer lane e0dbf0b6 (GLM), 2026-12-20 21:30-21:37 PST, in this worktree: its own records, verbatim (cited in the review as one measurement; its driver is not this review's)
+======================================================================================================================
+
+--- .work/gate-launch.txt
+gate launched 2026-12-20T21:30:42-0800 head=7bef8554f8f3cf6428a93ff5bd72bbd32fd78884 driver pid=1500886 bounds: rbuild cap_mb=11500 swap_mb=6000 swap_in_mb=60000 host_swap_free_mb=200 max_s=21600; LEAN_NUM_THREADS=1 (no jobs option in Lake 5.0.0); lane memory.max=12GiB memory.high=9GiB swap.max=max (left as the lane was given); host at launch: MemAvailable=20929 MB SwapFree=7061 MB; stdout=.work/gate-run.log driver=.work/rbuild-driver.log; command: python3 tools/verify.py (unmodified, PYTHONHASHSEED unset)
+
+--- .work/gate-run.log (the gate's stdout)
+Running clean lake build...
+✔ [2/100] Built CanadianLaw.Provision (548ms)
+✔ [3/100] Built CanadianLaw.Semantics (1.2s)
+✔ [4/100] Built CanadianLaw.UniquenessSupport (295ms)
+✔ [5/100] Built CanadianLaw.ScheduledData (3.8s)
+✔ [6/100] Built CanadianLaw.CriminalCode.Tranche4.Data (10s)
+✔ [7/100] Built CanadianLaw.CriminalCode.Tranche3.Data (7.2s)
+✔ [8/100] Built CanadianLaw.CriminalCode.Tranche2.Data (10s)
+✔ [9/100] Built CanadianLaw.CriminalCode.Data (2.9s)
+✔ [10/100] Built CanadianLaw.Reference (558ms)
+✔ [11/100] Built CanadianLaw.CanadaAct1982 (254ms)
+✔ [12/100] Built CanadianLaw.Constitution1982 (1.0s)
+✔ [13/100] Built CanadianLaw.Constitution1867 (994ms)
+✔ [14/100] Built CanadianLaw.CriminalCode.Corpus (25s)
+✔ [15/100] Built CanadianLaw.CriminalCode.Support (584ms)
+✔ [16/100] Built CanadianLaw.Corpus (2.4s)
+✔ [17/100] Built CanadianLaw.CriminalCode.Uniqueness (14s)
+✔ [18/100] Built CanadianLaw.CriminalCode.Parents (10s)
+✔ [19/100] Built CanadianLaw.CriminalCode.DefinitionGraph (544ms)
+✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+✔ [21/100] Built CanadianLaw.CriminalCode.Bilingual (77s)
+✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+
+--- .work/rbuild-driver.log (its driver; samples every 5 s)
+== start 2026-12-20T21:30:39-0800 label=release gate: python3 tools/verify.py (unmodified) cwd=/home/derekblair/projects/canadian-law-lean/worktrees/criminal-code-review4
+   command: ['python3', 'tools/verify.py']
+   lane cgroup fh-lane-1d5ce2896be84a55bf24c7f3e823c51f.scope: memory.max 12884901888 memory.high 9663676416 swap.max max
+   bounds: cap_mb=11500 swap_mb=6000 swap_in_mb=60000 host_swap_free_mb=200 max_s=21600 file_mb=2048; LEAN_NUM_THREADS=1 (lean threads and Lake 5.0.0 jobs; it has no jobs option); full kernel check; no skip list; no sysroot; stall = under 2 % of a core for 600 s after 300 s
+   host at start: MemAvailable=20963 MB SwapFree=7061 MB
+   PYTHONHASHSEED in the command's environment: <unset: random per process>
+  21:30:44 anon_mb=207 swap_mb=0 cpu_s=5 cpu_share=0.94 majflt=5 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=0 host_avail_mb=20960 host_swap_free_mb=7062 elapsed_s=5 | Build completed successfully (90 jobs).
+  21:30:49 anon_mb=301 swap_mb=0 cpu_s=10 cpu_share=0.99 majflt=6 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=0 host_avail_mb=20898 host_swap_free_mb=7062 elapsed_s=10 | Build completed successfully (90 jobs).
+  21:30:54 anon_mb=373 swap_mb=0 cpu_s=15 cpu_share=1.01 majflt=6 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=0 host_avail_mb=20822 host_swap_free_mb=7062 elapsed_s=15 | Build completed successfully (90 jobs).
+  21:30:59 anon_mb=244 swap_mb=0 cpu_s=21 cpu_share=1.02 majflt=6 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=0 host_avail_mb=21051 host_swap_free_mb=7062 elapsed_s=20 | Build completed successfully (90 jobs).
+  21:31:04 anon_mb=241 swap_mb=0 cpu_s=26 cpu_share=1.02 majflt=6 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=0 host_avail_mb=20901 host_swap_free_mb=7062 elapsed_s=25 | Build completed successfully (90 jobs).
+  21:31:09 anon_mb=242 swap_mb=0 cpu_s=31 cpu_share=1.02 majflt=6 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=0 host_avail_mb=20914 host_swap_free_mb=7062 elapsed_s=30 | Build completed successfully (90 jobs).
+  21:31:14 anon_mb=246 swap_mb=0 cpu_s=36 cpu_share=1.03 majflt=72 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=0 host_avail_mb=20890 host_swap_free_mb=7062 elapsed_s=35 | Build completed successfully (90 jobs).
+  21:31:19 anon_mb=247 swap_mb=0 cpu_s=42 cpu_share=1.03 majflt=72 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=0 host_avail_mb=20882 host_swap_free_mb=7062 elapsed_s=40 | Build completed successfully (90 jobs).
+  21:31:24 anon_mb=245 swap_mb=0 cpu_s=47 cpu_share=1.03 majflt=72 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=0 host_avail_mb=21017 host_swap_free_mb=7062 elapsed_s=45 | Build completed successfully (90 jobs).
+  21:31:29 anon_mb=250 swap_mb=0 cpu_s=52 cpu_share=1.03 majflt=72 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=0 host_avail_mb=21144 host_swap_free_mb=7062 elapsed_s=50 | Build completed successfully (90 jobs).
+  21:31:34 anon_mb=247 swap_mb=0 cpu_s=57 cpu_share=1.03 majflt=72 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=0 host_avail_mb=21034 host_swap_free_mb=7062 elapsed_s=55 | Build completed successfully (90 jobs).
+  21:31:39 anon_mb=335 swap_mb=0 cpu_s=63 cpu_share=1.04 majflt=191 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20968 host_swap_free_mb=7062 elapsed_s=61 | ✔ [2/100] Built CanadianLaw.Provision (548ms)
+  21:31:44 anon_mb=268 swap_mb=0 cpu_s=72 cpu_share=1.09 majflt=216 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20972 host_swap_free_mb=7062 elapsed_s=66 | ✔ [5/100] Built CanadianLaw.ScheduledData (3.8s)
+  21:31:49 anon_mb=753 swap_mb=0 cpu_s=77 cpu_share=1.10 majflt=216 psi_some=0 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20948 host_swap_free_mb=7062 elapsed_s=71 | ✔ [5/100] Built CanadianLaw.ScheduledData (3.8s)
+  21:31:54 anon_mb=304 swap_mb=0 cpu_s=83 cpu_share=1.09 majflt=216 psi_some=1 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=21305 host_swap_free_mb=7062 elapsed_s=76 | ✔ [6/100] Built CanadianLaw.CriminalCode.Tranche4.Data (10s)
+  21:31:59 anon_mb=807 swap_mb=0 cpu_s=88 cpu_share=1.09 majflt=216 psi_some=1 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20826 host_swap_free_mb=7062 elapsed_s=81 | ✔ [6/100] Built CanadianLaw.CriminalCode.Tranche4.Data (10s)
+  21:32:04 anon_mb=624 swap_mb=0 cpu_s=94 cpu_share=1.09 majflt=218 psi_some=1 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20917 host_swap_free_mb=7062 elapsed_s=86 | ✔ [7/100] Built CanadianLaw.CriminalCode.Tranche3.Data (7.2s)
+  21:32:09 anon_mb=1046 swap_mb=0 cpu_s=99 cpu_share=1.09 majflt=218 psi_some=1 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20628 host_swap_free_mb=7062 elapsed_s=91 | ✔ [7/100] Built CanadianLaw.CriminalCode.Tranche3.Data (7.2s)
+  21:32:14 anon_mb=682 swap_mb=0 cpu_s=107 cpu_share=1.11 majflt=218 psi_some=2 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20812 host_swap_free_mb=7062 elapsed_s=96 | ✔ [8/100] Built CanadianLaw.CriminalCode.Tranche2.Data (10s)
+  21:32:20 anon_mb=945 swap_mb=0 cpu_s=113 cpu_share=1.12 majflt=240 psi_some=1 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20775 host_swap_free_mb=7062 elapsed_s=101 | ✔ [13/100] Built CanadianLaw.Constitution1867 (994ms)
+  21:32:25 anon_mb=1938 swap_mb=0 cpu_s=119 cpu_share=1.12 majflt=240 psi_some=9 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=19776 host_swap_free_mb=7062 elapsed_s=106 | ✔ [13/100] Built CanadianLaw.Constitution1867 (994ms)
+  21:32:30 anon_mb=1575 swap_mb=0 cpu_s=124 cpu_share=1.12 majflt=240 psi_some=11 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20274 host_swap_free_mb=7062 elapsed_s=111 | ✔ [13/100] Built CanadianLaw.Constitution1867 (994ms)
+  21:32:35 anon_mb=2781 swap_mb=0 cpu_s=129 cpu_share=1.11 majflt=240 psi_some=14 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=18997 host_swap_free_mb=7062 elapsed_s=116 | ✔ [13/100] Built CanadianLaw.Constitution1867 (994ms)
+  21:32:40 anon_mb=3975 swap_mb=0 cpu_s=136 cpu_share=1.12 majflt=259 psi_some=14 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=17789 host_swap_free_mb=7062 elapsed_s=121 | ✔ [13/100] Built CanadianLaw.Constitution1867 (994ms)
+  21:32:45 anon_mb=585 swap_mb=0 cpu_s=141 cpu_share=1.12 majflt=267 psi_some=10 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20846 host_swap_free_mb=7062 elapsed_s=126 | ✔ [15/100] Built CanadianLaw.CriminalCode.Support (584ms)
+  21:32:50 anon_mb=854 swap_mb=0 cpu_s=153 cpu_share=1.17 majflt=269 psi_some=5 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20509 host_swap_free_mb=7062 elapsed_s=131 | ✔ [16/100] Built CanadianLaw.Corpus (2.4s)
+  21:32:55 anon_mb=1006 swap_mb=0 cpu_s=161 cpu_share=1.18 majflt=269 psi_some=4 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20399 host_swap_free_mb=7062 elapsed_s=136 | ✔ [16/100] Built CanadianLaw.Corpus (2.4s)
+  21:33:00 anon_mb=1319 swap_mb=0 cpu_s=168 cpu_share=1.18 majflt=269 psi_some=3 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20048 host_swap_free_mb=7062 elapsed_s=141 | ✔ [16/100] Built CanadianLaw.Corpus (2.4s)
+  21:33:05 anon_mb=1689 swap_mb=0 cpu_s=174 cpu_share=1.19 majflt=270 psi_some=5 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20002 host_swap_free_mb=7062 elapsed_s=147 | ✔ [17/100] Built CanadianLaw.CriminalCode.Uniqueness (14s)
+  21:33:10 anon_mb=2873 swap_mb=0 cpu_s=179 cpu_share=1.18 majflt=270 psi_some=12 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=18858 host_swap_free_mb=7062 elapsed_s=152 | ✔ [17/100] Built CanadianLaw.CriminalCode.Uniqueness (14s)
+  21:33:15 anon_mb=750 swap_mb=0 cpu_s=192 cpu_share=1.22 majflt=274 psi_some=7 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20717 host_swap_free_mb=7062 elapsed_s=157 | ✔ [19/100] Built CanadianLaw.CriminalCode.DefinitionGraph (544ms)
+  21:33:20 anon_mb=1381 swap_mb=0 cpu_s=204 cpu_share=1.26 majflt=274 psi_some=5 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20242 host_swap_free_mb=7062 elapsed_s=162 | ✔ [19/100] Built CanadianLaw.CriminalCode.DefinitionGraph (544ms)
+  21:33:25 anon_mb=1220 swap_mb=0 cpu_s=210 cpu_share=1.26 majflt=274 psi_some=5 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20310 host_swap_free_mb=7062 elapsed_s=167 | ✔ [19/100] Built CanadianLaw.CriminalCode.DefinitionGraph (544ms)
+  21:33:31 anon_mb=1353 swap_mb=0 cpu_s=215 cpu_share=1.25 majflt=274 psi_some=3 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20324 host_swap_free_mb=7062 elapsed_s=172 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:33:36 anon_mb=2646 swap_mb=0 cpu_s=220 cpu_share=1.25 majflt=274 psi_some=12 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=19115 host_swap_free_mb=7062 elapsed_s=177 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:33:41 anon_mb=3965 swap_mb=0 cpu_s=226 cpu_share=1.24 majflt=274 psi_some=16 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=17842 host_swap_free_mb=7062 elapsed_s=182 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:33:46 anon_mb=1174 swap_mb=0 cpu_s=231 cpu_share=1.23 majflt=274 psi_some=11 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20384 host_swap_free_mb=7062 elapsed_s=187 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:33:51 anon_mb=2499 swap_mb=0 cpu_s=236 cpu_share=1.23 majflt=274 psi_some=15 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=19172 host_swap_free_mb=7062 elapsed_s=192 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:33:56 anon_mb=3803 swap_mb=0 cpu_s=241 cpu_share=1.22 majflt=274 psi_some=18 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=17928 host_swap_free_mb=7062 elapsed_s=197 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:34:01 anon_mb=1104 swap_mb=0 cpu_s=247 cpu_share=1.22 majflt=274 psi_some=15 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20405 host_swap_free_mb=7062 elapsed_s=202 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:34:06 anon_mb=2588 swap_mb=0 cpu_s=252 cpu_share=1.22 majflt=274 psi_some=18 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=19084 host_swap_free_mb=7062 elapsed_s=207 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:34:11 anon_mb=3944 swap_mb=0 cpu_s=257 cpu_share=1.21 majflt=274 psi_some=20 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=17706 host_swap_free_mb=7062 elapsed_s=212 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:34:16 anon_mb=5099 swap_mb=0 cpu_s=262 cpu_share=1.21 majflt=274 psi_some=22 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=16633 host_swap_free_mb=7062 elapsed_s=217 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:34:21 anon_mb=1252 swap_mb=0 cpu_s=268 cpu_share=1.20 majflt=274 psi_some=15 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20302 host_swap_free_mb=7062 elapsed_s=223 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:34:26 anon_mb=2411 swap_mb=0 cpu_s=273 cpu_share=1.20 majflt=274 psi_some=18 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=19192 host_swap_free_mb=7062 elapsed_s=228 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:34:31 anon_mb=3677 swap_mb=0 cpu_s=278 cpu_share=1.20 majflt=274 psi_some=20 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=17937 host_swap_free_mb=7062 elapsed_s=233 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:34:36 anon_mb=5019 swap_mb=0 cpu_s=284 cpu_share=1.19 majflt=274 psi_some=21 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=16842 host_swap_free_mb=7062 elapsed_s=238 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:34:41 anon_mb=5823 swap_mb=0 cpu_s=289 cpu_share=1.19 majflt=274 psi_some=17 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=15884 host_swap_free_mb=7062 elapsed_s=243 | ✔ [20/100] Built CanadianLaw.CriminalCode.Census (15s)
+  21:34:47 anon_mb=694 swap_mb=0 cpu_s=299 cpu_share=1.21 majflt=293 psi_some=12 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20649 host_swap_free_mb=7062 elapsed_s=248 | ✔ [21/100] Built CanadianLaw.CriminalCode.Bilingual (77s)
+  21:34:52 anon_mb=1117 swap_mb=0 cpu_s=305 cpu_share=1.21 majflt=318 psi_some=6 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20198 host_swap_free_mb=7062 elapsed_s=253 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:34:57 anon_mb=2222 swap_mb=0 cpu_s=310 cpu_share=1.20 majflt=318 psi_some=12 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=19429 host_swap_free_mb=7062 elapsed_s=258 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:35:02 anon_mb=1022 swap_mb=0 cpu_s=315 cpu_share=1.20 majflt=318 psi_some=14 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=20458 host_swap_free_mb=7062 elapsed_s=263 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:35:07 anon_mb=2597 swap_mb=0 cpu_s=321 cpu_share=1.19 majflt=318 psi_some=14 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=19051 host_swap_free_mb=7062 elapsed_s=268 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:35:12 anon_mb=3881 swap_mb=0 cpu_s=326 cpu_share=1.19 majflt=318 psi_some=20 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=17799 host_swap_free_mb=7062 elapsed_s=274 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:35:17 anon_mb=5188 swap_mb=0 cpu_s=331 cpu_share=1.19 majflt=318 psi_some=21 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=16532 host_swap_free_mb=7062 elapsed_s=279 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:35:22 anon_mb=6443 swap_mb=0 cpu_s=336 cpu_share=1.18 majflt=318 psi_some=20 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=15362 host_swap_free_mb=7062 elapsed_s=284 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:35:27 anon_mb=7980 swap_mb=0 cpu_s=341 cpu_share=1.18 majflt=318 psi_some=17 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=13917 host_swap_free_mb=7034 elapsed_s=289 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:35:32 anon_mb=9241 swap_mb=0 cpu_s=346 cpu_share=1.18 majflt=318 psi_some=18 high_events=0 swap_in_mb=0 swap_out_mb=0 lean_procs=1 host_avail_mb=12753 host_swap_free_mb=6956 elapsed_s=294 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:35:37 anon_mb=9558 swap_mb=342 cpu_s=351 cpu_share=1.18 majflt=15622 psi_some=25 high_events=1151 swap_in_mb=63 swap_out_mb=357 lean_procs=1 host_avail_mb=12373 host_swap_free_mb=6629 elapsed_s=299 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:35:42 anon_mb=9583 swap_mb=621 cpu_s=356 cpu_share=1.17 majflt=65388 psi_some=32 high_events=2600 swap_in_mb=266 swap_out_mb=865 lean_procs=1 host_avail_mb=12357 host_swap_free_mb=6362 elapsed_s=304 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:35:48 anon_mb=9576 swap_mb=1179 cpu_s=361 cpu_share=1.17 majflt=71670 psi_some=30 high_events=4049 swap_in_mb=292 swap_out_mb=1443 lean_procs=1 host_avail_mb=12240 host_swap_free_mb=5827 elapsed_s=309 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:35:53 anon_mb=9557 swap_mb=1815 cpu_s=367 cpu_share=1.17 majflt=108192 psi_some=35 high_events=6245 swap_in_mb=442 swap_out_mb=2210 lean_procs=1 host_avail_mb=12118 host_swap_free_mb=5220 elapsed_s=314 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:35:58 anon_mb=9561 swap_mb=2323 cpu_s=372 cpu_share=1.17 majflt=174987 psi_some=42 high_events=8458 swap_in_mb=715 swap_out_mb=2997 lean_procs=1 host_avail_mb=12037 host_swap_free_mb=4734 elapsed_s=319 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:36:03 anon_mb=9578 swap_mb=2783 cpu_s=377 cpu_share=1.16 majflt=249184 psi_some=41 high_events=10801 swap_in_mb=1019 swap_out_mb=3776 lean_procs=1 host_avail_mb=12044 host_swap_free_mb=4294 elapsed_s=324 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:36:08 anon_mb=9450 swap_mb=3303 cpu_s=382 cpu_share=1.16 majflt=313460 psi_some=45 high_events=12889 swap_in_mb=1283 swap_out_mb=4432 lean_procs=1 host_avail_mb=11843 host_swap_free_mb=3798 elapsed_s=329 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:36:13 anon_mb=9442 swap_mb=3623 cpu_s=388 cpu_share=1.16 majflt=412083 psi_some=47 high_events=15215 swap_in_mb=1686 swap_out_mb=5149 lean_procs=1 host_avail_mb=11725 host_swap_free_mb=3491 elapsed_s=334 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:36:18 anon_mb=9540 swap_mb=3814 cpu_s=393 cpu_share=1.16 majflt=517939 psi_some=45 high_events=17379 swap_in_mb=2120 swap_out_mb=5871 lean_procs=1 host_avail_mb=11686 host_swap_free_mb=3309 elapsed_s=339 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:36:23 anon_mb=9550 swap_mb=4105 cpu_s=399 cpu_share=1.16 majflt=622804 psi_some=42 high_events=19606 swap_in_mb=2549 swap_out_mb=6604 lean_procs=1 host_avail_mb=11634 host_swap_free_mb=3031 elapsed_s=345 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:36:28 anon_mb=9553 swap_mb=4384 cpu_s=404 cpu_share=1.16 majflt=719803 psi_some=40 high_events=21657 swap_in_mb=2946 swap_out_mb=7285 lean_procs=1 host_avail_mb=11613 host_swap_free_mb=2764 elapsed_s=350 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:36:33 anon_mb=9537 swap_mb=4638 cpu_s=409 cpu_share=1.15 majflt=824919 psi_some=53 high_events=23712 swap_in_mb=3377 swap_out_mb=7953 lean_procs=1 host_avail_mb=11526 host_swap_free_mb=2522 elapsed_s=355 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:36:38 anon_mb=9523 swap_mb=4911 cpu_s=414 cpu_share=1.15 majflt=949463 psi_some=57 high_events=26067 swap_in_mb=3887 swap_out_mb=8723 lean_procs=1 host_avail_mb=11452 host_swap_free_mb=2260 elapsed_s=360 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:36:43 anon_mb=9534 swap_mb=5143 cpu_s=419 cpu_share=1.15 majflt=1065392 psi_some=58 high_events=28175 swap_in_mb=4362 swap_out_mb=9440 lean_procs=1 host_avail_mb=11432 host_swap_free_mb=2039 elapsed_s=365 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:36:49 anon_mb=9528 swap_mb=5359 cpu_s=424 cpu_share=1.15 majflt=1187394 psi_some=62 high_events=30364 swap_in_mb=4862 swap_out_mb=10152 lean_procs=1 host_avail_mb=11363 host_swap_free_mb=1832 elapsed_s=370 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:36:54 anon_mb=9552 swap_mb=5530 cpu_s=429 cpu_share=1.14 majflt=1315765 psi_some=66 high_events=32585 swap_in_mb=5387 swap_out_mb=10873 lean_procs=1 host_avail_mb=11308 host_swap_free_mb=1668 elapsed_s=375 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:36:59 anon_mb=9560 swap_mb=5725 cpu_s=434 cpu_share=1.14 majflt=1453365 psi_some=67 high_events=34974 swap_in_mb=5951 swap_out_mb=11640 lean_procs=1 host_avail_mb=11207 host_swap_free_mb=1478 elapsed_s=380 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+  21:37:04 anon_mb=9567 swap_mb=5914 cpu_s=439 cpu_share=1.14 majflt=1581400 psi_some=67 high_events=37179 swap_in_mb=6475 swap_out_mb=12360 lean_procs=1 host_avail_mb=11238 host_swap_free_mb=1295 elapsed_s=385 | ✔ [22/100] Built CanadianLaw.Uniqueness (5.1s)
+   summary: exit=-9 killed_by=watchdog(swap 6001 MB above baseline > cap 6000 MB) peak_anon_mb=9586 peak_swap_mb=6001 cpu_s=442 majflt=1646183 max_concurrent_lean=1 throttle_high_events=38299 oom_events=0 samples=76 min_host_swap_free_mb=1211 elapsed_s=388 end=2026-12-20T21:37:06-0800
+   swap traffic while it ran: in 6741 MB, out 12717 MB
