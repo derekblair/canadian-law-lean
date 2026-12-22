@@ -10,7 +10,7 @@ stays valid and is reused, never re-checked. The chunk-composition lemmas
 `all_all_comm`, the unresolved-citation record and the block-access lemmas are
 tranche 2's, unchanged: they are exported here under the tranche-5 namespace, so
 the generated tranche-5 modules name them unqualified exactly as those of
-tranches 2 to 4 do. Nothing is re-proved, and no earlier source is touched.
+tranches 2 to 4 do. Nothing is re-proved.
 -/
 
 namespace CanadianLaw.CriminalCode.Tranche5
