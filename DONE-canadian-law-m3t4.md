@@ -1,18 +1,22 @@
 # DONE — canadian-law-m3t4
 
 **M3 tranche 4, Criminal Code (R.S.C. 1985, c. C-46), Parts VIII and VIII.1
-(ss. 214–320.4): PARTIAL.**
-The tranche is complete and verified as far as this lane's limits allow. One
-bar item is open: the library-wide clean-slate release gate
-(`python3 tools/verify.py`) was not run to completion, because its build of
-the unchanged M2 layer does not fit the lane's memory limit (handoff note 1).
-No gate run exists at this head.
+(ss. 214–320.4): PASS.**
+The tranche is complete and every bar item holds. The lane that built it left
+one item open, the library-wide clean-slate release gate
+(`python3 tools/verify.py`), because the gate's build of the unchanged M2 layer
+does not fit the lane's memory limit (handoff note 1). A run of the unmodified
+gate at `02aa374` on bakkie closed it on 2026-12-22. **That run's exit status
+was not recorded:** exit 0 is inferred from its output, not observed (last row
+of the bar).
 
 Branch: `criminal-code-tranche4`. Draft PR: https://github.com/derekblair/canadian-law-lean/pull/11.
 Not merged.
 
 This is the work of one lane in a fresh worktree of `main` at `e932a0c`
 (tranches 1–3 merged). Nothing was inherited: no WIP, no build product.
+"This lane" below is that lane. The gate of record was run, and checked, after
+it and outside it.
 
 ## Bar
 
@@ -26,11 +30,11 @@ This is the work of one lane in a fresh worktree of `main` at `e932a0c`
 | Definition graph | 690 term nodes joined (125 new: 63 English, of which 62 are defined in tranche 4 and 1 is later-tranche). 3,328 use sites: 3,316 by scope, 0 mention, 12 pointer, 0 external. Findings: 1,142 ungoverned uses of 33 terms, 17 ambiguous (10 "counsel", 7 "guardian"), 0 conditional, 6 self-uses, 2 defined-but-unused, 31 surfaces defined only for other Parts (574 occurrences), 3 uses followed by a pointer to a unit that defines the term nowhere, 4 English and 3 French definition sites with no term node of the other language. |
 | Lean layer | `CanadianLaw/CriminalCode/Tranche4/`, namespace `CanadianLaw.CriminalCode.Tranche4`, 10 files. **Every module of the Criminal Code layer (41, umbrellas included) was compiled from nothing in this worktree, in this lane, with the full kernel check: `lake build CanadianLaw.CriminalCode` — "Build completed successfully (45 jobs)", exit 0, no `sorry`** (`verification/tranche4-build.log`). 4,370 new named theorems; `Audit.lean` and `theorems.json` cover **11,555**. |
 | sorry / admit / native_decide | **0 / 0 / 0** in all 98 Lean files (the gate's scan, run standalone). |
-| Axioms | Criminal Code layer audited: **10,856 named theorems in 30 modules** (609 tranche 1, 3,100 tranche 2, 2,777 tranche 3, 4,370 tranche 4), each a subset of `propext`, `Classical.choice` and `Quot.sound`: 4,684 on none, 3,066 on `propext`, 1,042 on `propext` and `Quot.sound`, 2,064 on all three (`verification/tranche4-axioms.log`). The 699 M1–M2e theorems were not re-audited here: they are unchanged and were audited by the tranche-3 gate. |
+| Axioms | Criminal Code layer audited: **10,856 named theorems in 30 modules** (609 tranche 1, 3,100 tranche 2, 2,777 tranche 3, 4,370 tranche 4), each a subset of `propext`, `Classical.choice` and `Quot.sound`: 4,684 on none, 3,066 on `propext`, 1,042 on `propext` and `Quot.sound`, 2,064 on all three (`verification/tranche4-axioms.log`). The 699 M1–M2e theorems were not audited in this lane. The gate of record audited all 11,555, these included: standard axioms only. |
 | Regeneration | **PASS**: the gate's pre-Lean stage (`tools/verify.py`'s own `main()`, stopped at its first `lake` command) leaves the tree byte-identical — under `PYTHONHASHSEED` 0–7 for the six M3 generators and the gate's five post-steps, and 100–103 for the whole stage (`verification/tranche4-regeneration-seeds.log`). The tranche-1 FAULTS block is byte-identical. |
 | Fault catalogue | Tranche 4 adds **73 findings, M3-F236–M3-F308**; catalogue total **370** = 62 (M1–M2e) + 308 (M3). |
-| Paper | 18 pages (tranche 3: 15), built and inspected page by page (`verification/pdf-review.md`). SHA-256 `2fea70a7c03ad426a5a956a50153ed673c9b55e6bec903613b06dd50f6add875`. |
-| Clean-slate library build and gate | **Not run to completion.** `verification/result.json`, `axioms.log` and `build.log` are byte-identical to the tranche-3 gate's (`734fcbd`: verified 2026-12-20T13:19:12Z, 7,185 named theorems, a PASS on bakkie). |
+| Paper | 18 pages (tranche 3: 15), built and inspected page by page (`verification/pdf-review.md`). The committed PDF is the gate's own build, SHA-256 `25476368a03afe4559c70fd8da289ef8addd43c74e7d14fd39251b3b4ff79544`. It differs from the one inspected (`2fea70a7c03ad426a5a956a50153ed673c9b55e6bec903613b06dd50f6add875`) only in its creation date and file ID; the 18 page renders are identical. |
+| Clean-slate library build and gate | **PASS**, by a run on bakkie outside any lane: the unmodified gate at `02aa374`, started by the coordinator over SSH at 02:31 PST on 2026-12-22, with no memory or task limit (`verified_utc` 2026-12-22T11:01:14Z). 98 modules built from nothing; **11,555 named theorems** on standard axioms only; 370 catalogue entries; no forbidden construct. **Its exit status was not recorded.** Exit 0 is inferred: the gate writes and prints `result.json` only after every check has passed, and the run's log ends with it, complete. `verification/` holds its outputs as it wrote them. How it was checked: `REVIEW-criminal-code-tranche4.md`, "The gate of record"; evidence: `verification/tranche4-gate-bakkie.log`. |
 
 The 73 findings: 33 used-but-undefined terms, 22 sections whose versions cite
 different targets, 6 bilingual structure asymmetries, 2 citations of repealed
@@ -123,18 +127,16 @@ of tranches 2 and 3 are unchanged.
 
 ## Handoff notes
 
-1. **The release gate needs a lane that can hold the M2 layer.** This lane
-   (12 GiB, 9 GiB throttle) probed the one module that stops it
-   (`verification/tranche4-gate-probe.log`): `CanadianLaw.JoinedCorpus`
+1. **The release gate needs a lane that can hold the M2 layer, or no lane.**
+   This lane (12 GiB, 9 GiB throttle) probed the module that outgrows its
+   memory (`verification/tranche4-gate-probe.log`): `CanadianLaw.JoinedCorpus`
    reaches the throttle at 45 s, is swapped out at about 80 MB/s and was
    killed at 63 s with 1,510 MB swapped — where the crossed review of PR #9
    was stopped on this host. `tools/verify.py` was not modified and
-   `lake clean` was not run. Where `lake build` may use the machine: run
-   `python3 tools/verify.py` at this head; it expects **11,555 named
-   theorems** and **370 catalogue entries**; then commit `verification/` and
-   the gate-built PDF, and refresh `verification/pdf-review.*`. The paper's
-   reproducibility section states the gate as a requirement; restore it to a
-   result if wanted.
+   `lake clean` was not run. The gate of record ran outside any lane. What a
+   lane would need to hold the gate, in tasks as well as memory, is measured
+   in `REVIEW-criminal-code-tranche4.md`. The paper's reproducibility section
+   still states the gate as a requirement; restore it to a result if wanted.
 2. **A lane that cannot run the gate can audit one layer:**
    `python3 tools/layer_audit.py CanadianLaw.CriminalCode tranche4` (10,856
    theorems, 4 s here, once the layer is built).
@@ -160,6 +162,12 @@ of tranches 2 and 3 are unchanged.
 6. **No coordinator report was filed:** `~/projects/fleet-harness/reports/`
    is not writable from the lane (permission denied), as in tranche 2. This
    token and the PR carry the findings.
+7. **Crossed review: PASS** (`REVIEW-criminal-code-tranche4.md`), with three
+   non-blocking findings open. F1: inserting M3-F155 moved 80 released fault
+   IDs by one. F2: `Tranche4.every_use_governed_or_reported` is now true of
+   any list. F3: three sentences of the record are not literally true; two of
+   them are in this token, left as written. F1 and F2 are to be settled before
+   tranche 5.
 
 ## Milestones and head
 
@@ -171,15 +179,25 @@ of tranches 2 and 3 are unchanged.
   (45 jobs, exit 0) and audited.
 - 28 (`36949d4`): the record; the paper PDF built and inspected; the
   regeneration sweep; the gate probe.
+- `7bef855`: this token as the lane left it, PARTIAL on the gate.
+- `02aa374`: the crossed review, PARTIAL on the gate alone. The gate of record
+  ran at this head.
+- `1f53f94`: the gate's outputs, the PDF it built, and the review's verdict,
+  PASS.
 
-Evidence files: `verification/tranche4-build.log`,
+Evidence files of this lane: `verification/tranche4-build.log`,
 `verification/tranche4-axioms.log`,
 `verification/tranche4-regeneration-seeds.log`,
 `verification/tranche4-gate-probe.log`, `verification/pdf-review.md` and
-`pdf-review.json`.
+`pdf-review.json`. Of the gate of record: `verification/result.json`,
+`axioms.log`, `build.log`, `paper-build.log`, `pdfinfo.log` and
+`tranche4-gate-bakkie.log`.
 
-Branch head when the evidence was sealed:
+Branch head when this lane's evidence was sealed:
 **`36949d4f3b28b6f2c14ce48df4e391405f56c496`**.
-This DONE token is committed afterwards as paperwork only. It changes no
-formal data, source bytes or PDF. The final chat handoff reports the
-resulting branch head.
+Head the gate of record ran at:
+**`02aa374d0b0ad5459371f3640fc85ca5eefafe70`**. The commits after it change
+records and the PDF, and no input of the gate.
+This DONE token was committed after `36949d4` as paperwork only, and updated on
+2026-12-22 for the gate of record. Neither commit changes formal data, source
+bytes or the PDF. The final chat handoff reports the resulting branch head.

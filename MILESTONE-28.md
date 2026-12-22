@@ -5,8 +5,9 @@ full kernel check (no `sorry`), the named theorems of the whole Criminal Code
 layer pass the axiom audit by the gate's own rule, the tranche-4 faults
 block, the statistics and the paper section are generated, and the paper is
 built and inspected. The library-wide release gate was not completed in this
-lane (last section), so the tranche ends PARTIAL on that one point, as
-tranches 2 and 3 did.**
+lane. A run of the unmodified gate on bakkie closed it on 2026-12-22, its exit
+status unrecorded and inferred from its output (last section), so the tranche
+ends PASS.**
 
 This milestone is the work of one lane in a fresh worktree of `main` at
 `e932a0c`. Nothing was inherited: no WIP, no build product.
@@ -239,7 +240,7 @@ Verified on the committed tree:
   (`verification/tranche4-regeneration-seeds.log`).
 - **Paper:** built and inspected (`verification/pdf-review.md`).
 
-Not completed: **`python3 tools/verify.py`**, the library-wide clean-slate
+Not completed in this lane: **`python3 tools/verify.py`**, the library-wide
 gate. Its `lake clean; lake build` rebuilds the unchanged M2 layer, whose
 `CanadianLaw.JoinedCorpus` does not fit this lane. The crossed review of PR #9
 measured that on this host on 2026-12-20 (more than 9.5 GiB resident plus
@@ -251,9 +252,18 @@ place (`verification/tranche4-gate-probe.log`): its imports built in 9 s;
 the watchdog at 63 s with 1,510 MB swapped above the baseline. No OOM event;
 no olean for it exists. `tools/verify.py` was not modified and `lake clean`
 was not run, so the build products behind `verification/tranche4-axioms.log`
-stand.
-`verification/result.json`, `axioms.log`, `build.log` and `clean.log` are
-therefore still the tranche-3 gate's (`734fcbd`: verified
-2026-12-20T13:19:12Z, 7,185 named theorems, a PASS on bakkie). The 699
-M1–M2e theorems were not audited here: they are unchanged since that gate,
-which audited them.
+stand. The 699 M1–M2e theorems were not audited in this lane.
+
+**Closed after this lane, by a run on bakkie.** The coordinator started the
+unmodified gate at `02aa374` over SSH at 02:31 PST on 2026-12-22, outside any
+lane and with no memory or task limit. It built all 98 modules from nothing
+and found all 11,555 named theorems, the 699 of M1–M2e among them, on standard
+axioms only (`verified_utc` 2026-12-22T11:01:14Z). **Its exit status was not
+recorded.** Exit 0 is inferred: the gate writes and prints `result.json` only
+after every check has passed, and the run's log ends with it, complete.
+
+`verification/result.json`, `axioms.log` and `build.log` are that run's, as it
+wrote them; until then they were the tranche-3 gate's (`734fcbd`, 7,185 named
+theorems). The committed PDF is the one it built.
+`REVIEW-criminal-code-tranche4.md`, "The gate of record", says how the run was
+checked; the evidence is `verification/tranche4-gate-bakkie.log`.
