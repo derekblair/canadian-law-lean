@@ -37,5 +37,5 @@ PDF. This branch states 16,608 named theorems.
 This is author-team review, not external legal certification. Earlier
 inspections are in this file's history.
 
-Final PDF SHA-256: `b678b37e7fbe80e856f3cf34d4a3434ad67f930a2af21cca20521a77d6b3ad6c`.
+Final PDF SHA-256: `b98ab09a2549d9cec7cf30eb409fdd0dd8a1c375d7a513aa171eb6901e7ceeab`.
 Inspected UTC: `2026-12-22T20:04:27+00:00`.

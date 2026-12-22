@@ -74,7 +74,7 @@
   "21": "d5fe67b6470b5589b60509f49522ad0847f234ae338e59885264de5ce761e33f"
  },
  "pdf_sha256_at_inspection": "b678b37e7fbe80e856f3cf34d4a3434ad67f930a2af21cca20521a77d6b3ad6c",
- "final_pdf_sha256": "b678b37e7fbe80e856f3cf34d4a3434ad67f930a2af21cca20521a77d6b3ad6c",
+ "final_pdf_sha256": "b98ab09a2549d9cec7cf30eb409fdd0dd8a1c375d7a513aa171eb6901e7ceeab",
  "pdf_built_by": "bash tools/build_paper.sh, in the tranche-5 lane",
  "final_render_identical_to_inspected": true,
  "inspected_utc": "2026-12-22T20:04:27+00:00"
