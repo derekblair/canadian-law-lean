@@ -31,10 +31,9 @@
    14,
    15,
    16,
-   17,
-   18
+   17
   ],
-  "note": "Every page was rendered at 110 DPI for this record and viewed at 80 DPI. Pages 1 and 11-18 carry changed text (the abstract; the tranche-2 findings bullets and closing paragraph; the tranche-4 section, which is section 9, so the faults section is 10 and reproducibility 11; the reproducibility paragraph; the bibliography moved). Pages 2-10 and 12 carry the text of the released PDF with page breaks moved by the added lines."
+  "note": "Every page was rendered at 110 DPI for this record and viewed at 80 DPI. Pages 1, 11 and 13-17 carry new or changed text (the abstract; the tranche-2 findings bullets and closing paragraph; the tranche-4 section, which is section 9, so the faults section is 10 and reproducibility 11; the reproducibility paragraph). Page 18 carries the end of the bibliography, which only moved. Pages 2-10 and 12 carry the text of the released PDF with page breaks moved by the added lines."
  },
  "layout_result": "PASS: 18 pages rendered; no clipping, overlap, missing glyph or broken reference on any page.",
  "layout_adjustment": "None was needed: the TeX log carries no overfull, underfull, undefined-reference or missing-character warning.",

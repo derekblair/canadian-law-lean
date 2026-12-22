@@ -96,8 +96,11 @@ Three consequences a reader of the counts should know:
 
 No term node was added, removed or renumbered (80 fault IDs were: see the last
 section, item 1); only the `scope` of term nodes 371 and 450 changed. `Tranche2/Definitions.lean` and
-`Tranche3/Definitions.lean` are regenerated and rebuilt with tranche 4. The
-tranche-1 data, modules and FAULTS block are byte-identical.
+`Tranche3/Definitions.lean` are regenerated and rebuilt with tranche 4. Of
+tranche 1, only `data/m3/definitions.json` changes: its whole-Code index gives
+the four sites their stated scopes, and three used-but-undefined records
+("consent", "evidence", "evidences") repeat them. Its counts, terms and uses,
+the other tranche-1 data, the Lean modules and the FAULTS block are unchanged.
 
 | | Before (tranche 3's release) | Now |
 |---|---|---|
@@ -140,9 +143,10 @@ that defines the term nowhere ("a legal duty within the meaning of subsection
 and 236(2)(b)): they resolve to no term node and are neither scope-resolved
 nor external. No earlier tranche had one. From tranche 4 on the module
 defines `unmatchedPointer`, states the exact list (`unmatched_uses_exact`,
-chunked like the other finding certificates) and extends the claim by that
-disjunct; the generator asserts the claim from the data before rendering.
-The modules of tranches 2 and 3 are unchanged. The finding is M3-F305.
+chunked like the other finding certificates) and extends the claim to those
+uses, by id since the crossed review (last section, item 2). The claim of
+tranches 2 and 3 keeps its form; their `Definitions` modules are regenerated for
+the scope rule, not for this. The finding is M3-F305.
 
 **Scaling, for the lanes that build tranches 5 to 11.** `Parents.lean` is
 quadratic in the joined catalogue: 177 s at 4,578 nodes, 436 s at 6,851, 886
@@ -285,7 +289,9 @@ findings. They are settled here, after the merge, on the branch
      finding. `tools/m3_faults.py` takes the IDs from it
      (`tools/m3_fault_ids.py`) and stops if a registered finding is missing.
      No ID changed when the register was introduced: the 308 are those of
-     `8f9e3cc`.
+     `8f9e3cc`. A later finding on an earlier tranche is printed after the last
+     tranche's block and counts in the catalogue total, so the count of each
+     tranche's own block stays that of its release.
    - **The map.** `FAULTS.md`, "M3 fault IDs", states the rule and maps every ID
      that has moved: the 80, and 13 of tranche 2's that tranche 3's release had
      moved in the same way.
@@ -294,3 +300,35 @@ findings. They are settled here, after the merge, on the branch
      that moved. The log `verification/review3-regeneration-seeds.log` is left
      as it was written, and so are the tranche-2 records (`MILESTONE-26.md` and
      `DONE-canadian-law-m3t2.md` cite M3-F154, now M3-F159). The map covers both.
+2. **F2: `every_use_governed_or_reported` says something again.** As released,
+   its last disjunct was `unmatchedPointer u`. Together with the others that
+   covers every use whatever its resolution, so the theorem was true of any list
+   of uses. It now ends in `[20, 155, 209].contains u.id`, the list
+   `unmatched_uses_exact` states, rendered from the data by the generator: a
+   pointer or mention use with another id and no term node makes it false.
+   - **The generator's check** was vacuous for the same reason: it compared the
+     uses with a list defined as the unresolved ones. It now stops unless the
+     unresolved uses are exactly the three that were read against the text
+     (`UNMATCHED_POINTERS`: provision, word and pointer). A tranche that meets a
+     new one stops until someone has read it.
+   - **What changed in Lean:** this one statement and its doc comment, in
+     `Tranche4/Definitions.lean`. No theorem was added or removed. The module and
+     the four that depend on it were rebuilt with the full kernel check (320 s,
+     4.2 GiB at peak). The axiom audit of all 11,555 theorems over that build is
+     byte-identical to the gate of record's; this theorem depends on no axiom.
+3. **F3: three sentences are corrected.**
+   - "The tranche-1 data, modules and FAULTS block are byte-identical", here and
+     in the DONE record: `data/m3/definitions.json` changes.
+   - "The modules of tranches 2 and 3 are unchanged", in the same two places:
+     only their form of the claim is. The modules are regenerated.
+   - "Pages 1 and 11–18 carry the changed text", in `verification/pdf-review.md`
+     and its JSON record: new text is on pages 1, 11 and 13 to 17. Page 18, which
+     the review also counted, holds the end of the bibliography, word for word
+     as in the tranche-3 PDF.
+
+**Verdict: PASS for F1 to F3; the library-wide gate is outstanding.** It was not
+run on that branch, whose lane cannot hold it (`REVIEW-criminal-code-tranche4.md`,
+"Why the gate lane did not run the gate itself"). The coordinator runs it
+afterwards, unbounded. Until then `verification/result.json`, `axioms.log`,
+`build.log` and the PDF are those of the gate run at `02aa374`. What the lane did
+check, and the output of each check, is in `verification/f1f3-settlement.log`.

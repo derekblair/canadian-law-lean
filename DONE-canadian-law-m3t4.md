@@ -52,7 +52,8 @@ involution of the pairing, the exact census coverage of the two Parts, the
 repealed-target lists, the two unresolved citations recorded and never given
 a witness, every term site, the kernel-recomputed governing set of all 3,328
 uses, the exact finding lists — among them, new, the three unmatched pointer
-uses — and that every use is governed, external or reported.
+uses — and that every use is governed, external or reported, the unmatched
+pointers by id.
 
 ## Tranches 2 and 3 are corrected by this branch
 
@@ -81,7 +82,11 @@ built: `136/2` (tranche 2), `153.1/2` (tranche 3), `273.1/1` (tranche 4).
   because M3-F155 was numbered inside tranche 2's block. Each old number now
   names another finding. `FAULTS.md`, "M3 fault IDs", maps them and states the
   rule adopted since: an ID does not move.
-- The tranche-1 data, modules and FAULTS block are byte-identical.
+- Of tranche 1, only `data/m3/definitions.json` changes. Its whole-Code index
+  gives the four sites their stated scopes, and three used-but-undefined
+  records ("consent", "evidence", "evidences") repeat them. Its counts, terms
+  and uses, the other tranche-1 data, the Lean modules and the FAULTS block are
+  unchanged.
 
 ## Statements are faithful
 
@@ -112,9 +117,17 @@ ungoverned, the statement of tranches 1 to 3 — is false for tranche 4, which
 has three pointer uses whose pointer names a unit that defines the term
 nowhere. No earlier tranche had one. From tranche 4 on the module defines
 `unmatchedPointer`, states the exact list (`unmatched_uses_exact`, chunked
-like the other finding certificates) and extends the claim by that disjunct.
-The generator asserts the claim from the data before rendering. The modules
-of tranches 2 and 3 are unchanged.
+like the other finding certificates) and extends the claim to those uses. The
+claim of tranches 2 and 3 keeps its form; their `Definitions` modules are
+regenerated for the scope rule, not for this.
+
+**As released, the extended claim was vacuous** (crossed review, F2). It added
+`|| unmatchedPointer u`, which makes it true of any list of uses, and the
+generator's own assertion of it held by definition. It now names the three uses
+by id, `[20, 155, 209].contains u.id`, rendered from the data, so any other
+pointer or mention use without a term node makes it false. The generator stops
+unless the unresolved uses are exactly the three that were read
+(`UNMATCHED_POINTERS` in `tools/m3_generate_lean.py`).
 
 ## How the build was made to work
 
@@ -152,8 +165,8 @@ of tranches 2 and 3 are unchanged.
    access. Recorded (`MILESTONE-28.md`), not made: it changes the shape of a
    proof, and nothing in this tranche is wrong.
 4. **What the generator does not yet assert at generation.** It asserts the
-   governing set of every use and, from this branch, that every use is
-   governed, external or reported. It does not assert the incorporation
+   governing set of every use and that the unresolved pointer and mention uses
+   are exactly the ones that were read. It does not assert the incorporation
    links, the one-language site lists or the defined-but-unused list against a
    Lean-side recomputation; those four claims of tranche 4 were checked by
    hand in Python before the second compile. A tranche that meets a false one
@@ -167,11 +180,13 @@ of tranches 2 and 3 are unchanged.
    is not writable from the lane (permission denied), as in tranche 2. This
    token and the PR carry the findings.
 7. **Crossed review: PASS** (`REVIEW-criminal-code-tranche4.md`), with three
-   non-blocking findings open. F1: inserting M3-F155 moved 80 released fault
-   IDs by one. F2: `Tranche4.every_use_governed_or_reported` is now true of
-   any list. F3: three sentences of the record are not literally true; two of
-   them are in this token, left as written. F1 and F2 are to be settled before
-   tranche 5.
+   non-blocking findings, settled after the merge on
+   `criminal-code-f1f3-settlement`. F1: inserting M3-F155 moved 80 released
+   fault IDs; they are mapped, and IDs no longer move. F2:
+   `every_use_governed_or_reported` was true of any list; it now names the
+   three exceptions. F3: three sentences of the record were not literally true;
+   the two in this token are corrected above. `MILESTONE-28.md`, last section,
+   says what was done.
 
 ## Milestones and head
 

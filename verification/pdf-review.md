@@ -26,9 +26,9 @@ lane) contains **18 pages**; tranche 3's had 15, tranche 2's 13, tranche 1's 11.
 
 - All 18 pages were rendered at 110 DPI (`pdftoppm`) and viewed at 80
   DPI. No clipping, overlap, missing glyph or broken reference on any page.
-  Pages 1 and 11–18 carry the changed text; pages 2–10 and 12 carry the text
-  of the released PDF with page breaks moved by the added lines of the
-  abstract.
+  Pages 1, 11 and 13–17 carry new or changed text. Page 18 carries the end of
+  the bibliography, which only moved. Pages 2–10 and 12 carry the text of the
+  released PDF with page breaks moved by the added lines of the abstract.
 - The TeX log has no overfull, underfull, undefined-reference or
   missing-character warning; no rewording was needed.
 
