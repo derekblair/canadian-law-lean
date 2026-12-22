@@ -10,7 +10,9 @@ its use sites and its findings, so every earlier certificate stays valid.
 
 index     Every definition site in the whole Code, in both languages. A site is a
           Definition element, or an in-text definition marked by the source's own
-          defined-term markup ("For the purposes of this Act, counsel includes …").
+          defined-term markup ("For the purposes of this Act, counsel includes …")
+          or, where it adopts another definition, by its reference markup ("In this
+          section, computer data has the same meaning as in subsection 342.1(2)").
           Each site carries the scope its text states: the citations of its lead-in
           ("In this Act", "The following definitions apply in this Part", "For the
           purposes of this section and sections 27.1, 76 and 77"), except those of an
@@ -39,7 +41,9 @@ uses      Every occurrence, in the English text of a tranche-n provision, of a
                      contains the site, and a narrower scope displaces an Act-wide
                      one. No covering scope leaves the use ungoverned.
           Several governing term nodes with different meanings make a use
-          ambiguous. That is reported, not decided.
+          ambiguous. That is reported, not decided. The rule reads the scope a
+          definition states, not its status: a definition printed as repealed
+          still has a term node, and the uses it is given are listed.
 
 elsewhere Occurrences, in tranche-n text, of terms the Code defines only for
           later tranches. These are the used-but-undefined findings.
@@ -622,7 +626,8 @@ def code_counts(g, english_terms):
     return anywhere, in_scope
 
 
-def findings(g, terms, uses, elsewhere, incorporations, number=1):
+def findings(g, terms, uses, elsewhere, incorporations, number=1, first=0):
+    """The finding lists of tranche `number`, whose new term nodes start at id `first`."""
     english = [t for t in terms if t['language'] == 'en']
     used = Counter(i for u in uses for i in u['governing'])
     anywhere, in_scope = code_counts(g, english)
@@ -640,10 +645,10 @@ def findings(g, terms, uses, elsewhere, incorporations, number=1):
     for t in english:
         if any(kind == 'act' for kind, _ in t['scope']):
             act_wide[t['term']].append(t)
+    # a pair is reported once, by the tranche that adds its second term node
     doubles = [{'term': term, 'sites': [t['site'] for t in ts],
                 'consistent': len({t['incorporates'] if t['incorporates'] is not None else t['id'] for t in ts}) == 1}
-               for term, ts in sorted(act_wide.items())
-               if len(ts) > 1 and (number == 1 or any(t['tranche'] == number for t in ts))]
+               for term, ts in sorted(act_wide.items()) if len(ts) > 1 and any(t['id'] >= first for t in ts)]
     incorporated = []
     for path, clauses in sorted(incorporations.items()):
         site = g.sites[('en', path)]
@@ -660,6 +665,7 @@ def findings(g, terms, uses, elsewhere, incorporations, number=1):
     return {'defined_but_unused': unused, 'used_but_undefined': undefined,
             'ungoverned_uses': [u['id'] for u in uses if u['mode'] == 'scope' and not u['governing']],
             'conditional_uses': [u['id'] for u in uses if u['conditional']],
+            'repealed_uses': [u['id'] for u in uses if any(terms[i]['status'] == 'repealed' for i in u['governing'])],
             'unmatched_pointers': [u['id'] for u in uses if u['mode'] in ('pointer', 'mention') and not u['governing']],
             'ambiguous_uses': [u['id'] for u in uses if u['ambiguous']],
             'self_uses': [u['id'] for u in uses if u['self_use']],
@@ -672,10 +678,11 @@ def main():
     for number in BUILT:
         nodes = tranche_nodes(number)
         g, terms, uses, elsewhere, incorporations = build(nodes, census, plan, number, base)
-        found = findings(g, terms, uses, elsewhere, incorporations, number)
+        first = len(base['terms']) if base else 0
+        found = findings(g, terms, uses, elsewhere, incorporations, number, first)
         surface_table = sorted({s for t in terms for s in t['surfaces']})
         counts = {'term_nodes': dict(sorted(Counter(f'{t["language"]}-tranche-{t["tranche"]}'
-                                                    for t in terms[base and len(base['terms']) or 0:]).items())),
+                                                    for t in terms[first:]).items())),
                   'uses': len(uses), 'modes': dict(sorted(Counter(u['mode'] for u in uses).items())),
                   'elsewhere': len(elsewhere)}
         if number == 1:
@@ -687,9 +694,9 @@ def main():
             out = {'counts': counts, 'surfaces': surface_table, 'terms': terms,
                    'uses': uses, 'elsewhere': elsewhere, 'findings': found, 'index': index}
         else:
-            new_terms = terms[len(base['terms']):]
+            new_terms = terms[first:]
             new_surfaces = sorted(set(surface_table) - set(base['surfaces']))
-            out = {'counts': counts, 'base_terms': len(base['terms']), 'base_surfaces': len(base['surfaces']),
+            out = {'counts': counts, 'base_terms': first, 'base_surfaces': len(base['surfaces']),
                    'surfaces': new_surfaces, 'terms': new_terms,
                    'uses': uses, 'elsewhere': elsewhere, 'findings': found}
         (data_dir(number) / 'definitions.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n')

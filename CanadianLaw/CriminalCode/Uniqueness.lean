@@ -2,6 +2,10 @@
 import CanadianLaw.CriminalCode.Corpus
 import CanadianLaw.UniquenessSupport
 
+-- Elaborated synchronously: the certificates below are many small kernel decisions,
+-- and async elaboration would give each of them a thread of its own.
+set_option Elab.async false
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 

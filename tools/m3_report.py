@@ -42,7 +42,7 @@ def targets_list(addresses):
             shown += render(run)
             run = [section]
     shown += render(run)
-    return ', '.join(shown[:-1]) + ', and ' + shown[-1]
+    return ', and '.join([', '.join(shown[:-1])] * (len(shown) > 1) + shown[-1:])
 
 
 def tranche_macros(number, faults_text):
@@ -115,6 +115,7 @@ def tranche_macros(number, faults_text):
         name('Ungoverned'): len(ungoverned), name('UngovernedTerms'): len(lemmas),
         name('Ambiguous'): len(found['ambiguous_uses']),
         name('Conditional'): len(found['conditional_uses']),
+        name('RepealedUses'): len(found['repealed_uses']),
         name('SelfUses'): len(found['self_uses']), name('Unused'): len(found['defined_but_unused']),
         name('ElsewhereSurfaces'): len(found['used_but_undefined']),
         name('ElsewhereOccurrences'): sum(len(x['occurrences']) for x in found['used_but_undefined']),
@@ -195,6 +196,8 @@ def main():
     )
     for number in sorted(TRANCHE_BLOCK_MARKERS):
         macros.update(tranche_macros(number, faults_text))
+    in_blocks = faults + sum(macros[f'MthreePart{title_word(number)}Faults'] for number in TRANCHE_BLOCK_MARKERS)
+    macros['MthreeFaultsLater'] = macros['MthreeFaultsAll'] - in_blocks     # on a tranche already released
     lines = ['% Generated offline by tools/m3_report.py.']
     for name, value in macros.items():
         text = f'{value:,}' if isinstance(value, int) else value

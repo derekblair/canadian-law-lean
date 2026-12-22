@@ -17,7 +17,7 @@ LEAN = ROOT / 'CanadianLaw' / 'CriminalCode'
 BASE_NAMESPACE = 'CanadianLaw.CriminalCode'
 
 # Tranches whose nodes are generated, in Code order. Each must follow the last.
-BUILT = (1, 2, 3, 4)
+BUILT = (1, 2, 3, 4, 5)
 assert BUILT == tuple(range(1, len(BUILT) + 1)), 'tranches are built in order'
 
 WORDS = {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight',

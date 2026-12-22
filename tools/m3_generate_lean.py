@@ -21,7 +21,7 @@ nodes append to tranche 1's, every tranche-1 certificate is reused, and large
 kernel certificates are chunked. A certificate that indexes the joined catalogue
 (edge, use-site and forward-source checks) first rewrites each index into the
 block access of Tranche<n>/Corpus.lean (`joinedBlocks`, `joined_get`), so the
-kernel never walks the catalogue. Tranche-1 output stays byte-identical.
+kernel never walks the catalogue. Rendering a later tranche changes no tranche-1 module.
 
 Generation asserts the data invariants first; the kernel re-checks every claim.
 """
@@ -30,6 +30,7 @@ import hashlib
 import json
 
 from lean_render import header as lean_header, lean_list, numbers, q, uniqueness_certificate, write_module
+from m3_citations import NO_UNITS, NOT_IN_CENSUS, components
 from m3_xml import ACT, ROOT, XML
 
 OUT = ROOT / 'CanadianLaw' / 'CriminalCode'
@@ -43,8 +44,9 @@ def header(*imports):
     return lean_header(COMMENT, *imports)
 
 
-def tranche_header(*imports):
-    """Header of a tranche-n >= 2 module: the standard one, elaborated synchronously.
+def synchronous_header(*imports):
+    """The standard header, elaborated synchronously: every tranche-n >= 2 module and
+    tranche 1's Uniqueness.
 
     Every chunk certificate is a small kernel decision of its own, so a module
     holds hundreds of short theorem proofs. Async elaboration gives each of
@@ -168,7 +170,7 @@ def render_corpus(english, french, tranche1):
 
 def render_uniqueness(nodes):
     coordinates = [(p['language'], p['key']) for p in nodes]
-    lines = header('CanadianLaw.CriminalCode.Corpus', 'CanadianLaw.UniquenessSupport') + [
+    lines = synchronous_header('CanadianLaw.CriminalCode.Corpus', 'CanadianLaw.UniquenessSupport') + [
         f'namespace {NS}.UniquenessCertificate',
         'open CanadianLaw.UniquenessCertificate', '',
     ] + uniqueness_certificate(coordinates) + [
@@ -717,7 +719,7 @@ def render_definitions(graph, census, nodes):
 # the joined catalogue; every tranche-1 certificate is reused, never re-checked.
 # Large certificates are chunked (take/drop for list predicates, explicit data
 # chunks for edges/terms/uses), so no single kernel check walks the joined
-# catalogue. The tranche-1 modules above stay byte-identical.
+# catalogue. Rendering a later tranche changes no tranche-1 module.
 
 from m3_tranches import BUILT, data_dir, joined_surfaces, joined_terms, lean_dir, namespace, title_word, word
 
@@ -883,7 +885,7 @@ def composed(lines, theorem, doc, statement, split_names, chunk_names, distribut
 
 
 def render_data2(english, french, out, ns):
-    lines = tranche_header('CanadianLaw.Provision') + [f'namespace {ns}.Generated', '']
+    lines = synchronous_header('CanadianLaw.Provision') + [f'namespace {ns}.Generated', '']
     for prefix, rows in (('en', english), ('fr', french)):
         for i, p in enumerate(rows):
             lines += provision(f'{prefix}{i:04d}', p)
@@ -918,7 +920,7 @@ def render_corpus2(english, french, divisions, joined, out, ns, number):
     scope = lean_list([q('')] + [q(d) for d in divisions])
     joined_doc = ('/-- The joined catalogue through tranche 2: tranche 1 is an exact prefix. -/' if number == 2
                   else f'/-- The joined catalogue through tranche {number}: tranches 1 to {number - 1} are an exact prefix. -/')
-    lines = tranche_header(f'{ns}.Data', f'{ns}.Support', f'{prev}.Corpus') + [
+    lines = synchronous_header(f'{ns}.Data', f'{ns}.Support', f'{prev}.Corpus') + [
         f'namespace {ns}', '',
         f'/-- Tranche-{number} nodes (Parts {", ".join(divisions)}) in document order. -/',
         'def english : Array Provision := Generated.english',
@@ -1049,7 +1051,7 @@ def render_uniqueness2(nodes, out, ns, number):
     re-association in `codes_nodup` costs quadratic memory. Tranche 2's text is unchanged."""
     coordinates = [(p['language'], p['key']) for p in nodes]
     base = 'CanadianLaw.CriminalCode'
-    lines = tranche_header(f'{ns}.Corpus', 'CanadianLaw.UniquenessSupport') + [
+    lines = synchronous_header(f'{ns}.Corpus', 'CanadianLaw.UniquenessSupport') + [
         f'namespace {ns}.UniquenessCertificate',
         'open CanadianLaw.UniquenessCertificate', '',
     ] + uniqueness_certificate(coordinates, balanced=number >= 3) + [
@@ -1076,7 +1078,7 @@ def render_parents2(nodes, out, ns, number):
     pred = f'(witnessed joined.toList {base}.isParentOf (fun p => p.parent.isNone))'
     # tranche 1's Parents for `isParentOf`, the previous tranche's for its `roots_exact`
     earlier_parents = [f'{prev}.Parents'] if prev != base else []
-    lines = tranche_header(f'{ns}.Support', f'{ns}.Corpus', f'{base}.Parents', *earlier_parents) + [
+    lines = synchronous_header(f'{ns}.Support', f'{ns}.Corpus', f'{base}.Parents', *earlier_parents) + [
         f'namespace {ns}', '',
         '/-- Extraction supplies indices into the joined catalogue; the kernel checks every',
         'structural relationship, chunked so no single check walks the whole catalogue. -/',
@@ -1126,7 +1128,7 @@ def render_bilingual2(english, french, out, ns, number):
     french_only = [p['key'] for p, j in zip(french, fr_partner) if j is None]
     strings = lambda items: lean_list([q(s) for s in items])
     base = 'CanadianLaw.CriminalCode'
-    lines = tranche_header(f'{ns}.Support', f'{ns}.Corpus', f'{base}.Bilingual') + [
+    lines = synchronous_header(f'{ns}.Support', f'{ns}.Corpus', f'{base}.Bilingual') + [
         f'namespace {ns}', '',
         '/-- For each English node, the index of the French node with the same key (or none). -/',
         f'def englishPartner : List (Option Nat) := {lean_list([option(j) for j in en_partner])}',
@@ -1228,7 +1230,7 @@ def section_view(p):
 def render_census2(english, french, divisions, out, ns, number):
     base = 'CanadianLaw.CriminalCode'
     W, w = title_word(number), word(number)
-    lines = tranche_header(f'{ns}.Corpus', f'{base}.Census') + [
+    lines = synchronous_header(f'{ns}.Corpus', f'{base}.Census') + [
         f'namespace {ns}', '',
         f'def tranche{W}Divisions : List String := {lean_list([q(d) for d in divisions])}', '',
         f'theorem tranche_{w}_is_{ORDINALS[number]} :',
@@ -1294,10 +1296,19 @@ def forward_repealed_doc(repealed, number):
     if number == 2:
         return ['/-- The forward edges whose target the consolidation marks repealed, exactly: members of',
                 'cited ranges that span repealed sections. -/']
-    if repealed and all(e['form'].endswith('-range') for e in repealed):
+    if not repealed:
+        return ['/-- The forward edges whose target the consolidation marks repealed, exactly: none. -/']
+    if all(e['form'].endswith('-range') for e in repealed):
         return ['/-- The forward edges whose target the consolidation marks repealed, exactly: members of',
                 'cited ranges that span repealed sections. -/']
     return ['/-- The forward edges whose target the consolidation marks repealed, exactly. -/']
+
+
+# Why the consolidation prints no unit for an unresolved designator, by recorded reason: one section, several.
+NO_UNIT_BECAUSE = {
+    NO_UNITS: ('its section stands repealed without units', 'their sections stand repealed', 'without units'),
+    NOT_IN_CENSUS: ('its section has units, none so designated', 'their sections have units,', 'none so designated'),
+}
 
 
 def unresolved_doc(unresolved, number):
@@ -1308,17 +1319,20 @@ def unresolved_doc(unresolved, number):
                 'Recorded with its reason, never given a witness; fault-reported. -/']
     if not unresolved:
         return ['/-- No citation of this tranche is unresolved. -/']
-    units = sorted({u['label'] for u in unresolved})
-    if len(units) == 1:                      # one designator, cited in both languages
+    reason, = {u['reason'] for u in unresolved}      # a tranche with both reasons needs its own sentence
+    one, many, continued = NO_UNIT_BECAUSE[reason]
+    english = [u for u in unresolved if u['language'] == 'en']
+    units = sorted({u['label'] for u in english or unresolved})
+    if len({str(components(u['label'], u['language'])) for u in unresolved}) == 1:      # one designator, both languages
         per = {language: sorted(u['quote'] for u in unresolved if u['language'] == language) for language in ('en', 'fr')}
         assert all(len(quotes) == 1 for quotes in per.values()), per
         return [f'/-- The one designator the census cannot resolve, exactly: {units[0]}, cited in both',
                 f'languages ({len(unresolved)} citations: EN “{per["en"][0]}”, FR “{per["fr"][0]}”), which the',
-                'consolidation prints no unit for (its section stands repealed without units). Recorded',
+                f'consolidation prints no unit for ({one}). Recorded',
                 'with its reason, never given a witness; fault-reported. -/']
     return [f'/-- The {len(unresolved)} citations the census cannot resolve, exactly: the designators',
-            f'{", ".join(units)}, which the consolidation prints no unit for (their sections stand repealed',
-            'without units). Recorded with their reason, never given a witness; fault-reported. -/']
+            f'{", ".join(units)}, which the consolidation prints no unit for ({many}',
+            f'{continued}). Recorded with their reason, never given a witness; fault-reported. -/']
 
 
 def render_references2(refs, census, plan, joined, out, ns, number):
@@ -1329,7 +1343,7 @@ def render_references2(refs, census, plan, joined, out, ns, number):
     for e in edges:
         assert joined[e['source_index']]['key'] == e['source_key'] and joined[e['target_index']]['key'] == e['key']
     built = 'tranche 1 or 2' if number == 2 else f'tranche 1 to {number}'
-    lines = tranche_header(f'{ns}.Census', f'{ns}.Support', f'{prev}.References') + [
+    lines = synchronous_header(f'{ns}.Census', f'{ns}.Support', f'{prev}.References') + [
         f'namespace {ns}', '',
         f'/-! Internal edges: citations from a tranche-{number} node to a built node ({built}) of the',
         'same language, resolved in the joined catalogue. -/', '']
@@ -1583,7 +1597,7 @@ def render_definitions2(graph, prev_graph, census, joined, out, ns, number):
     unmatched = graph['findings']['unmatched_pointers']
     check_unmatched_pointers(number, uses, unmatched)
     reported = f' ||\n      {lean_list([str(i) for i in unmatched])}.contains u.id' if unmatched else ''
-    lines = tranche_header(f'{ns}.Census', f'{ns}.Support', f'{prev}.Definitions') + [
+    lines = synchronous_header(f'{ns}.Census', f'{ns}.Support', f'{prev}.Definitions') + [
         f'namespace {ns}', '',
         *(['/-- A pointer or mention use followed by a pointer to a unit that defines the term nowhere: it',
            'resolves to no term node and is reported, never redirected. -/',
@@ -1646,6 +1660,8 @@ def render_definitions2(graph, prev_graph, census, joined, out, ns, number):
                      ('ambiguous', '(·.ambiguous terms)', found['ambiguous_uses']),
                      ('conditional', '(·.conditional terms)', found['conditional_uses']),
                      ('self', '(·.selfUse)', found['self_uses'])]
+    if found['repealed_uses']:
+        finding_preds.append(('repealed', '(·.repealedGoverning terms)', found['repealed_uses']))
     if unmatched:
         finding_preds.append(('unmatched', 'unmatchedPointer', unmatched))
     for fname, pred, ids in finding_preds:

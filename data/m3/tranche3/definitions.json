@@ -14,8 +14,8 @@
   },
   "elsewhere": 468
  },
- "base_terms": 445,
- "base_surfaces": 606,
+ "base_terms": 447,
+ "base_surfaces": 610,
  "surfaces": [
   "Advertisement for conversion therapies",
   "Advertisement for conversion therapy",
@@ -198,7 +198,7 @@
  ],
  "terms": [
   {
-   "id": 445,
+   "id": 447,
    "language": "en",
    "term": "guardian",
    "site": "CriminalCode/150/def/guardian",
@@ -229,7 +229,7 @@
    "incorporates_external": null
   },
   {
-   "id": 446,
+   "id": 448,
    "language": "en",
    "term": "public place",
    "site": "CriminalCode/150/def/public-place",
@@ -260,7 +260,7 @@
    "incorporates_external": null
   },
   {
-   "id": 447,
+   "id": 449,
    "language": "en",
    "term": "sexual organs",
    "site": "CriminalCode/150/def/sexual-organs",
@@ -291,7 +291,7 @@
    "incorporates_external": null
   },
   {
-   "id": 448,
+   "id": 450,
    "language": "en",
    "term": "theatre",
    "site": "CriminalCode/150/def/theatre",
@@ -322,7 +322,7 @@
    "incorporates_external": null
   },
   {
-   "id": 449,
+   "id": 451,
    "language": "en",
    "term": "young person",
    "site": "CriminalCode/153/2",
@@ -351,7 +351,7 @@
    "incorporates_external": null
   },
   {
-   "id": 450,
+   "id": 452,
    "language": "en",
    "term": "consent",
    "site": "CriminalCode/153.1/2",
@@ -380,7 +380,7 @@
    "incorporates_external": null
   },
   {
-   "id": 451,
+   "id": 453,
    "language": "en",
    "term": "brother",
    "site": "CriminalCode/155/4",
@@ -409,7 +409,7 @@
    "incorporates_external": null
   },
   {
-   "id": 452,
+   "id": 454,
    "language": "en",
    "term": "sister",
    "site": "CriminalCode/155/4",
@@ -438,7 +438,7 @@
    "incorporates_external": null
   },
   {
-   "id": 453,
+   "id": 455,
    "language": "en",
    "term": "bestiality",
    "site": "CriminalCode/160/7",
@@ -467,7 +467,7 @@
    "incorporates_external": null
   },
   {
-   "id": 454,
+   "id": 456,
    "language": "en",
    "term": "visual recording",
    "site": "CriminalCode/162/2",
@@ -496,7 +496,7 @@
    "incorporates_external": null
   },
   {
-   "id": 455,
+   "id": 457,
    "language": "en",
    "term": "intimate image",
    "site": "CriminalCode/162.1/2",
@@ -525,7 +525,7 @@
    "incorporates_external": null
   },
   {
-   "id": 456,
+   "id": 458,
    "language": "en",
    "term": "child sexual abuse and exploitation material",
    "site": "CriminalCode/163.1/1",
@@ -554,7 +554,7 @@
    "incorporates_external": null
   },
   {
-   "id": 457,
+   "id": 459,
    "language": "en",
    "term": "advertisement for conversion therapy",
    "site": "CriminalCode/164/8/def/advertisement-for-conversion-therapy",
@@ -583,7 +583,7 @@
    "incorporates_external": null
   },
   {
-   "id": 458,
+   "id": 460,
    "language": "en",
    "term": "advertisement of sexual services",
    "site": "CriminalCode/164/8/def/advertisement-of-sexual-services",
@@ -612,7 +612,7 @@
    "incorporates_external": null
   },
   {
-   "id": 459,
+   "id": 461,
    "language": "en",
    "term": "court",
    "site": "CriminalCode/164/8/def/court",
@@ -643,7 +643,7 @@
    "incorporates_external": null
   },
   {
-   "id": 460,
+   "id": 462,
    "language": "en",
    "term": "crime comic",
    "site": "CriminalCode/164/8/def/crime-comic",
@@ -672,7 +672,7 @@
    "incorporates_external": null
   },
   {
-   "id": 461,
+   "id": 463,
    "language": "en",
    "term": "illicit material",
    "site": "CriminalCode/164/8/def/illicit-material",
@@ -703,7 +703,7 @@
    "incorporates_external": null
   },
   {
-   "id": 462,
+   "id": 464,
    "language": "en",
    "term": "intimate image",
    "site": "CriminalCode/164/8/def/intimate-image",
@@ -732,7 +732,7 @@
    "incorporates_external": null
   },
   {
-   "id": 463,
+   "id": 465,
    "language": "en",
    "term": "judge",
    "site": "CriminalCode/164/8/def/judge",
@@ -763,7 +763,7 @@
    "incorporates_external": null
   },
   {
-   "id": 464,
+   "id": 466,
    "language": "en",
    "term": "voyeuristic recording",
    "site": "CriminalCode/164/8/def/voyeuristic-recording",
@@ -792,7 +792,7 @@
    "incorporates_external": null
   },
   {
-   "id": 465,
+   "id": 467,
    "language": "en",
    "term": "computer data",
    "site": "CriminalCode/164.1/10",
@@ -817,11 +817,11 @@
     "computer datas"
    ],
    "condition": null,
-   "incorporates": 375,
+   "incorporates": 376,
    "incorporates_external": null
   },
   {
-   "id": 466,
+   "id": 468,
    "language": "en",
    "term": "computer system",
    "site": "CriminalCode/164.1/10",
@@ -846,11 +846,11 @@
     "computer systems"
    ],
    "condition": null,
-   "incorporates": 376,
+   "incorporates": 377,
    "incorporates_external": null
   },
   {
-   "id": 467,
+   "id": 469,
    "language": "en",
    "term": "court",
    "site": "CriminalCode/164.1/10",
@@ -875,11 +875,11 @@
     "courts"
    ],
    "condition": null,
-   "incorporates": 459,
+   "incorporates": 461,
    "incorporates_external": null
   },
   {
-   "id": 468,
+   "id": 470,
    "language": "en",
    "term": "illicit material",
    "site": "CriminalCode/164.1/10",
@@ -904,11 +904,11 @@
     "illicit materials"
    ],
    "condition": null,
-   "incorporates": 461,
+   "incorporates": 463,
    "incorporates_external": null
   },
   {
-   "id": 469,
+   "id": 471,
    "language": "en",
    "term": "judge",
    "site": "CriminalCode/164.1/10",
@@ -933,11 +933,11 @@
     "judges"
    ],
    "condition": null,
-   "incorporates": 463,
+   "incorporates": 465,
    "incorporates_external": null
   },
   {
-   "id": 470,
+   "id": 472,
    "language": "en",
    "term": "young person",
    "site": "CriminalCode/169.1/5",
@@ -966,7 +966,7 @@
    "incorporates_external": null
   },
   {
-   "id": 471,
+   "id": 473,
    "language": "en",
    "term": "sexually explicit material",
    "site": "CriminalCode/171.1/5",
@@ -995,7 +995,7 @@
    "incorporates_external": null
   },
   {
-   "id": 472,
+   "id": 474,
    "language": "en",
    "term": "child",
    "site": "CriminalCode/172/3",
@@ -1024,7 +1024,7 @@
    "incorporates_external": null
   },
   {
-   "id": 473,
+   "id": 475,
    "language": "en",
    "term": "authorization",
    "site": "CriminalCode/183/def/authorization",
@@ -1055,7 +1055,7 @@
    "incorporates_external": null
   },
   {
-   "id": 474,
+   "id": 476,
    "language": "en",
    "term": "electro-magnetic, acoustic, mechanical or other device",
    "site": "CriminalCode/183/def/electro-magnetic-acoustic-mechanical-or-other-device",
@@ -1086,7 +1086,7 @@
    "incorporates_external": null
   },
   {
-   "id": 475,
+   "id": 477,
    "language": "en",
    "term": "intercept",
    "site": "CriminalCode/183/def/intercept",
@@ -1117,7 +1117,7 @@
    "incorporates_external": null
   },
   {
-   "id": 476,
+   "id": 478,
    "language": "en",
    "term": "offence",
    "site": "CriminalCode/183/def/offence",
@@ -1148,7 +1148,7 @@
    "incorporates_external": null
   },
   {
-   "id": 477,
+   "id": 479,
    "language": "en",
    "term": "police officer",
    "site": "CriminalCode/183/def/police-officer",
@@ -1179,7 +1179,7 @@
    "incorporates_external": null
   },
   {
-   "id": 478,
+   "id": 480,
    "language": "en",
    "term": "private communication",
    "site": "CriminalCode/183/def/private-communication",
@@ -1210,7 +1210,7 @@
    "incorporates_external": null
   },
   {
-   "id": 479,
+   "id": 481,
    "language": "en",
    "term": "public switched telephone network",
    "site": "CriminalCode/183/def/public-switched-telephone-network",
@@ -1241,7 +1241,7 @@
    "incorporates_external": null
   },
   {
-   "id": 480,
+   "id": 482,
    "language": "en",
    "term": "radio-based telephone communication",
    "site": "CriminalCode/183/def/radio-based-telephone-communication",
@@ -1272,7 +1272,7 @@
    "incorporates_external": null
   },
   {
-   "id": 481,
+   "id": 483,
    "language": "en",
    "term": "sell",
    "site": "CriminalCode/183/def/sell",
@@ -1303,7 +1303,7 @@
    "incorporates_external": null
   },
   {
-   "id": 482,
+   "id": 484,
    "language": "en",
    "term": "solicitor",
    "site": "CriminalCode/183/def/solicitor",
@@ -1334,7 +1334,7 @@
    "incorporates_external": null
   },
   {
-   "id": 483,
+   "id": 485,
    "language": "en",
    "term": "agent of the state",
    "site": "CriminalCode/184.1/4",
@@ -1363,7 +1363,7 @@
    "incorporates_external": null
   },
   {
-   "id": 484,
+   "id": 486,
    "language": "en",
    "term": "Chief Justice",
    "site": "CriminalCode/188/4",
@@ -1390,7 +1390,7 @@
    "incorporates_external": null
   },
   {
-   "id": 485,
+   "id": 487,
    "language": "en",
    "term": "bet",
    "site": "CriminalCode/197/1/def/bet",
@@ -1421,7 +1421,7 @@
    "incorporates_external": null
   },
   {
-   "id": 486,
+   "id": 488,
    "language": "en",
    "term": "common bawdy-house",
    "site": "CriminalCode/197/1/def/common-bawdy-house",
@@ -1450,7 +1450,7 @@
    "incorporates_external": null
   },
   {
-   "id": 487,
+   "id": 489,
    "language": "en",
    "term": "common betting house",
    "site": "CriminalCode/197/1/def/common-betting-house",
@@ -1481,7 +1481,7 @@
    "incorporates_external": null
   },
   {
-   "id": 488,
+   "id": 490,
    "language": "en",
    "term": "common gaming house",
    "site": "CriminalCode/197/1/def/common-gaming-house",
@@ -1512,7 +1512,7 @@
    "incorporates_external": null
   },
   {
-   "id": 489,
+   "id": 491,
    "language": "en",
    "term": "disorderly house",
    "site": "CriminalCode/197/1/def/disorderly-house",
@@ -1543,7 +1543,7 @@
    "incorporates_external": null
   },
   {
-   "id": 490,
+   "id": 492,
    "language": "en",
    "term": "game",
    "site": "CriminalCode/197/1/def/game",
@@ -1574,7 +1574,7 @@
    "incorporates_external": null
   },
   {
-   "id": 491,
+   "id": 493,
    "language": "en",
    "term": "gaming equipment",
    "site": "CriminalCode/197/1/def/gaming-equipment",
@@ -1605,7 +1605,7 @@
    "incorporates_external": null
   },
   {
-   "id": 492,
+   "id": 494,
    "language": "en",
    "term": "keeper",
    "site": "CriminalCode/197/1/def/keeper",
@@ -1636,7 +1636,7 @@
    "incorporates_external": null
   },
   {
-   "id": 493,
+   "id": 495,
    "language": "en",
    "term": "place",
    "site": "CriminalCode/197/1/def/place",
@@ -1668,7 +1668,7 @@
    "incorporates_external": null
   },
   {
-   "id": 494,
+   "id": 496,
    "language": "en",
    "term": "prostitute",
    "site": "CriminalCode/197/1/def/prostitute",
@@ -1697,7 +1697,7 @@
    "incorporates_external": null
   },
   {
-   "id": 495,
+   "id": 497,
    "language": "en",
    "term": "public place",
    "site": "CriminalCode/197/1/def/public-place",
@@ -1728,7 +1728,7 @@
    "incorporates_external": null
   },
   {
-   "id": 496,
+   "id": 498,
    "language": "en",
    "term": "association",
    "site": "CriminalCode/204/11",
@@ -1757,7 +1757,7 @@
    "incorporates_external": null
   },
   {
-   "id": 497,
+   "id": 499,
    "language": "en",
    "term": "three-card monte",
    "site": "CriminalCode/206/2",
@@ -1786,7 +1786,7 @@
    "incorporates_external": null
   },
   {
-   "id": 498,
+   "id": 500,
    "language": "en",
    "term": "fair or exhibition",
    "site": "CriminalCode/206/3.1",
@@ -1815,7 +1815,7 @@
    "incorporates_external": null
   },
   {
-   "id": 499,
+   "id": 501,
    "language": "en",
    "term": "lottery scheme",
    "site": "CriminalCode/207/4",
@@ -1844,7 +1844,7 @@
    "incorporates_external": null
   },
   {
-   "id": 500,
+   "id": 502,
    "language": "en",
    "term": "slot machine",
    "site": "CriminalCode/207/4.01",
@@ -1873,7 +1873,7 @@
    "incorporates_external": null
   },
   {
-   "id": 501,
+   "id": 503,
    "language": "en",
    "term": "international cruise ship",
    "site": "CriminalCode/207.1/4/def/international-cruise-ship",
@@ -1908,7 +1908,7 @@
    "incorporates_external": null
   },
   {
-   "id": 502,
+   "id": 504,
    "language": "en",
    "term": "lottery scheme",
    "site": "CriminalCode/207.1/4/def/lottery-scheme",
@@ -1943,7 +1943,7 @@
    "incorporates_external": null
   },
   {
-   "id": 503,
+   "id": 505,
    "language": "en",
    "term": "public place",
    "site": "CriminalCode/213/2",
@@ -1972,7 +1972,7 @@
    "incorporates_external": null
   },
   {
-   "id": 504,
+   "id": 506,
    "language": "en",
    "term": "judge",
    "site": "CriminalCode/552/def/judge",
@@ -2003,7 +2003,7 @@
    "incorporates_external": null
   },
   {
-   "id": 505,
+   "id": 507,
    "language": "fr",
    "term": "tuteur",
    "site": "CriminalCode/150/def/guardian",
@@ -2029,7 +2029,7 @@
    "incorporates_external": null
   },
   {
-   "id": 506,
+   "id": 508,
    "language": "fr",
    "term": "endroit public",
    "site": "CriminalCode/150/def/public-place",
@@ -2055,7 +2055,7 @@
    "incorporates_external": null
   },
   {
-   "id": 507,
+   "id": 509,
    "language": "fr",
    "term": "organes sexuels",
    "site": "CriminalCode/150/def/sexual-organs",
@@ -2081,7 +2081,7 @@
    "incorporates_external": null
   },
   {
-   "id": 508,
+   "id": 510,
    "language": "fr",
    "term": "théâtre",
    "site": "CriminalCode/150/def/theatre",
@@ -2107,7 +2107,7 @@
    "incorporates_external": null
   },
   {
-   "id": 509,
+   "id": 511,
    "language": "fr",
    "term": "adolescent",
    "site": "CriminalCode/153/2",
@@ -2131,7 +2131,7 @@
    "incorporates_external": null
   },
   {
-   "id": 510,
+   "id": 512,
    "language": "fr",
    "term": "frère",
    "site": "CriminalCode/155/4",
@@ -2155,7 +2155,7 @@
    "incorporates_external": null
   },
   {
-   "id": 511,
+   "id": 513,
    "language": "fr",
    "term": "soeur",
    "site": "CriminalCode/155/4",
@@ -2179,7 +2179,7 @@
    "incorporates_external": null
   },
   {
-   "id": 512,
+   "id": 514,
    "language": "fr",
    "term": "bestialité",
    "site": "CriminalCode/160/7",
@@ -2203,7 +2203,7 @@
    "incorporates_external": null
   },
   {
-   "id": 513,
+   "id": 515,
    "language": "fr",
    "term": "enregistrement visuel",
    "site": "CriminalCode/162/2",
@@ -2227,7 +2227,7 @@
    "incorporates_external": null
   },
   {
-   "id": 514,
+   "id": 516,
    "language": "fr",
    "term": "image intime",
    "site": "CriminalCode/162.1/2",
@@ -2251,7 +2251,7 @@
    "incorporates_external": null
   },
   {
-   "id": 515,
+   "id": 517,
    "language": "fr",
    "term": "matériel d’abus et d’exploitation pédosexuels",
    "site": "CriminalCode/163.1/1",
@@ -2275,7 +2275,7 @@
    "incorporates_external": null
   },
   {
-   "id": 516,
+   "id": 518,
    "language": "fr",
    "term": "tribunal",
    "site": "CriminalCode/164/8/def/court",
@@ -2301,7 +2301,7 @@
    "incorporates_external": null
   },
   {
-   "id": 517,
+   "id": 519,
    "language": "fr",
    "term": "histoire illustrée de crime",
    "site": "CriminalCode/164/8/def/crime-comic",
@@ -2325,7 +2325,7 @@
    "incorporates_external": null
   },
   {
-   "id": 518,
+   "id": 520,
    "language": "fr",
    "term": "matériel illicite",
    "site": "CriminalCode/164/8/def/illicit-material",
@@ -2351,7 +2351,7 @@
    "incorporates_external": null
   },
   {
-   "id": 519,
+   "id": 521,
    "language": "fr",
    "term": "juge",
    "site": "CriminalCode/164/8/def/judge",
@@ -2377,7 +2377,7 @@
    "incorporates_external": null
   },
   {
-   "id": 520,
+   "id": 522,
    "language": "fr",
    "term": "données informatiques",
    "site": "CriminalCode/164.1/10",
@@ -2401,7 +2401,7 @@
    "incorporates_external": null
   },
   {
-   "id": 521,
+   "id": 523,
    "language": "fr",
    "term": "ordinateur",
    "site": "CriminalCode/164.1/10",
@@ -2425,7 +2425,7 @@
    "incorporates_external": null
   },
   {
-   "id": 522,
+   "id": 524,
    "language": "fr",
    "term": "juge",
    "site": "CriminalCode/164.1/10",
@@ -2449,7 +2449,7 @@
    "incorporates_external": null
   },
   {
-   "id": 523,
+   "id": 525,
    "language": "fr",
    "term": "matériel illicite",
    "site": "CriminalCode/164.1/10",
@@ -2473,7 +2473,7 @@
    "incorporates_external": null
   },
   {
-   "id": 524,
+   "id": 526,
    "language": "fr",
    "term": "tribunal",
    "site": "CriminalCode/164.1/10",
@@ -2497,7 +2497,7 @@
    "incorporates_external": null
   },
   {
-   "id": 525,
+   "id": 527,
    "language": "fr",
    "term": "jeune",
    "site": "CriminalCode/169.1/5",
@@ -2521,7 +2521,7 @@
    "incorporates_external": null
   },
   {
-   "id": 526,
+   "id": 528,
    "language": "fr",
    "term": "matériel sexuellement explicite",
    "site": "CriminalCode/171.1/5",
@@ -2545,7 +2545,7 @@
    "incorporates_external": null
   },
   {
-   "id": 527,
+   "id": 529,
    "language": "fr",
    "term": "enfant",
    "site": "CriminalCode/172/3",
@@ -2569,7 +2569,7 @@
    "incorporates_external": null
   },
   {
-   "id": 528,
+   "id": 530,
    "language": "fr",
    "term": "autorisation",
    "site": "CriminalCode/183/def/authorization",
@@ -2595,7 +2595,7 @@
    "incorporates_external": null
   },
   {
-   "id": 529,
+   "id": 531,
    "language": "fr",
    "term": "dispositif électromagnétique, acoustique, mécanique ou autre",
    "site": "CriminalCode/183/def/electro-magnetic-acoustic-mechanical-or-other-device",
@@ -2621,7 +2621,7 @@
    "incorporates_external": null
   },
   {
-   "id": 530,
+   "id": 532,
    "language": "fr",
    "term": "intercepter",
    "site": "CriminalCode/183/def/intercept",
@@ -2647,7 +2647,7 @@
    "incorporates_external": null
   },
   {
-   "id": 531,
+   "id": 533,
    "language": "fr",
    "term": "infraction",
    "site": "CriminalCode/183/def/offence",
@@ -2673,7 +2673,7 @@
    "incorporates_external": null
   },
   {
-   "id": 532,
+   "id": 534,
    "language": "fr",
    "term": "policier",
    "site": "CriminalCode/183/def/police-officer",
@@ -2699,7 +2699,7 @@
    "incorporates_external": null
   },
   {
-   "id": 533,
+   "id": 535,
    "language": "fr",
    "term": "communication privée",
    "site": "CriminalCode/183/def/private-communication",
@@ -2725,7 +2725,7 @@
    "incorporates_external": null
   },
   {
-   "id": 534,
+   "id": 536,
    "language": "fr",
    "term": "réseau téléphonique public commuté",
    "site": "CriminalCode/183/def/public-switched-telephone-network",
@@ -2751,7 +2751,7 @@
    "incorporates_external": null
   },
   {
-   "id": 535,
+   "id": 537,
    "language": "fr",
    "term": "communication radiotéléphonique",
    "site": "CriminalCode/183/def/radio-based-telephone-communication",
@@ -2777,7 +2777,7 @@
    "incorporates_external": null
   },
   {
-   "id": 536,
+   "id": 538,
    "language": "fr",
    "term": "vendre",
    "site": "CriminalCode/183/def/sell",
@@ -2803,7 +2803,7 @@
    "incorporates_external": null
   },
   {
-   "id": 537,
+   "id": 539,
    "language": "fr",
    "term": "avocat",
    "site": "CriminalCode/183/def/solicitor",
@@ -2829,7 +2829,7 @@
    "incorporates_external": null
   },
   {
-   "id": 538,
+   "id": 540,
    "language": "fr",
    "term": "agent de l’État",
    "site": "CriminalCode/184.1/4",
@@ -2853,7 +2853,7 @@
    "incorporates_external": null
   },
   {
-   "id": 539,
+   "id": 541,
    "language": "fr",
    "term": "juge en chef",
    "site": "CriminalCode/188/4",
@@ -2877,7 +2877,7 @@
    "incorporates_external": null
   },
   {
-   "id": 540,
+   "id": 542,
    "language": "fr",
    "term": "pari",
    "site": "CriminalCode/197/1/def/bet",
@@ -2903,7 +2903,7 @@
    "incorporates_external": null
   },
   {
-   "id": 541,
+   "id": 543,
    "language": "fr",
    "term": "maison de débauche",
    "site": "CriminalCode/197/1/def/common-bawdy-house",
@@ -2927,7 +2927,7 @@
    "incorporates_external": null
   },
   {
-   "id": 542,
+   "id": 544,
    "language": "fr",
    "term": "maison de pari",
    "site": "CriminalCode/197/1/def/common-betting-house",
@@ -2953,7 +2953,7 @@
    "incorporates_external": null
   },
   {
-   "id": 543,
+   "id": 545,
    "language": "fr",
    "term": "maison de jeu",
    "site": "CriminalCode/197/1/def/common-gaming-house",
@@ -2979,7 +2979,7 @@
    "incorporates_external": null
   },
   {
-   "id": 544,
+   "id": 546,
    "language": "fr",
    "term": "maison de désordre",
    "site": "CriminalCode/197/1/def/disorderly-house",
@@ -3005,7 +3005,7 @@
    "incorporates_external": null
   },
   {
-   "id": 545,
+   "id": 547,
    "language": "fr",
    "term": "jeu",
    "site": "CriminalCode/197/1/def/game",
@@ -3031,7 +3031,7 @@
    "incorporates_external": null
   },
   {
-   "id": 546,
+   "id": 548,
    "language": "fr",
    "term": "matériel de jeu",
    "site": "CriminalCode/197/1/def/gaming-equipment",
@@ -3057,7 +3057,7 @@
    "incorporates_external": null
   },
   {
-   "id": 547,
+   "id": 549,
    "language": "fr",
    "term": "tenancier",
    "site": "CriminalCode/197/1/def/keeper",
@@ -3083,7 +3083,7 @@
    "incorporates_external": null
   },
   {
-   "id": 548,
+   "id": 550,
    "language": "fr",
    "term": "local",
    "site": "CriminalCode/197/1/def/place",
@@ -3109,7 +3109,7 @@
    "incorporates_external": null
   },
   {
-   "id": 549,
+   "id": 551,
    "language": "fr",
    "term": "endroit",
    "site": "CriminalCode/197/1/def/place",
@@ -3135,7 +3135,7 @@
    "incorporates_external": null
   },
   {
-   "id": 550,
+   "id": 552,
    "language": "fr",
    "term": "prostitué",
    "site": "CriminalCode/197/1/def/prostitute",
@@ -3159,7 +3159,7 @@
    "incorporates_external": null
   },
   {
-   "id": 551,
+   "id": 553,
    "language": "fr",
    "term": "endroit public",
    "site": "CriminalCode/197/1/def/public-place",
@@ -3185,7 +3185,7 @@
    "incorporates_external": null
   },
   {
-   "id": 552,
+   "id": 554,
    "language": "fr",
    "term": "association",
    "site": "CriminalCode/204/11",
@@ -3209,7 +3209,7 @@
    "incorporates_external": null
   },
   {
-   "id": 553,
+   "id": 555,
    "language": "fr",
    "term": "bonneteau",
    "site": "CriminalCode/206/2",
@@ -3233,7 +3233,7 @@
    "incorporates_external": null
   },
   {
-   "id": 554,
+   "id": 556,
    "language": "fr",
    "term": "foire ou exposition",
    "site": "CriminalCode/206/3.1",
@@ -3257,7 +3257,7 @@
    "incorporates_external": null
   },
   {
-   "id": 555,
+   "id": 557,
    "language": "fr",
    "term": "loterie",
    "site": "CriminalCode/207/4",
@@ -3281,7 +3281,7 @@
    "incorporates_external": null
   },
   {
-   "id": 556,
+   "id": 558,
    "language": "fr",
    "term": "appareil à sous",
    "site": "CriminalCode/207/4.01",
@@ -3305,7 +3305,7 @@
    "incorporates_external": null
   },
   {
-   "id": 557,
+   "id": 559,
    "language": "fr",
    "term": "navire de croisière internationale",
    "site": "CriminalCode/207.1/4/def/international-cruise-ship",
@@ -3331,7 +3331,7 @@
    "incorporates_external": null
   },
   {
-   "id": 558,
+   "id": 560,
    "language": "fr",
    "term": "loterie",
    "site": "CriminalCode/207.1/4/def/lottery-scheme",
@@ -3357,7 +3357,7 @@
    "incorporates_external": null
   },
   {
-   "id": 559,
+   "id": 561,
    "language": "fr",
    "term": "endroit public",
    "site": "CriminalCode/213/2",
@@ -3381,7 +3381,7 @@
    "incorporates_external": null
   },
   {
-   "id": 560,
+   "id": 562,
    "language": "fr",
    "term": "enregistrement voyeuriste",
    "site": "CriminalCode/164/8/def/fr-enregistrement-voyeuriste",
@@ -3405,7 +3405,7 @@
    "incorporates_external": null
   },
   {
-   "id": 561,
+   "id": 563,
    "language": "fr",
    "term": "image intime",
    "site": "CriminalCode/164/8/def/fr-image-intime",
@@ -3429,7 +3429,7 @@
    "incorporates_external": null
   },
   {
-   "id": 562,
+   "id": 564,
    "language": "fr",
    "term": "publicité de services sexuels",
    "site": "CriminalCode/164/8/def/fr-publicite-de-services-sexuels",
@@ -3453,7 +3453,7 @@
    "incorporates_external": null
   },
   {
-   "id": 563,
+   "id": 565,
    "language": "fr",
    "term": "publicité de thérapie de conversion",
    "site": "CriminalCode/164/8/def/fr-publicite-de-therapie-de-conversion",
@@ -3477,7 +3477,7 @@
    "incorporates_external": null
   },
   {
-   "id": 564,
+   "id": 566,
    "language": "fr",
    "term": "juge",
    "site": "CriminalCode/552/def/judge",
@@ -4730,7 +4730,7 @@
    "quote": "sexual organs",
    "mode": "scope",
    "governing": [
-    447
+    449
    ],
    "pointer": null,
    "pointer_target": [],
@@ -4866,7 +4866,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    449
+    451
    ],
    "pointer": null,
    "pointer_target": [],
@@ -4902,7 +4902,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    449
+    451
    ],
    "pointer": null,
    "pointer_target": [],
@@ -4920,7 +4920,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    449
+    451
    ],
    "pointer": null,
    "pointer_target": [],
@@ -4938,7 +4938,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    449
+    451
    ],
    "pointer": null,
    "pointer_target": [],
@@ -4956,7 +4956,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    449
+    451
    ],
    "pointer": null,
    "pointer_target": [],
@@ -4992,7 +4992,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    449
+    451
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5082,7 +5082,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    449
+    451
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5100,7 +5100,7 @@
    "quote": "sexual organs",
    "mode": "scope",
    "governing": [
-    447
+    449
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5236,7 +5236,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    449
+    451
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5254,7 +5254,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    449
+    451
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5272,7 +5272,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    449
+    451
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5308,7 +5308,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    449
+    451
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5344,7 +5344,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    449
+    451
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5522,7 +5522,7 @@
    "quote": "consent",
    "mode": "scope",
    "governing": [
-    450
+    452
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5594,7 +5594,7 @@
    "quote": "sexual organs",
    "mode": "scope",
    "governing": [
-    447
+    449
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5696,7 +5696,7 @@
    "quote": "Consent",
    "mode": "scope",
    "governing": [
-    450
+    452
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5730,7 +5730,7 @@
    "quote": "consent",
    "mode": "scope",
    "governing": [
-    450
+    452
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5748,7 +5748,7 @@
    "quote": "consent",
    "mode": "scope",
    "governing": [
-    450
+    452
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5910,7 +5910,7 @@
    "quote": "consent",
    "mode": "scope",
    "governing": [
-    450
+    452
    ],
    "pointer": null,
    "pointer_target": [],
@@ -5946,7 +5946,7 @@
    "quote": "consent",
    "mode": "scope",
    "governing": [
-    450
+    452
    ],
    "pointer": null,
    "pointer_target": [],
@@ -6150,7 +6150,7 @@
    "quote": "brother",
    "mode": "scope",
    "governing": [
-    451
+    453
    ],
    "pointer": null,
    "pointer_target": [],
@@ -6168,7 +6168,7 @@
    "quote": "sister",
    "mode": "scope",
    "governing": [
-    452
+    454
    ],
    "pointer": null,
    "pointer_target": [],
@@ -6376,7 +6376,7 @@
    "quote": "bestiality",
    "mode": "scope",
    "governing": [
-    453
+    455
    ],
    "pointer": null,
    "pointer_target": [],
@@ -6444,7 +6444,7 @@
    "quote": "bestiality",
    "mode": "scope",
    "governing": [
-    453
+    455
    ],
    "pointer": null,
    "pointer_target": [],
@@ -6512,7 +6512,7 @@
    "quote": "bestiality",
    "mode": "scope",
    "governing": [
-    453
+    455
    ],
    "pointer": null,
    "pointer_target": [],
@@ -6566,7 +6566,7 @@
    "quote": "bestiality",
    "mode": "scope",
    "governing": [
-    453
+    455
    ],
    "pointer": null,
    "pointer_target": [],
@@ -6718,7 +6718,7 @@
    "quote": "bestiality",
    "mode": "scope",
    "governing": [
-    453
+    455
    ],
    "pointer": null,
    "pointer_target": [],
@@ -7444,7 +7444,7 @@
    "quote": "guardian",
    "mode": "scope",
    "governing": [
-    445
+    447
    ],
    "pointer": null,
    "pointer_target": [],
@@ -7884,7 +7884,7 @@
    "quote": "visual recording",
    "mode": "scope",
    "governing": [
-    454
+    456
    ],
    "pointer": null,
    "pointer_target": [],
@@ -7972,7 +7972,7 @@
    "quote": "sexual organs",
    "mode": "scope",
    "governing": [
-    447
+    449
    ],
    "pointer": null,
    "pointer_target": [],
@@ -8008,7 +8008,7 @@
    "quote": "sexual organs",
    "mode": "scope",
    "governing": [
-    447
+    449
    ],
    "pointer": null,
    "pointer_target": [],
@@ -8294,7 +8294,7 @@
    "quote": "intimate image",
    "mode": "scope",
    "governing": [
-    455
+    457
    ],
    "pointer": null,
    "pointer_target": [],
@@ -8414,7 +8414,7 @@
    "quote": "intimate image",
    "mode": "scope",
    "governing": [
-    455
+    457
    ],
    "pointer": null,
    "pointer_target": [],
@@ -8500,7 +8500,7 @@
    "quote": "intimate image",
    "mode": "scope",
    "governing": [
-    455
+    457
    ],
    "pointer": null,
    "pointer_target": [],
@@ -8688,7 +8688,7 @@
    "quote": "sexual organs",
    "mode": "scope",
    "governing": [
-    447
+    449
    ],
    "pointer": null,
    "pointer_target": [],
@@ -8758,7 +8758,7 @@
    "quote": "sexual organs",
    "mode": "scope",
    "governing": [
-    447
+    449
    ],
    "pointer": null,
    "pointer_target": [],
@@ -9618,7 +9618,7 @@
    "quote": "child sexual abuse and exploitation material",
    "mode": "scope",
    "governing": [
-    456
+    458
    ],
    "pointer": null,
    "pointer_target": [],
@@ -9718,7 +9718,7 @@
    "quote": "child sexual abuse and exploitation material",
    "mode": "scope",
    "governing": [
-    456
+    458
    ],
    "pointer": null,
    "pointer_target": [],
@@ -9770,7 +9770,7 @@
    "quote": "child sexual abuse and exploitation material",
    "mode": "scope",
    "governing": [
-    456
+    458
    ],
    "pointer": null,
    "pointer_target": [],
@@ -9856,7 +9856,7 @@
    "quote": "child sexual abuse and exploitation material",
    "mode": "scope",
    "governing": [
-    456
+    458
    ],
    "pointer": null,
    "pointer_target": [],
@@ -9942,7 +9942,7 @@
    "quote": "child sexual abuse and exploitation material",
    "mode": "scope",
    "governing": [
-    456
+    458
    ],
    "pointer": null,
    "pointer_target": [],
@@ -9960,7 +9960,7 @@
    "quote": "child sexual abuse and exploitation material",
    "mode": "scope",
    "governing": [
-    456
+    458
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10012,7 +10012,7 @@
    "quote": "child sexual abuse and exploitation material",
    "mode": "scope",
    "governing": [
-    456
+    458
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10182,7 +10182,7 @@
    "quote": "child sexual abuse and exploitation material",
    "mode": "scope",
    "governing": [
-    456
+    458
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10374,7 +10374,7 @@
    "quote": "judge",
    "mode": "scope",
    "governing": [
-    463
+    465
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10392,7 +10392,7 @@
    "quote": "judge",
    "mode": "scope",
    "governing": [
-    463
+    465
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10410,7 +10410,7 @@
    "quote": "illicit material",
    "mode": "scope",
    "governing": [
-    461
+    463
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10428,7 +10428,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    459
+    461
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10446,7 +10446,7 @@
    "quote": "illicit material",
    "mode": "scope",
    "governing": [
-    461
+    463
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10482,7 +10482,7 @@
    "quote": "judge",
    "mode": "scope",
    "governing": [
-    463
+    465
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10518,7 +10518,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    459
+    461
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10554,7 +10554,7 @@
    "quote": "illicit material",
    "mode": "scope",
    "governing": [
-    461
+    463
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10572,7 +10572,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    459
+    461
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10590,7 +10590,7 @@
    "quote": "illicit material",
    "mode": "scope",
    "governing": [
-    461
+    463
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10642,7 +10642,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    459
+    461
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10660,7 +10660,7 @@
    "quote": "illicit material",
    "mode": "scope",
    "governing": [
-    461
+    463
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10714,7 +10714,7 @@
    "quote": "judge",
    "mode": "scope",
    "governing": [
-    463
+    465
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10766,7 +10766,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    459
+    461
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10784,7 +10784,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    459
+    461
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10836,7 +10836,7 @@
    "quote": "bestiality",
    "mode": "pointer",
    "governing": [
-    453
+    455
    ],
    "pointer": "as defined in subsection 160(7)",
    "pointer_target": [
@@ -10856,7 +10856,7 @@
    "quote": "visual recording",
    "mode": "pointer",
    "governing": [
-    454
+    456
    ],
    "pointer": "as defined in subsection 162(2)",
    "pointer_target": [
@@ -10876,7 +10876,7 @@
    "quote": "intimate image",
    "mode": "pointer",
    "governing": [
-    455
+    457
    ],
    "pointer": "as defined in subsection 162.1(2)",
    "pointer_target": [
@@ -10912,7 +10912,7 @@
    "quote": "child sexual abuse and exploitation material",
    "mode": "pointer",
    "governing": [
-    456
+    458
    ],
    "pointer": "as defined in subsection 163.1(1)",
    "pointer_target": [
@@ -10932,7 +10932,7 @@
    "quote": "judge",
    "mode": "scope",
    "governing": [
-    463
+    465
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10950,7 +10950,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    459
+    461
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10968,7 +10968,7 @@
    "quote": "judge",
    "mode": "scope",
    "governing": [
-    469
+    471
    ],
    "pointer": null,
    "pointer_target": [],
@@ -10986,7 +10986,7 @@
    "quote": "illicit material",
    "mode": "scope",
    "governing": [
-    468
+    470
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11004,7 +11004,7 @@
    "quote": "computer data",
    "mode": "scope",
    "governing": [
-    465
+    467
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11022,7 +11022,7 @@
    "quote": "illicit material",
    "mode": "scope",
    "governing": [
-    468
+    470
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11040,7 +11040,7 @@
    "quote": "computer system",
    "mode": "scope",
    "governing": [
-    466
+    468
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11058,7 +11058,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    467
+    469
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11076,7 +11076,7 @@
    "quote": "judge",
    "mode": "scope",
    "governing": [
-    469
+    471
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11094,7 +11094,7 @@
    "quote": "computer system",
    "mode": "scope",
    "governing": [
-    466
+    468
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11112,7 +11112,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    467
+    469
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11130,7 +11130,7 @@
    "quote": "computer system",
    "mode": "scope",
    "governing": [
-    466
+    468
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11166,7 +11166,7 @@
    "quote": "judge",
    "mode": "scope",
    "governing": [
-    469
+    471
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11220,7 +11220,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    467
+    469
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11256,7 +11256,7 @@
    "quote": "judge",
    "mode": "scope",
    "governing": [
-    469
+    471
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11274,7 +11274,7 @@
    "quote": "computer system",
    "mode": "scope",
    "governing": [
-    466
+    468
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11328,7 +11328,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    467
+    469
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11382,7 +11382,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    467
+    469
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11400,7 +11400,7 @@
    "quote": "illicit material",
    "mode": "scope",
    "governing": [
-    468
+    470
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11418,7 +11418,7 @@
    "quote": "computer data",
    "mode": "scope",
    "governing": [
-    465
+    467
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11436,7 +11436,7 @@
    "quote": "illicit material",
    "mode": "scope",
    "governing": [
-    468
+    470
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11454,7 +11454,7 @@
    "quote": "computer system",
    "mode": "scope",
    "governing": [
-    466
+    468
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11472,7 +11472,7 @@
    "quote": "illicit material",
    "mode": "scope",
    "governing": [
-    468
+    470
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11490,7 +11490,7 @@
    "quote": "intimate image",
    "mode": "pointer",
    "governing": [
-    455
+    457
    ],
    "pointer": "as defined in subsection 162.1(2)",
    "pointer_target": [
@@ -11526,7 +11526,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    467
+    469
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11544,7 +11544,7 @@
    "quote": "computer system",
    "mode": "scope",
    "governing": [
-    466
+    468
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11562,7 +11562,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    467
+    469
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11580,7 +11580,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    467
+    469
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11598,7 +11598,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    467
+    469
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11616,7 +11616,7 @@
    "quote": "illicit material",
    "mode": "scope",
    "governing": [
-    468
+    470
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11634,7 +11634,7 @@
    "quote": "computer data",
    "mode": "scope",
    "governing": [
-    465
+    467
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11652,7 +11652,7 @@
    "quote": "illicit material",
    "mode": "scope",
    "governing": [
-    468
+    470
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11670,7 +11670,7 @@
    "quote": "court",
    "mode": "scope",
    "governing": [
-    467
+    469
    ],
    "pointer": null,
    "pointer_target": [],
@@ -11688,7 +11688,7 @@
    "quote": "computer system",
    "mode": "scope",
    "governing": [
-    466
+    468
    ],
    "pointer": null,
    "pointer_target": [],
@@ -12418,7 +12418,7 @@
    "quote": "theatre",
    "mode": "scope",
    "governing": [
-    448
+    450
    ],
    "pointer": null,
    "pointer_target": [],
@@ -12470,7 +12470,7 @@
    "quote": "theatre",
    "mode": "scope",
    "governing": [
-    448
+    450
    ],
    "pointer": null,
    "pointer_target": [],
@@ -12736,7 +12736,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    470
+    472
    ],
    "pointer": null,
    "pointer_target": [],
@@ -12754,7 +12754,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    470
+    472
    ],
    "pointer": null,
    "pointer_target": [],
@@ -12790,7 +12790,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    470
+    472
    ],
    "pointer": null,
    "pointer_target": [],
@@ -12824,7 +12824,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    470
+    472
    ],
    "pointer": null,
    "pointer_target": [],
@@ -12908,7 +12908,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    470
+    472
    ],
    "pointer": null,
    "pointer_target": [],
@@ -12926,7 +12926,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    470
+    472
    ],
    "pointer": null,
    "pointer_target": [],
@@ -12944,7 +12944,7 @@
    "quote": "young person",
    "mode": "scope",
    "governing": [
-    470
+    472
    ],
    "pointer": null,
    "pointer_target": [],
@@ -13046,7 +13046,7 @@
    "quote": "guardian",
    "mode": "scope",
    "governing": [
-    445
+    447
    ],
    "pointer": null,
    "pointer_target": [],
@@ -13118,7 +13118,7 @@
    "quote": "guardian",
    "mode": "scope",
    "governing": [
-    445
+    447
    ],
    "pointer": null,
    "pointer_target": [],
@@ -13272,7 +13272,7 @@
    "quote": "sexually explicit material",
    "mode": "scope",
    "governing": [
-    471
+    473
    ],
    "pointer": null,
    "pointer_target": [],
@@ -13634,7 +13634,7 @@
    "quote": "child sexual abuse and exploitation material",
    "mode": "pointer",
    "governing": [
-    456
+    458
    ],
    "pointer": "as defined in subsection 163.1(1)",
    "pointer_target": [
@@ -13690,7 +13690,7 @@
    "quote": "sexual organs",
    "mode": "scope",
    "governing": [
-    447
+    449
    ],
    "pointer": null,
    "pointer_target": [],
@@ -13744,7 +13744,7 @@
    "quote": "bestiality",
    "mode": "pointer",
    "governing": [
-    453
+    455
    ],
    "pointer": "as defined in subsection 160(7)",
    "pointer_target": [
@@ -13782,7 +13782,7 @@
    "quote": "child",
    "mode": "scope",
    "governing": [
-    472
+    474
    ],
    "pointer": null,
    "pointer_target": [],
@@ -13800,7 +13800,7 @@
    "quote": "child",
    "mode": "scope",
    "governing": [
-    472
+    474
    ],
    "pointer": null,
    "pointer_target": [],
@@ -13834,7 +13834,7 @@
    "quote": "child",
    "mode": "scope",
    "governing": [
-    472
+    474
    ],
    "pointer": null,
    "pointer_target": [],
@@ -13936,7 +13936,7 @@
    "quote": "children",
    "mode": "scope",
    "governing": [
-    472
+    474
    ],
    "pointer": null,
    "pointer_target": [],
@@ -14890,7 +14890,7 @@
    "quote": "public place",
    "mode": "scope",
    "governing": [
-    446
+    448
    ],
    "pointer": null,
    "pointer_target": [],
@@ -15008,7 +15008,7 @@
    "quote": "sexual organs",
    "mode": "scope",
    "governing": [
-    447
+    449
    ],
    "pointer": null,
    "pointer_target": [],
@@ -15112,7 +15112,7 @@
    "quote": "public place",
    "mode": "scope",
    "governing": [
-    446
+    448
    ],
    "pointer": null,
    "pointer_target": [],
@@ -15270,7 +15270,7 @@
    "quote": "public place",
    "mode": "scope",
    "governing": [
-    446
+    448
    ],
    "pointer": null,
    "pointer_target": [],
@@ -15288,7 +15288,7 @@
    "quote": "public place",
    "mode": "scope",
    "governing": [
-    446
+    448
    ],
    "pointer": null,
    "pointer_target": [],
@@ -15306,7 +15306,7 @@
    "quote": "public place",
    "mode": "scope",
    "governing": [
-    446
+    448
    ],
    "pointer": null,
    "pointer_target": [],
@@ -15376,7 +15376,7 @@
    "quote": "public place",
    "mode": "scope",
    "governing": [
-    446
+    448
    ],
    "pointer": null,
    "pointer_target": [],
@@ -15962,7 +15962,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -15980,7 +15980,7 @@
    "quote": "intercept",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -15998,7 +15998,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -16032,7 +16032,7 @@
    "quote": "intercept",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -16050,7 +16050,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -16068,7 +16068,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -16086,7 +16086,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -16122,7 +16122,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -16206,7 +16206,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -16344,7 +16344,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -16542,7 +16542,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -16578,7 +16578,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -16614,7 +16614,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -16812,7 +16812,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -17711,7 +17711,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -17858,7 +17858,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -17895,7 +17895,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -17948,7 +17948,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18032,7 +18032,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18050,7 +18050,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18148,7 +18148,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18184,7 +18184,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18202,7 +18202,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18220,7 +18220,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18238,7 +18238,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18274,7 +18274,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18292,7 +18292,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18403,7 +18403,7 @@
    "quote": "radio-based telephone communication",
    "mode": "scope",
    "governing": [
-    480
+    482
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18457,7 +18457,7 @@
    "quote": "public switched telephone network",
    "mode": "scope",
    "governing": [
-    479
+    481
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18475,7 +18475,7 @@
    "quote": "solicitor",
    "mode": "scope",
    "governing": [
-    482
+    484
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18493,7 +18493,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18597,7 +18597,7 @@
    "quote": "electro-magnetic, acoustic, mechanical or other device",
    "mode": "scope",
    "governing": [
-    474
+    476
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18615,7 +18615,7 @@
    "quote": "intercepts",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18633,7 +18633,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18651,7 +18651,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18669,7 +18669,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18721,7 +18721,7 @@
    "quote": "intercept",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18739,7 +18739,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18793,7 +18793,7 @@
    "quote": "intercepts",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18811,7 +18811,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18829,7 +18829,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18901,7 +18901,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18937,7 +18937,7 @@
    "quote": "intercepts",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -18955,7 +18955,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19009,7 +19009,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19063,7 +19063,7 @@
    "quote": "computer system",
    "mode": "pointer",
    "governing": [
-    376
+    377
    ],
    "pointer": "as defined in subsection 342.1(2)",
    "pointer_target": [
@@ -19083,7 +19083,7 @@
    "quote": "intercepts",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19101,7 +19101,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19183,7 +19183,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19201,7 +19201,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19253,7 +19253,7 @@
    "quote": "agent of the state",
    "mode": "scope",
    "governing": [
-    483
+    485
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19271,7 +19271,7 @@
    "quote": "intercept",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19289,7 +19289,7 @@
    "quote": "electro-magnetic, acoustic, mechanical or other device",
    "mode": "scope",
    "governing": [
-    474
+    476
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19307,7 +19307,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19325,7 +19325,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19361,7 +19361,7 @@
    "quote": "agent of the state",
    "mode": "scope",
    "governing": [
-    483
+    485
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19433,7 +19433,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19485,7 +19485,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19521,7 +19521,7 @@
    "quote": "agent of the state",
    "mode": "scope",
    "governing": [
-    483
+    485
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19539,7 +19539,7 @@
    "quote": "intercepts",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19557,7 +19557,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19575,7 +19575,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19593,7 +19593,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19611,7 +19611,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19755,7 +19755,7 @@
    "quote": "intercept",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19773,7 +19773,7 @@
    "quote": "electro-magnetic, acoustic, mechanical or other device",
    "mode": "scope",
    "governing": [
-    474
+    476
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19791,7 +19791,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19809,7 +19809,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19845,7 +19845,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -19863,7 +19863,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20005,7 +20005,7 @@
    "quote": "judge",
    "mode": "pointer",
    "governing": [
-    504
+    506
    ],
    "pointer": "as defined in section 552",
    "pointer_target": [
@@ -20097,7 +20097,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20133,7 +20133,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20169,7 +20169,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20187,7 +20187,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20205,7 +20205,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20223,7 +20223,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20241,7 +20241,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20275,7 +20275,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20311,7 +20311,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20347,7 +20347,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20365,7 +20365,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20383,7 +20383,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20401,7 +20401,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20419,7 +20419,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20437,7 +20437,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20471,7 +20471,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20537,7 +20537,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20571,7 +20571,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20625,7 +20625,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20643,7 +20643,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20713,7 +20713,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20941,7 +20941,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -20993,7 +20993,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21127,7 +21127,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21145,7 +21145,7 @@
    "quote": "police officer",
    "mode": "scope",
    "governing": [
-    477
+    479
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21163,7 +21163,7 @@
    "quote": "intercept",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21181,7 +21181,7 @@
    "quote": "electro-magnetic, acoustic, mechanical or other device",
    "mode": "scope",
    "governing": [
-    474
+    476
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21199,7 +21199,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21217,7 +21217,7 @@
    "quote": "police officer",
    "mode": "scope",
    "governing": [
-    477
+    479
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21235,7 +21235,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21253,7 +21253,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21307,7 +21307,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21361,7 +21361,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21433,7 +21433,7 @@
    "quote": "intercepts",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21451,7 +21451,7 @@
    "quote": "electro-magnetic, acoustic, mechanical or other device",
    "mode": "scope",
    "governing": [
-    474
+    476
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21469,7 +21469,7 @@
    "quote": "radio-based telephone communication",
    "mode": "scope",
    "governing": [
-    480
+    482
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21505,7 +21505,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21523,7 +21523,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21541,7 +21541,7 @@
    "quote": "radio-based telephone communications",
    "mode": "scope",
    "governing": [
-    480
+    482
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21559,7 +21559,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21577,7 +21577,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21595,7 +21595,7 @@
    "quote": "radio-based telephone communications",
    "mode": "scope",
    "governing": [
-    480
+    482
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21613,7 +21613,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21683,7 +21683,7 @@
    "quote": "judge",
    "mode": "pointer",
    "governing": [
-    504
+    506
    ],
    "pointer": "as defined in section 552",
    "pointer_target": [
@@ -21739,7 +21739,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21847,7 +21847,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21865,7 +21865,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21883,7 +21883,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21901,7 +21901,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21919,7 +21919,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21953,7 +21953,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -21971,7 +21971,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22007,7 +22007,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22041,7 +22041,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22059,7 +22059,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22077,7 +22077,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22095,7 +22095,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22113,7 +22113,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22166,7 +22166,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22202,7 +22202,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22238,7 +22238,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22256,7 +22256,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22274,7 +22274,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22308,7 +22308,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22392,7 +22392,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22444,7 +22444,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22478,7 +22478,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22514,7 +22514,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22566,7 +22566,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22600,7 +22600,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22618,7 +22618,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22636,7 +22636,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22689,7 +22689,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22725,7 +22725,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22743,7 +22743,7 @@
    "quote": "intercept",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22761,7 +22761,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22795,7 +22795,7 @@
    "quote": "solicitor",
    "mode": "scope",
    "governing": [
-    482
+    484
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22829,7 +22829,7 @@
    "quote": "solicitor",
    "mode": "scope",
    "governing": [
-    482
+    484
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22847,7 +22847,7 @@
    "quote": "solicitors",
    "mode": "scope",
    "governing": [
-    482
+    484
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22881,7 +22881,7 @@
    "quote": "solicitor",
    "mode": "scope",
    "governing": [
-    482
+    484
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22899,7 +22899,7 @@
    "quote": "solicitor",
    "mode": "scope",
    "governing": [
-    482
+    484
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22935,7 +22935,7 @@
    "quote": "solicitor",
    "mode": "scope",
    "governing": [
-    482
+    484
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22953,7 +22953,7 @@
    "quote": "solicitor",
    "mode": "scope",
    "governing": [
-    482
+    484
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22971,7 +22971,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -22989,7 +22989,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23007,7 +23007,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23057,7 +23057,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23075,7 +23075,7 @@
    "quote": "solicitors",
    "mode": "scope",
    "governing": [
-    482
+    484
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23093,7 +23093,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23111,7 +23111,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23129,7 +23129,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23147,7 +23147,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23165,7 +23165,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23199,7 +23199,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23285,7 +23285,7 @@
    "quote": "intercept",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23303,7 +23303,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23321,7 +23321,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23339,7 +23339,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23357,7 +23357,7 @@
    "quote": "electro-magnetic, acoustic, mechanical or other device",
    "mode": "scope",
    "governing": [
-    474
+    476
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23425,7 +23425,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23459,7 +23459,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23477,7 +23477,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23495,7 +23495,7 @@
    "quote": "electro-magnetic, acoustic, mechanical or other device",
    "mode": "scope",
    "governing": [
-    474
+    476
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23513,7 +23513,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23547,7 +23547,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23599,7 +23599,7 @@
    "quote": "judge",
    "mode": "pointer",
    "governing": [
-    504
+    506
    ],
    "pointer": "as defined in section 552",
    "pointer_target": [
@@ -23727,7 +23727,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23745,7 +23745,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23795,7 +23795,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23845,7 +23845,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23879,7 +23879,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23897,7 +23897,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23915,7 +23915,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23933,7 +23933,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23951,7 +23951,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23969,7 +23969,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -23987,7 +23987,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24040,7 +24040,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24156,7 +24156,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24174,7 +24174,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24240,7 +24240,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24258,7 +24258,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24328,7 +24328,7 @@
    "quote": "judge",
    "mode": "pointer",
    "governing": [
-    504
+    506
    ],
    "pointer": "as defined in section 552",
    "pointer_target": [
@@ -24382,7 +24382,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24400,7 +24400,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24434,7 +24434,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24500,7 +24500,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24536,7 +24536,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24744,7 +24744,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24796,7 +24796,7 @@
    "quote": "judge",
    "mode": "pointer",
    "governing": [
-    504
+    506
    ],
    "pointer": "as defined in section 552",
    "pointer_target": [
@@ -24816,7 +24816,7 @@
    "quote": "Chief Justice",
    "mode": "scope",
    "governing": [
-    484
+    486
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24870,7 +24870,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24924,7 +24924,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24942,7 +24942,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24960,7 +24960,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -24994,7 +24994,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25012,7 +25012,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25030,7 +25030,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25066,7 +25066,7 @@
    "quote": "Chief Justice",
    "mode": "scope",
    "governing": [
-    484
+    486
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25084,7 +25084,7 @@
    "quote": "Chief Justice",
    "mode": "scope",
    "governing": [
-    484
+    486
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25102,7 +25102,7 @@
    "quote": "Chief Justice",
    "mode": "scope",
    "governing": [
-    484
+    486
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25120,7 +25120,7 @@
    "quote": "Chief Justice",
    "mode": "scope",
    "governing": [
-    484
+    486
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25138,7 +25138,7 @@
    "quote": "Chief Justice",
    "mode": "scope",
    "governing": [
-    484
+    486
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25188,7 +25188,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25206,7 +25206,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25224,7 +25224,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25242,7 +25242,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25278,7 +25278,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25296,7 +25296,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25330,7 +25330,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25364,7 +25364,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25382,7 +25382,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25434,7 +25434,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25504,7 +25504,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25540,7 +25540,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25558,7 +25558,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25576,7 +25576,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25594,7 +25594,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25612,7 +25612,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25646,7 +25646,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25680,7 +25680,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25714,7 +25714,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25764,7 +25764,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25864,7 +25864,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25916,7 +25916,7 @@
    "quote": "sells",
    "mode": "scope",
    "governing": [
-    481
+    483
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25934,7 +25934,7 @@
    "quote": "electro-magnetic, acoustic, mechanical or other device",
    "mode": "scope",
    "governing": [
-    474
+    476
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25952,7 +25952,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25970,7 +25970,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -25988,7 +25988,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26006,7 +26006,7 @@
    "quote": "police officer",
    "mode": "scope",
    "governing": [
-    477
+    479
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26074,7 +26074,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26126,7 +26126,7 @@
    "quote": "police officer",
    "mode": "scope",
    "governing": [
-    477
+    479
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26144,7 +26144,7 @@
    "quote": "police officer",
    "mode": "scope",
    "governing": [
-    477
+    479
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26300,7 +26300,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26318,7 +26318,7 @@
    "quote": "electro-magnetic, acoustic, mechanical or other device",
    "mode": "scope",
    "governing": [
-    474
+    476
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26336,7 +26336,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26354,7 +26354,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26426,7 +26426,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26462,7 +26462,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26480,7 +26480,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26498,7 +26498,7 @@
    "quote": "electro-magnetic, acoustic, mechanical or other device",
    "mode": "scope",
    "governing": [
-    474
+    476
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26568,7 +26568,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26620,7 +26620,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26638,7 +26638,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26674,7 +26674,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26692,7 +26692,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26710,7 +26710,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26746,7 +26746,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26764,7 +26764,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26832,7 +26832,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26850,7 +26850,7 @@
    "quote": "computer system",
    "mode": "pointer",
    "governing": [
-    376
+    377
    ],
    "pointer": "as defined in subsection 342.1(2)",
    "pointer_target": [
@@ -26924,7 +26924,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -26994,7 +26994,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27012,7 +27012,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27064,7 +27064,7 @@
    "quote": "radio-based telephone communication",
    "mode": "scope",
    "governing": [
-    480
+    482
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27082,7 +27082,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27100,7 +27100,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27238,7 +27238,7 @@
    "quote": "radio-based telephone communications",
    "mode": "scope",
    "governing": [
-    480
+    482
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27272,7 +27272,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27392,7 +27392,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27428,7 +27428,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27446,7 +27446,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27482,7 +27482,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27500,7 +27500,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27552,7 +27552,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27570,7 +27570,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27588,7 +27588,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27606,7 +27606,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27642,7 +27642,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27660,7 +27660,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27678,7 +27678,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27696,7 +27696,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27714,7 +27714,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27732,7 +27732,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27750,7 +27750,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27768,7 +27768,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27786,7 +27786,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27822,7 +27822,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27840,7 +27840,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27858,7 +27858,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27876,7 +27876,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27894,7 +27894,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27912,7 +27912,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27930,7 +27930,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27948,7 +27948,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27966,7 +27966,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -27984,7 +27984,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28002,7 +28002,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28038,7 +28038,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28056,7 +28056,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28074,7 +28074,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28092,7 +28092,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28110,7 +28110,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28128,7 +28128,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28146,7 +28146,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28164,7 +28164,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28198,7 +28198,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28216,7 +28216,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28250,7 +28250,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28286,7 +28286,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28322,7 +28322,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28340,7 +28340,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28374,7 +28374,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28392,7 +28392,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28410,7 +28410,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28478,7 +28478,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28496,7 +28496,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28514,7 +28514,7 @@
    "quote": "police officer",
    "mode": "scope",
    "governing": [
-    477
+    479
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28532,7 +28532,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28550,7 +28550,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28568,7 +28568,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28586,7 +28586,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28604,7 +28604,7 @@
    "quote": "police officer",
    "mode": "scope",
    "governing": [
-    477
+    479
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28622,7 +28622,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28640,7 +28640,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28658,7 +28658,7 @@
    "quote": "police officer",
    "mode": "scope",
    "governing": [
-    477
+    479
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28676,7 +28676,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28694,7 +28694,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28712,7 +28712,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28730,7 +28730,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28748,7 +28748,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28766,7 +28766,7 @@
    "quote": "police officer",
    "mode": "scope",
    "governing": [
-    477
+    479
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28784,7 +28784,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28818,7 +28818,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28836,7 +28836,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28870,7 +28870,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28888,7 +28888,7 @@
    "quote": "police officer",
    "mode": "scope",
    "governing": [
-    477
+    479
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28906,7 +28906,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28958,7 +28958,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28976,7 +28976,7 @@
    "quote": "private communications",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -28994,7 +28994,7 @@
    "quote": "offences",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29062,7 +29062,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29134,7 +29134,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29152,7 +29152,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29206,7 +29206,7 @@
    "quote": "authorizations",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29224,7 +29224,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29276,7 +29276,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29330,7 +29330,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29380,7 +29380,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29468,7 +29468,7 @@
    "quote": "judge",
    "mode": "pointer",
    "governing": [
-    504
+    506
    ],
    "pointer": "as defined in section 552",
    "pointer_target": [
@@ -29488,7 +29488,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29522,7 +29522,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29540,7 +29540,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29558,7 +29558,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29610,7 +29610,7 @@
    "quote": "authorization",
    "mode": "scope",
    "governing": [
-    473
+    475
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29660,7 +29660,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29678,7 +29678,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29801,7 +29801,7 @@
    "quote": "police officer",
    "mode": "scope",
    "governing": [
-    477
+    479
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29819,7 +29819,7 @@
    "quote": "intercepts",
    "mode": "scope",
    "governing": [
-    475
+    477
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29837,7 +29837,7 @@
    "quote": "private communication",
    "mode": "scope",
    "governing": [
-    478
+    480
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29855,7 +29855,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -29997,7 +29997,7 @@
    "quote": "judge",
    "mode": "pointer",
    "governing": [
-    504
+    506
    ],
    "pointer": "as defined in section 552",
    "pointer_target": [
@@ -30067,7 +30067,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30085,7 +30085,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30169,7 +30169,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30187,7 +30187,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30240,7 +30240,7 @@
    "quote": "offence",
    "mode": "scope",
    "governing": [
-    476
+    478
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30276,7 +30276,7 @@
    "quote": "bet",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30294,7 +30294,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30312,7 +30312,7 @@
    "quote": "bet",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30330,7 +30330,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30348,7 +30348,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30366,7 +30366,7 @@
    "quote": "bet",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30384,7 +30384,7 @@
    "quote": "keeper",
    "mode": "scope",
    "governing": [
-    492
+    494
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30420,7 +30420,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30438,7 +30438,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30456,7 +30456,7 @@
    "quote": "games",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30474,7 +30474,7 @@
    "quote": "games",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30492,7 +30492,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30510,7 +30510,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30528,7 +30528,7 @@
    "quote": "keeper",
    "mode": "scope",
    "governing": [
-    492
+    494
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30546,7 +30546,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30564,7 +30564,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30582,7 +30582,7 @@
    "quote": "gaming equipment",
    "mode": "scope",
    "governing": [
-    491
+    493
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30600,7 +30600,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30636,7 +30636,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30654,7 +30654,7 @@
    "quote": "common betting house",
    "mode": "scope",
    "governing": [
-    487
+    489
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30672,7 +30672,7 @@
    "quote": "common gaming house",
    "mode": "scope",
    "governing": [
-    488
+    490
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30690,7 +30690,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30708,7 +30708,7 @@
    "quote": "games",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30762,7 +30762,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30798,7 +30798,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30834,7 +30834,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30852,7 +30852,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30870,7 +30870,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30922,7 +30922,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30958,7 +30958,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30976,7 +30976,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -30994,7 +30994,7 @@
    "quote": "common gaming house",
    "mode": "pointer",
    "governing": [
-    488
+    490
    ],
    "pointer": "within the meaning of paragraph (a)",
    "pointer_target": [
@@ -31014,7 +31014,7 @@
    "quote": "common gaming house",
    "mode": "mention",
    "governing": [
-    488
+    490
    ],
    "pointer": "subparagraph (b)(ii) or (iii) of the definition common gaming house in subsection (1)",
    "pointer_target": [
@@ -31035,7 +31035,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31053,7 +31053,7 @@
    "quote": "games",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31071,7 +31071,7 @@
    "quote": "keeper",
    "mode": "scope",
    "governing": [
-    492
+    494
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31089,7 +31089,7 @@
    "quote": "games",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31143,7 +31143,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31197,7 +31197,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31215,7 +31215,7 @@
    "quote": "common gaming house",
    "mode": "scope",
    "governing": [
-    488
+    490
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31233,7 +31233,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31251,7 +31251,7 @@
    "quote": "common gaming house",
    "mode": "scope",
    "governing": [
-    488
+    490
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31269,7 +31269,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31287,7 +31287,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31305,7 +31305,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31323,7 +31323,7 @@
    "quote": "common gaming house",
    "mode": "mention",
    "governing": [
-    488
+    490
    ],
    "pointer": "paragraph (b) of the definition common gaming house in subsection (1)",
    "pointer_target": [
@@ -31343,7 +31343,7 @@
    "quote": "keeper",
    "mode": "scope",
    "governing": [
-    492
+    494
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31379,7 +31379,7 @@
    "quote": "keeper",
    "mode": "scope",
    "governing": [
-    492
+    494
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31397,7 +31397,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31449,7 +31449,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31503,7 +31503,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31557,7 +31557,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31607,7 +31607,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31625,7 +31625,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -31715,7 +31715,7 @@
    "quote": "common gaming house",
    "mode": "scope",
    "governing": [
-    488
+    490
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32075,7 +32075,7 @@
    "quote": "common gaming house",
    "mode": "scope",
    "governing": [
-    488
+    490
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32093,7 +32093,7 @@
    "quote": "common betting house",
    "mode": "scope",
    "governing": [
-    487
+    489
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32161,7 +32161,7 @@
    "quote": "common gaming house",
    "mode": "scope",
    "governing": [
-    488
+    490
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32179,7 +32179,7 @@
    "quote": "common betting house",
    "mode": "scope",
    "governing": [
-    487
+    489
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32215,7 +32215,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32233,7 +32233,7 @@
    "quote": "common gaming house",
    "mode": "scope",
    "governing": [
-    488
+    490
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32251,7 +32251,7 @@
    "quote": "common betting house",
    "mode": "scope",
    "governing": [
-    487
+    489
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32319,7 +32319,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32337,7 +32337,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32387,7 +32387,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32421,7 +32421,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32489,7 +32489,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32523,7 +32523,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32541,7 +32541,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32559,7 +32559,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32611,7 +32611,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32629,7 +32629,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32647,7 +32647,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32665,7 +32665,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32683,7 +32683,7 @@
    "quote": "bet",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32833,7 +32833,7 @@
    "quote": "places",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32851,7 +32851,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32869,7 +32869,7 @@
    "quote": "bet",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32923,7 +32923,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32941,7 +32941,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32959,7 +32959,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -32977,7 +32977,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33077,7 +33077,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33113,7 +33113,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33149,7 +33149,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33167,7 +33167,7 @@
    "quote": "bet",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33185,7 +33185,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33203,7 +33203,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33221,7 +33221,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33239,7 +33239,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33257,7 +33257,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33347,7 +33347,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33381,7 +33381,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33415,7 +33415,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33451,7 +33451,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33487,7 +33487,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33523,7 +33523,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33541,7 +33541,7 @@
    "quote": "bet",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33577,7 +33577,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33595,7 +33595,7 @@
    "quote": "bet",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33631,7 +33631,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33649,7 +33649,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33667,7 +33667,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33685,7 +33685,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33721,7 +33721,7 @@
    "quote": "bet",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33755,7 +33755,7 @@
    "quote": "bet",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33791,7 +33791,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33881,7 +33881,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33933,7 +33933,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -33969,7 +33969,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34005,7 +34005,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34039,7 +34039,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34093,7 +34093,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34145,7 +34145,7 @@
    "quote": "places",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34163,7 +34163,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34181,7 +34181,7 @@
    "quote": "bet",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34199,7 +34199,7 @@
    "quote": "associations",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34217,7 +34217,7 @@
    "quote": "associations",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34271,7 +34271,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34339,7 +34339,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34375,7 +34375,7 @@
    "quote": "association",
    "mode": "scope",
    "governing": [
-    496
+    498
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34705,7 +34705,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34723,7 +34723,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34777,7 +34777,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34795,7 +34795,7 @@
    "quote": "three-card monte",
    "mode": "scope",
    "governing": [
-    497
+    499
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34831,7 +34831,7 @@
    "quote": "public place",
    "mode": "scope",
    "governing": [
-    495
+    497
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34849,7 +34849,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34867,7 +34867,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34885,7 +34885,7 @@
    "quote": "three-card monte",
    "mode": "scope",
    "governing": [
-    497
+    499
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34903,7 +34903,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34921,7 +34921,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34939,7 +34939,7 @@
    "quote": "three-card monte",
    "mode": "scope",
    "governing": [
-    497
+    499
    ],
    "pointer": null,
    "pointer_target": [],
@@ -34975,7 +34975,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35011,7 +35011,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35029,7 +35029,7 @@
    "quote": "three-card monte",
    "mode": "scope",
    "governing": [
-    497
+    499
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35047,7 +35047,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35065,7 +35065,7 @@
    "quote": "three-card monte",
    "mode": "scope",
    "governing": [
-    497
+    499
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35083,7 +35083,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35101,7 +35101,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35119,7 +35119,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35137,7 +35137,7 @@
    "quote": "three-card monte",
    "mode": "scope",
    "governing": [
-    497
+    499
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35155,7 +35155,7 @@
    "quote": "fair or exhibition",
    "mode": "scope",
    "governing": [
-    498
+    500
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35173,7 +35173,7 @@
    "quote": "fair or exhibition",
    "mode": "scope",
    "governing": [
-    498
+    500
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35191,7 +35191,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35381,7 +35381,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35453,7 +35453,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35471,7 +35471,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35489,7 +35489,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35557,7 +35557,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35593,7 +35593,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35665,7 +35665,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35683,7 +35683,7 @@
    "quote": "public place",
    "mode": "scope",
    "governing": [
-    495
+    497
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35733,7 +35733,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35805,7 +35805,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35823,7 +35823,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35875,7 +35875,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35911,7 +35911,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35965,7 +35965,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -35999,7 +35999,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36035,7 +36035,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36107,7 +36107,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36125,7 +36125,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36175,7 +36175,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    499
+    501
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36209,7 +36209,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36259,7 +36259,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36277,7 +36277,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36295,7 +36295,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36345,7 +36345,7 @@
    "quote": "slot machine",
    "mode": "scope",
    "governing": [
-    500
+    502
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36363,7 +36363,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36413,7 +36413,7 @@
    "quote": "games",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36431,7 +36431,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36467,7 +36467,7 @@
    "quote": "international cruise ship",
    "mode": "scope",
    "governing": [
-    501
+    503
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36503,7 +36503,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    502
+    504
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36521,7 +36521,7 @@
    "quote": "international cruise ship",
    "mode": "scope",
    "governing": [
-    501
+    503
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36539,7 +36539,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    502
+    504
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36573,7 +36573,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    502
+    504
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36591,7 +36591,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    502
+    504
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36625,7 +36625,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    502
+    504
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36757,7 +36757,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    502
+    504
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36775,7 +36775,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    502
+    504
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36825,7 +36825,7 @@
    "quote": "lottery scheme",
    "mode": "scope",
    "governing": [
-    502
+    504
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36891,7 +36891,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36941,7 +36941,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -36959,7 +36959,7 @@
    "quote": "bets",
    "mode": "scope",
    "governing": [
-    485
+    487
    ],
    "pointer": null,
    "pointer_target": [],
@@ -37013,7 +37013,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -37031,7 +37031,7 @@
    "quote": "game",
    "mode": "scope",
    "governing": [
-    490
+    492
    ],
    "pointer": null,
    "pointer_target": [],
@@ -37115,8 +37115,8 @@
    "quote": "public place",
    "mode": "scope",
    "governing": [
-    495,
-    503
+    497,
+    505
    ],
    "pointer": null,
    "pointer_target": [],
@@ -37134,7 +37134,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -37170,7 +37170,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -37240,8 +37240,8 @@
    "quote": "public place",
    "mode": "scope",
    "governing": [
-    495,
-    503
+    497,
+    505
    ],
    "pointer": null,
    "pointer_target": [],
@@ -37259,7 +37259,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -37277,7 +37277,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -37313,8 +37313,8 @@
    "quote": "public place",
    "mode": "scope",
    "governing": [
-    495,
-    503
+    497,
+    505
    ],
    "pointer": null,
    "pointer_target": [],
@@ -37332,7 +37332,7 @@
    "quote": "place",
    "mode": "scope",
    "governing": [
-    493
+    495
    ],
    "pointer": null,
    "pointer_target": [],
@@ -39417,6 +39417,7 @@
    "end": 51,
    "quote": "documents",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -39515,6 +39516,7 @@
    "end": 62,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -39664,6 +39666,7 @@
    "end": 42,
    "quote": "documents",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -39863,6 +39866,7 @@
    "end": 417,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -39875,6 +39879,7 @@
    "end": 46,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -39887,6 +39892,7 @@
    "end": 101,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -39917,6 +39923,7 @@
    "end": 132,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -39929,6 +39936,7 @@
    "end": 103,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40161,6 +40169,7 @@
    "end": 13,
    "quote": "documents",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40192,6 +40201,7 @@
    "end": 238,
    "quote": "documents",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40223,6 +40233,7 @@
    "end": 267,
    "quote": "documents",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40265,6 +40276,7 @@
    "end": 81,
    "quote": "documents",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40306,6 +40318,7 @@
    "end": 85,
    "quote": "documents",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40348,6 +40361,7 @@
    "end": 85,
    "quote": "documents",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40381,6 +40395,7 @@
    "end": 119,
    "quote": "documents",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40393,6 +40408,7 @@
    "end": 247,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40416,6 +40432,7 @@
    "end": 332,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40457,6 +40474,7 @@
    "end": 70,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40491,6 +40509,7 @@
    "end": 185,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40514,6 +40533,7 @@
    "end": 59,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40526,6 +40546,7 @@
    "end": 118,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40538,6 +40559,7 @@
    "end": 154,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40550,6 +40572,7 @@
    "end": 180,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40573,6 +40596,7 @@
    "end": 47,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40604,6 +40628,7 @@
    "end": 191,
    "quote": "document",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -40669,6 +40694,7 @@
    "end": 61,
    "quote": "documents",
    "defined_at": [
+    "241.4/4",
     "321/def/document",
     "487.011/def/document",
     "488.01/1/def/document",
@@ -41958,7 +41984,7 @@
  "findings": {
   "defined_but_unused": [
    {
-    "id": 457,
+    "id": 459,
     "term": "advertisement for conversion therapy",
     "site": "CriminalCode/164/8/def/advertisement-for-conversion-therapy",
     "scope": [
@@ -41972,7 +41998,7 @@
     "code_occurrences_in_scope": 0
    },
    {
-    "id": 458,
+    "id": 460,
     "term": "advertisement of sexual services",
     "site": "CriminalCode/164/8/def/advertisement-of-sexual-services",
     "scope": [
@@ -41986,7 +42012,7 @@
     "code_occurrences_in_scope": 0
    },
    {
-    "id": 460,
+    "id": 462,
     "term": "crime comic",
     "site": "CriminalCode/164/8/def/crime-comic",
     "scope": [
@@ -42000,7 +42026,7 @@
     "code_occurrences_in_scope": 0
    },
    {
-    "id": 462,
+    "id": 464,
     "term": "intimate image",
     "site": "CriminalCode/164/8/def/intimate-image",
     "scope": [
@@ -42014,7 +42040,7 @@
     "code_occurrences_in_scope": 1
    },
    {
-    "id": 464,
+    "id": 466,
     "term": "voyeuristic recording",
     "site": "CriminalCode/164/8/def/voyeuristic-recording",
     "scope": [
@@ -42028,7 +42054,7 @@
     "code_occurrences_in_scope": 0
    },
    {
-    "id": 486,
+    "id": 488,
     "term": "common bawdy-house",
     "site": "CriminalCode/197/1/def/common-bawdy-house",
     "scope": [
@@ -42042,7 +42068,7 @@
     "code_occurrences_in_scope": 0
    },
    {
-    "id": 489,
+    "id": 491,
     "term": "disorderly house",
     "site": "CriminalCode/197/1/def/disorderly-house",
     "scope": [
@@ -42056,7 +42082,7 @@
     "code_occurrences_in_scope": 0
    },
    {
-    "id": 494,
+    "id": 496,
     "term": "prostitute",
     "site": "CriminalCode/197/1/def/prostitute",
     "scope": [
@@ -43033,6 +43059,16 @@
     ],
     "defined_at": [
      {
+      "site": "CriminalCode/241.4/4",
+      "division": "VIII",
+      "scope": [
+       [
+        "unit",
+        "241.4/2"
+       ]
+      ]
+     },
+     {
       "site": "CriminalCode/321/def/document",
       "division": "IX",
       "scope": [
@@ -43203,6 +43239,16 @@
      ]
     ],
     "defined_at": [
+     {
+      "site": "CriminalCode/241.4/4",
+      "division": "VIII",
+      "scope": [
+       [
+        "unit",
+        "241.4/2"
+       ]
+      ]
+     },
      {
       "site": "CriminalCode/321/def/document",
       "division": "IX",
@@ -46071,6 +46117,7 @@
    1856,
    1858
   ],
+  "repealed_uses": [],
   "unmatched_pointers": [],
   "ambiguous_uses": [
    1920,

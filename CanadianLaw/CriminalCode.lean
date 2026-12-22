@@ -10,3 +10,4 @@ import CanadianLaw.CriminalCode.Definitions
 import CanadianLaw.CriminalCode.Tranche2
 import CanadianLaw.CriminalCode.Tranche3
 import CanadianLaw.CriminalCode.Tranche4
+import CanadianLaw.CriminalCode.Tranche5

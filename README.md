@@ -16,7 +16,7 @@ Using Lean is not the same as formally verifying the law; the exact trust
 boundary is stated in [What is checked](#what-is-checked) below.
 
 The Criminal Code is now being built the same way, Part by Part; Parts I to
-VIII.1 (ss. 1–320.4) have landed with their definition graphs
+XIII (ss. 1–467.2) have landed with their definition graphs
 kernel-resolved.
 
 M3 begins the **Criminal Code** (R.S.C. 1985, c. C-46), built in tranches by Part
@@ -123,6 +123,44 @@ states that scope and governs no use. The findings are M3-F236–M3-F308 in
 asymmetries, two homonyms (“counsel” and “guardian”), three uses followed by a
 pointer to a unit that defines the term nowhere, and the tranche-4
 definition-graph catalogue.
+
+Tranche 5 adds **Parts IX to XIII (ss. 321–467.2)** — property offences, fraud,
+mischief, currency, proceeds of crime, attempts and conspiracies — as **1,546
+English and 1,520 French provision nodes**, a layer over the joined catalogue of
+**13,151 nodes**. Pairing gives 1,517 pairs; 29 keys are English-only and 3
+French-only (paragraphs and continued text that one version sets apart and the
+other runs in, most of them in Part XII.2, and three repealed definitions of
+subsection 462.3(1)).
+
+Its citation layer classifies 599 English and 556 French occurrences: 1,550
+internal edges, built as `ResolvedReference`s over the joined catalogue; 330
+of the forward edges of tranches 1 to 4 (68, 64, 156 and 42), now resolved; 54
+typed forward edges into tranches 6–11; 62 external; and **two unresolved**
+citations, one per language (paragraph 462.33(10)(a) cites “paragraph
+462.43(a)”, but section 462.43 is divided into subsections and its only
+paragraph (a) stands under subsection (1)). In each language one edge targets
+repealed text (section 444, inside the range that subsection 429(2) cites); it
+is kept, with the target status recorded.
+
+The definition graph grows to 846 term nodes and resolves **3,316 further use
+sites**. The findings are M3-F309–M3-F418 in [FAULTS.md](FAULTS.md): the
+unresolved citation, the citation of repealed text, 22 sections whose versions
+cite different targets, bilingual structure asymmetries, three words with two
+definitions in reach (“counsel”, “property” and “designated substance
+offence”), two uses that resolve to a repealed definition, and the tranche-5
+definition-graph catalogue.
+
+Tranche 5's toolchain corrects the definition index, and the three earlier
+`Definitions.lean` modules it reaches (tranches 2 to 4) are regenerated and
+rebuilt with it. The index had missed the definitions that the source marks as
+references (“In this section, computer data has the same meaning as in
+subsection 342.1(2)”). Tranche 2 gains “passport” (subsection 57(5)) and tranche
+4 “document” (subsection 241.4(4), with the definition of section 321 it
+adopts). With them tranche 2 has 447 term nodes, 3,216 use sites and 357
+ungoverned uses; tranche 4 has 696 term nodes, 3,345 use sites and 1,158
+ungoverned uses. No use that was resolved before is resolved differently. The
+correction and a new exact list, the uses that resolve to a repealed definition
+(42 in tranche 4), add three findings on these tranches, M3-F419–M3-F421.
 
 M2e closes the last pending schedule row. The Manitoba Act, 1870 (row 2) was
 held back by one link: the pre-repeal wording of RSC 1927 c. 124 ss. 19–20,

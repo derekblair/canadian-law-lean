@@ -183,6 +183,12 @@ def UseSite.ambiguous (terms : List DefinedTerm) (u : UseSite) : Bool :=
 def UseSite.conditional (terms : List DefinedTerm) (u : UseSite) : Bool :=
   !u.governing.isEmpty && u.governing.all fun i => (terms[i]?).any (·.conditional)
 
+/-- Governed by a definition the consolidation prints as repealed. The rule reads
+the scope a definition states, not its status, so such a use is listed and is not
+resolved again. -/
+def UseSite.repealedGoverning (terms : List DefinedTerm) (u : UseSite) : Bool :=
+  u.governing.any fun i => (terms[i]?).any (·.repealed)
+
 /-- A scope-resolved use that no definition's stated scope reaches. -/
 def UseSite.ungoverned (u : UseSite) : Bool :=
   u.mode == .scope && u.governing.isEmpty
