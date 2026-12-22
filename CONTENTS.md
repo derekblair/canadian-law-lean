@@ -26,7 +26,7 @@
 | [data/corpus.json](data/corpus.json) | Reproducible normalized provision data and status provenance. |
 | [data/references.json](data/references.json) | Exact occurrence spans, resolved target metadata, typed external mentions and per-node review register. |
 | [REFERENCE-REVIEW.md](REFERENCE-REVIEW.md) | Extraction grammar, manual classifications, completeness boundary and bilingual exceptions. |
-| [FAULTS.md](FAULTS.md) | M1 to M3 findings with source and amendment provenance. |
+| [FAULTS.md](FAULTS.md) | M1 to M3 findings with source and amendment provenance; the rule for M3 fault IDs and the map of those that moved. |
 | [SEMANTIC-NOTES.md](SEMANTIC-NOTES.md) | Explicit modeling assumptions and source qualifications. |
 | [paper/preprint.tex](paper/preprint.tex) | Editable preprint source. |
 | [paper/preprint.pdf](paper/preprint.pdf) | Compiled preprint. |
@@ -100,11 +100,11 @@ the same structural layer. There is no separate parallel formal corpus.
 | [CriminalCode/Definitions](CanadianLaw/CriminalCode/Definitions.lean) | 311 term nodes with checked sites, 831 checked use sites and exact finding lists. |
 | [PIN-MANIFEST-M3.md](PIN-MANIFEST-M3.md) | Snapshot, provision counts by Part and status, bilingual position and the whole-Code tranche map. |
 | [sources/m3/criminal-code/MANIFEST.json](sources/m3/criminal-code/MANIFEST.json) | URLs, retrieval times and SHA-256 of the six pinned source files. |
-| [data/m3/](data/m3/) | Census, tranche plan, nodes, references (`references.json`) and definition graph (`definitions.json`). |
+| [data/m3/](data/m3/) | Census, tranche plan, nodes, references (`references.json`), definition graph (`definitions.json`) and the register of fault IDs (`fault-ids.json`). |
 | [paper/m3-statistics.tex](paper/m3-statistics.tex) | Generated counts printed by the preprint's M3 section. |
 
 The M3 generators are `tools/m3_*.py` (snapshot, extraction, manifest, citations,
-references, definitions, Lean rendering, faults and report), sharing
+references, definitions, Lean rendering, faults, fault IDs and report), sharing
 `tools/lean_render.py` with the M2 generator.
 
 ## M3 tranche 2: Criminal Code, Parts II, II.1, III and IV

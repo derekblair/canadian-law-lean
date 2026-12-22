@@ -372,6 +372,12 @@ same will recur whenever a later tranche corrects an earlier one. Recommended be
 
 and say in the DONE record when IDs move.
 
+*Settled on `criminal-code-f1f3-settlement` (note by that lane, not by the reviewer).* New
+findings go to the end of the catalogue and released IDs do not move; a register,
+`data/m3/fault-ids.json`, holds the generator to that. `FAULTS.md`, “M3 fault IDs”, states the
+rule and publishes the old → new map. The citations listed above carry the present ID beside the
+old one, except the log, which the map covers.
+
 **F2 (non-blocking): `Tranche4.every_use_governed_or_reported` is now true of every list.**
 
 ```lean

@@ -77,6 +77,10 @@ built: `136/2` (tranche 2), `153.1/2` (tranche 3), `273.1/1` (tranche 4).
   Part IV definition also reaches — M3-F155, new), 29 self-uses (28),
   5 defined-but-unused (6); findings **M3-F035–F159 (125)**.
 - Tranche 3: 507 ungoverned uses (512); findings **M3-F160–F235**.
+- **80 released fault IDs moved by one**, M3-F155–F234 to M3-F156–F235,
+  because M3-F155 was numbered inside tranche 2's block. Each old number now
+  names another finding. `FAULTS.md`, "M3 fault IDs", maps them and states the
+  rule adopted since: an ID does not move.
 - The tranche-1 data, modules and FAULTS block are byte-identical.
 
 ## Statements are faithful

@@ -32,7 +32,7 @@ repaired in the generator without changing any statement.
 | sorry / admit / native_decide | 0 / 0 / 0 in all 88 Lean files (the gate's scan, run standalone). |
 | Axioms | Criminal Code layer audited: 6,486 named theorems in 23 modules (609 tranche 1, 3,100 tranche 2, 2,777 tranche 3), each a subset of `propext`, `Classical.choice` and `Quot.sound` (`verification/tranche3-axioms.log`). The 699 M1–M2e theorems were not re-audited here: they are unchanged and were audited by the tranche-1 gate. |
 | Regeneration | PASS: the gate's regeneration pass (36 generator scripts and its 5 post-steps) leaves the tree byte-identical. |
-| Fault catalogue | Tranche 3 adds **76 findings, M3-F159–M3-F234**; catalogue total 296 = 62 (M1–M2e) + 234 (M3). |
+| Fault catalogue | Tranche 3 adds **76 findings, M3-F159–M3-F234** (now M3-F160–M3-F235); catalogue total 296 = 62 (M1–M2e) + 234 (M3). |
 | Paper | 15 pages (tranche 2: 13), built and inspected (`verification/pdf-review.md`). SHA-256 `25d0b43d2121ffc8cada5348b129018e01d500fc2b0eedd6c4a5a0f3382a6f8e`. |
 | Clean-slate library build and gate | **Not run.** `verification/result.json`, `build.log`, `axioms.log` and `clean.log` are still the tranche-2 gate's (`ba2c6d7`, verified 2026-12-17T21:47:43Z, 4,406 named theorems). |
 
@@ -54,13 +54,14 @@ kernel-recomputed governing set of every use, and the exact finding lists.
 
 - The eight unresolved citations are never given a witness: paragraph
   161(1.1)(d) cites subsections 212(1), (2), (2.1) and (4), and the
-  consolidation prints section 212 only as its repeal marker (M3-F159).
+  consolidation prints section 212 only as its repeal marker (M3-F159, now
+  M3-F160).
 - Citations of repealed text are kept with the target status recorded
-  (M3-F160, M3-F161).
+  (M3-F160, M3-F161; now M3-F161, M3-F162).
 - The four definitions of subsection 164(8) are nodes under differently named
   keys in the two versions, so each is both an English-only and a French-only
-  key and a one-language term site (M3-F178, M3-F234). Nothing was paired by
-  hand to hide it.
+  key and a one-language term site (M3-F178, M3-F234; now M3-F179,
+  M3-F235). Nothing was paired by hand to hide it.
 
 ## Tranche 2 is corrected by this branch
 
@@ -79,9 +80,10 @@ ungoverned uses 351 → 356, defined-but-unused 2 → 6, bilingual term-count
 findings 7 → 8.
 
 The tranche-2 findings are therefore M3-F035–M3-F158 (124; it released with
-120). The paper's tranche-2 section, the README and `CONTENTS.md` carry the
-corrected counts from the generated macros. The tranche-1 modules and data
-are unchanged, and the M2 and tranche-1/2 generated Lean is byte-identical.
+120), now M3-F035–M3-F159. The paper's tranche-2 section, the README and
+`CONTENTS.md` carry the corrected counts from the generated macros. The
+tranche-1 modules and data are unchanged, and the M2 and tranche-1/2 generated
+Lean is byte-identical.
 
 ## How the build was made to work
 
@@ -124,18 +126,18 @@ are unchanged, and the M2 and tranche-1/2 generated Lean is byte-identical.
    recorded as subsection 153.1(3), so five of the twenty-two ungoverned uses
    of “consent” in section 153.1 are governed by nothing. The French
    subsection (“le consentement consiste … en”) is not read as a definition
-   at all (M3-F234). A rule that a citation introduced by “Subject to”,
-   “Despite” or “Sous réserve de” is not a scope would need both languages
-   and a fresh look at tranches 1 and 2, so it is recorded, not made.
+   at all (M3-F234, now M3-F235). A rule that a citation introduced by
+   “Subject to”, “Despite” or “Sous réserve de” is not a scope would need both
+   languages and a fresh look at tranches 1 and 2, so it is recorded, not made.
 5. **This lane was frozen twice** by the cap (02:14–05:55 and 06:11–06:24
    PST) between two commands. Milestones were pushed between freezes, and
    the detached builds ran through them.
 6. **Crossed review: PARTIAL on the gate; one defect fixed by the review.**
-   The review found that the text of M3-F159 depended on Python's hash seed
-   (a set iterated in `tools/m3_faults.py`) and fixed it (`d47a8f3`). With
-   the fix this lane regenerated the tree under 20 hash seeds: byte-identical
-   every time (`verification/tranche3-regeneration-seeds.log`). It also
-   showed that the kernel check of the layer's build products was over-stated
+   The review found that the text of M3-F159 (now M3-F160) depended on
+   Python's hash seed (a set iterated in `tools/m3_faults.py`) and fixed it
+   (`d47a8f3`). With the fix this lane regenerated the tree under 20 hash
+   seeds: byte-identical every time
+   (`verification/tranche3-regeneration-seeds.log`). It also showed that the kernel check of the layer's build products was over-stated
    here: the predecessor's olean of tranche 1's `Bilingual` is the one whose
    kernel check no 4 GiB lane can evidence or reproduce; `Tranche2.References`
    and tranche 1's `Parents` and `References` were rebuilt from nothing in

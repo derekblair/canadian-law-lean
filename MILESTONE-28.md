@@ -94,8 +94,8 @@ Three consequences a reader of the counts should know:
 - **Tranche 3 loses five ungoverned uses of "consent"**: the five in section
   153.1, which the definition of subsection 153.1(2) now reaches.
 
-No term node was added, removed or renumbered; only the `scope` of term
-nodes 371 and 450 changed. `Tranche2/Definitions.lean` and
+No term node was added, removed or renumbered (80 fault IDs were: see the last
+section, item 1); only the `scope` of term nodes 371 and 450 changed. `Tranche2/Definitions.lean` and
 `Tranche3/Definitions.lean` are regenerated and rebuilt with tranche 4. The
 tranche-1 data, modules and FAULTS block are byte-identical.
 
@@ -267,3 +267,30 @@ wrote them; until then they were the tranche-3 gate's (`734fcbd`, 7,185 named
 theorems). The committed PDF is the one it built.
 `REVIEW-criminal-code-tranche4.md`, "The gate of record", says how the run was
 checked; the evidence is `verification/tranche4-gate-bakkie.log`.
+
+## Corrections after the crossed review (F1 to F3)
+
+The crossed review of PR #11 passed the tranche with three non-blocking
+findings. They are settled here, after the merge, on the branch
+`criminal-code-f1f3-settlement` from `main` at `8f9e3cc`.
+
+1. **F1: a fault ID no longer moves.** The generator numbered the findings in
+   order, so M3-F155, a new finding on tranche 2, moved the 80 released IDs
+   after it by one: M3-F155–F234 became M3-F156–F235, and each old number now
+   names another finding. This record gave the new ranges and did not say that.
+   - **The rule.** A finding keeps its ID. A new finding takes the next ID at
+     the end of the catalogue, whichever tranche it is about. The ID of a
+     withdrawn finding is not used again.
+   - **What holds it.** `data/m3/fault-ids.json` registers the ID of every
+     finding. `tools/m3_faults.py` takes the IDs from it
+     (`tools/m3_fault_ids.py`) and stops if a registered finding is missing.
+     No ID changed when the register was introduced: the 308 are those of
+     `8f9e3cc`.
+   - **The map.** `FAULTS.md`, "M3 fault IDs", states the rule and maps every ID
+     that has moved: the 80, and 13 of tranche 2's that tranche 3's release had
+     moved in the same way.
+   - **The stale citations.** `DONE-canadian-law-m3t3.md`, `MILESTONE-27.md` and
+     `REVIEW-criminal-code-tranche3.md` now give the present ID beside each one
+     that moved. The log `verification/review3-regeneration-seeds.log` is left
+     as it was written, and so are the tranche-2 records (`MILESTONE-26.md` and
+     `DONE-canadian-law-m3t2.md` cite M3-F154, now M3-F159). The map covers both.
